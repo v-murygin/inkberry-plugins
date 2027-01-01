@@ -12,6 +12,8 @@ const THEMES = {
   sunsets: ["Q166564"],
   space: ["Q4169", "Q318"], // nebula, galaxy
 };
+// Wikimedia wants each program to say where its makers can be reached.
+const headers = { "user-agent": "inkberry-wallpaper/1.0.1 (https://github.com/v-murygin/inkberry-plugins)" };
 
 export async function load({ source, settings, panel }) {
   if (source !== settings.every) return null;
@@ -30,7 +32,7 @@ export async function load({ source, settings, panel }) {
     iiurlwidth: Math.max(panel.width, panel.height) > 1000 ? 1920 : 960, // two of the sizes that Wikimedia keeps ready
     iiextmetadatafilter: "Artist|LicenseShortName",
   });
-  const answer = await fetch(`https://commons.wikimedia.org/w/api.php?${query}`);
+  const answer = await fetch(`https://commons.wikimedia.org/w/api.php?${query}`, { headers });
   if (!answer.ok) throw new Error(`Wikimedia Commons answered ${answer.status}`);
   const pages = (await answer.json()).query?.pages ?? [];
 
@@ -40,7 +42,7 @@ export async function load({ source, settings, panel }) {
   const photo = photos.find((photo) => loss(photo) < 0.3) ?? photos.sort((a, b) => loss(a) - loss(b))[0];
   if (!photo) throw new Error("Wikimedia Commons has found no photo");
 
-  const file = await fetch(photo.thumburl);
+  const file = await fetch(photo.thumburl, { headers });
   if (!file.ok) throw new Error(`Wikimedia Commons answered ${file.status} for the photo`);
   return {
     author: plain(photo.extmetadata.Artist?.value),

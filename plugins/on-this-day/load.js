@@ -1,6 +1,8 @@
 // Asks for the events of today and tomorrow, so that the page can change at midnight.
 // Wikipedia has such a list in these languages only.
 const LANGUAGES = ["de", "en", "es", "fr", "it", "pt", "ru", "tr", "zh"];
+// Wikimedia wants each program to say where its makers can be reached.
+const headers = { "user-agent": "inkberry-on-this-day/1.0.1 (https://github.com/v-murygin/inkberry-plugins)" };
 
 export async function load({ panel }) {
   const own = panel.language.split("-")[0];
@@ -18,7 +20,7 @@ async function history(language, day) {
   const answer = await fetch(
     `https://${language}.wikipedia.org/api/rest_v1/feed/onthisday/selected/${month}/${date}`,
     // The panel has only the simplified signs of Chinese.
-    { headers: language === "zh" ? { "accept-language": "zh-cn" } : {} },
+    { headers: language === "zh" ? { ...headers, "accept-language": "zh-cn" } : headers },
   );
   if (!answer.ok) throw new Error(`Wikipedia answered ${answer.status}`);
   const { selected } = await answer.json();
