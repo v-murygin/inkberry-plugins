@@ -2263,9 +2263,9 @@
     {
       "id": "pollen",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/pollen",
-      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
-      "sha256": "0701bdc71fac9b1bbf70c446c1cecb2f9a36b510edf3eb4abe3ea26c50252135",
-      "version": "1.0.0",
+      "commit": "356984922a6be4ce8b5562b671c8636a7768a929",
+      "sha256": "67d6ba59e95bbac05a9dcdaf0da16ad95afdb45432787a9e1d30267bf331a90b",
+      "version": "1.0.1",
       "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
