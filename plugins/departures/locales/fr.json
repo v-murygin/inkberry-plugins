@@ -1,9 +1,0 @@
-{
-  "name": "Départs en Norvège",
-  "about": "Les prochains trains, bus, trams et bateaux d’un arrêt en Norvège.",
-  "another": "Un autre arrêt",
-  "stop": "Nom de l’arrêt",
-  "refresh": "Actualiser",
-  "cancelled": "supprimé",
-  "platform": "Quai {{name}}"
-}

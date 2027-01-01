@@ -1,7 +1,7 @@
 id = "media-server"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -24,15 +24,31 @@ type = "address"
 label = "t:label.address"
 
 [[settings]]
-key = "key"
+key = "jellyfin-key"
+label = "t:label.jellyfin-key"
 type = "secret"
-label = "t:label.key"
+needs = { server = ["jellyfin"] }
+help = { steps = ["t:help.jellyfin.step1", "t:help.jellyfin.step2"] }
+
+[[settings]]
+key = "plex-token"
+label = "t:label.plex-token"
+type = "secret"
+needs = { server = ["plex"] }
+help = { link = "https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/", steps = ["t:help.plex.step1", "t:help.plex.step2", "t:help.plex.step3"] }
 
 [[settings]]
 key = "user"
 type = "text"
 default = ""
 label = "t:label.user"
+needs = { server = ["navidrome"] }
+
+[[settings]]
+key = "password"
+label = "t:label.password"
+type = "secret"
+needs = { server = ["navidrome"] }
 
 [[settings]]
 key = "playing"

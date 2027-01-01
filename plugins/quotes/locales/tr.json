@@ -1,4 +1,7 @@
 {
-  "name": "Günün sözü",
-  "about": "Büyük bir kitaptan, oyundan veya şiirden her güne İngilizce bir söz."
+  "name": "Günün sözü, bilgisi veya fıkrası",
+  "about": "Büyük bir kitaptan günün sözü, günün bilgisi veya günün fıkrası. Metinler İngilizce ve Rusçadır. İnternetsiz çalışır.",
+  "label": { "what": "Ne gösterilsin" },
+  "what": { "quote": "Söz", "fact": "Bilgi", "joke": "Fıkra" },
+  "title": { "fact": "Biliyor muydunuz?", "joke": "Günün fıkrası" }
 }

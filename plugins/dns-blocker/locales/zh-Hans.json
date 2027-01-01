@@ -13,7 +13,7 @@
   "label": {
     "service": "你用的是哪一个",
     "address": "地址，例如http://192.168.1.5或http://pi-hole.local",
-    "user": "用户名，仅AdGuard Home需要",
+    "user": "用户名",
     "password": "密码，或Pi-hole的应用密码"
   }
 }

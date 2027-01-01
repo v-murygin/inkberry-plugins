@@ -1,5 +1,5 @@
 {#- The same room as on the page: the one that needs fresh air most, otherwise the first. -#}
-{%- set heard = data.air.rooms|rejectattr("silent")|list if data.air else [] -%}
+{%- set heard = data.sensors.rooms|rejectattr("silent")|list if data.sensors else [] -%}
 {%- set ns = namespace(top=heard|first, worst=0) -%}
 {%- for room in heard -%}
 {%- set need = (2 if room.co2 is number and room.co2 >= 975 else 0) + (1 if room.humidity is number and room.humidity >= 65 else 0) -%}

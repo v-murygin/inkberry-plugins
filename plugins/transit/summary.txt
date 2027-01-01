@@ -1,3 +1,4 @@
+{%- if data.board and data.board.lacks %}{{ t(data.board.lacks, town=data.board.town) }}{% endif -%}
 {%- set ns = namespace(top=none) -%}
 {%- if data.board -%}
 {%- for its in data.board.lines -%}

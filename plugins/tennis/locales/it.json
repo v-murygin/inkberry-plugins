@@ -52,5 +52,12 @@
     "unresolved": "Senza risultato"
   },
   "more": "Altre partite",
-  "back": "Indietro"
+  "back": "Indietro",
+  "help": {
+    "key": {
+      "cost": "Gratis, ma non funziona senza una chiave.",
+      "step1": "Inserisci il tuo indirizzo email e premi Send my free key by email.",
+      "step2": "Conferma l’indirizzo nell’email che ricevi."
+    }
+  }
 }

@@ -1,7 +1,7 @@
 id = "home-assistant"
 api = 1
-inkberry = "0.2.0"
-version = "1.1.0"
+inkberry = "0.2.1"
+version = "1.2.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -20,6 +20,7 @@ label = "t:address"
 key = "token"
 type = "secret"
 label = "t:token"
+help = { link = "https://my.home-assistant.io/redirect/profile_security", steps = ["t:help.token.step1", "t:help.token.step2", "t:help.token.step3"] }
 
 [[settings]]
 key = "entities"

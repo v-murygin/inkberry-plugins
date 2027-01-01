@@ -1,5 +1,4 @@
 // Finds the town by its name, asks what flies within 40 km of it, and then for the route of the nearest.
-const TOWNS = "https://geocoding-api.open-meteo.com/v1/search";
 const AIRCRAFT = "https://api.adsb.lol/v2/point";
 const ROUTES = "https://vrs-standing-data.adsb.lol/routes";
 const RANGE = 40; // km, which are 25 miles
@@ -115,30 +114,48 @@ function bearing(one, other) {
 }
 
 async function find(typed, language) {
+  // "Portland, US (45.52, -122.68)", as the phone proposes the town of the panel. Many towns share a name, and some
+  // have another one in each language, so the numbers decide and nobody is asked for the name.
+  const [, title, country_code, latitude, longitude] = /^(.+?)(?:, ([A-Z]{2}))? \((-?\d+(?:\.\d+)?), (-?\d+(?:\.\d+)?)\)$/.exec(typed.trim()) ?? [];
+  if (title) return { title, country_code, latitude: Number(latitude), longitude: Number(longitude) };
   // "52.52, 13.41"
   const point = typed.match(/^\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*$/);
   if (point) return { latitude: Number(point[1]), longitude: Number(point[2]), title: null };
   const [name, ...rest] = typed.split(",").map((part) => part.trim()).filter(Boolean);
   if (!name) throw new Error("type the name of a town");
+  const { town, regions } = await largest(name, rest, language);
+  if (town) return { ...town, title: town.name };
+  throw new Error(regions.length ? `"${name}" is not in "${rest.join(", ")}", but in ${regions.join(", ")}` : `no town is called "${name}"`);
+}
+
+// The same in every plugin that looks for a town. The search also gives countries and parks, and knows a town only by its names in the
+// language that is asked: "Roma" in English is a village. So the largest town counts, and if none is large, other languages are asked too.
+async function largest(name, where, language, most = 5) {
+  const plain = (text) => (text ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const search = async (language) => {
-    const answer = await fetch(`${TOWNS}?${new URLSearchParams({ name, count: 20, language })}`);
+    const answer = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${new URLSearchParams({ name, count: 20, language })}`);
     if (!answer.ok) throw new Error(`Open-Meteo answered ${answer.status}`);
-    return (await answer.json()).results ?? [];
+    const { results = [] } = await answer.json();
+    return results.filter((town) => town.feature_code?.startsWith("PPL"));
   };
-  const results = await search(language);
-  if (!results.length) throw new Error(`no town is called "${name}"`);
-  if (!rest.length) return { ...results[0], title: results[0].name };
-  // "Portland, Oregon", "Berlin, US"
-  const fits = (town) => rest.every((part) => [town.country_code, town.country, town.admin1, town.admin2].some((its) => its?.toLowerCase() === part.toLowerCase()));
-  let found = results.find(fits);
-  // The answer names the region in the language of the panel, and people often type it in English.
-  if (!found && language !== "en") {
-    const same = (await search("en")).find(fits);
-    found = results.find(({ id }) => id === same?.id) ?? same;
+  const parts = ["country", "admin1", "admin2"];
+  const people = (town) => town?.population ?? 0;
+  const best = (lists) => {
+    // "Portland, Oregon", "Berlin, US". One answer names Italy and another one Italia, but both give it the same number.
+    const areas = where.map((part) => new Set(lists.flat().flatMap((town) => parts.filter((its) => plain(town[its]) === plain(part)).map((its) => town[`${its}_id`]))));
+    const fits = (town) => where.every((part, n) => plain(town.country_code) === plain(part) || parts.some((its) => areas[n].has(town[`${its}_id`])));
+    // The first can have another name here, as Cologne for "Köln". Of the others only those with just this name count.
+    const named = lists.flatMap((towns) => towns.filter(fits).filter((town, nth) => !nth || plain(town.name) === plain(name)));
+    return named.sort((a, b) => people(b) - people(a))[0];
+  };
+
+  const own = await search(language);
+  let town = best([own]);
+  if (people(town) < 100000) {
+    const others = /[\u0400-\u04ff]/.test(name) ? ["ru", "uk"] : /[\u3400-\u9fff]/.test(name) ? ["zh"] : ["en", "da", "it", "de", "es"];
+    town = best([own, ...await Promise.all(others.filter((its) => its !== language).slice(0, most).map(search))]);
   }
-  if (found) return { ...found, title: found.name };
-  const known = [...new Set(results.map((town) => town.admin1 ?? town.country))].slice(0, 6);
-  throw new Error(`"${name}" is not in "${rest.join(", ")}", but in ${known.join(", ")}`);
+  return { town, regions: [...new Set(own.map((its) => its.admin1 ?? its.country))].slice(0, 6) };
 }
 
 function text(time) {

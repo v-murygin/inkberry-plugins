@@ -1,16 +1,16 @@
 {
+  "now": "2026-12-29T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "from": "nasa"
+  },
   "data": {
     "day": {
-      "author": "Janek Lass",
-      "date": "2026-12-31",
-      "height": 3319,
-      "licence": "CC BY 4.0",
-      "picture": "picture:day.jpg",
-      "text": "Photo of a snowflake. The imaging uses microscope and focus stacking.",
-      "width": 4148
+      "date": "2026-12-29",
+      "text": "The Rings and Moons of Uranus",
+      "author": "NASA, ESA, CSA, STScI",
+      "source": "NASA APOD",
+      "picture": "picture:day.jpg"
     }
-  },
-  "now": "2026-12-31T09:30:00Z",
-  "settings": {},
-  "time_zone": "Europe/Berlin"
+  }
 }

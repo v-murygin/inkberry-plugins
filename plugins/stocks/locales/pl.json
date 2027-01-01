@@ -7,5 +7,12 @@
   "label": {
     "symbols": "Symbole, do 8 po przecinku, np. AAPL, SPY",
     "key": "Darmowy klucz z twelvedata.com"
+  },
+  "help": {
+    "key": {
+      "cost": "Za darmo, ale bez klucza nie działa.",
+      "step1": "Załóż konto lub zaloguj się.",
+      "step2": "Skopiuj klucz ze swojego panelu (dashboard)."
+    }
   }
 }

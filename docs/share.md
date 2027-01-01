@@ -108,7 +108,7 @@ Raise `version`: boards offer an update only if the number is higher. Keep the i
 
 Boards look about once a day, when somebody opens **Plugins**. Nothing updates by itself. If the new version asks for more than the old one, that stands first, and people have to allow it. Whoever has installed the plugin from the list gets new versions from the list, and whoever has it by its link gets them from there.
 
-**If you use a key of the manifest that came with a later Inkberry**, name that version in `inkberry`. An older program then says that it needs a newer one, instead of calling your plugin mistaken. `check --publish` tells you when that is so. `sites`, `load` and the settings `secret` and `address` need `inkberry = "0.2.0"`.
+**If you use a key of the manifest that came with a later Inkberry**, name that version in `inkberry`. An older program then says that it needs a newer one, instead of calling your plugin mistaken. `check --publish` tells you when that is so. `sites`, `load` and the settings `secret` and `address` need `inkberry = "0.2.0"`; `prefill`, `help`, a setting that `needs` another one and the shared data `air` need `inkberry = "0.2.1"`.
 
 ## What people see before they install it
 

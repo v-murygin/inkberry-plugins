@@ -12,5 +12,11 @@
   "label": {
     "token": "Jeton d’API, dans les réglages de Todoist sous Intégrations, Développeur",
     "filter": "Filtre de Todoist, par exemple today | overdue, ou #Work pour un projet"
+  },
+  "help": {
+    "token": {
+      "step1": "Connectez-vous et ouvrez Settings, Integrations, Developer.",
+      "step2": "Appuyez sur Copy API token et copiez le jeton."
+    }
   }
 }

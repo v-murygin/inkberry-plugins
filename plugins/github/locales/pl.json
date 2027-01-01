@@ -17,5 +17,12 @@
   "days_one": "{{count}} dzień",
   "days_few": "{{count}} dni",
   "days_many": "{{count}} dni",
-  "days_other": "{{count}} dnia"
+  "days_other": "{{count}} dnia",
+  "help": {
+    "token": {
+      "step1": "Nadaj tokenowi nazwę i datę końca.",
+      "step2": "Nie dodawaj uprawnień: czyta tylko to, co publiczne.",
+      "step3": "Naciśnij Generate token i skopiuj token."
+    }
+  }
 }

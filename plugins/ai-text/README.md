@@ -30,10 +30,10 @@ It asks for one text a day, and for another one each time you press the button, 
 ## What you can set
 
 - **What to write:** a question for the family, a thought, a poem, a joke or a fact, in the language of your panel. Each time it has another subject. Or what you ask for yourself.
-- **Your own request:** such as `An idea for dinner with what is in season` or `One sentence to practise Spanish, and its translation`. The answer comes in the language of your request, and has at most 600 letters.
-- **Who writes**, and its **key**. Change both together, or the old key goes to the new service.
-- **Model:** the name as the service writes it. Without one it is `gemini-3.5-flash-lite`, `gpt-6-luna` or `claude-haiku-5-5`, small and cheap ones.
-- **Address:** only for another service. It has to speak like OpenAI (`/v1/chat/completions`), as Ollama, LM Studio, llama.cpp and many services do. For Ollama that is `http://192.168.1.20:11434`, and the model for example `gemma3:4b`. Ollama has to listen in your network, not only on its own computer: see [its questions and answers](https://docs.ollama.com/faq).
+- **Your own request,** if you have chosen that: such as `An idea for dinner with what is in season` or `One sentence to practise Spanish, and its translation`. The answer comes in the language of your request, and has at most 600 letters.
+- **Who writes**, and its **key**. Each service has a field of its own, so a key goes to no other one.
+- **Another model:** the name as the service writes it. Without one it is `gemini-3.5-flash-lite`, `gpt-6-luna` or `claude-haiku-5-5`, small and cheap ones.
+- **Address** and **name of the model,** with another service. It has to speak like OpenAI (`/v1/chat/completions`), as Ollama, LM Studio, llama.cpp and many services do. For Ollama that is `http://192.168.1.20:11434`, and the model for example `gemma3:4b`. Ollama has to listen in your network, not only on its own computer: see [its questions and answers](https://docs.ollama.com/faq).
 
 An answer has to come within 20 seconds. The first one of a model at home can take longer, because it has to be loaded; the next try a minute later then finds it ready. If not, take a smaller model.
 

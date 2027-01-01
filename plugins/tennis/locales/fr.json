@@ -52,5 +52,12 @@
     "unresolved": "Sans résultat"
   },
   "more": "Autres matchs",
-  "back": "Retour"
+  "back": "Retour",
+  "help": {
+    "key": {
+      "cost": "Gratuit, mais rien ne marche sans clé.",
+      "step1": "Entrez votre adresse e-mail et appuyez sur Send my free key by email.",
+      "step2": "Confirmez l’adresse dans l’e-mail que vous recevez."
+    }
+  }
 }

@@ -17,7 +17,7 @@
     "name-2": "De kamer ervan",
     "address-3": "Adres van een derde apparaat",
     "name-3": "De kamer ervan",
-    "sensors": "Alleen voor ESPHome: namen van de sensoren, met komma’s",
+    "sensors": "Namen van de sensoren, met komma’s",
     "user": "Gebruikersnaam, als de apparaten een wachtwoord hebben",
     "password": "Wachtwoord, als de apparaten er een hebben"
   }

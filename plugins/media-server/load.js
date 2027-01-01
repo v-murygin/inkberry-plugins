@@ -43,7 +43,7 @@ async function ask(name, address, options) {
   }
 }
 
-function jellyfin({ address, key }) {
+function jellyfin({ address, "jellyfin-key": key }) {
   // The address can have a path: http://192.168.1.10/jellyfin.
   const at = (path) => `${address.replace(/\/+$/, "")}${path}`;
   const options = { headers: { authorization: `MediaBrowser Token="${key}"` } };
@@ -70,7 +70,7 @@ function jellyfin({ address, key }) {
   };
 }
 
-function plex({ address, key }) {
+function plex({ address, "plex-token": key }) {
   const headers = { "x-plex-token": key, accept: "application/json" };
   const list = async (path, more) =>
     (await ask("Plex", new URL(path, address), { headers: { ...headers, ...more } })).MediaContainer.Metadata ?? [];
@@ -100,12 +100,12 @@ function plex({ address, key }) {
 }
 
 // Navidrome and others that speak Subsonic. The password goes into the body, so that it stands in no address.
-function navidrome({ address, user, key }) {
+function navidrome({ address, user, password }) {
   if (!user.trim()) throw new Error("Navidrome needs your user name too: enter it in the settings");
   const post = (method, more) => [`${address.replace(/\/+$/, "")}/rest/${method}`, {
     method: "POST",
     headers: { "content-type": "application/x-www-form-urlencoded" },
-    body: String(new URLSearchParams({ u: user.trim(), p: key, v: "1.16.1", c: "inkberry", f: "json", ...more })),
+    body: String(new URLSearchParams({ u: user.trim(), p: password, v: "1.16.1", c: "inkberry", f: "json", ...more })),
   }];
   const say = async (method, more) => {
     const answer = (await ask("Navidrome", ...post(method, more)))["subsonic-response"];

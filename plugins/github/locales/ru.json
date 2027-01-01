@@ -17,5 +17,12 @@
   "days_one": "{{count}} день",
   "days_few": "{{count}} дня",
   "days_many": "{{count}} дней",
-  "days_other": "{{count}} дня"
+  "days_other": "{{count}} дня",
+  "help": {
+    "token": {
+      "step1": "Дайте токену имя и срок действия.",
+      "step2": "Не давайте прав: он читает только то, что открыто всем.",
+      "step3": "Нажмите Generate token и скопируйте токен."
+    }
+  }
 }

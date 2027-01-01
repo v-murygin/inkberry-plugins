@@ -1,0 +1,16 @@
+{
+  "now": "2026-12-29T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "from": "nasa"
+  },
+  "data": {
+    "day": {
+      "date": "2026-12-29",
+      "text": "The Constellations around a Far Planet with Its Rings and Moons",
+      "author": "X-ray: Observatory of the Northern Islands/Mila Brandt; Optical: Society of Friends of the Night Sky; Image Processing: M. Brandt, J. Lindqvist and the students of the winter school",
+      "source": "NASA APOD",
+      "picture": "picture:day.jpg"
+    }
+  }
+}

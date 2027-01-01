@@ -15,5 +15,14 @@
   "label": {
     "key": "Schlüssel für die YouTube Data API v3",
     "channel": "Kanal, etwa @YouTube"
+  },
+  "help": {
+    "key": {
+      "cost": "Kostenlos, aber ohne Schlüssel geht es nicht.",
+      "step1": "Mache ein Projekt und schalte darin die YouTube Data API v3 ein.",
+      "step2": "Öffne Credentials, drücke Create credentials und wähle API key.",
+      "step3": "Beschränke ihn unter API restrictions auf die YouTube Data API v3.",
+      "step4": "Drücke Create und kopiere den Schlüssel."
+    }
   }
 }

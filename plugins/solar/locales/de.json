@@ -21,8 +21,16 @@
   "maker": { "fronius": "Fronius, direkt zu Hause gefragt", "solaredge": "SolarEdge, über dessen Website" },
   "label": {
     "maker": "Dein Wechselrichter",
-    "address": "Fronius: Adresse des Wechselrichters, etwa http://192.168.1.30",
-    "key": "SolarEdge: API-Schlüssel",
-    "site": "SolarEdge: Nummer der Anlage, falls du mehrere hast"
+    "address": "Adresse des Wechselrichters, etwa http://192.168.1.30",
+    "key": "API-Schlüssel",
+    "site": "Nummer der Anlage, falls du mehrere hast"
+  },
+  "help": {
+    "key": {
+      "step1": "Melde dich an und öffne deine Anlage.",
+      "step2": "Öffne Admin, Site Access, Access Control und dort API Access.",
+      "step3": "Stimme den Bedingungen zu und drücke Generate API key.",
+      "step4": "Kopiere den Schlüssel und drücke Save."
+    }
   }
 }

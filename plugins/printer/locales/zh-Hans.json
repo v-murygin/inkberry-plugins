@@ -32,5 +32,12 @@
   "label": {
     "address": "Mainsail、Fluidd或Moonraker的地址，例如http://192.168.1.20",
     "key": "API密钥，仅当Moonraker要求时填写"
+  },
+  "help": {
+    "key": {
+      "cost": "仅当Moonraker不允许面板无密钥访问时需要。",
+      "step1": "在允许访问的设备上，打开Moonraker地址并在末尾加上 /access/api_key。",
+      "step2": "复制 result 后面的内容。"
+    }
   }
 }

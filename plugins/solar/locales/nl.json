@@ -21,8 +21,16 @@
   "maker": { "fronius": "Fronius, thuis uitgelezen", "solaredge": "SolarEdge, via hun website" },
   "label": {
     "maker": "Je omvormer",
-    "address": "Fronius: adres van de omvormer, zoals http://192.168.1.30",
-    "key": "SolarEdge: API-sleutel",
-    "site": "SolarEdge: nummer van de locatie, als je er meer hebt"
+    "address": "Adres van de omvormer, zoals http://192.168.1.30",
+    "key": "API-sleutel",
+    "site": "Nummer van de locatie, als je er meer hebt"
+  },
+  "help": {
+    "key": {
+      "step1": "Log in en open je locatie.",
+      "step2": "Open Admin, Site Access, Access Control en daar API Access.",
+      "step3": "Ga akkoord met de voorwaarden en druk op Generate API key.",
+      "step4": "Kopieer de sleutel en druk op Save."
+    }
   }
 }

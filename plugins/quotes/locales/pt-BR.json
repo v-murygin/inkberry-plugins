@@ -1,4 +1,7 @@
 {
-  "name": "Frase do dia",
-  "about": "Uma frase em inglês para cada dia, de um grande livro, peça ou poema."
+  "name": "Frase, curiosidade ou piada do dia",
+  "about": "Uma frase de um grande livro, uma curiosidade ou uma piada leve do dia. Os textos estão em inglês e russo. Funciona sem internet.",
+  "label": { "what": "O que mostrar" },
+  "what": { "quote": "Frase", "fact": "Curiosidade", "joke": "Piada" },
+  "title": { "fact": "Você sabia?", "joke": "Piada do dia" }
 }

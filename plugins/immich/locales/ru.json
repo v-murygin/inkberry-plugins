@@ -12,5 +12,12 @@
   },
   "photos": { "favourites": "Избранное", "all": "Все мои фото" },
   "every": { "hour": "Каждый час", "day": "Раз в день" },
-  "next": "Другое фото"
+  "next": "Другое фото",
+  "help": {
+    "key": {
+      "step1": "В Immich нажмите на своё фото справа вверху и откройте Account Settings, API Keys.",
+      "step2": "Нажмите New API Key и дайте только права album.read, asset.read и asset.view.",
+      "step3": "Скопируйте ключ сразу: он показывается только один раз."
+    }
+  }
 }

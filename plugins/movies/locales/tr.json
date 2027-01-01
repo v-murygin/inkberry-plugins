@@ -16,5 +16,13 @@
   },
   "refresh": "Yenile",
   "rating": "10 üzerinden {{rating}}",
-  "none": "Şu an film yok"
+  "none": "Şu an film yok",
+  "help": {
+    "key": {
+      "cost": "Ücretsiz, ama anahtarsız çalışmaz.",
+      "step1": "Hesap oluşturun veya oturum açın.",
+      "step2": "Hesap ayarlarında API bölümünü açın ve koşulları kabul edin.",
+      "step3": "API Key veya API Read Access Token kopyalayın. İkisi de olur."
+    }
+  }
 }

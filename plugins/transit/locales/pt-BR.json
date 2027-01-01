@@ -4,7 +4,14 @@
   "another": "Outra parada",
   "stop": "Parada e cidade",
   "only": "Só estas linhas ou destinos, como: U5, Pankow",
+  "trafiklab": "Tempo real em Estocolmo: tenho uma conta gratuita no trafiklab.se",
   "refresh": "Atualizar",
   "platform": "Plataforma {{name}}",
+  "cancelled": "cancelado",
+  "no_stop": "Nenhuma parada com esse nome foi encontrada",
+  "no_stop_in": "{{town}}: nenhuma parada com esse nome foi encontrada",
+  "no_departures": "Não há partidas conhecidas para esta parada",
+  "no_times": "A fonte dos horários não tem dados para as próximas 24 horas.",
+  "write": "Escreva o nome como está na tabela de horários de lá, no alfabeto usado lá.",
   "views": { "next": "Próxima partida", "lines": "Linhas" }
 }

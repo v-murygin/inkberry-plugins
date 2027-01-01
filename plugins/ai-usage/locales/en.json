@@ -37,8 +37,23 @@
   },
   "label": {
     "service": "What to show",
-    "key": "Key. Anthropic and OpenAI need an admin key",
-    "address": "Address of the file, only for a subscription"
+    "address": "Address of the file",
+    "anthropic-key": "Admin key of Anthropic",
+    "openai-key": "Admin key of OpenAI",
+    "openrouter-key": "API key of OpenRouter"
   },
-  "minutes": "{{n}} minutes"
+  "minutes": "{{n}} minutes",
+  "help": {
+    "anthropic": {
+      "cost": "An admin key can do much. Make one only for this plugin.",
+      "step1": "Sign in as an admin of an organization. An individual account cannot make such a key.",
+      "step2": "Press Create admin key, enter a name and an end, and press Add."
+    },
+    "openai": {
+      "cost": "An admin key can do much. Make one only for this plugin."
+    },
+    "openrouter": {
+      "cost": "It shows what was spent with this very key."
+    }
+  }
 }

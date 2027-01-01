@@ -28,10 +28,28 @@
   },
   "label": {
     "what": "Che cosa scrivere",
-    "words": "La tua richiesta, se l’hai scelta sopra",
+    "words": "La tua richiesta",
     "service": "Chi scrive",
-    "key": "Chiave API. Ollama in casa non ne ha bisogno",
-    "model": "Modello. Serve solo per un altro servizio",
-    "address": "Indirizzo, solo per un altro servizio"
+    "key": "Chiave API, se il servizio la richiede",
+    "model": "Un altro modello, se ne sai il nome",
+    "address": "Indirizzo, per esempio http://192.168.1.20:11434",
+    "gemini-key": "Chiave API di Google Gemini",
+    "openai-key": "Chiave API di OpenAI",
+    "anthropic-key": "Chiave API di Anthropic",
+    "own-model": "Nome del modello, per esempio gemma3:4b"
+  },
+  "help": {
+    "gemini": {
+      "cost": "Gratis fino a un limite, ma non funziona senza una chiave.",
+      "step1": "Accedi con un account Google.",
+      "step2": "Premi Create API key e copia la chiave."
+    },
+    "openai": {
+      "cost": "Ogni testo costa un po’ di denaro, e senza la chiave non funziona."
+    },
+    "anthropic": {
+      "cost": "Ogni testo costa un po’ di denaro, e senza la chiave non funziona.",
+      "step1": "Premi Create key e copia la chiave."
+    }
   }
 }

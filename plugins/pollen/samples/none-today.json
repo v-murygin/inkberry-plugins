@@ -1,0 +1,52 @@
+{
+ "now": "2027-02-05T08:00:00Z",
+ "time_zone": "Europe/Warsaw",
+ "settings": {
+  "town": "Warsaw",
+  "kind-1": "alder",
+  "kind-2": "birch"
+ },
+ "data": {
+  "pollen": {
+   "service": "europe",
+   "steps": [
+    "low",
+    "moderate",
+    "high"
+   ],
+   "town": "Warsaw",
+   "dates": [
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-07",
+    "2027-02-08"
+   ],
+   "kinds": [
+    {
+     "kind": "alder",
+     "group": "tree",
+     "mine": true,
+     "days": [
+      { "date": "2027-02-05", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-02-06", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-02-07", "number": 7, "level": 1, "rank": 1000007, "peak": "2027-02-07T12:00:00.000Z" },
+      { "date": "2027-02-08", "number": 31, "level": 2, "rank": 2000031, "peak": "2027-02-08T12:00:00.000Z" }
+     ]
+    },
+    {
+     "kind": "birch",
+     "group": "tree",
+     "mine": true,
+     "days": [
+      { "date": "2027-02-05", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-02-06", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-02-07", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-02-08", "number": 0, "level": 0, "rank": 0, "peak": null }
+     ]
+    }
+   ],
+   "problem": null,
+   "until": null
+  }
+ }
+}

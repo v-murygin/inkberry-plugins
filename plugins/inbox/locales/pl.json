@@ -13,5 +13,12 @@
     "stay": "Jak długo wiadomość zostaje",
     "server": "Własny serwer ntfy, jeśli masz, np. https://ntfy.example.com",
     "token": "Token dostępu, tylko dla chronionego tematu"
+  },
+  "help": {
+    "token": {
+      "cost": "Potrzebny tylko dla chronionego tematu.",
+      "step1": "Zaloguj się do aplikacji webowej ntfy i otwórz Account.",
+      "step2": "Utwórz token w Access tokens i skopiuj go."
+    }
   }
 }

@@ -6,7 +6,8 @@
     "airport": "Code of the airport, such as OSL or FRA",
     "direction": "What it shows",
     "service": "Service",
-    "key": "Key of AeroDataBox (RapidAPI) or FlightAware"
+    "aerodatabox-key": "API key of AeroDataBox (RapidAPI)",
+    "flightaware-key": "API key of FlightAware"
   },
   "direction": {
     "departures": "Departures",
@@ -35,5 +36,13 @@
   "now": "now {{time}}",
   "cancelled": "Cancelled",
   "later": "Later",
-  "earlier": "Earlier"
+  "earlier": "Earlier",
+  "help": {
+    "aerodatabox": {
+      "cost": "The plan Basic is free. It does not work without a key."
+    },
+    "flightaware": {
+      "cost": "Each question costs money. The plan Personal has 5 dollars a month for free."
+    }
+  }
 }

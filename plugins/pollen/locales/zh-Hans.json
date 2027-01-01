@@ -1,0 +1,99 @@
+{
+  "name": "花粉",
+  "about": "你所在城市今天和未来几天空气中的花粉：用大字显示你的过敏原，或最强的种类。",
+  "another": "其他地方的花粉",
+  "refresh": "刷新",
+  "views": { "today": "今天", "days": "未来几天" },
+  "label": {
+    "service": "数据来源",
+    "atmospore-key": "Atmospore 密钥",
+    "google-key": "Google 密钥",
+    "town": "城市，例如：Portland, Oregon",
+    "kind-1": "我的过敏原 1（不选则显示最强的种类）",
+    "kind-2": "我的过敏原 2",
+    "kind-3": "我的过敏原 3",
+    "world-1": "我的过敏原 1（不选则显示最强的种类）",
+    "world-2": "我的过敏原 2",
+    "world-3": "我的过敏原 3",
+    "google-1": "我的过敏原 1（不选则显示最强的种类）",
+    "google-2": "我的过敏原 2",
+    "google-3": "我的过敏原 3",
+    "mould": "同时显示霉菌",
+    "calm": "没有花粉时也显示页面"
+  },
+  "service": {
+    "europe": "欧洲（Open-Meteo，无需密钥）",
+    "world": "全球（Atmospore，免费密钥）",
+    "google": "65 多个国家（Google，需密钥）"
+  },
+  "help": {
+    "atmospore": {"cost": "免费，无需支付卡，但没有密钥就无法使用。", "step1": "选择免费方案并注册账号。", "step2": "在你的账号中创建密钥，复制后在此输入。"},
+    "google": {"cost": "每月 5000 次请求以内免费，一块屏幕约用 125 次。Google 要求绑定支付卡，没有密钥就无法使用。", "step1": "在打开的页面上点击“Enable”。Google 会先要求一个带结算账号的项目。", "step2": "在“Google Maps Platform”下打开“Keys & Credentials”，点击“Create credentials”，再选“API key”。", "step3": "在“Select API restrictions”中只保留“Pollen API”，这样密钥不能用于其他用途。点击“Create”。", "step4": "复制密钥并在此输入。"}
+  },
+  "level": { "none": "无", "very-low": "很低", "low": "低", "moderate": "中等", "high": "高", "very-high": "很高" },
+  "unknown": "无数据",
+  "peak": "{{time}} 最多",
+  "clear": "没有花粉",
+  "until": "预计到{{date}}都没有",
+  "also": "空气中还有：",
+  "unit": "每立方米空气",
+  "index": "指数 0 至 5",
+  "problem": {
+    "place": {"title": "此地没有数据", "europe": "Open-Meteo 只有欧洲的花粉数据。其他地方请在手机上选择全球，并使用免费密钥。", "world": "Atmospore 没有此地的花粉数据。", "google": "Google 没有此地的花粉数据。"},
+    "silent": {"title": "没有新数据", "text": "上次的预报太旧，无法显示。"},
+    "kinds": {"title": "此地未知", "text": "该服务没有此地这些种类的数据。"}
+  },
+  "kind": {
+    "alder": "桤木", "ash": "白蜡树", "birch": "桦树", "birch-family": "桦木科", "cecropia": "号角树", "chestnut": "栗树", "cypress": "柏树", "elm": "榆树",
+    "hazel": "榛树", "hickory": "山核桃", "maple": "枫树", "oak": "橡树", "olive": "油橄榄", "pine": "松树", "pine-family": "松科", "plane": "悬铃木",
+    "poplar": "杨树", "spruce": "云杉", "willow": "柳树", "grass": "禾本科", "bermuda": "狗牙根", "mugwort": "艾蒿", "nettle": "荨麻", "pellitory": "墙草",
+    "plantain": "车前草", "ragweed": "豚草", "mould": "霉菌", "alternaria": "链格孢", "ascospores": "子囊孢子", "aspergillus": "曲霉、青霉",
+    "basidiospores": "担子孢子", "cladosporium": "枝孢", "trees": "树木", "weeds": "杂草", "cypress-pine": "澳洲柏", "japanese-cedar": "日本柳杉",
+    "japanese-cypress": "日本扁柏", "juniper": "刺柏", "cedar": "日本柳杉、柏树"
+  },
+  "kind-1": {
+    "none": "无", "alder": "桤木", "birch": "桦树", "olive": "油橄榄", "grass": "禾本科", "mugwort": "艾蒿", "ragweed": "豚草"
+  },
+  "kind-2": {
+    "none": "无", "alder": "桤木", "birch": "桦树", "olive": "油橄榄", "grass": "禾本科", "mugwort": "艾蒿", "ragweed": "豚草"
+  },
+  "kind-3": {
+    "none": "无", "alder": "桤木", "birch": "桦树", "olive": "油橄榄", "grass": "禾本科", "mugwort": "艾蒿", "ragweed": "豚草"
+  },
+  "world-1": {
+    "none": "无", "alder": "桤木", "ash": "白蜡树", "birch": "桦树", "birch-family": "桦木科", "cecropia": "号角树", "chestnut": "栗树", "cypress": "柏树",
+    "elm": "榆树", "hazel": "榛树", "hickory": "山核桃", "maple": "枫树", "oak": "橡树", "olive": "油橄榄", "pine": "松树", "pine-family": "松科",
+    "plane": "悬铃木", "poplar": "杨树", "spruce": "云杉", "willow": "柳树", "grass": "禾本科", "bermuda": "狗牙根", "mugwort": "艾蒿", "nettle": "荨麻",
+    "pellitory": "墙草", "plantain": "车前草", "ragweed": "豚草", "mould": "霉菌", "alternaria": "链格孢", "ascospores": "子囊孢子",
+    "aspergillus": "曲霉、青霉", "basidiospores": "担子孢子", "cladosporium": "枝孢"
+  },
+  "world-2": {
+    "none": "无", "alder": "桤木", "ash": "白蜡树", "birch": "桦树", "birch-family": "桦木科", "cecropia": "号角树", "chestnut": "栗树", "cypress": "柏树",
+    "elm": "榆树", "hazel": "榛树", "hickory": "山核桃", "maple": "枫树", "oak": "橡树", "olive": "油橄榄", "pine": "松树", "pine-family": "松科",
+    "plane": "悬铃木", "poplar": "杨树", "spruce": "云杉", "willow": "柳树", "grass": "禾本科", "bermuda": "狗牙根", "mugwort": "艾蒿", "nettle": "荨麻",
+    "pellitory": "墙草", "plantain": "车前草", "ragweed": "豚草", "mould": "霉菌", "alternaria": "链格孢", "ascospores": "子囊孢子",
+    "aspergillus": "曲霉、青霉", "basidiospores": "担子孢子", "cladosporium": "枝孢"
+  },
+  "world-3": {
+    "none": "无", "alder": "桤木", "ash": "白蜡树", "birch": "桦树", "birch-family": "桦木科", "cecropia": "号角树", "chestnut": "栗树", "cypress": "柏树",
+    "elm": "榆树", "hazel": "榛树", "hickory": "山核桃", "maple": "枫树", "oak": "橡树", "olive": "油橄榄", "pine": "松树", "pine-family": "松科",
+    "plane": "悬铃木", "poplar": "杨树", "spruce": "云杉", "willow": "柳树", "grass": "禾本科", "bermuda": "狗牙根", "mugwort": "艾蒿", "nettle": "荨麻",
+    "pellitory": "墙草", "plantain": "车前草", "ragweed": "豚草", "mould": "霉菌", "alternaria": "链格孢", "ascospores": "子囊孢子",
+    "aspergillus": "曲霉、青霉", "basidiospores": "担子孢子", "cladosporium": "枝孢"
+  },
+  "google-1": {
+    "none": "无", "trees": "树木", "alder": "桤木", "ash": "白蜡树", "birch": "桦树", "cypress-pine": "澳洲柏", "elm": "榆树", "hazel": "榛树",
+    "japanese-cedar": "日本柳杉", "japanese-cypress": "日本扁柏", "juniper": "刺柏", "maple": "枫树", "oak": "橡树", "olive": "油橄榄", "pine": "松树",
+    "poplar": "杨树", "grass": "禾本科", "weeds": "杂草", "mugwort": "艾蒿", "ragweed": "豚草"
+  },
+  "google-2": {
+    "none": "无", "trees": "树木", "alder": "桤木", "ash": "白蜡树", "birch": "桦树", "cypress-pine": "澳洲柏", "elm": "榆树", "hazel": "榛树",
+    "japanese-cedar": "日本柳杉", "japanese-cypress": "日本扁柏", "juniper": "刺柏", "maple": "枫树", "oak": "橡树", "olive": "油橄榄", "pine": "松树",
+    "poplar": "杨树", "grass": "禾本科", "weeds": "杂草", "mugwort": "艾蒿", "ragweed": "豚草"
+  },
+  "google-3": {
+    "none": "无", "trees": "树木", "alder": "桤木", "ash": "白蜡树", "birch": "桦树", "cypress-pine": "澳洲柏", "elm": "榆树", "hazel": "榛树",
+    "japanese-cedar": "日本柳杉", "japanese-cypress": "日本扁柏", "juniper": "刺柏", "maple": "枫树", "oak": "橡树", "olive": "油橄榄", "pine": "松树",
+    "poplar": "杨树", "grass": "禾本科", "weeds": "杂草", "mugwort": "艾蒿", "ragweed": "豚草"
+  }
+}

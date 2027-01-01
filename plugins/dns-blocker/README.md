@@ -18,7 +18,7 @@ With Pi-hole it signs in each time, and signs out again.
 
 - **Which one you have:** Pi-hole 6 or newer, or AdGuard Home.
 - **Address:** where you open its pages, such as `http://192.168.1.5`, or `http://192.168.1.5:3000` with a port. A Pi-hole with a certificate of its own needs the address with `http`.
-- **User name:** only for AdGuard Home.
+- **User name,** with AdGuard Home.
 - **Password:** the one with which you open its pages. Leave it empty if there is none. For Pi-hole take an app password, above all if you sign in with a second factor: you get one there in the settings, under **Web interface / API**.
 
 You can add it several times, each with an address of its own.

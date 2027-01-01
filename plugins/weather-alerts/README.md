@@ -12,7 +12,7 @@ On your phone, open **Plugins** on the pages of your panel, find Weather warning
 
 ## What it asks
 
-- `geocoding-api.open-meteo.com`, the search of Open-Meteo: where the town that you type lies. It learns the town and the language of your panel.
+- `geocoding-api.open-meteo.com`, the search of Open-Meteo: where a town that you type lies. It learns the town and the language of your panel. It is not asked for the town that is filled in.
 - One weather service, by the country of the town:
 
 | Country | Service | Address | It learns |
@@ -34,7 +34,7 @@ MeteoAlarm has warnings for Andorra, Austria, Belgium, Bosnia and Herzegovina, B
 
 ## What you can set
 
-- **Town:** such as `Berlin`. If there are several with this name, add the region or the country after a comma, as in `Portland, Oregon`.
+- **Town:** the town of your panel is filled in, with its coordinates. For another one replace all of it, such as `Berlin`. If there are several with this name, add the region or the country after a comma, as in `Portland, Oregon`.
 - **Show the page also when there is no warning.** Switch it off, and the page appears only while a warning holds.
 
 You can add it several times, each with a town of its own. A button asks anew.

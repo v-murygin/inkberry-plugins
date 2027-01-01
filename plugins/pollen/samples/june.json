@@ -1,0 +1,117 @@
+{
+ "now": "2027-06-11T13:00:00Z",
+ "time_zone": "America/Denver",
+ "settings": {
+  "service": "world",
+  "town": "Denver"
+ },
+ "data": {
+  "pollen": {
+   "service": "world",
+   "steps": [
+    "low",
+    "moderate",
+    "high",
+    "very-high"
+   ],
+   "town": "Denver",
+   "dates": [
+    "2027-06-11",
+    "2027-06-12",
+    "2027-06-13",
+    "2027-06-14",
+    "2027-06-15",
+    "2027-06-16",
+    "2027-06-17"
+   ],
+   "kinds": [
+    {
+     "kind": "cypress",
+     "group": "tree",
+     "mine": false,
+     "days": [
+      { "date": "2027-06-11", "number": 12, "level": 1, "rank": 1000012, "peak": null },
+      { "date": "2027-06-12", "number": 9, "level": 1, "rank": 1000009, "peak": null },
+      { "date": "2027-06-13", "number": 8, "level": 1, "rank": 1000008, "peak": null },
+      { "date": "2027-06-14", "number": 5, "level": 1, "rank": 1000005, "peak": null },
+      { "date": "2027-06-15", "number": 4, "level": 1, "rank": 1000004, "peak": null },
+      { "date": "2027-06-16", "number": 2, "level": 1, "rank": 1000002, "peak": null },
+      { "date": "2027-06-17", "number": 1, "level": 1, "rank": 1000001, "peak": null }
+     ]
+    },
+    {
+     "kind": "oak",
+     "group": "tree",
+     "mine": false,
+     "days": [
+      { "date": "2027-06-11", "number": 7, "level": 1, "rank": 1000007, "peak": null },
+      { "date": "2027-06-12", "number": 5, "level": 1, "rank": 1000005, "peak": null },
+      { "date": "2027-06-13", "number": 2, "level": 1, "rank": 1000002, "peak": null },
+      { "date": "2027-06-14", "number": 1, "level": 1, "rank": 1000001, "peak": null },
+      { "date": "2027-06-15", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-06-16", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-06-17", "number": 0, "level": 0, "rank": 0, "peak": null }
+     ]
+    },
+    {
+     "kind": "pine",
+     "group": "tree",
+     "mine": false,
+     "days": [
+      { "date": "2027-06-11", "number": 64, "level": 2, "rank": 2000064, "peak": null },
+      { "date": "2027-06-12", "number": 41, "level": 2, "rank": 2000041, "peak": null },
+      { "date": "2027-06-13", "number": 22, "level": 2, "rank": 2000022, "peak": null },
+      { "date": "2027-06-14", "number": 18, "level": 2, "rank": 2000018, "peak": null },
+      { "date": "2027-06-15", "number": 9, "level": 1, "rank": 1000009, "peak": null },
+      { "date": "2027-06-16", "number": 7, "level": 1, "rank": 1000007, "peak": null },
+      { "date": "2027-06-17", "number": 4, "level": 1, "rank": 1000004, "peak": null }
+     ]
+    },
+    {
+     "kind": "grass",
+     "group": "grass",
+     "mine": false,
+     "days": [
+      { "date": "2027-06-11", "number": 226, "level": 4, "rank": 4000226, "peak": null },
+      { "date": "2027-06-12", "number": 184, "level": 3, "rank": 3000184, "peak": null },
+      { "date": "2027-06-13", "number": 96, "level": 3, "rank": 3000096, "peak": null },
+      { "date": "2027-06-14", "number": 58, "level": 3, "rank": 3000058, "peak": null },
+      { "date": "2027-06-15", "number": 61, "level": 3, "rank": 3000061, "peak": null },
+      { "date": "2027-06-16", "number": 88, "level": 3, "rank": 3000088, "peak": null },
+      { "date": "2027-06-17", "number": 120, "level": 3, "rank": 3000120, "peak": null }
+     ]
+    },
+    {
+     "kind": "nettle",
+     "group": "weed",
+     "mine": false,
+     "days": [
+      { "date": "2027-06-11", "number": 6, "level": 1, "rank": 1000006, "peak": null },
+      { "date": "2027-06-12", "number": 7, "level": 1, "rank": 1000007, "peak": null },
+      { "date": "2027-06-13", "number": 7, "level": 1, "rank": 1000007, "peak": null },
+      { "date": "2027-06-14", "number": 8, "level": 1, "rank": 1000008, "peak": null },
+      { "date": "2027-06-15", "number": 9, "level": 1, "rank": 1000009, "peak": null },
+      { "date": "2027-06-16", "number": 9, "level": 1, "rank": 1000009, "peak": null },
+      { "date": "2027-06-17", "number": 12, "level": 2, "rank": 2000012, "peak": null }
+     ]
+    },
+    {
+     "kind": "plantain",
+     "group": "weed",
+     "mine": false,
+     "days": [
+      { "date": "2027-06-11", "number": 4, "level": 2, "rank": 2000004, "peak": null },
+      { "date": "2027-06-12", "number": 6, "level": 2, "rank": 2000006, "peak": null },
+      { "date": "2027-06-13", "number": 9, "level": 3, "rank": 3000009, "peak": null },
+      { "date": "2027-06-14", "number": 5, "level": 2, "rank": 2000005, "peak": null },
+      { "date": "2027-06-15", "number": 4, "level": 2, "rank": 2000004, "peak": null },
+      { "date": "2027-06-16", "number": 3, "level": 2, "rank": 2000003, "peak": null },
+      { "date": "2027-06-17", "number": 2, "level": 1, "rank": 1000002, "peak": null }
+     ]
+    }
+   ],
+   "problem": null,
+   "until": "2027-06-12T13:00:00.000Z"
+  }
+ }
+}

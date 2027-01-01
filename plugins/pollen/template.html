@@ -1,0 +1,272 @@
+{#- Today: the worst of the chosen kinds in one large word, and each of them with its number. The next days: a bar for
+each kind and day. Without chosen kinds the strongest ones take their place. -#}
+{#- The line of the buttons makes a square panel a little wider than high. -#}
+{%- set is_portrait = panel.height * 1.2 >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set is_board = theme == "board" -%}
+{%- set its = data.pollen -%}
+{%- if its -%}
+{%- set dates = its.dates|select("ge", day(0))|list -%}
+{#- The days of Google do not follow the time zone: late in the day its forecast can begin with tomorrow. -#}
+{%- set first = dates|first -%}
+{%- set is_old = its.until and its.until <= now -%}
+{%- set ns = namespace(mine=[], others=[], next=none) -%}
+{%- for kind in its.kinds -%}
+  {%- set days = kind.days|selectattr("date", "ge", day(0))|list -%}
+  {%- set today = days|selectattr("date", "eq", first)|first -%}
+  {%- set one = {"name": t("kind." ~ kind.kind), "group": kind.group, "mine": kind.mine, "days": days, "today": today, "rank": today.rank if today else -1, "most": days|map(attribute="rank")|max if days else -1} -%}
+  {%- if kind.mine -%}{%- set ns.mine = ns.mine + [one] -%}{%- else -%}{%- set ns.others = ns.others + [one] -%}{%- endif -%}
+{%- endfor -%}
+{%- set most = 3 if is_square else 4 -%}
+{%- set flying = ns.others|selectattr("rank", "gt", 0)|sort(attribute="rank", reverse=true) -%}
+{%- set coming = ns.others|selectattr("most", "gt", 0)|sort(attribute="most", reverse=true) -%}
+{%- set main = ns.mine or flying[:most if is_portrait else 3] -%}
+{%- set rest = flying if ns.mine else flying[main|length:] -%}
+{%- set worst = main|sort(attribute="rank", reverse=true)|first -%}
+{%- set problem = its.problem or ("silent" if is_old or not dates else "kinds" if ns.mine and worst.rank < 0) -%}
+{%- set is_calm = not problem and (not worst or worst.rank == 0) -%}
+{#- The first day on which one of them flies. -#}
+{%- if is_calm -%}
+  {%- for date in dates -%}
+    {%- for kind in ns.mine or coming -%}
+      {%- set then = kind.days|selectattr("date", "eq", date)|first -%}
+      {%- if then and then.level and (not ns.next or ns.next.date == date and ns.next.rank < then.rank) -%}{%- set ns.next = {"date": date, "rank": then.rank, "name": kind.name, "level": then.level} -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- if not is_calm or ns.next or settings.calm|default(true) -%}
+{%- set is_days = view == "days" and not problem and (not is_calm or ns.next) -%}
+{%- set level = worst.today.level if worst and not is_calm and not problem else 0 -%}
+{%- set rows = (ns.mine + coming)[:most] -%}
+{#- An upright page has room for some of the others; elsewhere a line names them. -#}
+{%- set list = (ns.mine + flying)[:most] if is_portrait and not is_square else main -%}
+{%- set credit = {"europe": "Open-Meteo.com", "world": "atmospore.com", "google": "Google Maps"}[its.service] -%}
+{%- set is_google = its.service == "google" -%}
+{%- macro step_name(level) -%}{{ its.steps[level - 1] if level else "none" }}{%- endmacro -%}
+{%- macro word(level) -%}{{ t("level." ~ step_name(level)) }}{%- endmacro -%}
+{%- set is_low = step_name(level) in ["none", "very-low", "low"] -%}
+{%- set is_high = step_name(level) in ["high", "very-high"] -%}
+{%- macro drawing(group) -%}
+<svg class="plant" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+{%- if group == "tree" -%}
+<path d="M50 96V46M50 74L67 58M50 62L36 49"/><path d="M34 72A19 19 0 0 1 16 43A20 20 0 0 1 34 18A22 22 0 0 1 72 20A20 20 0 0 1 84 46A19 19 0 0 1 66 72"/>
+{%- elif group == "grass" -%}
+<path d="M50 96V44M44 96C42 70 32 58 14 54M56 96C58 74 70 64 86 62"/><path d="M50 6V40M50 18L38 9M50 18L62 9M50 31L37 21M50 31L63 21M50 44L37 34M50 44L63 34"/>
+{%- elif group == "weed" -%}
+<path d="M50 96V30M50 82C34 82 24 74 20 60C36 60 46 68 50 82ZM50 66C66 66 76 58 80 44C64 44 54 52 50 66Z"/><circle cx="50" cy="18" r="12"/><path d="M50 46C38 46 31 41 28 32"/>
+{%- else -%}
+<circle cx="50" cy="50" r="44"/><g fill="currentColor" stroke="none"><circle cx="38" cy="36" r="13"/><circle cx="65" cy="57" r="10"/><circle cx="38" cy="68" r="7"/><circle cx="64" cy="31" r="5"/><circle cx="54" cy="77" r="4"/></g>
+{%- endif -%}
+</svg>
+{%- endmacro -%}
+{%- macro scale(level) -%}{% for step in range(its.steps|length) %}<i{% if step < level %} class="full"{% endif %}></i>{% endfor %}{%- endmacro -%}
+{%- macro others() -%}
+  {%- if rest and (is_calm or is_square or not is_portrait) -%}<span>{{ "+" if is_square else t("also") }} {% for kind in rest[:1 if is_portrait else 2] %}{{ kind.name }} {{ word(kind.today.level) }}{{ ", " if not loop.last }}{% endfor %}</span>{%- elif not is_calm -%}<span>{{ t("index" if is_google else "unit") }}</span>{%- endif -%}
+  {%- if not is_google %}<em>{{ credit }}</em>{% endif -%}
+{%- endmacro -%}
+{#- Google asks for both, in these words. -#}
+{%- macro google() -%}<div class="google"><span>Source: Includes pollen data from Google</span>{% if not (is_square and is_days) %}<em translate="no">Google Maps</em>{% endif %}</div>{%- endmacro -%}
+{%- macro foot() -%}<div class="foot{{ " two" if is_google }}">{% if is_google %}{% set line = others() %}{% if line|trim %}<div>{{ line }}</div>{% endif %}{{ google() }}{% else %}{{ others() }}{% endif %}</div>{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+{% if is_portrait %}html { font-size: calc(100vw / 48); }{% endif %}
+.field { flex: none; }
+.strong { background: {{ "var(--mark)" if is_board else "var(--field)" }}; color: {{ "var(--on-mark)" if is_board else "var(--on-field)" }}; }
+{% if theme != "colour" %}.header + .strong { border-top: .2rem solid var(--paper); }{% endif %}
+.top { display: flex; align-items: center; column-gap: 3rem; margin: 0 var(--side); padding-top: 1.4rem; }
+.top > div { flex: 1; min-width: 0; }
+.label { display: flex; align-items: baseline; column-gap: 2rem; font-size: {{ 4.4 if is_board else 3.4 }}rem; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+.label b { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.label span { flex: none; font-size: {{ 3.6 if is_board else 2.8 }}rem; font-weight: 600; }
+.word { font-size: {{ 13 if is_board else 12 }}rem; font-weight: 800; line-height: {{ 1 if is_board else 1.15 }}; white-space: nowrap; text-fit: shrink; }
+.plant { flex: none; display: block; width: 14rem; height: 14rem; }
+.scale { display: flex; column-gap: .8rem; margin: .6rem var(--side) 0; padding-bottom: 1.8rem; }
+.scale i { flex: 1; height: 1.8rem; box-sizing: border-box; border: .3rem solid currentColor; }
+.scale .full { background: currentColor; }
+.sheet { min-height: 0; margin-top: 0; }
+.tiles { flex: 1; min-height: 0; }
+.tile::before { display: none; }
+.tile { justify-content: center; padding-top: 1rem; padding-bottom: 1rem; row-gap: {{ 0 if is_board else ".4rem" }}; line-height: 1.1; font-size: {{ 3.4 if is_board else 2.6 }}rem; font-weight: 600; }
+.tile b { margin-right: .4rem; font-size: {{ 6 if is_board else 5.4 }}rem; }
+.tile div { width: 100%; min-width: 0; white-space: nowrap; text-align: {{ "left" if theme == "colour" else "center" }}; text-fit: shrink; }
+.foot { flex: none; display: flex; align-items: center; column-gap: 2rem; height: 3.6rem; margin: 0 var(--side); font-size: {{ 2.8 if is_board else 2.1 }}rem; font-weight: 600; white-space: nowrap; }
+.foot em { margin-left: auto; }
+.foot span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; line-height: 1.3; }
+.foot.two { flex-direction: column; align-items: stretch; justify-content: center; row-gap: .2rem; height: {{ 7 if is_board else 5.4 }}rem; }
+.foot.two > div { display: flex; column-gap: 2rem; }
+.google { display: flex; column-gap: 1rem; font-size: {{ (2.1 if is_board else 1.6) if is_portrait else (2.4 if is_board else 1.9) }}rem; font-weight: 400; line-height: 1.3; }
+.calm { flex: 1; min-height: 0; display: flex; align-items: center; column-gap: 4rem; margin: 0 var(--side); }
+.calm svg { flex: none; width: 17rem; height: 17rem; }
+.calm > div { flex: 1; min-width: 0; }
+.calm b { display: block; font-size: {{ 11 if is_board else 8 }}rem; font-weight: 800; line-height: 1.15; white-space: nowrap; text-fit: shrink; }
+.calm p { margin: 0; font-size: {{ 4.4 if is_board else 3.4 }}rem; font-weight: 600; line-height: 1.3; }
+.calm p + b { margin: .6rem 0; }
+.calm b + p { margin-top: 1.2rem; }
+{% if theme != "colour" and (not is_portrait or is_days) %}.sheet { margin-top: {{ 1.2 if is_board else 1.6 }}rem; }{% endif %}
+{% if is_google and not is_portrait %}
+.top { padding-top: {{ ".4rem" if is_board else ".8rem" }}; }
+.word { font-size: {{ 11.5 if is_board else 11 }}rem; }
+.scale { margin-top: .9rem; padding-bottom: 1.2rem; }
+.scale i { height: 1.5rem; }
+.tile { padding-top: .4rem; padding-bottom: .4rem; }
+.tile b { font-size: {{ 5.4 if is_board else 5 }}rem; }
+.foot.both { height: {{ 7 if is_board else 6 }}rem; }
+{% endif %}
+{% if is_portrait %}
+.plant { width: 11rem; height: 11rem; }
+.top { column-gap: 2rem; }
+.label { flex-wrap: wrap; row-gap: 0; }
+.label b { flex: 1 1 100%; text-fit: shrink; }
+.sheet > .row:first-child { border-top: none; }
+.sheet .foot { margin-top: auto; }
+.row { flex: 1; max-height: 18rem; min-height: 0; column-gap: 1.6rem; padding: 0{{ " var(--side)" if theme == "colour" }}; }
+.row b { flex: none; width: {{ 10 if is_square else 11 }}rem; font-size: {{ (5.4 if is_square else 6.4) if is_board else 5 }}rem; white-space: nowrap; text-fit: shrink; }
+.row div { flex: 1; min-width: 0; font-size: {{ 3.6 if is_board else 2.8 }}rem; line-height: 1.25; }
+.row div div { white-space: nowrap; text-fit: shrink; }
+.row strong { font-weight: 700; }
+.row.own { font-weight: 800; }
+.calm { flex-direction: column; align-items: flex-start; justify-content: center; row-gap: 3rem; }
+.calm > div { flex: none; width: 100%; }
+{% endif %}
+{% if is_square %}
+.plant { width: 9rem; height: 9rem; }
+.word { font-size: {{ 10 if is_board else 8 }}rem; }
+.row > div { white-space: nowrap; text-fit: shrink; }
+{% if is_google and is_board %}
+.top { padding-top: .6rem; }
+.word { font-size: 8.5rem; }
+.scale { padding-bottom: 1.2rem; }
+.row b { font-size: 4.4rem; line-height: 1; }
+.foot.two { height: 6rem; row-gap: 0; }
+{% endif %}
+.calm { row-gap: 1rem; }
+.calm svg { {{ "display: none;" if problem else "width: 9rem; height: 9rem;" }} }
+.calm p { font-size: {{ 3.8 if is_board else 3 }}rem; }
+{% endif %}
+</style>
+{% if is_days %}
+{#- An upright page has no room for five words: the first, the middle and the last say enough. -#}
+{%- set steps = [1, 3, 5] if is_google and is_portrait else range(1, its.steps|length + 1)|list %}
+{%- set ns.letters = 0 %}
+{%- for step in steps %}{% set ns.letters = ns.letters + word(step)|length %}{% endfor %}
+{%- macro tone(level) -%}{{ "high" if step_name(level) in ["high", "very-high"] else "middle" if step_name(level) == "moderate" else "low" }}{%- endmacro %}
+<style>
+.grid { flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 0 var(--side); }
+.line-of-days { flex: none; display: flex; column-gap: .6rem; height: {{ 5 if is_board else 4.4 }}rem; align-items: center; font-size: {{ 3.4 if is_board else 2.5 }}rem; font-weight: 700; }
+.line-of-days div { flex: 1 1 0; min-width: 0; text-align: center; white-space: nowrap; text-fit: shrink; line-height: 1.4; }
+.line-of-days .today { background: var(--ink); color: var(--paper); }
+.name { flex: none; width: 20rem; font-size: {{ 3.8 if is_board else 2.8 }}rem; line-height: 1.15; }
+.kind { flex: 1; min-height: 0; max-height: {{ 26 if is_portrait else 16 }}rem; display: flex; column-gap: .6rem; align-items: stretch; border-top: .2rem solid currentColor; padding-top: .6rem; }
+.kind .name { align-self: center; }
+.own { font-weight: 800; }
+.cell { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; font-size: {{ 3.2 if is_board else 2.4 }}rem; font-weight: 600; }
+.cell i { width: 76%; box-sizing: border-box; border: .2rem solid currentColor; border-bottom: none; }
+.room { flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; row-gap: .2rem; line-height: 1; }
+{#- What the number above the highest bar leaves. -#}
+{%- set room = 70 if is_portrait and not is_square else 40 if is_board else 55 %}
+{% for step in range(1, its.steps|length + 1) %}.l{{ step }} { height: {{ room * step // (its.steps|length) }}%; } {% endfor %}
+.cell i, .legend i { background: currentColor; }
+{% if is_board %}
+.cell .high, .legend .high { background: var(--mark); }
+{% elif panel.color %}
+.cell .low, .legend .low { background: #0f0; } .cell .middle, .legend .middle { background: #ff0; } .cell .high, .legend .high { background: #f00; }
+{% endif %}
+.legend { display: flex; align-items: center; column-gap: 2rem; }
+.legend div { display: flex; align-items: flex-end; column-gap: .6rem; height: 2.4rem; }
+{% for step in steps %}.legend .l{{ step }} { height: {{ 100 * step // (its.steps|length) }}%; } {% endfor %}
+.legend i { width: 1.6rem; min-height: .9rem; box-sizing: border-box; border: .2rem solid currentColor; }
+.end { flex: none; border-top: .2rem solid currentColor; }
+{% if is_portrait %}
+.kind { flex-direction: column; padding-top: .4rem; }
+.kind .name { width: 100%; align-self: flex-start; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.3; }
+.cells { flex: 1; min-height: 0; display: flex; column-gap: .6rem; }
+.foot { font-size: {{ 2.6 if is_board else 1.9 }}rem; }
+.foot.both { flex-direction: column; align-items: stretch; justify-content: center; row-gap: .2rem; height: 6rem; }
+.legend { justify-content: space-between; column-gap: .8rem; font-size: {{ [2.6, 90 / ns.letters]|min if is_board else [1.9, 58 / ns.letters]|min }}rem; }
+.foot.both em { line-height: 1.2; }
+{% if is_square %}
+.foot.both { height: {{ 5.4 if is_google else 3.2 }}rem; }
+.line-of-days { height: 4rem; }
+.kind { padding-top: .2rem; }
+.kind .name { font-size: {{ 3.2 if is_board else 2.5 }}rem; line-height: 1.15; }
+{% endif %}
+{% else %}
+.cells { flex: 1; min-width: 0; display: flex; column-gap: .6rem; }
+{% endif %}
+</style>
+{% endif %}
+</head>
+{%- set field = "--field: #0f0; --on-field: #fff" if is_low and not problem else "--field: #ff0; --on-field: #000" if not is_high else "--field: #f00; --on-field: #fff" %}
+<body{% if not is_board and panel.color %} style="{{ field }}"{% endif %}>
+<header class="header"><b>{{ its.town }}</b><span>{{ (credit if is_square else t("views.days")) if is_days else (first or now)|date("short") }}</span></header>
+{%- if problem or is_calm and not is_days %}
+<section class="calm">
+  <svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="48" fill="none" stroke="currentColor" stroke-width="11"/><path d="{{ "M55 28V64M55 74V86" if problem else "M32 57L49 74L79 40" }}" fill="none" stroke="currentColor" stroke-width="11"/></svg>
+  <div>
+  {%- if problem %}
+    <b>{{ t("problem." ~ problem ~ ".title") }}</b>
+    <p>{% if problem == "kinds" %}{{ ns.mine|map(attribute="name")|listed }}. {% endif %}{{ t("problem." ~ problem ~ "." ~ its.service) if problem == "place" else t("problem." ~ problem ~ ".text") }}</p>
+  {%- else %}
+    {% if ns.mine %}<p>{{ ns.mine|map(attribute="name")|listed }}</p>{% endif %}
+    <b>{{ t("clear") }}</b>
+    <p>{% if ns.next %}{{ ns.next.date|date("full") }}: {{ ns.next.name }}, {{ word(ns.next.level) }}{% else %}{{ t("until", date=dates|last|date("long")) }}{% endif %}</p>
+  {%- endif %}
+  </div>
+</section>
+{%- if not problem %}
+{{ foot() }}
+{%- endif %}
+{%- elif is_days %}
+<section class="sheet">
+  <div class="grid">
+    <div class="line-of-days">{% if not is_portrait %}<div class="name" style="flex: none"></div>{% endif %}{% for date in dates[:7] %}<div{% if date == day(0) %} class="today"{% endif %}>{{ date|date("weekday") }}{{ " " ~ date|date("day") if dates|length < 5 }}</div>{% endfor %}</div>
+    {%- for kind in rows %}
+    <div class="kind">
+      {%- set longest = kind.name|split(" ")|map("length")|max %}
+      <div class="name{{ " own" if kind.mine and ns.others }}"{% if not is_portrait %} style="font-size: {{ [3.2 if " " in kind.name else 3.8, 48 / longest]|min if is_board else [2.8, 30 / longest]|min }}rem"{% endif %}>{{ kind.name }}</div>
+      <div class="cells">
+      {%- for date in dates[:7] %}
+        {%- set on = kind.days|selectattr("date", "eq", date)|first %}
+        <div class="cell"><div class="room">{{ on.number if on else "–" }}{% if on and on.level %}<i class="l{{ on.level }} {{ tone(on.level) }}"></i>{% endif %}</div></div>
+      {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+    <div class="end"></div>
+  </div>
+  <div class="foot both{{ " two" if is_google }}"><div class="legend">{% for step in steps %}<div><i class="l{{ step }} {{ tone(step) }}"></i>{{ word(step) }}</div>{% endfor %}</div>{% if is_google %}{{ google() }}{% elif not is_square %}<em>{{ credit }}</em>{% endif %}</div>
+</section>
+{%- else %}
+<section class="field{{ " strong" if not is_low }}">
+  <div class="top">
+    <div>
+      <div class="label"><b>{{ worst.name }}</b>{% if worst.today.peak and not is_square %}<span>{{ t("peak", time=worst.today.peak|time) }}</span>{% endif %}</div>
+      <div class="word">{{ word(level)|capitalize }}</div>
+    </div>
+    {{ drawing(worst.group) }}
+  </div>
+  <div class="scale">{{ scale(level) }}</div>
+</section>
+<section class="sheet">
+{%- if is_portrait %}
+  {%- for kind in list %}
+  <div class="row{{ " own" if kind.mine and list|length > main|length }}"><b>{{ kind.today.number if kind.today else "–" }}</b>{%- set word = word(kind.today.level) if kind.today else t("unknown") %}{% if is_square %}<div>{{ kind.name }}: <strong>{{ word }}</strong></div>{% else %}<div><div>{{ kind.name }}</div><div><strong>{{ word }}</strong></div></div>{% endif %}</div>
+  {%- endfor %}
+{%- else %}
+  <div class="tiles">
+    {%- for kind in main %}
+    <div class="tile"><div>{{ kind.name }}</div><div><b>{{ kind.today.number if kind.today else "–" }}</b> {{ word(kind.today.level) if kind.today else t("unknown") }}</div></div>
+    {%- endfor %}
+  </div>
+{%- endif %}
+  {{ foot() }}
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}
+{%- endif -%}

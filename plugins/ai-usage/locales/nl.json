@@ -37,8 +37,23 @@
   },
   "label": {
     "service": "Wat te tonen",
-    "key": "Sleutel. Anthropic en OpenAI vragen een admin-sleutel",
-    "address": "Adres van het bestand, alleen voor een abonnement"
+    "address": "Adres van het bestand",
+    "anthropic-key": "Admin-sleutel van Anthropic",
+    "openai-key": "Admin-sleutel van OpenAI",
+    "openrouter-key": "API-sleutel van OpenRouter"
   },
-  "minutes": "{{n}} minuten"
+  "minutes": "{{n}} minuten",
+  "help": {
+    "anthropic": {
+      "cost": "Een admin-sleutel kan veel. Maak er een alleen voor deze plugin.",
+      "step1": "Log in als admin van een organisatie. Een persoonlijk account kan zo’n sleutel niet maken.",
+      "step2": "Druk op Create admin key, vul een naam en een einde in en druk op Add."
+    },
+    "openai": {
+      "cost": "Een admin-sleutel kan veel. Maak er een alleen voor deze plugin."
+    },
+    "openrouter": {
+      "cost": "Het toont wat met precies deze sleutel is uitgegeven."
+    }
+  }
 }

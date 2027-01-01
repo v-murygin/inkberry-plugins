@@ -41,8 +41,23 @@
   },
   "label": {
     "service": "Co pokazać",
-    "key": "Klucz. Anthropic i OpenAI wymagają klucza administratora",
-    "address": "Adres pliku, tylko dla abonamentu"
+    "address": "Adres pliku",
+    "anthropic-key": "Klucz administratora Anthropic",
+    "openai-key": "Klucz administratora OpenAI",
+    "openrouter-key": "Klucz API OpenRouter"
   },
-  "minutes": "{{n}} min"
+  "minutes": "{{n}} min",
+  "help": {
+    "anthropic": {
+      "cost": "Klucz administratora może wiele. Utwórz osobny tylko dla tej wtyczki.",
+      "step1": "Zaloguj się jako administrator organizacji. Konto indywidualne nie może utworzyć takiego klucza.",
+      "step2": "Naciśnij Create admin key, podaj nazwę i datę końca i naciśnij Add."
+    },
+    "openai": {
+      "cost": "Klucz administratora może wiele. Utwórz osobny tylko dla tej wtyczki."
+    },
+    "openrouter": {
+      "cost": "Pokazuje, ile wydano z tym właśnie kluczem."
+    }
+  }
 }

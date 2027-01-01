@@ -13,7 +13,7 @@
   "label": {
     "service": "Hangisini kullanıyorsunuz",
     "address": "Adres, örneğin http://192.168.1.5 veya http://pi-hole.local",
-    "user": "Kullanıcı adı, yalnızca AdGuard Home için",
+    "user": "Kullanıcı adı",
     "password": "Parola veya Pi-hole uygulama parolası"
   }
 }

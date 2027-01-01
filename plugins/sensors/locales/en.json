@@ -17,7 +17,7 @@
     "name-2": "Its room",
     "address-3": "Address of a third device",
     "name-3": "Its room",
-    "sensors": "Only for ESPHome: names of the sensors, with commas",
+    "sensors": "Names of the sensors, with commas",
     "user": "User name, if the devices have a password",
     "password": "Password, if the devices have one"
   }

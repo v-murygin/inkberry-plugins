@@ -1,5 +1,7 @@
 {
   "name": "Afbeelding van de dag",
-  "about": "De afbeelding van de dag van Wikimedia Commons, met wat erop staat en wie haar heeft gemaakt.",
+  "about": "De afbeelding van de dag van NASA, over de ruimte, of van Wikimedia Commons, met wat erop staat en wie haar heeft gemaakt.",
+  "label": { "from": "Waar ze vandaan komt" },
+  "from": { "nasa": "NASA: de ruimte", "commons": "Wikimedia Commons: alle onderwerpen" },
   "refresh": "Vernieuwen"
 }

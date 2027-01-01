@@ -52,5 +52,12 @@
     "unresolved": "No result"
   },
   "more": "More matches",
-  "back": "Back"
+  "back": "Back",
+  "help": {
+    "key": {
+      "cost": "Free, but it does not work without a key.",
+      "step1": "Enter your email address and press Send my free key by email.",
+      "step2": "Confirm the address in the email that comes then."
+    }
+  }
 }

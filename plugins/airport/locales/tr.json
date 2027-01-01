@@ -6,7 +6,8 @@
     "airport": "Havalimanının kodu, örneğin OSL veya FRA",
     "direction": "Ne gösterilsin",
     "service": "Hizmet",
-    "key": "AeroDataBox (RapidAPI) veya FlightAware anahtarı"
+    "aerodatabox-key": "AeroDataBox (RapidAPI) API anahtarı",
+    "flightaware-key": "FlightAware API anahtarı"
   },
   "direction": {
     "departures": "Kalkışlar",
@@ -35,5 +36,13 @@
   "now": "yeni: {{time}}",
   "cancelled": "İptal",
   "later": "Sonrası",
-  "earlier": "Öncesi"
+  "earlier": "Öncesi",
+  "help": {
+    "aerodatabox": {
+      "cost": "Basic planı ücretsizdir. Anahtarsız çalışmaz."
+    },
+    "flightaware": {
+      "cost": "Her sorgu ücretlidir. Personal planında ayda 5 dolar ücretsizdir."
+    }
+  }
 }

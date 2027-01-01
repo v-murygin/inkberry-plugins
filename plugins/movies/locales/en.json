@@ -16,5 +16,13 @@
   },
   "refresh": "Refresh",
   "rating": "{{rating}} of 10",
-  "none": "No films now"
+  "none": "No films now",
+  "help": {
+    "key": {
+      "cost": "Free, but it does not work without a key.",
+      "step1": "Make an account, or sign in.",
+      "step2": "Open API in the settings of the account, and accept the terms.",
+      "step3": "Copy the API Key or the API Read Access Token. Both work."
+    }
+  }
 }

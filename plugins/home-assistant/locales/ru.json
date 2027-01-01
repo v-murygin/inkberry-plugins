@@ -44,5 +44,12 @@
     "disconnected": "нет связи",
     "wet": "мокро",
     "dry": "сухо"
+  },
+  "help": {
+    "token": {
+      "step1": "В Home Assistant откройте свой профиль, а там Security.",
+      "step2": "В Long-lived access tokens нажмите Create token и дайте ему имя.",
+      "step3": "Скопируйте его сразу: он показывается только один раз."
+    }
   }
 }

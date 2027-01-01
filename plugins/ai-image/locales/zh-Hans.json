@@ -21,11 +21,35 @@
   "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
   "label": {
     "service": "绘图服务",
-    "key": "该服务的API密钥",
-    "account": "账户ID，仅Cloudflare需要",
+    "account": "Cloudflare账户ID",
     "words": "画什么。用;分隔的多个想法会轮流使用",
     "style": "风格",
     "most": "每天最多几张",
-    "model": "其他模型（如果知道名称）"
+    "model": "其他模型（如果知道名称）",
+    "openai-key": "OpenAI的API密钥",
+    "gemini-key": "Google Gemini的API密钥",
+    "pollinations-key": "Pollinations的API密钥",
+    "cloudflare-token": "Cloudflare的API令牌"
+  },
+  "help": {
+    "openai": {
+      "cost": "每张图片都会产生少量费用，没有密钥无法使用。"
+    },
+    "gemini": {
+      "cost": "每张图片都会产生少量费用，没有密钥无法使用。",
+      "step1": "用Google账户登录。",
+      "step2": "点按 Create API key，然后复制密钥。"
+    },
+    "pollinations": {
+      "cost": "每张图片都会产生少量费用，没有密钥无法使用。",
+      "step1": "用GitHub或Google登录。",
+      "step2": "创建一个私密密钥，以 sk_ 开头。"
+    },
+    "cloudflare": {
+      "cost": "每天在限额内免费。",
+      "step1": "登录并打开 Workers AI, Use REST API。",
+      "step2": "点按 Create a Workers AI API Token，然后复制令牌。",
+      "step3": "同时复制那里的 Account ID，填入下面的栏位。"
+    }
   }
 }

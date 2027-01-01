@@ -1,7 +1,7 @@
 id = "tides"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.0.1"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -22,7 +22,8 @@ licence_url = "https://creativecommons.org/licenses/by/4.0/"
 key = "town"
 type = "text"
 label = "t:town"
-default = "San Francisco"
+default = ""
+prefill = "place"
 
 [[sources]]
 name = "tides"

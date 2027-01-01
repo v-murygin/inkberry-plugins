@@ -13,7 +13,7 @@
     "user": "admin"
   },
   "data": {
-    "air": {
+    "sensors": {
       "rooms": [
         {"name": "Living room", "temperature": 27.8, "humidity": null, "co2": null, "pm25": null}
       ]

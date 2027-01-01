@@ -1,0 +1,92 @@
+{
+ "now": "2027-03-16T23:00:00Z",
+ "time_zone": "Asia/Tokyo",
+ "settings": {
+  "service": "world",
+  "town": "Tokyo",
+  "mould": true,
+  "world-1": "cypress",
+  "world-2": "alternaria"
+ },
+ "data": {
+  "pollen": {
+   "service": "world",
+   "steps": [
+    "low",
+    "moderate",
+    "high",
+    "very-high"
+   ],
+   "town": "Tokyo",
+   "dates": [
+    "2027-03-17",
+    "2027-03-18",
+    "2027-03-19",
+    "2027-03-20",
+    "2027-03-21",
+    "2027-03-22",
+    "2027-03-23"
+   ],
+   "kinds": [
+    {
+     "kind": "cedar",
+     "group": "tree",
+     "mine": true,
+     "days": [
+      { "date": "2027-03-17", "number": 1740, "level": 4, "rank": 4001740, "peak": null },
+      { "date": "2027-03-18", "number": 1210, "level": 3, "rank": 3001210, "peak": null },
+      { "date": "2027-03-19", "number": 460, "level": 3, "rank": 3000460, "peak": null },
+      { "date": "2027-03-20", "number": 690, "level": 3, "rank": 3000690, "peak": null },
+      { "date": "2027-03-21", "number": 840, "level": 3, "rank": 3000840, "peak": null },
+      { "date": "2027-03-22", "number": 310, "level": 3, "rank": 3000310, "peak": null },
+      { "date": "2027-03-23", "number": 75, "level": 2, "rank": 2000075, "peak": null }
+     ]
+    },
+    {
+     "kind": "alternaria",
+     "group": "mould",
+     "mine": true,
+     "days": [
+      { "date": "2027-03-17", "number": 6, "level": 1, "rank": 1000000, "peak": null },
+      { "date": "2027-03-18", "number": 8, "level": 1, "rank": 1000000, "peak": null },
+      { "date": "2027-03-19", "number": 12, "level": 2, "rank": 2000000, "peak": null },
+      { "date": "2027-03-20", "number": 14, "level": 2, "rank": 2000000, "peak": null },
+      { "date": "2027-03-21", "number": 9, "level": 1, "rank": 1000000, "peak": null },
+      { "date": "2027-03-22", "number": 7, "level": 1, "rank": 1000000, "peak": null },
+      { "date": "2027-03-23", "number": 8, "level": 1, "rank": 1000000, "peak": null }
+     ]
+    },
+    {
+     "kind": "alder",
+     "group": "tree",
+     "mine": false,
+     "days": [
+      { "date": "2027-03-17", "number": 18, "level": 2, "rank": 2000018, "peak": null },
+      { "date": "2027-03-18", "number": 12, "level": 1, "rank": 1000012, "peak": null },
+      { "date": "2027-03-19", "number": 9, "level": 1, "rank": 1000009, "peak": null },
+      { "date": "2027-03-20", "number": 4, "level": 1, "rank": 1000004, "peak": null },
+      { "date": "2027-03-21", "number": 3, "level": 1, "rank": 1000003, "peak": null },
+      { "date": "2027-03-22", "number": 2, "level": 1, "rank": 1000002, "peak": null },
+      { "date": "2027-03-23", "number": 1, "level": 1, "rank": 1000001, "peak": null }
+     ]
+    },
+    {
+     "kind": "mould",
+     "group": "mould",
+     "mine": false,
+     "days": [
+      { "date": "2027-03-17", "number": 620, "level": 1, "rank": 1000000, "peak": null },
+      { "date": "2027-03-18", "number": 710, "level": 1, "rank": 1000000, "peak": null },
+      { "date": "2027-03-19", "number": 1180, "level": 2, "rank": 2000000, "peak": null },
+      { "date": "2027-03-20", "number": 900, "level": 1, "rank": 1000000, "peak": null },
+      { "date": "2027-03-21", "number": 640, "level": 1, "rank": 1000000, "peak": null },
+      { "date": "2027-03-22", "number": 580, "level": 1, "rank": 1000000, "peak": null },
+      { "date": "2027-03-23", "number": 600, "level": 1, "rank": 1000000, "peak": null }
+     ]
+    }
+   ],
+   "problem": null,
+   "until": "2027-03-17T23:00:00.000Z"
+  }
+ }
+}

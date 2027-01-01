@@ -52,5 +52,12 @@
     "unresolved": "无结果"
   },
   "more": "更多比赛",
-  "back": "返回"
+  "back": "返回",
+  "help": {
+    "key": {
+      "cost": "免费，但没有密钥无法使用。",
+      "step1": "输入邮箱地址，点按 Send my free key by email。",
+      "step2": "在收到的邮件中确认地址。"
+    }
+  }
 }

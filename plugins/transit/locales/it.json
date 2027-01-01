@@ -4,7 +4,14 @@
   "another": "Un’altra fermata",
   "stop": "Fermata e città",
   "only": "Solo queste linee o direzioni, per esempio: U5, Pankow",
+  "trafiklab": "Tempi reali a Stoccolma: ho un account gratuito su trafiklab.se",
   "refresh": "Aggiorna",
   "platform": "Binario {{name}}",
+  "cancelled": "cancellato",
+  "no_stop": "Nessuna fermata trovata con questo nome",
+  "no_stop_in": "{{town}}: nessuna fermata trovata con questo nome",
+  "no_departures": "Nessuna partenza nota per questa fermata",
+  "no_times": "La fonte degli orari non ha dati per le prossime 24 ore.",
+  "write": "Scrivi il nome come sull’orario del posto, con l’alfabeto che si usa lì.",
   "views": { "next": "Prossima partenza", "lines": "Linee" }
 }

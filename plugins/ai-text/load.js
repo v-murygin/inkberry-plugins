@@ -14,12 +14,13 @@ const SUBJECTS = ["water", "home", "a journey", "light", "animals", "food", "chi
   "neighbours", "the moon", "games", "books", "the body", "mountains", "gardens", "inventions", "letters", "silence"];
 
 export async function load({ settings, panel }) {
-  const { service, key, what } = settings;
-  const model = settings.model.trim();
+  const { service, what } = settings;
+  const isOther = service === "other";
+  const key = settings[isOther ? "key" : `${service}-key`];
+  const model = settings[isOther ? "own-model" : "model"].trim();
   const now = new Date();
   const own = settings.words.trim();
   if (what === "own" && !own) throw new Error("write in the settings what you want to read");
-  if (service !== "other" && !key) throw new Error("this service needs an API key");
 
   const rules = [
     "Your answer is shown on a small screen on a wall. Give only the text itself: no introduction, no comment, no Markdown, no emoji.",
@@ -49,7 +50,6 @@ export async function load({ settings, panel }) {
     text = written(await ask("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", { authorization: `Bearer ${key}` },
       { model: model || "gemini-3.5-flash-lite", reasoning_effort: effort, max_tokens: 2000, ...chat }));
   } else {
-    if (!settings.address) throw new Error("enter the address of your service, such as http://192.168.1.20:11434");
     if (!model) throw new Error("write the name of the model that your service has");
     const base = settings.address.replace(/\/+$/, "").replace(/\/chat\/completions$/, "");
     const url = `${new URL(base).pathname === "/" ? `${base}/v1` : base}/chat/completions`;

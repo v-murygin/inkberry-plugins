@@ -13,5 +13,12 @@
   "longest": "Langste",
   "today": "Vandaag",
   "days_one": "{{count}} dag",
-  "days_other": "{{count}} dagen"
+  "days_other": "{{count}} dagen",
+  "help": {
+    "token": {
+      "step1": "Geef de token een naam en een einddatum.",
+      "step2": "Geef hem geen rechten: hij leest alleen wat openbaar is.",
+      "step3": "Druk op Generate token en kopieer de token."
+    }
+  }
 }

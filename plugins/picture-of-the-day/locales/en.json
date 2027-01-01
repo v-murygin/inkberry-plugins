@@ -1,5 +1,7 @@
 {
   "name": "Picture of the day",
-  "about": "The picture of the day of Wikimedia Commons, with what it shows and who made it.",
+  "about": "The picture of the day from NASA, of space, or from Wikimedia Commons, with what it shows and who made it.",
+  "label": { "from": "Where it comes from" },
+  "from": { "nasa": "NASA: space", "commons": "Wikimedia Commons: everything" },
   "refresh": "Refresh"
 }

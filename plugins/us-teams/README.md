@@ -16,8 +16,8 @@ Between two seasons the page shows the last game of the old season, and the firs
 
 ## What you can set
 
-- **Team:** one of the 92 teams of the MLB, the NBA and the NFL.
-- **Or a team of the NHL:** one of its 32 teams. It then counts instead of the team above, and it needs a paid key.
+- **League:** the MLB, the NBA, the NFL or the NHL. The NHL needs a paid key.
+- **Team:** one of the teams of that league, 124 in all.
 - **Key:** make an account at [app.balldontlie.io](https://app.balldontlie.io/signup) and copy the key from there.
   - For the MLB, the NBA and the NFL the free plan is enough. It allows 5 requests a minute, so wait a minute before you press **Refresh** again.
   - For the NHL subscribe there to the plan ALL-STAR for the NHL. In December 2026 it cost 9.99 dollars a month, or 95.90 dollars a year. The key stays the same.

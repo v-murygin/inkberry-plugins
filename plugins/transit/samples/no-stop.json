@@ -1,0 +1,15 @@
+{
+ "now": "2027-01-01T16:58:00Z",
+ "time_zone": "Europe/Istanbul",
+ "settings": {
+  "stop": "Kızılay, Ankara",
+  "only": ""
+ },
+ "data": {
+  "board": {
+   "lacks": "no_stop_in",
+   "stop": "Kızılay",
+   "town": "Ankara"
+  }
+ }
+}

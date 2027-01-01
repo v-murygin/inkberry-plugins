@@ -16,5 +16,13 @@
   },
   "refresh": "Vernieuwen",
   "rating": "{{rating}} van 10",
-  "none": "Nu geen films"
+  "none": "Nu geen films",
+  "help": {
+    "key": {
+      "cost": "Gratis, maar zonder sleutel werkt het niet.",
+      "step1": "Maak een account of log in.",
+      "step2": "Open API in de instellingen van het account en ga akkoord met de voorwaarden.",
+      "step3": "Kopieer API Key of API Read Access Token. Beide werken."
+    }
+  }
 }

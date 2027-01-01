@@ -1,0 +1,16 @@
+{
+  "now": "2027-01-05T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "from": "nasa"
+  },
+  "data": {
+    "day": {
+      "date": "2027-01-05",
+      "text": "A comet on its way past the Sun, filmed over twelve cold nights from a balcony",
+      "author": "X-ray: Observatory of the Northern Islands/Mila Brandt; Optical: Society of Friends of the Night Sky; Image Processing: M. Brandt, J. Lindqvist and the students of the winter school",
+      "source": "NASA APOD",
+      "picture": null
+    }
+  }
+}

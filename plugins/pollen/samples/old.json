@@ -1,0 +1,47 @@
+{
+ "now": "2027-06-12T14:00:00Z",
+ "time_zone": "America/Denver",
+ "settings": {
+  "service": "world",
+  "town": "Denver"
+ },
+ "data": {
+  "pollen": {
+   "service": "world",
+   "steps": [
+    "low",
+    "moderate",
+    "high",
+    "very-high"
+   ],
+   "town": "Denver",
+   "dates": [
+    "2027-06-11",
+    "2027-06-12",
+    "2027-06-13",
+    "2027-06-14",
+    "2027-06-15",
+    "2027-06-16",
+    "2027-06-17"
+   ],
+   "kinds": [
+    {
+     "kind": "grass",
+     "group": "grass",
+     "mine": false,
+     "days": [
+      { "date": "2027-06-11", "number": 226, "level": 4, "rank": 4000226, "peak": null },
+      { "date": "2027-06-12", "number": 184, "level": 3, "rank": 3000184, "peak": null },
+      { "date": "2027-06-13", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-06-14", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-06-15", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-06-16", "number": 0, "level": 0, "rank": 0, "peak": null },
+      { "date": "2027-06-17", "number": 0, "level": 0, "rank": 0, "peak": null }
+     ]
+    }
+   ],
+   "problem": null,
+   "until": "2027-06-12T13:00:00.000Z"
+  }
+ }
+}

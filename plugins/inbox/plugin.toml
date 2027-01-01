@@ -1,7 +1,7 @@
 id = "inbox"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -40,6 +40,7 @@ key = "token"
 type = "secret"
 optional = true
 label = "t:label.token"
+help = { cost = "t:help.token.cost", steps = ["t:help.token.step1", "t:help.token.step2"] }
 
 [[sources]]
 name = "inbox"

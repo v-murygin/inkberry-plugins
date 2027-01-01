@@ -10,5 +10,8 @@
   "then_low": "luego bajamar",
   "tomorrow": "Mañana",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Aquí no hay mar",
+  "no_tides": "Aquí el mar apenas tiene mareas",
+  "other_town": "Indica una ciudad junto al mar en la página de este plugin, en el móvil."
 }

@@ -14,10 +14,18 @@
   "pressure": { "units": "Paneldeki gibi", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
   "label": {
     "service": "Değerler nereden gelsin",
-    "address": "Adres, yalnızca Ecowitt için, örneğin http://192.168.1.30",
-    "station": "İstasyon, Ecowitt dışında: numarası veya kimliği",
-    "key": "Anahtar, Ecowitt dışında: token veya API anahtarı",
+    "address": "Adres, örneğin http://192.168.1.30",
+    "station": "İstasyonun numarası veya kimliği",
+    "key": "Weather Underground API anahtarı",
     "wind": "Rüzgâr birimi",
-    "pressure": "Basınç birimi"
+    "pressure": "Basınç birimi",
+    "token": "Tempest token’ı"
+  },
+  "help": {
+    "tempest": {
+      "cost": "Kendi istasyonunuz için, ticari kullanım için değil.",
+      "step1": "Oturum açın ve Settings, Data Authorizations bölümünü açın.",
+      "step2": "Create Token düğmesine basın ve token’ı kopyalayın."
+    }
   }
 }

@@ -2,7 +2,7 @@
 name: inkberry-plugin
 description: Makes a plugin for Inkberry, the e-ink dashboard for Raspberry Pi, or changes one, and brings it into the store of plugins, from which everybody can install it on the phone. Use when someone wants to show something on an Inkberry panel, or mentions plugin.toml, inkberry-plugins, inkberry check or inkberry render.
 license: MIT
-compatibility: Describes Inkberry 0.2.0. Needs its program inkberry to check and draw the plugin, on a Mac or Linux, and git to give it to others.
+compatibility: Describes Inkberry 0.2.1. Needs its program inkberry to check and draw the plugin, on a Mac or Linux, and git to give it to others.
 ---
 
 # Make a plugin for Inkberry
@@ -43,7 +43,7 @@ In a copy of Inkberry's source code, `cargo run -p inkberry --` takes the place 
 
 ```sh
 rustup toolchain install 1.101.0 --profile minimal
-cargo +1.101.0 install --locked --git https://github.com/v-murygin/inkberry --tag v0.2.0 inkberry
+cargo +1.101.0 install --locked --git https://github.com/v-murygin/inkberry --tag v0.2.1 inkberry
 ```
 
 If its version is another one than under `compatibility` above, tell the user that this skill may be older or newer than the program. What `inkberry COMMAND --help` and `inkberry check` say then counts.
@@ -108,10 +108,10 @@ Before people install a plugin, they see what it may do. In the list on the phon
 | a source at home, or a host that a setting names | Reaches a device in your home. If a setting names the host of an `https` address: Asks an address that you enter. They have to tick a box of its own |
 | a source with `load` | Asks HOST, for each host in `sites`, and: Can send on what you enter, with the labels of all settings. Without settings: Can send details of the panel |
 | a setting of the type `address` | Asks an address that you enter. They have to tick a box of its own |
-| `uses` | Reads your calendars; Knows your place; Knows your place and its weather; Shows photos that you add to it |
+| `uses`, or a setting with `prefill = "place"` | Reads your calendars; Knows your place; Knows your place and its weather; Shows photos that you add to it |
 | `[[input]]` | Keeps what you write on its page |
 | `script` or `load` | Has a small program of its own |
-| a setting of the type `secret` | Needs a key or a password. If all of them are `optional`: Can use a key or a password. This stands only on the card in the list |
+| a setting of the type `secret` | Needs a key or a password. If all of them are `optional`, or `needs` hides them for some choice: Can use a key or a password. This stands only on the card in the list |
 | none of these | Only draws its picture. It asks nobody |
 
 A key that people type goes to the site whose address it stands in, and with `load` it could go to every host in `sites`. So name only hosts that the plugin needs, one by one, and `*.` only if there is no other way. A setting for a key always has the type `secret`, never `text`.

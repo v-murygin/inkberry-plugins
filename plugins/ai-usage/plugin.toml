@@ -1,7 +1,7 @@
 id = "ai-usage"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -24,16 +24,31 @@ options = ["anthropic", "openai", "openrouter", "claude", "codex"]
 default = "anthropic"
 
 [[settings]]
-key = "key"
-label = "t:label.key"
+key = "anthropic-key"
+label = "t:label.anthropic-key"
 type = "secret"
-optional = true
+needs = { service = ["anthropic"] }
+help = { cost = "t:help.anthropic.cost", link = "https://platform.claude.com/keys/admin-keys", steps = ["t:help.anthropic.step1", "t:help.anthropic.step2"] }
+
+[[settings]]
+key = "openai-key"
+label = "t:label.openai-key"
+type = "secret"
+needs = { service = ["openai"] }
+help = { cost = "t:help.openai.cost", link = "https://platform.openai.com/settings/organization/admin-keys" }
+
+[[settings]]
+key = "openrouter-key"
+label = "t:label.openrouter-key"
+type = "secret"
+needs = { service = ["openrouter"] }
+help = { cost = "t:help.openrouter.cost", link = "https://openrouter.ai/keys" }
 
 [[settings]]
 key = "address"
 label = "t:label.address"
 type = "address"
-optional = true
+needs = { service = ["claude", "codex"] }
 
 [[sources]]
 name = "usage"

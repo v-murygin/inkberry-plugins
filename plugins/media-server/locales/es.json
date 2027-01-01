@@ -19,8 +19,21 @@
   "label": {
     "server": "Tu servidor",
     "address": "Dirección con http:// o https://, como http://192.168.1.10:8096",
-    "key": "Jellyfin: clave de API. Plex: token. Navidrome: contraseña",
-    "user": "Nombre de usuario, solo para Navidrome",
-    "playing": "Mostrar lo que suena ahora"
+    "user": "Nombre de usuario",
+    "playing": "Mostrar lo que suena ahora",
+    "jellyfin-key": "Clave de API de Jellyfin",
+    "plex-token": "Token de Plex",
+    "password": "Contraseña"
+  },
+  "help": {
+    "jellyfin": {
+      "step1": "En Jellyfin, abre Dashboard, API Keys.",
+      "step2": "Crea allí una clave nueva para este plugin y cópiala."
+    },
+    "plex": {
+      "step1": "Inicia sesión en Plex en un navegador y abre Get Info de una película.",
+      "step2": "Pulsa el enlace XML de abajo.",
+      "step3": "En la dirección de la página nueva, el token está tras X-Plex-Token=."
+    }
   }
 }

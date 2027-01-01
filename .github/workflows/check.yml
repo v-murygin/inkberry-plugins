@@ -32,7 +32,7 @@ jobs:
             set -- --before "$RUNNER_TEMP/before.json"
           fi
           code=0
-          inkberry catalog check plugins "$@" >"$RUNNER_TEMP/out.txt" 2>&1 || code=$?
+          inkberry catalog check plugins --first first.json "$@" >"$RUNNER_TEMP/out.txt" 2>&1 || code=$?
           # GitHub takes some lines of a log as commands, and here a stranger may have written them.
           mark=$(openssl rand -hex 16)
           echo "::stop-commands::$mark"

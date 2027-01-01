@@ -1,21 +1,25 @@
-{#- The picture keeps its shape as far as it can: the words stand below it or, on a wide panel, beside it. -#}
+{#- The picture keeps its shape as far as it can: the words stand below it or, on a wide panel, beside it.
+    NASA does not say how large its picture is. Then the words take the room that they need, and it gets the rest. -#}
 {%- set day = data.day -%}
 {%- if day -%}
 {%- set W = panel.width -%}
 {%- set H = panel.height -%}
 {%- set is_portrait = H >= W -%}
 {%- set rem = W / 48 if is_portrait else [W / 80, H / 45]|min -%}
-{%- set shape = day.width / day.height -%}
+{%- set is_open = day.picture and not day.width -%}
+{%- set shape = day.width / day.height if day.width else 1 -%}
 {%- set high = [W / shape, H - (15 if is_portrait else 11.5) * rem]|min -%}
 {%- set wide = [H * shape, W - 26 * rem]|min -%}
 {#- How much of the picture is left. -#}
 {%- set below = high * shape / W -%}
 {%- set beside = 0 if is_portrait else wide / H / shape -%}
-{%- set is_beside = beside > below + 0.1 -%}
+{%- set is_beside = not is_portrait if is_open else beside > below + 0.1 -%}
 {%- set room = (W - wide if is_beside else H - high) / rem -%}
 {#- The size of the letters, in rem. Those of `board` are narrow. -#}
 {%- set is_board = theme == "board" -%}
-{%- if not day.picture -%}
+{%- if is_open -%}
+  {%- set size = (4 if is_portrait else 2.6) * (1.25 if is_board else 1) -%}
+{%- elif not day.picture -%}
   {%- set size = (3.2 if day.text|length > (160 if is_portrait else 240) else 4) * (1.25 if is_board else 1) -%}
 {%- elif is_beside -%}
   {%- set size = (3.4 if room > 36 else 2.6) * (1.2 if is_board else 1) -%}
@@ -23,7 +27,7 @@
   {%- set size = (3.2 if room > 22 else 2.4) * (1.25 if is_board and room > 22 else 1) -%}
 {%- endif -%}
 {%- set tall = room if day.picture and not is_beside else H / rem -%}
-{%- set lines = [((tall - (8 if is_beside or room > 22 else 4.5)) / size / 1.3)|int, 9 if is_beside else 12]|min -%}
+{%- set lines = 5 if is_open else [((tall - (8 if is_beside or room > 22 else 4.5)) / size / 1.3)|int, 9 if is_beside else 12]|min -%}
 <!doctype html>
 <html>
 <head>
@@ -36,13 +40,18 @@ img { flex: none; object-fit: cover; {% if is_beside %}width: {{ wide }}px; heig
 .by { flex: none; margin-top: .8rem; font-size: {{ 2.2 if is_board else 1.8 }}rem; line-height: 1.3; overflow-wrap: anywhere; }
 .text { font-size: {{ size }}rem; -webkit-line-clamp: {{ lines }}; }
 {% if is_beside %}.by { margin-top: 2rem; }{% endif %}
+{% if is_open %}
+img { flex: 0 1 auto; {% if is_beside %}width: auto; min-width: 0; height: 100%;{% else %}width: 100%; height: auto; min-height: 0;{% endif %} }
+.words { flex: 1 0 {{ "26rem" if is_beside else "auto" }}; }
+.by { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 7 if is_board and is_beside else 9 if is_beside else 5 }}; overflow: hidden; }
+{% endif %}
 </style>
 </head>
 <body>
 {%- if day.picture %}<img src="{{ day.picture }}">{% endif %}
 <div class="words">
   <div class="text">{{ day.text }}</div>
-  <div class="by">{{ [day.author, day.licence, "Wikimedia Commons"]|select|join(" · ") }}</div>
+  <div class="by">{{ [day.author, day.licence, day.source]|select|join(" · ") }}</div>
 </div>
 </body>
 </html>

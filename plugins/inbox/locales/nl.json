@@ -13,5 +13,12 @@
     "stay": "Hoe lang een bericht blijft staan",
     "server": "Je eigen ntfy-server, als je die hebt, zoals https://ntfy.example.com",
     "token": "Toegangstoken, alleen voor een beveiligd onderwerp"
+  },
+  "help": {
+    "token": {
+      "cost": "Alleen nodig voor een beveiligd onderwerp.",
+      "step1": "Log in bij de webapp van ntfy en open Account.",
+      "step2": "Maak bij Access tokens een token en kopieer hem."
+    }
   }
 }

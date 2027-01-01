@@ -12,7 +12,7 @@ On your phone, open **Plugins** on the pages of your panel, find Surf under **Mo
 
 Every three hours, all of it from Open-Meteo:
 
-- `geocoding-api.open-meteo.com`: where the town that you type lies. It learns the town and the language of your panel.
+- `geocoding-api.open-meteo.com`: where a town that you type lies. It learns the town and the language of your panel. It is not asked for the town that is filled in.
 - `marine-api.open-meteo.com`: the waves and the water there. It learns where the town lies.
 - `api.open-meteo.com`: the wind and the daylight there. It learns where the town lies.
 
@@ -20,7 +20,7 @@ It also learns the internet address of your home. It needs no key. Without one i
 
 ## What you can set
 
-- **Town:** a town at the beach, such as `Biarritz`. If there are several with this name, add the region or the country after a comma, as in `Newport, Oregon`. A town without a sea says so.
+- **Town:** the town of your panel is filled in, with its coordinates. For another one at the beach replace all of it, such as `Biarritz`. If there are several with this name, add the region or the country after a comma, as in `Newport, Oregon`. For a town without a sea the page says so.
 
 You can add it several times, each with a beach of its own.
 

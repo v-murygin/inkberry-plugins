@@ -21,8 +21,16 @@
   "maker": { "fronius": "Fronius, letto in casa", "solaredge": "SolarEdge, dal suo sito" },
   "label": {
     "maker": "Il tuo inverter",
-    "address": "Fronius: indirizzo dell’inverter, per esempio http://192.168.1.30",
-    "key": "SolarEdge: chiave API",
-    "site": "SolarEdge: numero dell’impianto, se ne hai più di uno"
+    "address": "Indirizzo dell’inverter, per esempio http://192.168.1.30",
+    "key": "Chiave API",
+    "site": "Numero dell’impianto, se ne hai più di uno"
+  },
+  "help": {
+    "key": {
+      "step1": "Accedi e apri il tuo impianto.",
+      "step2": "Apri Admin, Site Access, Access Control e lì API Access.",
+      "step3": "Accetta le condizioni e premi Generate API key.",
+      "step4": "Copia la chiave e premi Save."
+    }
   }
 }

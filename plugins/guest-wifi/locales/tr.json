@@ -9,7 +9,7 @@
     "kind": "Kodun içeriği",
     "network": "Wi-Fi’nin adı",
     "password": "Wi-Fi’nin parolası",
-    "text": "Bunu seçtiyseniz metin veya bağlantı"
+    "text": "Metin veya bağlantı"
   },
   "kind": { "wifi": "Wi-Fi", "text": "Metin veya bağlantı" }
 }

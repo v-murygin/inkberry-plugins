@@ -15,5 +15,13 @@
     "address": "Proxmox VE adresi: https:// ile başlar, :8006 ile biter, örneğin https://192.168.1.20:8006",
     "token": "Anahtar kimliği, örneğin inkberry@pve!panel",
     "secret": "Anahtarın gizli değeri"
+  },
+  "help": {
+    "secret": {
+      "step1": "Datacenter, Permissions, Users bölümünü açın ve pve realm’ında inkberry kullanıcısını ekleyin.",
+      "step2": "Permissions altında ona / yolu için PVEAuditor rolünü verin: yalnızca okuyabilir.",
+      "step3": "API Tokens altında onun için panel token’ını ekleyin, Privilege Separation olmadan.",
+      "step4": "Gizli anahtarı hemen kopyalayın: yalnızca bir kez gösterilir."
+    }
   }
 }

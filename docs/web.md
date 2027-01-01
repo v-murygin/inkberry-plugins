@@ -117,14 +117,14 @@ export async function load({ settings }) {
 
 ### Several requests in a row
 
-How clean the air is in a town. The first request finds the place of the town, the second one asks for its air.
+How clean the air is in a town. With `prefill` the phone proposes the town of the panel, such as `Portland, US (45.52, -122.68)`, and the script takes its coordinates. For a town that somebody has typed, the first request finds the place and the second one asks for its air. The search also gives countries and parks, so the script takes the largest town. It knows a town only by its names in one language, `en` if none is asked: how to find "Roma" and "Warszawa" as well stands in the function `largest` of [Pollen](../plugins/pollen/load.js).
 
 **`air/plugin.toml`**
 
 ```toml
 id = "air"
 api = 1
-inkberry = "0.2.0"
+inkberry = "0.2.1"
 name = "Air"
 about = "How clean the air is in a town."
 looks = ["calendar", "colour", "board"]
@@ -139,10 +139,11 @@ url = "https://open-meteo.com/"
 key = "town"
 label = "Town"
 type = "text"
-default = "Berlin"
+default = ""
+prefill = "place"
 
 [[sources]]
-name = "air"
+name = "quality"
 load = "load.js"
 every = "1h"
 ```
@@ -151,16 +152,27 @@ every = "1h"
 
 ```js
 export async function load({ settings }) {
-  const search = new URL("https://geocoding-api.open-meteo.com/v1/search?count=1");
-  search.searchParams.set("name", settings.town);
-  const { results } = await ask(search);
-  if (!results) throw new Error("no town has this name");
-  const [{ name, latitude, longitude }] = results;
+  const { name, latitude, longitude } = proposed(settings.town) ?? (await find(settings.town));
 
   const air = new URL("https://air-quality-api.open-meteo.com/v1/air-quality");
   air.search = new URLSearchParams({ latitude, longitude, current: "european_aqi" });
   const { current } = await ask(air);
   return { town: name, index: current.european_aqi };
+}
+
+// "Portland, US (45.52, -122.68)", as the phone proposes it. Many towns share a name, so the numbers decide.
+function proposed(town) {
+  const [, name, latitude, longitude] = /^(.+?)(?:, [A-Z]{2})? \((-?[\d.]+), (-?[\d.]+)\)$/.exec(town) ?? [];
+  return name && { name, latitude, longitude };
+}
+
+async function find(town) {
+  const search = new URL("https://geocoding-api.open-meteo.com/v1/search?count=20");
+  search.searchParams.set("name", town);
+  const { results = [] } = await ask(search);
+  const towns = results.filter((its) => its.feature_code?.startsWith("PPL"));
+  if (!towns.length) throw new Error("no town has this name");
+  return towns.sort((a, b) => (b.population ?? 0) - (a.population ?? 0))[0];
 }
 
 async function ask(url) {
@@ -170,12 +182,12 @@ async function ask(url) {
 }
 ```
 
-The page is like the first one, with `data.air` in its first line and this in its `<body>`:
+The page is like the first one, with `data.quality` in its first line and this in its `<body>`:
 
 ```html
-<header class="header"><b>{{ data.air.town }}</b><span>{{ now|date("short") }}</span></header>
-<div class="number">{{ data.air.index }}</div>
-<div class="headline">{{ "Good air" if data.air.index <= 40 else "Moderate air" if data.air.index <= 60 else "Bad air" }}</div>
+<header class="header"><b>{{ data.quality.town }}</b><span>{{ now|date("short") }}</span></header>
+<div class="number">{{ data.quality.index }}</div>
+<div class="headline">{{ "Good air" if data.quality.index <= 40 else "Moderate air" if data.quality.index <= 60 else "Bad air" }}</div>
 ```
 
 ### POST with JSON
@@ -373,7 +385,7 @@ The page is like the first one, with `data.sensor` in its first line and this in
 
 ### Longer ones
 
-- [space](../plugins/space/): the astronomy picture of the day, with a picture from the network
+- [picture-of-the-day](../plugins/picture-of-the-day/): from one of two services, with a picture from the network
 - [feed](../plugins/feed/): news from any RSS or Atom feed, read without a parser for XML
 - [home-assistant](../plugins/home-assistant/): several devices at once, with values that can be missing
 
@@ -445,7 +457,7 @@ What is different from the Python that you know:
 - **`ctx` is a dict:** `ctx["settings"]["count"]`.
 - **A part of the language and its library is missing,** such as exception classes of your own, `xml` and `zoneinfo`. [The reference](https://github.com/v-murygin/inkberry/blob/main/docs/plugins/reference.md#in-python) has the list.
 
-[departures](../plugins/departures/) is a longer one: it finds a stop by its name, and asks with a POST what leaves there.
+[sensors](../plugins/sensors/) is a longer one: it reads three kinds of devices at home, and signs its requests if a device wants a password.
 
 ## Try it
 

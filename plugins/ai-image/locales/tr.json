@@ -21,11 +21,35 @@
   "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
   "label": {
     "service": "Kim çizsin",
-    "key": "Bu hizmetin API anahtarı",
-    "account": "Hesap kimliği, yalnızca Cloudflare için",
+    "account": "Cloudflare hesap kimliği",
     "words": "Ne çizilsin. ; ile ayrılan fikirler sırayla çizilir",
     "style": "Tarz",
     "most": "Günde en fazla kaç resim",
-    "model": "Adını biliyorsanız başka bir model"
+    "model": "Adını biliyorsanız başka bir model",
+    "openai-key": "OpenAI API anahtarı",
+    "gemini-key": "Google Gemini API anahtarı",
+    "pollinations-key": "Pollinations API anahtarı",
+    "cloudflare-token": "Cloudflare API token’ı"
+  },
+  "help": {
+    "openai": {
+      "cost": "Her resim biraz para tutar ve anahtarsız çalışmaz."
+    },
+    "gemini": {
+      "cost": "Her resim biraz para tutar ve anahtarsız çalışmaz.",
+      "step1": "Bir Google hesabıyla oturum açın.",
+      "step2": "Create API key düğmesine basın ve anahtarı kopyalayın."
+    },
+    "pollinations": {
+      "cost": "Her resim biraz para tutar ve anahtarsız çalışmaz.",
+      "step1": "GitHub veya Google ile oturum açın.",
+      "step2": "Gizli bir anahtar oluşturun. sk_ ile başlar."
+    },
+    "cloudflare": {
+      "cost": "Her gün bir sınıra kadar ücretsiz.",
+      "step1": "Oturum açın ve Workers AI, Use REST API bölümünü açın.",
+      "step2": "Create a Workers AI API Token düğmesine basın ve token’ı kopyalayın.",
+      "step3": "Orada Account ID değerini de kopyalayın. Alttaki alana yazılır."
+    }
   }
 }

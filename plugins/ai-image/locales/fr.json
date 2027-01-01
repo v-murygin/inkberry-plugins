@@ -21,11 +21,35 @@
   "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
   "label": {
     "service": "Qui dessine",
-    "key": "Clé d’API de ce service",
-    "account": "Identifiant de compte, seulement pour Cloudflare",
+    "account": "Identifiant de compte de Cloudflare",
     "words": "Quoi dessiner. Plusieurs idées séparées par ; alternent",
     "style": "Style",
     "most": "Images par jour, au maximum",
-    "model": "Un autre modèle, si vous en connaissez le nom"
+    "model": "Un autre modèle, si vous en connaissez le nom",
+    "openai-key": "Clé d’API de OpenAI",
+    "gemini-key": "Clé d’API de Google Gemini",
+    "pollinations-key": "Clé d’API de Pollinations",
+    "cloudflare-token": "Jeton d’API de Cloudflare"
+  },
+  "help": {
+    "openai": {
+      "cost": "Chaque image coûte un peu d’argent, et rien ne marche sans la clé."
+    },
+    "gemini": {
+      "cost": "Chaque image coûte un peu d’argent, et rien ne marche sans la clé.",
+      "step1": "Connectez-vous avec un compte Google.",
+      "step2": "Appuyez sur Create API key et copiez la clé."
+    },
+    "pollinations": {
+      "cost": "Chaque image coûte un peu d’argent, et rien ne marche sans la clé.",
+      "step1": "Connectez-vous avec GitHub ou Google.",
+      "step2": "Créez une clé secrète. Elle commence par sk_."
+    },
+    "cloudflare": {
+      "cost": "Gratuit jusqu’à une limite par jour.",
+      "step1": "Connectez-vous et ouvrez Workers AI, Use REST API.",
+      "step2": "Appuyez sur Create a Workers AI API Token et copiez le jeton.",
+      "step3": "Copiez-y aussi l’Account ID. Il va dans le champ en dessous."
+    }
   }
 }

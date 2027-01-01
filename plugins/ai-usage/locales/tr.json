@@ -37,8 +37,23 @@
   },
   "label": {
     "service": "Ne gösterilsin",
-    "key": "Anahtar. Anthropic ve OpenAI yönetici anahtarı ister",
-    "address": "Dosyanın adresi, yalnızca abonelik için"
+    "address": "Dosyanın adresi",
+    "anthropic-key": "Anthropic yönetici anahtarı",
+    "openai-key": "OpenAI yönetici anahtarı",
+    "openrouter-key": "OpenRouter API anahtarı"
   },
-  "minutes": "{{n}} dk"
+  "minutes": "{{n}} dk",
+  "help": {
+    "anthropic": {
+      "cost": "Yönetici anahtarı çok şey yapabilir. Yalnızca bu eklenti için bir tane oluşturun.",
+      "step1": "Bir kuruluşun yöneticisi olarak oturum açın. Bireysel hesap böyle bir anahtar oluşturamaz.",
+      "step2": "Create admin key düğmesine basın, ad ve bitiş girin, Add düğmesine basın."
+    },
+    "openai": {
+      "cost": "Yönetici anahtarı çok şey yapabilir. Yalnızca bu eklenti için bir tane oluşturun."
+    },
+    "openrouter": {
+      "cost": "Tam olarak bu anahtarla harcananı gösterir."
+    }
+  }
 }

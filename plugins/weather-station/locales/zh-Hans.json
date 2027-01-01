@@ -14,10 +14,18 @@
   "pressure": { "units": "跟随看板", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
   "label": {
     "service": "数据来源",
-    "address": "地址，仅Ecowitt需要，例如http://192.168.1.30",
-    "station": "气象站（Ecowitt除外）：编号或ID",
-    "key": "密钥（Ecowitt除外）：令牌或API密钥",
+    "address": "地址，例如http://192.168.1.30",
+    "station": "气象站编号或ID",
+    "key": "Weather Underground的API密钥",
     "wind": "风速单位",
-    "pressure": "气压单位"
+    "pressure": "气压单位",
+    "token": "Tempest的令牌"
+  },
+  "help": {
+    "tempest": {
+      "cost": "仅限自己的气象站，不可商用。",
+      "step1": "登录并打开 Settings, Data Authorizations。",
+      "step2": "点按 Create Token，然后复制令牌。"
+    }
   }
 }

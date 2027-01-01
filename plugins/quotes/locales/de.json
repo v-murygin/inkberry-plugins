@@ -1,4 +1,7 @@
 {
-  "name": "Zitat des Tages",
-  "about": "Für jeden Tag eine Zeile aus einem großen Buch, Stück oder Gedicht, auf Englisch."
+  "name": "Zitat, Fakt oder Witz des Tages",
+  "about": "Ein Zitat aus einem großen Buch, ein Fakt oder ein harmloser Witz des Tages. Texte auf Englisch und Russisch. Läuft ohne Internet.",
+  "label": { "what": "Was zu sehen ist" },
+  "what": { "quote": "Zitat", "fact": "Fakt", "joke": "Witz" },
+  "title": { "fact": "Schon gewusst?", "joke": "Witz des Tages" }
 }

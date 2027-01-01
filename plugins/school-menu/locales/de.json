@@ -9,7 +9,7 @@
   "label": {
     "from": "Woher der Speiseplan kommt",
     "page": "Adresse der Speiseplan-Seite, etwa https://….nutrislice.com/menu/… oder https://menus.healthepro.com/…",
-    "mon": "Eigener Plan: Montag, etwa Nudeln, Salat",
+    "mon": "Montag, etwa Nudeln, Salat",
     "tue": "Dienstag",
     "wed": "Mittwoch",
     "thu": "Donnerstag",

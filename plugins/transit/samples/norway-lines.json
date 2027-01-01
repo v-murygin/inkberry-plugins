@@ -1,0 +1,88 @@
+{
+ "data": {
+  "board": {
+   "lines": [
+    {
+     "line": "L2",
+     "times": [
+      {
+       "cancelled": false,
+       "platform": "8",
+       "time": "2027-01-01T16:17:00Z"
+      },
+      {
+       "cancelled": false,
+       "platform": "8",
+       "time": "2027-01-01T16:47:00Z"
+      },
+      {
+       "cancelled": false,
+       "platform": "8",
+       "time": "2027-01-01T17:17:00Z"
+      },
+      {
+       "cancelled": false,
+       "platform": "8",
+       "time": "2027-01-01T17:47:00Z"
+      },
+      {
+       "cancelled": false,
+       "platform": "8",
+       "time": "2027-01-01T18:17:00Z"
+      },
+      {
+       "cancelled": false,
+       "platform": "7",
+       "time": "2027-01-01T18:47:00Z"
+      }
+     ],
+     "to": "Stabekk"
+    },
+    {
+     "line": "R13",
+     "times": [
+      {
+       "cancelled": true,
+       "platform": "5",
+       "time": "2027-01-01T16:19:00Z"
+      },
+      {
+       "cancelled": false,
+       "platform": "5",
+       "time": "2027-01-01T16:49:00Z"
+      },
+      {
+       "cancelled": false,
+       "platform": "5",
+       "time": "2027-01-01T17:19:00Z"
+      },
+      {
+       "cancelled": false,
+       "platform": "5",
+       "time": "2027-01-01T17:49:00Z"
+      },
+      {
+       "cancelled": false,
+       "platform": "5",
+       "time": "2027-01-01T18:19:00Z"
+      },
+      {
+       "cancelled": false,
+       "platform": "5",
+       "time": "2027-01-01T18:49:00Z"
+      }
+     ],
+     "to": "Drammen"
+    }
+   ],
+   "stop": "Oslo S",
+   "town": "Oslo"
+  }
+ },
+ "now": "2027-01-01T16:02:00Z",
+ "settings": {
+  "stop": "Oslo S",
+  "only": "R13 Drammen, L2 Stabekk"
+ },
+ "time_zone": "Europe/Oslo"
+}

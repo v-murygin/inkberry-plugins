@@ -1,5 +1,7 @@
 {
   "name": "Imagem do dia",
-  "about": "A imagem do dia do Wikimedia Commons, com o que ela mostra e quem a fez.",
+  "about": "A imagem do dia da NASA, sobre o espaço, ou a do Wikimedia Commons, com o que ela mostra e quem a fez.",
+  "label": { "from": "De onde ela vem" },
+  "from": { "nasa": "NASA: o espaço", "commons": "Wikimedia Commons: todos os temas" },
   "refresh": "Atualizar"
 }

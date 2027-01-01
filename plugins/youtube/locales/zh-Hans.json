@@ -13,5 +13,14 @@
   "label": {
     "key": "YouTube Data API v3的密钥",
     "channel": "频道，例如@YouTube"
+  },
+  "help": {
+    "key": {
+      "cost": "免费，但没有密钥无法使用。",
+      "step1": "创建一个项目，并在其中启用 YouTube Data API v3。",
+      "step2": "打开 Credentials，点按 Create credentials，选择 API key。",
+      "step3": "在 API restrictions 中将其限制为YouTube Data API v3。",
+      "step4": "点按 Create，然后复制密钥。"
+    }
   }
 }

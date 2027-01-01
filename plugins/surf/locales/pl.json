@@ -12,5 +12,7 @@
   "water": "Woda",
   "s": "s",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Tu nie ma morza",
+  "other_town": "Podaj miasto nad morzem na stronie tej wtyczki w telefonie."
 }

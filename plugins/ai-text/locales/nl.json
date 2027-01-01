@@ -28,10 +28,28 @@
   },
   "label": {
     "what": "Wat er geschreven moet worden",
-    "words": "Je eigen vraag, als die hierboven gekozen is",
+    "words": "Je eigen vraag",
     "service": "Wie schrijft",
-    "key": "API-sleutel. Ollama thuis heeft er geen nodig",
-    "model": "Model. Alleen nodig voor een andere dienst",
-    "address": "Adres, alleen voor een andere dienst"
+    "key": "API-sleutel, als de dienst er een nodig heeft",
+    "model": "Ander model, als je de naam kent",
+    "address": "Adres, zoals http://192.168.1.20:11434",
+    "gemini-key": "API-sleutel van Google Gemini",
+    "openai-key": "API-sleutel van OpenAI",
+    "anthropic-key": "API-sleutel van Anthropic",
+    "own-model": "Naam van het model, zoals gemma3:4b"
+  },
+  "help": {
+    "gemini": {
+      "cost": "Gratis tot een grens, maar zonder sleutel werkt het niet.",
+      "step1": "Log in met een Google-account.",
+      "step2": "Druk op Create API key en kopieer de sleutel."
+    },
+    "openai": {
+      "cost": "Elke tekst kost een beetje geld, en zonder de sleutel werkt het niet."
+    },
+    "anthropic": {
+      "cost": "Elke tekst kost een beetje geld, en zonder de sleutel werkt het niet.",
+      "step1": "Druk op Create key en kopieer de sleutel."
+    }
   }
 }

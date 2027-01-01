@@ -1,0 +1,13 @@
+{
+  "data": {
+    "sea": {
+      "lacks": "no_sea",
+      "town": "Madrid"
+    }
+  },
+  "now": "2027-01-01T16:01:28.955294Z",
+  "settings": {
+    "town": "Madrid, ES (40.42, -3.70)"
+  },
+  "time_zone": "Europe/Madrid"
+}

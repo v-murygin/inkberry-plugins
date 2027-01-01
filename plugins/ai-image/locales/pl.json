@@ -21,11 +21,35 @@
   "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
   "label": {
     "service": "Kto rysuje",
-    "key": "Klucz API tej usługi",
-    "account": "ID konta, tylko dla Cloudflare",
+    "account": "ID konta Cloudflare",
     "words": "Co narysować. Kilka pomysłów po ; zmienia się kolejno",
     "style": "Styl",
     "most": "Obrazów dziennie, najwyżej",
-    "model": "Inny model, jeśli znasz jego nazwę"
+    "model": "Inny model, jeśli znasz jego nazwę",
+    "openai-key": "Klucz API OpenAI",
+    "gemini-key": "Klucz API Google Gemini",
+    "pollinations-key": "Klucz API Pollinations",
+    "cloudflare-token": "Token API Cloudflare"
+  },
+  "help": {
+    "openai": {
+      "cost": "Każdy obraz trochę kosztuje, a bez klucza nie działa."
+    },
+    "gemini": {
+      "cost": "Każdy obraz trochę kosztuje, a bez klucza nie działa.",
+      "step1": "Zaloguj się kontem Google.",
+      "step2": "Naciśnij Create API key i skopiuj klucz."
+    },
+    "pollinations": {
+      "cost": "Każdy obraz trochę kosztuje, a bez klucza nie działa.",
+      "step1": "Zaloguj się przez GitHub lub Google.",
+      "step2": "Utwórz tajny klucz. Zaczyna się od sk_."
+    },
+    "cloudflare": {
+      "cost": "Za darmo do dziennego limitu.",
+      "step1": "Zaloguj się i otwórz Workers AI, Use REST API.",
+      "step2": "Naciśnij Create a Workers AI API Token i skopiuj token.",
+      "step3": "Skopiuj tam też Account ID. Wpisz go w pole poniżej."
+    }
   }
 }

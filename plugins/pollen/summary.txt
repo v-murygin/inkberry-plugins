@@ -1,0 +1,17 @@
+{%- set its = data.pollen -%}
+{%- macro word(level) -%}{{ t("level." ~ (its.steps[level - 1] if level else "none")) }}{%- endmacro -%}
+{%- if its and not its.problem and not (its.until and its.until <= now) -%}
+{%- set ns = namespace(list=[]) -%}
+{%- for kind in its.kinds|selectattr("mine")|list or its.kinds -%}
+  {%- set today = kind.days|selectattr("date", "eq", day(0))|first -%}
+  {%- if today -%}{%- set ns.list = ns.list + [{"name": t("kind." ~ kind.kind), "level": today.level, "rank": today.rank}] -%}{%- endif -%}
+{%- endfor -%}
+{%- set list = ns.list|sort(attribute="rank", reverse=true) -%}
+{%- if list and list[0].level -%}
+{{ word(list[0].level)|capitalize }}
+{{ "Google Maps: " if its.service == "google" }}{% for kind in list[:2] if kind.level %}{{ kind.name }} {{ word(kind.level) }}{{ ", " if not loop.last }}{% endfor %}
+{%- elif list or its.dates|select("eq", day(0))|list and not its.kinds|selectattr("mine")|list -%}
+{{ t("clear") }}
+{{ "Google Maps: " if its.service == "google" }}{{ its.town }}
+{%- endif -%}
+{%- endif -%}

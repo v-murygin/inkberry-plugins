@@ -25,7 +25,7 @@ With a menu of your own it asks nobody.
 
 ## What you can set
 
-- **Where the menu comes from:** the menu page of the school, or what you write for each weekday.
+- **Where the menu comes from:** the menu page of the school, or what you write for each weekday. The page then asks only for what belongs to it.
 - **Address of its menu page:** open the page with the menu for lunch in a browser and copy its address as it stands there. It looks like `https://DISTRICT.nutrislice.com/menu/SCHOOL/lunch` or `https://menus.healthepro.com/organizations/1/sites/2/menus/3`. The address for breakfast works as well.
 - **Monday to Saturday:** your own menu, for every school that has neither page, in any country. The first word or words are shown large, and what follows after a comma is what comes with it: `Pasta, salad, apple`. It repeats every week until you change it. Leave a day empty if there is nothing.
 

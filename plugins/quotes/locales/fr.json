@@ -1,4 +1,7 @@
 {
-  "name": "Citation du jour",
-  "about": "Chaque jour une ligne en anglais tirée d’un grand livre, d’une pièce ou d’un poème."
+  "name": "Citation, fait ou blague du jour",
+  "about": "Une citation d’un grand livre, un fait ou une blague du jour. Les textes sont en anglais et en russe. Fonctionne sans internet.",
+  "label": { "what": "Ce qui s’affiche" },
+  "what": { "quote": "Citation", "fact": "Fait", "joke": "Blague" },
+  "title": { "fact": "Le saviez-vous ?", "joke": "Blague du jour" }
 }

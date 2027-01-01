@@ -21,8 +21,16 @@
   "maker": { "fronius": "Fronius, pytany w domu", "solaredge": "SolarEdge, przez ich stronę" },
   "label": {
     "maker": "Twój falownik",
-    "address": "Fronius: adres falownika, np. http://192.168.1.30",
-    "key": "SolarEdge: klucz API",
-    "site": "SolarEdge: numer instalacji, jeśli masz ich kilka"
+    "address": "Adres falownika, np. http://192.168.1.30",
+    "key": "Klucz API",
+    "site": "Numer instalacji, jeśli masz ich kilka"
+  },
+  "help": {
+    "key": {
+      "step1": "Zaloguj się i otwórz swoją instalację.",
+      "step2": "Otwórz Admin, Site Access, Access Control, a tam API Access.",
+      "step3": "Zaakceptuj warunki i naciśnij Generate API key.",
+      "step4": "Skopiuj klucz i naciśnij Save."
+    }
   }
 }

@@ -21,11 +21,35 @@
   "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
   "label": {
     "service": "Chi disegna",
-    "key": "Chiave API di questo servizio",
-    "account": "ID dell’account, solo per Cloudflare",
+    "account": "ID dell’account di Cloudflare",
     "words": "Che cosa disegnare. Più idee con ; si alternano",
     "style": "Stile",
     "most": "Immagini al giorno, al massimo",
-    "model": "Un altro modello, se ne sai il nome"
+    "model": "Un altro modello, se ne sai il nome",
+    "openai-key": "Chiave API di OpenAI",
+    "gemini-key": "Chiave API di Google Gemini",
+    "pollinations-key": "Chiave API di Pollinations",
+    "cloudflare-token": "Token API di Cloudflare"
+  },
+  "help": {
+    "openai": {
+      "cost": "Ogni immagine costa un po’ di denaro, e senza la chiave non funziona."
+    },
+    "gemini": {
+      "cost": "Ogni immagine costa un po’ di denaro, e senza la chiave non funziona.",
+      "step1": "Accedi con un account Google.",
+      "step2": "Premi Create API key e copia la chiave."
+    },
+    "pollinations": {
+      "cost": "Ogni immagine costa un po’ di denaro, e senza la chiave non funziona.",
+      "step1": "Accedi con GitHub o Google.",
+      "step2": "Crea una chiave segreta. Inizia con sk_."
+    },
+    "cloudflare": {
+      "cost": "Gratis fino a un limite al giorno.",
+      "step1": "Accedi e apri Workers AI, Use REST API.",
+      "step2": "Premi Create a Workers AI API Token e copia il token.",
+      "step3": "Copia lì anche l’Account ID. Va nel campo sotto."
+    }
   }
 }

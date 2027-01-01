@@ -17,8 +17,21 @@
   "label": {
     "server": "你的服务器",
     "address": "带http://或https://的地址，例如http://192.168.1.10:8096",
-    "key": "Jellyfin：API密钥。Plex：令牌。Navidrome：密码",
-    "user": "用户名，仅Navidrome需要",
-    "playing": "显示正在播放的内容"
+    "user": "用户名",
+    "playing": "显示正在播放的内容",
+    "jellyfin-key": "Jellyfin的API密钥",
+    "plex-token": "Plex的令牌",
+    "password": "密码"
+  },
+  "help": {
+    "jellyfin": {
+      "step1": "在 Jellyfin 中打开 Dashboard, API Keys。",
+      "step2": "在那里为此插件新建一个密钥并复制。"
+    },
+    "plex": {
+      "step1": "在浏览器中登录Plex，打开任意影片的 Get Info。",
+      "step2": "点按底部的 XML 链接。",
+      "step3": "在新页面的地址中，X-Plex-Token= 后面就是令牌。"
+    }
   }
 }

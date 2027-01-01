@@ -52,5 +52,12 @@
     "unresolved": "Sonuç yok"
   },
   "more": "Diğer maçlar",
-  "back": "Geri"
+  "back": "Geri",
+  "help": {
+    "key": {
+      "cost": "Ücretsiz, ama anahtarsız çalışmaz.",
+      "step1": "E-posta adresinizi girin ve Send my free key by email düğmesine basın.",
+      "step2": "Gelen e-postada adresi onaylayın."
+    }
+  }
 }

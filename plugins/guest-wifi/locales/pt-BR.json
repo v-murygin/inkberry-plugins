@@ -9,7 +9,7 @@
     "kind": "O que o código contém",
     "network": "Nome do Wi-Fi",
     "password": "Senha do Wi-Fi",
-    "text": "Texto ou link, se você escolheu isso"
+    "text": "Texto ou link"
   },
   "kind": { "wifi": "Wi-Fi", "text": "Um texto ou um link" }
 }

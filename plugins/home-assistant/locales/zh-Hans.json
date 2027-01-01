@@ -44,5 +44,12 @@
     "disconnected": "离线",
     "wet": "潮湿",
     "dry": "干燥"
+  },
+  "help": {
+    "token": {
+      "step1": "在 Home Assistant 中打开个人资料，再打开 Security。",
+      "step2": "在 Long-lived access tokens 下点按 Create token 并命名。",
+      "step3": "请立即复制：只显示一次。"
+    }
   }
 }

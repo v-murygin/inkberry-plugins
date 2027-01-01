@@ -21,8 +21,16 @@
   "maker": { "fronius": "Fronius, interrogé à la maison", "solaredge": "SolarEdge, via son site" },
   "label": {
     "maker": "Votre onduleur",
-    "address": "Fronius : adresse de l’onduleur, par exemple http://192.168.1.30",
-    "key": "SolarEdge : clé d’API",
-    "site": "SolarEdge : numéro du site, si vous en avez plusieurs"
+    "address": "Adresse de l’onduleur, par exemple http://192.168.1.30",
+    "key": "Clé d’API",
+    "site": "Numéro du site, si vous en avez plusieurs"
+  },
+  "help": {
+    "key": {
+      "step1": "Connectez-vous et ouvrez votre site.",
+      "step2": "Ouvrez Admin, Site Access, Access Control, puis API Access.",
+      "step3": "Acceptez les conditions et appuyez sur Generate API key.",
+      "step4": "Copiez la clé et appuyez sur Save."
+    }
   }
 }

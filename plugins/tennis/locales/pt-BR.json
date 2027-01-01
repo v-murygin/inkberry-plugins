@@ -52,5 +52,12 @@
     "unresolved": "Sem resultado"
   },
   "more": "Mais jogos",
-  "back": "Voltar"
+  "back": "Voltar",
+  "help": {
+    "key": {
+      "cost": "Grátis, mas não funciona sem uma chave.",
+      "step1": "Digite seu e-mail e toque em Send my free key by email.",
+      "step2": "Confirme o endereço no e-mail que você receber."
+    }
+  }
 }

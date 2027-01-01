@@ -1,7 +1,7 @@
 id = "weather-station"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -26,20 +26,29 @@ label = "t:label.service"
 [[settings]]
 key = "address"
 type = "address"
-optional = true
 label = "t:label.address"
+needs = { service = ["ecowitt"] }
 
 [[settings]]
 key = "station"
 type = "text"
 default = ""
 label = "t:label.station"
+needs = { service = ["tempest", "underground"] }
+
+[[settings]]
+key = "token"
+label = "t:label.token"
+type = "secret"
+needs = { service = ["tempest"] }
+help = { cost = "t:help.tempest.cost", link = "https://tempestwx.com/settings/tokens", steps = ["t:help.tempest.step1", "t:help.tempest.step2"] }
 
 [[settings]]
 key = "key"
-type = "secret"
-optional = true
 label = "t:label.key"
+type = "secret"
+needs = { service = ["underground"] }
+help = { link = "https://www.wunderground.com/member/api-keys" }
 
 [[settings]]
 key = "wind"

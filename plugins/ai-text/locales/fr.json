@@ -28,10 +28,28 @@
   },
   "label": {
     "what": "Quoi écrire",
-    "words": "Votre propre demande, si choisie ci-dessus",
+    "words": "Votre propre demande",
     "service": "Qui écrit",
-    "key": "Clé d’API. Ollama chez soi n’en a pas besoin",
-    "model": "Modèle. Nécessaire seulement pour un autre service",
-    "address": "Adresse, seulement pour un autre service"
+    "key": "Clé d’API, si le service en demande une",
+    "model": "Un autre modèle, si vous en connaissez le nom",
+    "address": "Adresse, par exemple http://192.168.1.20:11434",
+    "gemini-key": "Clé d’API de Google Gemini",
+    "openai-key": "Clé d’API de OpenAI",
+    "anthropic-key": "Clé d’API de Anthropic",
+    "own-model": "Nom du modèle, par exemple gemma3:4b"
+  },
+  "help": {
+    "gemini": {
+      "cost": "Gratuit jusqu’à une limite, mais rien ne marche sans clé.",
+      "step1": "Connectez-vous avec un compte Google.",
+      "step2": "Appuyez sur Create API key et copiez la clé."
+    },
+    "openai": {
+      "cost": "Chaque texte coûte un peu d’argent, et rien ne marche sans la clé."
+    },
+    "anthropic": {
+      "cost": "Chaque texte coûte un peu d’argent, et rien ne marche sans la clé.",
+      "step1": "Appuyez sur Create key et copiez la clé."
+    }
   }
 }

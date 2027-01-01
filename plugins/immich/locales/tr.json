@@ -12,5 +12,12 @@
   },
   "photos": { "favourites": "Favorilerim", "all": "Tüm fotoğraflarım" },
   "every": { "hour": "Saatte bir", "day": "Günde bir" },
-  "next": "Sonraki fotoğraf"
+  "next": "Sonraki fotoğraf",
+  "help": {
+    "key": {
+      "step1": "Immich’te sağ üstteki resminize basın ve Account Settings, API Keys bölümünü açın.",
+      "step2": "New API Key düğmesine basın ve yalnızca album.read, asset.read ve asset.view izinlerini verin.",
+      "step3": "Anahtarı hemen kopyalayın: yalnızca bir kez gösterilir."
+    }
+  }
 }

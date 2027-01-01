@@ -15,5 +15,14 @@
   "label": {
     "key": "Sleutel voor de YouTube Data API v3",
     "channel": "Kanaal, zoals @YouTube"
+  },
+  "help": {
+    "key": {
+      "cost": "Gratis, maar zonder sleutel werkt het niet.",
+      "step1": "Maak een project en zet daarin de YouTube Data API v3 aan.",
+      "step2": "Open Credentials, druk op Create credentials en kies API key.",
+      "step3": "Beperk hem bij API restrictions tot de YouTube Data API v3.",
+      "step4": "Druk op Create en kopieer de sleutel."
+    }
   }
 }

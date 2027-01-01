@@ -39,8 +39,23 @@
   },
   "label": {
     "service": "O que mostrar",
-    "key": "Chave. Anthropic e OpenAI pedem a de administrador",
-    "address": "Endereço do arquivo, só para assinatura"
+    "address": "Endereço do arquivo",
+    "anthropic-key": "Chave de administrador da Anthropic",
+    "openai-key": "Chave de administrador da OpenAI",
+    "openrouter-key": "Chave de API do OpenRouter"
   },
-  "minutes": "{{n}} min"
+  "minutes": "{{n}} min",
+  "help": {
+    "anthropic": {
+      "cost": "Uma chave de administrador pode muito. Crie uma só para este plugin.",
+      "step1": "Entre como administrador de uma organização. Uma conta individual não pode criar essa chave.",
+      "step2": "Toque em Create admin key, informe nome e validade e toque em Add."
+    },
+    "openai": {
+      "cost": "Uma chave de administrador pode muito. Crie uma só para este plugin."
+    },
+    "openrouter": {
+      "cost": "Mostra o que foi gasto com esta mesma chave."
+    }
+  }
 }

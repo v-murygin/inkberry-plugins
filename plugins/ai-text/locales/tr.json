@@ -28,10 +28,28 @@
   },
   "label": {
     "what": "Ne yazılsın",
-    "words": "Yukarıda seçtiyseniz kendi isteğiniz",
+    "words": "Kendi isteğiniz",
     "service": "Kim yazsın",
-    "key": "API anahtarı. Evdeki Ollama için gerekmez",
-    "model": "Model. Yalnızca başka bir hizmet için gerekir",
-    "address": "Adres, yalnızca başka bir hizmet için"
+    "key": "Hizmet gerektiriyorsa API anahtarı",
+    "model": "Adını biliyorsanız başka bir model",
+    "address": "Adres, örneğin http://192.168.1.20:11434",
+    "gemini-key": "Google Gemini API anahtarı",
+    "openai-key": "OpenAI API anahtarı",
+    "anthropic-key": "Anthropic API anahtarı",
+    "own-model": "Modelin adı, örneğin gemma3:4b"
+  },
+  "help": {
+    "gemini": {
+      "cost": "Bir sınıra kadar ücretsiz, ama anahtarsız çalışmaz.",
+      "step1": "Bir Google hesabıyla oturum açın.",
+      "step2": "Create API key düğmesine basın ve anahtarı kopyalayın."
+    },
+    "openai": {
+      "cost": "Her metin biraz para tutar ve anahtarsız çalışmaz."
+    },
+    "anthropic": {
+      "cost": "Her metin biraz para tutar ve anahtarsız çalışmaz.",
+      "step1": "Create key düğmesine basın ve anahtarı kopyalayın."
+    }
   }
 }

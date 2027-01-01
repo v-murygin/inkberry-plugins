@@ -7,5 +7,12 @@
   "label": {
     "symbols": "Symbole, bis zu 8 mit Komma, etwa AAPL, SPY",
     "key": "Kostenloser Schlüssel von twelvedata.com"
+  },
+  "help": {
+    "key": {
+      "cost": "Kostenlos, aber ohne Schlüssel geht es nicht.",
+      "step1": "Lege ein Konto an oder melde dich an.",
+      "step2": "Kopiere den Schlüssel aus deiner Übersicht (dashboard)."
+    }
   }
 }

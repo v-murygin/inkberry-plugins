@@ -12,5 +12,7 @@
   "water": "Water",
   "s": "s",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Hier is geen zee",
+  "other_town": "Geef deze plug-in een plaats aan zee op zijn pagina op je telefoon."
 }

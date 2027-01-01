@@ -1,7 +1,7 @@
 id = "ai-image"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -25,14 +25,38 @@ options = ["openai", "gemini", "pollinations", "cloudflare"]
 default = "openai"
 
 [[settings]]
-key = "key"
-label = "t:label.key"
+key = "openai-key"
+label = "t:label.openai-key"
 type = "secret"
+needs = { service = ["openai"] }
+help = { cost = "t:help.openai.cost", link = "https://platform.openai.com/api-keys" }
+
+[[settings]]
+key = "gemini-key"
+label = "t:label.gemini-key"
+type = "secret"
+needs = { service = ["gemini"] }
+help = { cost = "t:help.gemini.cost", link = "https://aistudio.google.com/apikey", steps = ["t:help.gemini.step1", "t:help.gemini.step2"] }
+
+[[settings]]
+key = "pollinations-key"
+label = "t:label.pollinations-key"
+type = "secret"
+needs = { service = ["pollinations"] }
+help = { cost = "t:help.pollinations.cost", link = "https://enter.pollinations.ai/keys", steps = ["t:help.pollinations.step1", "t:help.pollinations.step2"] }
+
+[[settings]]
+key = "cloudflare-token"
+label = "t:label.cloudflare-token"
+type = "secret"
+needs = { service = ["cloudflare"] }
+help = { cost = "t:help.cloudflare.cost", link = "https://dash.cloudflare.com/?to=/:account/ai/workers-ai", steps = ["t:help.cloudflare.step1", "t:help.cloudflare.step2", "t:help.cloudflare.step3"] }
 
 [[settings]]
 key = "account"
 label = "t:label.account"
 type = "text"
+needs = { service = ["cloudflare"] }
 default = ""
 
 [[settings]]
@@ -52,6 +76,7 @@ default = "poster"
 key = "most"
 label = "t:label.most"
 type = "choice"
+needs = { service = ["openai", "gemini", "pollinations"] }
 options = ["1", "2", "3", "5"]
 default = "1"
 
@@ -59,6 +84,7 @@ default = "1"
 key = "model"
 label = "t:label.model"
 type = "text"
+needs = { service = ["openai", "gemini", "pollinations"] }
 default = ""
 
 # More often would be a bill. What is not ready yet is asked for again after some minutes by itself.

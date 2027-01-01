@@ -1,0 +1,22 @@
+{
+ "now": "2027-04-20T14:30:00Z",
+ "time_zone": "America/New_York",
+ "settings": {
+  "town": "New York"
+ },
+ "data": {
+  "pollen": {
+   "service": "europe",
+   "steps": [
+    "low",
+    "moderate",
+    "high"
+   ],
+   "town": "New York",
+   "dates": [],
+   "kinds": [],
+   "problem": "place",
+   "until": null
+  }
+ }
+}

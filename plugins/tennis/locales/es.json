@@ -52,5 +52,12 @@
     "unresolved": "Sin resultado"
   },
   "more": "Más partidos",
-  "back": "Volver"
+  "back": "Volver",
+  "help": {
+    "key": {
+      "cost": "Gratis, pero no funciona sin una clave.",
+      "step1": "Escribe tu correo y pulsa Send my free key by email.",
+      "step2": "Confirma la dirección en el correo que recibas."
+    }
+  }
 }

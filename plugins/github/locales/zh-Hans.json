@@ -11,5 +11,12 @@
   "streak": "连续",
   "longest": "最长",
   "today": "今天",
-  "days_other": "{{count}}天"
+  "days_other": "{{count}}天",
+  "help": {
+    "token": {
+      "step1": "为令牌设置名称和到期时间。",
+      "step2": "不要添加权限：它只读取公开内容。",
+      "step3": "点按 Generate token，然后复制令牌。"
+    }
+  }
 }

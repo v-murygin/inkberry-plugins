@@ -13,5 +13,12 @@
   "longest": "En uzun",
   "today": "Bugün",
   "days_one": "{{count}} gün",
-  "days_other": "{{count}} gün"
+  "days_other": "{{count}} gün",
+  "help": {
+    "token": {
+      "step1": "Token’a bir ad ve bitiş tarihi verin.",
+      "step2": "İzin eklemeyin: yalnızca herkese açık olanı okur.",
+      "step3": "Generate token düğmesine basın ve token’ı kopyalayın."
+    }
+  }
 }

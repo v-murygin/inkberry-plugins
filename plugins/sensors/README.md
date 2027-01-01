@@ -19,7 +19,7 @@ It asks only the addresses that you type, which are your devices at home, every 
   - **ESPHome:** a device with [`web_server`](https://esphome.io/components/web_server/) in its settings.
   - **Tasmota:** a device with a sensor that its own page shows.
 - **Address** and **its room:** up to three devices of this kind. The address is where you open the page of the device, such as `http://192.168.1.40`. Give the device a fixed address in your router. The name of the room stands beside the large value. Without one, the page shows the name that the sensor has, or else the address.
-- **Names of the sensors,** only for ESPHome: up to four, as they stand in its settings, for all devices together: `Temperature, Humidity, CO2`. Before ESPHome 2026.1 they are written like `living_room_temperature`. The plugin knows by the unit what a value is.
+- **Names of the sensors,** with ESPHome: up to four, as they stand in its settings, for all devices together: `Temperature, Humidity, CO2`. Before ESPHome 2026.1 they are written like `living_room_temperature`. The plugin knows by the unit what a value is.
 - **User name** and **password:** only if the devices have one. For Shelly and Tasmota the name is `admin`. All devices need the same.
 
 You can add it several times, for devices of another kind or for more rooms.

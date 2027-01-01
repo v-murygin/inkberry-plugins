@@ -10,5 +10,8 @@
   "then_low": "dan laagwater",
   "tomorrow": "Morgen",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Hier is geen zee",
+  "no_tides": "De zee heeft hier nauwelijks getijden",
+  "other_town": "Geef deze plug-in een plaats aan zee op zijn pagina op je telefoon."
 }

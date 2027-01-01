@@ -7,5 +7,12 @@
   "label": {
     "symbols": "Códigos, até 8 separados por vírgula, como AAPL, SPY",
     "key": "Chave gratuita de twelvedata.com"
+  },
+  "help": {
+    "key": {
+      "cost": "Grátis, mas não funciona sem uma chave.",
+      "step1": "Crie uma conta ou entre.",
+      "step2": "Copie a chave do seu painel (dashboard)."
+    }
   }
 }

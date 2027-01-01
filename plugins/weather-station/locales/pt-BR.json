@@ -14,10 +14,18 @@
   "pressure": { "units": "Como no painel", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
   "label": {
     "service": "De onde vêm os valores",
-    "address": "Endereço, só para Ecowitt, como http://192.168.1.30",
-    "station": "Estação, não para Ecowitt: número ou ID",
-    "key": "Chave, não para Ecowitt: token ou chave de API",
+    "address": "Endereço, como http://192.168.1.30",
+    "station": "Número ou ID da estação",
+    "key": "Chave de API da Weather Underground",
     "wind": "Unidade do vento",
-    "pressure": "Unidade da pressão"
+    "pressure": "Unidade da pressão",
+    "token": "Token da Tempest"
+  },
+  "help": {
+    "tempest": {
+      "cost": "Para a sua própria estação e sem uso comercial.",
+      "step1": "Entre e abra Settings, Data Authorizations.",
+      "step2": "Toque em Create Token e copie o token."
+    }
   }
 }

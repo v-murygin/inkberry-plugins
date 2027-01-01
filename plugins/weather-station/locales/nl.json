@@ -14,10 +14,18 @@
   "pressure": { "units": "Zoals het paneel", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
   "label": {
     "service": "Waar de waarden vandaan komen",
-    "address": "Adres, alleen voor Ecowitt, zoals http://192.168.1.30",
-    "station": "Station, niet voor Ecowitt: het nummer of de ID",
-    "key": "Sleutel, niet voor Ecowitt: token of API-sleutel",
+    "address": "Adres, zoals http://192.168.1.30",
+    "station": "Nummer of ID van het station",
+    "key": "API-sleutel van Weather Underground",
     "wind": "Eenheid voor de wind",
-    "pressure": "Eenheid voor de luchtdruk"
+    "pressure": "Eenheid voor de luchtdruk",
+    "token": "Token van Tempest"
+  },
+  "help": {
+    "tempest": {
+      "cost": "Voor je eigen station en niet voor zakelijk gebruik.",
+      "step1": "Log in en open Settings, Data Authorizations.",
+      "step2": "Druk op Create Token en kopieer de token."
+    }
   }
 }

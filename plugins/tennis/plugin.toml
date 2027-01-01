@@ -1,7 +1,7 @@
 id = "tennis"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -20,6 +20,7 @@ url = "https://livetennisapi.com/"
 key = "key"
 type = "secret"
 label = "t:label.key"
+help = { cost = "t:help.key.cost", link = "https://livetennisapi.com/subscribe/free", steps = ["t:help.key.step1", "t:help.key.step2"] }
 
 [[settings]]
 key = "plan"

@@ -13,7 +13,7 @@
   "label": {
     "service": "Was du benutzt",
     "address": "Adresse, etwa http://192.168.1.5 oder http://pi-hole.local",
-    "user": "Benutzername, nur für AdGuard Home",
+    "user": "Benutzername",
     "password": "Passwort oder ein App-Passwort von Pi-hole"
   }
 }

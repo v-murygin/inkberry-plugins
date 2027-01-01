@@ -1,0 +1,114 @@
+{
+  "name": "Pollini",
+  "about": "Che cosa vola oggi e nei prossimi giorni nella tua città: in grande le tue allergie, o i pollini più forti.",
+  "another": "Pollini altrove",
+  "refresh": "Aggiorna",
+  "views": { "today": "Oggi", "days": "Prossimi giorni" },
+  "label": {
+    "service": "Da dove vengono i dati",
+    "atmospore-key": "Chiave di Atmospore",
+    "google-key": "Chiave di Google",
+    "town": "Città, per esempio: Portland, Oregon",
+    "kind-1": "La mia allergia 1 (senza nessuna, si vedono i pollini più forti)",
+    "kind-2": "La mia allergia 2",
+    "kind-3": "La mia allergia 3",
+    "world-1": "La mia allergia 1 (senza nessuna, si vedono i pollini più forti)",
+    "world-2": "La mia allergia 2",
+    "world-3": "La mia allergia 3",
+    "google-1": "La mia allergia 1 (senza nessuna, si vedono i pollini più forti)",
+    "google-2": "La mia allergia 2",
+    "google-3": "La mia allergia 3",
+    "mould": "Mostra anche le muffe",
+    "calm": "Mostra la pagina anche quando non vola niente"
+  },
+  "service": {
+    "europe": "Europa (Open-Meteo, senza chiave)",
+    "world": "Mondo (Atmospore, chiave gratuita)",
+    "google": "Oltre 65 paesi (Google, chiave)"
+  },
+  "help": {
+    "atmospore": {"cost": "Gratis e senza carta di pagamento, ma senza chiave non funziona.", "step1": "Scegli il piano gratuito e crea un account.", "step2": "Crea una chiave nel tuo account, copiala e inseriscila qui."},
+    "google": {"cost": "Gratis fino a 5.000 richieste al mese; un pannello ne fa circa 125. Google chiede una carta di pagamento, e senza chiave non funziona.", "step1": "Premi «Enable» nella pagina che si apre. Prima Google chiede un progetto con un account di fatturazione.", "step2": "In «Google Maps Platform», apri «Keys & Credentials» e premi «Create credentials», poi «API key».", "step3": "In «Select API restrictions», lascia solo «Pollen API», così la chiave non vale per altro. Premi «Create».", "step4": "Copia la chiave e inseriscila qui."}
+  },
+  "level": { "none": "assente", "very-low": "molto bassa", "low": "bassa", "moderate": "media", "high": "alta", "very-high": "molto alta" },
+  "unknown": "sconosciuta",
+  "peak": "massimo alle {{time}}",
+  "clear": "Niente polline",
+  "until": "Non se ne prevede fino al {{date}}",
+  "also": "Anche nell’aria:",
+  "unit": "per m³ d’aria",
+  "index": "Indice da 0 a 5",
+  "problem": {
+    "place": {"title": "Nessun dato per questo luogo", "europe": "Open-Meteo conosce i pollini solo in Europa. Per altri luoghi scegli sul telefono tutto il mondo con una chiave gratuita.", "world": "Atmospore non ha dati sui pollini per questo luogo.", "google": "Google non ha dati sui pollini per questo luogo."},
+    "silent": {"title": "Nessun dato nuovo", "text": "L’ultima previsione è troppo vecchia per essere mostrata."},
+    "kinds": {"title": "Qui non si conosce", "text": "Il servizio non ha dati su questi pollini per questo luogo."}
+  },
+  "kind": {
+    "alder": "Ontano", "ash": "Frassino", "birch": "Betulla", "birch-family": "Betulacee", "cecropia": "Cecropia",
+    "chestnut": "Castagno", "cypress": "Cipresso", "elm": "Olmo", "hazel": "Nocciolo", "hickory": "Hickory", "maple": "Acero",
+    "oak": "Quercia", "olive": "Olivo", "pine": "Pino", "pine-family": "Pinacee", "plane": "Platano", "poplar": "Pioppo",
+    "spruce": "Abete rosso", "willow": "Salice", "grass": "Graminacee", "bermuda": "Gramigna", "mugwort": "Artemisia",
+    "nettle": "Ortica", "pellitory": "Parietaria", "plantain": "Piantaggine", "ragweed": "Ambrosia", "mould": "Muffe",
+    "alternaria": "Alternaria", "ascospores": "Ascospore", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiospore",
+    "cladosporium": "Cladosporium", "trees": "Alberi", "weeds": "Erbacee", "cypress-pine": "Cipresso australiano",
+    "japanese-cedar": "Cedro del Giappone", "japanese-cypress": "Cipresso del Giappone", "juniper": "Ginepro",
+    "cedar": "Cedro del Giappone, cipresso"
+  },
+  "kind-1": {
+    "none": "nessuna", "alder": "Ontano", "birch": "Betulla", "olive": "Olivo", "grass": "Graminacee", "mugwort": "Artemisia",
+    "ragweed": "Ambrosia"
+  },
+  "kind-2": {
+    "none": "nessuna", "alder": "Ontano", "birch": "Betulla", "olive": "Olivo", "grass": "Graminacee", "mugwort": "Artemisia",
+    "ragweed": "Ambrosia"
+  },
+  "kind-3": {
+    "none": "nessuna", "alder": "Ontano", "birch": "Betulla", "olive": "Olivo", "grass": "Graminacee", "mugwort": "Artemisia",
+    "ragweed": "Ambrosia"
+  },
+  "world-1": {
+    "none": "nessuna", "alder": "Ontano", "ash": "Frassino", "birch": "Betulla", "birch-family": "Betulacee", "cecropia": "Cecropia",
+    "chestnut": "Castagno", "cypress": "Cipresso", "elm": "Olmo", "hazel": "Nocciolo", "hickory": "Hickory", "maple": "Acero",
+    "oak": "Quercia", "olive": "Olivo", "pine": "Pino", "pine-family": "Pinacee", "plane": "Platano", "poplar": "Pioppo",
+    "spruce": "Abete rosso", "willow": "Salice", "grass": "Graminacee", "bermuda": "Gramigna", "mugwort": "Artemisia",
+    "nettle": "Ortica", "pellitory": "Parietaria", "plantain": "Piantaggine", "ragweed": "Ambrosia", "mould": "Muffe",
+    "alternaria": "Alternaria", "ascospores": "Ascospore", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiospore",
+    "cladosporium": "Cladosporium"
+  },
+  "world-2": {
+    "none": "nessuna", "alder": "Ontano", "ash": "Frassino", "birch": "Betulla", "birch-family": "Betulacee", "cecropia": "Cecropia",
+    "chestnut": "Castagno", "cypress": "Cipresso", "elm": "Olmo", "hazel": "Nocciolo", "hickory": "Hickory", "maple": "Acero",
+    "oak": "Quercia", "olive": "Olivo", "pine": "Pino", "pine-family": "Pinacee", "plane": "Platano", "poplar": "Pioppo",
+    "spruce": "Abete rosso", "willow": "Salice", "grass": "Graminacee", "bermuda": "Gramigna", "mugwort": "Artemisia",
+    "nettle": "Ortica", "pellitory": "Parietaria", "plantain": "Piantaggine", "ragweed": "Ambrosia", "mould": "Muffe",
+    "alternaria": "Alternaria", "ascospores": "Ascospore", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiospore",
+    "cladosporium": "Cladosporium"
+  },
+  "world-3": {
+    "none": "nessuna", "alder": "Ontano", "ash": "Frassino", "birch": "Betulla", "birch-family": "Betulacee", "cecropia": "Cecropia",
+    "chestnut": "Castagno", "cypress": "Cipresso", "elm": "Olmo", "hazel": "Nocciolo", "hickory": "Hickory", "maple": "Acero",
+    "oak": "Quercia", "olive": "Olivo", "pine": "Pino", "pine-family": "Pinacee", "plane": "Platano", "poplar": "Pioppo",
+    "spruce": "Abete rosso", "willow": "Salice", "grass": "Graminacee", "bermuda": "Gramigna", "mugwort": "Artemisia",
+    "nettle": "Ortica", "pellitory": "Parietaria", "plantain": "Piantaggine", "ragweed": "Ambrosia", "mould": "Muffe",
+    "alternaria": "Alternaria", "ascospores": "Ascospore", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiospore",
+    "cladosporium": "Cladosporium"
+  },
+  "google-1": {
+    "none": "nessuna", "trees": "Alberi", "alder": "Ontano", "ash": "Frassino", "birch": "Betulla",
+    "cypress-pine": "Cipresso australiano", "elm": "Olmo", "hazel": "Nocciolo", "japanese-cedar": "Cedro del Giappone",
+    "japanese-cypress": "Cipresso del Giappone", "juniper": "Ginepro", "maple": "Acero", "oak": "Quercia", "olive": "Olivo",
+    "pine": "Pino", "poplar": "Pioppo", "grass": "Graminacee", "weeds": "Erbacee", "mugwort": "Artemisia", "ragweed": "Ambrosia"
+  },
+  "google-2": {
+    "none": "nessuna", "trees": "Alberi", "alder": "Ontano", "ash": "Frassino", "birch": "Betulla",
+    "cypress-pine": "Cipresso australiano", "elm": "Olmo", "hazel": "Nocciolo", "japanese-cedar": "Cedro del Giappone",
+    "japanese-cypress": "Cipresso del Giappone", "juniper": "Ginepro", "maple": "Acero", "oak": "Quercia", "olive": "Olivo",
+    "pine": "Pino", "poplar": "Pioppo", "grass": "Graminacee", "weeds": "Erbacee", "mugwort": "Artemisia", "ragweed": "Ambrosia"
+  },
+  "google-3": {
+    "none": "nessuna", "trees": "Alberi", "alder": "Ontano", "ash": "Frassino", "birch": "Betulla",
+    "cypress-pine": "Cipresso australiano", "elm": "Olmo", "hazel": "Nocciolo", "japanese-cedar": "Cedro del Giappone",
+    "japanese-cypress": "Cipresso del Giappone", "juniper": "Ginepro", "maple": "Acero", "oak": "Quercia", "olive": "Olivo",
+    "pine": "Pino", "poplar": "Pioppo", "grass": "Graminacee", "weeds": "Erbacee", "mugwort": "Artemisia", "ragweed": "Ambrosia"
+  }
+}

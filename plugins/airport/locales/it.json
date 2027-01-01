@@ -6,7 +6,8 @@
     "airport": "Codice dell’aeroporto, per esempio OSL o FRA",
     "direction": "Che cosa mostra",
     "service": "Servizio",
-    "key": "Chiave di AeroDataBox (RapidAPI) o FlightAware"
+    "aerodatabox-key": "Chiave API di AeroDataBox (RapidAPI)",
+    "flightaware-key": "Chiave API di FlightAware"
   },
   "direction": {
     "departures": "Partenze",
@@ -35,5 +36,13 @@
   "now": "ora {{time}}",
   "cancelled": "Cancellato",
   "later": "Dopo",
-  "earlier": "Prima"
+  "earlier": "Prima",
+  "help": {
+    "aerodatabox": {
+      "cost": "Il piano Basic è gratis. Non funziona senza una chiave."
+    },
+    "flightaware": {
+      "cost": "Ogni richiesta costa. Il piano Personal ha 5 dollari gratis al mese."
+    }
+  }
 }

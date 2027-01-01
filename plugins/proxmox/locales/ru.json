@@ -19,5 +19,13 @@
     "address": "Адрес Proxmox VE: начинается с https:// и кончается на :8006, например https://192.168.1.20:8006",
     "token": "ID токена, например inkberry@pve!panel",
     "secret": "Секрет токена"
+  },
+  "help": {
+    "secret": {
+      "step1": "Откройте Datacenter, Permissions, Users и добавьте пользователя inkberry в realm pve.",
+      "step2": "В Permissions дайте ему роль PVEAuditor для пути /: она только читает.",
+      "step3": "В API Tokens добавьте для него токен panel, без Privilege Separation.",
+      "step4": "Скопируйте секрет сразу: он показывается только один раз."
+    }
   }
 }

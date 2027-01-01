@@ -1,4 +1,7 @@
 {
-  "name": "Cytat dnia",
-  "about": "Na każdy dzień zdanie z wielkiej książki, sztuki lub wiersza, po angielsku."
+  "name": "Cytat, ciekawostka lub żart dnia",
+  "about": "Cytat z wielkiej książki, ciekawostka lub grzeczny żart dnia. Teksty są po angielsku i rosyjsku. Działa bez internetu.",
+  "label": { "what": "Co pokazywać" },
+  "what": { "quote": "Cytat", "fact": "Ciekawostka", "joke": "Żart" },
+  "title": { "fact": "Czy wiesz, że…", "joke": "Żart dnia" }
 }

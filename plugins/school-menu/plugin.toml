@@ -1,7 +1,7 @@
 id = "school-menu"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -27,42 +27,49 @@ default = "page"
 key = "page"
 label = "t:label.page"
 type = "text"
+needs = { from = ["page"] }
 default = ""
 
 [[settings]]
 key = "mon"
 label = "t:label.mon"
 type = "text"
+needs = { from = ["own"] }
 default = ""
 
 [[settings]]
 key = "tue"
 label = "t:label.tue"
 type = "text"
+needs = { from = ["own"] }
 default = ""
 
 [[settings]]
 key = "wed"
 label = "t:label.wed"
 type = "text"
+needs = { from = ["own"] }
 default = ""
 
 [[settings]]
 key = "thu"
 label = "t:label.thu"
 type = "text"
+needs = { from = ["own"] }
 default = ""
 
 [[settings]]
 key = "fri"
 label = "t:label.fri"
 type = "text"
+needs = { from = ["own"] }
 default = ""
 
 [[settings]]
 key = "sat"
 label = "t:label.sat"
 type = "text"
+needs = { from = ["own"] }
 default = ""
 
 [[sources]]

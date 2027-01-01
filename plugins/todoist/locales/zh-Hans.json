@@ -10,5 +10,11 @@
   "label": {
     "token": "API令牌，在Todoist设置的“集成”中的“开发者”里",
     "filter": "Todoist过滤器，例如today | overdue，或用#Work表示某个项目"
+  },
+  "help": {
+    "token": {
+      "step1": "登录并打开 Settings, Integrations, Developer。",
+      "step2": "点按 Copy API token，然后复制令牌。"
+    }
   }
 }

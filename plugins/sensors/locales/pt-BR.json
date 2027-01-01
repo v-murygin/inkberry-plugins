@@ -17,7 +17,7 @@
     "name-2": "O cômodo dele",
     "address-3": "Endereço de um terceiro aparelho",
     "name-3": "O cômodo dele",
-    "sensors": "Só para ESPHome: nomes dos sensores, com vírgulas",
+    "sensors": "Nomes dos sensores, com vírgulas",
     "user": "Nome de usuário, se os aparelhos tiverem senha",
     "password": "Senha, se os aparelhos tiverem"
   }

@@ -12,5 +12,12 @@
   },
   "photos": { "favourites": "我的收藏", "all": "我的全部照片" },
   "every": { "hour": "每小时", "day": "每天一次" },
-  "next": "下一张"
+  "next": "下一张",
+  "help": {
+    "key": {
+      "step1": "在 Immich 中点按右上角的头像，打开 Account Settings、API Keys。",
+      "step2": "点按 New API Key，只授予 album.read、asset.read 和 asset.view 权限。",
+      "step3": "请立即复制密钥：只显示一次。"
+    }
+  }
 }

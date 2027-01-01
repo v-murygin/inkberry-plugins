@@ -1,4 +1,7 @@
 {
-  "name": "Citazione del giorno",
-  "about": "Ogni giorno una frase in inglese da un grande libro, dramma o poema."
+  "name": "Citazione, fatto o battuta del giorno",
+  "about": "La citazione, la curiosità o la barzelletta del giorno. I testi sono in inglese e in russo. Funziona senza internet.",
+  "label": { "what": "Che cosa mostrare" },
+  "what": { "quote": "Citazione", "fact": "Curiosità", "joke": "Barzelletta" },
+  "title": { "fact": "Lo sapevi?", "joke": "Barzelletta del giorno" }
 }

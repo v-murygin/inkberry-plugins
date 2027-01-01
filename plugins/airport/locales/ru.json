@@ -6,7 +6,8 @@
     "airport": "Код аэропорта, например OSL или FRA",
     "direction": "Что показывать",
     "service": "Сервис",
-    "key": "Ключ AeroDataBox (RapidAPI) или FlightAware"
+    "aerodatabox-key": "Ключ API AeroDataBox (RapidAPI)",
+    "flightaware-key": "Ключ API FlightAware"
   },
   "direction": {
     "departures": "Вылет",
@@ -35,5 +36,13 @@
   "now": "в {{time}}",
   "cancelled": "Отменён",
   "later": "Позже",
-  "earlier": "Раньше"
+  "earlier": "Раньше",
+  "help": {
+    "aerodatabox": {
+      "cost": "Тариф Basic бесплатный. Без ключа не работает."
+    },
+    "flightaware": {
+      "cost": "Каждый запрос платный. В тарифе Personal 5 долларов в месяц бесплатно."
+    }
+  }
 }

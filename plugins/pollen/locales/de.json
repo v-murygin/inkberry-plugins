@@ -1,0 +1,110 @@
+{
+  "name": "Pollenflug",
+  "about": "Was heute und in den nächsten Tagen in deinem Ort fliegt: groß deine eigenen Allergien oder die stärksten Arten.",
+  "another": "Pollenflug anderswo",
+  "refresh": "Neu laden",
+  "views": { "today": "Heute", "days": "Nächste Tage" },
+  "label": {
+    "service": "Woher die Daten kommen",
+    "atmospore-key": "Schlüssel von Atmospore",
+    "google-key": "Schlüssel von Google",
+    "town": "Ort, etwa: Portland, Oregon",
+    "kind-1": "Meine Allergie 1 (ohne Angabe stehen dort die stärksten Arten)",
+    "kind-2": "Meine Allergie 2",
+    "kind-3": "Meine Allergie 3",
+    "world-1": "Meine Allergie 1 (ohne Angabe stehen dort die stärksten Arten)",
+    "world-2": "Meine Allergie 2",
+    "world-3": "Meine Allergie 3",
+    "google-1": "Meine Allergie 1 (ohne Angabe stehen dort die stärksten Arten)",
+    "google-2": "Meine Allergie 2",
+    "google-3": "Meine Allergie 3",
+    "mould": "Auch Schimmelpilze zeigen",
+    "calm": "Die Seite auch zeigen, wenn nichts fliegt"
+  },
+  "service": {
+    "europe": "Europa (Open-Meteo, ohne Schlüssel)",
+    "world": "Welt (Atmospore, Schlüssel gratis)",
+    "google": "Über 65 Länder (Google, Schlüssel)"
+  },
+  "help": {
+    "atmospore": {"cost": "Kostenlos und ohne Zahlungskarte, aber ohne Schlüssel geht es nicht.", "step1": "Wähle den kostenlosen Tarif und leg ein Konto an.", "step2": "Erstelle in deinem Konto einen Schlüssel, kopiere ihn und trag ihn hier ein."},
+    "google": {"cost": "Bis 5.000 Abfragen im Monat kostenlos, ein Panel braucht etwa 125. Google verlangt eine Zahlungskarte, und ohne Schlüssel geht es nicht.", "step1": "Drück auf der Seite, die sich öffnet, auf „Enable“. Google verlangt vorher ein Projekt mit Rechnungskonto.", "step2": "Öffne unter „Google Maps Platform“ den Punkt „Keys & Credentials“ und drück auf „Create credentials“, dann „API key“.", "step3": "Lass bei „Select API restrictions“ nur „Pollen API“ stehen, damit der Schlüssel für nichts anderes gilt. Drück auf „Create“.", "step4": "Kopiere den Schlüssel und trag ihn hier ein."}
+  },
+  "level": { "none": "keine", "very-low": "sehr gering", "low": "gering", "moderate": "mittel", "high": "hoch", "very-high": "sehr hoch" },
+  "unknown": "unbekannt",
+  "peak": "am meisten um {{time}}",
+  "clear": "Keine Pollen",
+  "until": "Bis {{date}} werden keine erwartet",
+  "also": "Außerdem in der Luft:",
+  "unit": "pro m³ Luft",
+  "index": "Index von 0 bis 5",
+  "problem": {
+    "place": {"title": "Keine Daten für hier", "europe": "Open-Meteo kennt Pollen nur in Europa. Wähle für andere Orte auf dem Handy die ganze Welt mit kostenlosem Schlüssel.", "world": "Atmospore hat keine Pollendaten für diesen Ort.", "google": "Google hat keine Pollendaten für diesen Ort."},
+    "silent": {"title": "Keine neuen Daten", "text": "Die letzte Vorhersage ist zu alt, um sie zu zeigen."},
+    "kinds": {"title": "Hier nicht bekannt", "text": "Der Dienst hat zu diesen Arten keine Daten für diesen Ort."}
+  },
+  "kind": {
+    "alder": "Erle", "ash": "Esche", "birch": "Birke", "birch-family": "Birkengewächse", "cecropia": "Cecropia",
+    "chestnut": "Edelkastanie", "cypress": "Zypresse", "elm": "Ulme", "hazel": "Hasel", "hickory": "Hickory", "maple": "Ahorn",
+    "oak": "Eiche", "olive": "Olive", "pine": "Kiefer", "pine-family": "Kieferngewächse", "plane": "Platane", "poplar": "Pappel",
+    "spruce": "Fichte", "willow": "Weide", "grass": "Gräser", "bermuda": "Hundszahngras", "mugwort": "Beifuß", "nettle": "Brennnessel",
+    "pellitory": "Glaskraut", "plantain": "Wegerich", "ragweed": "Ambrosia", "mould": "Schimmelpilze", "alternaria": "Alternaria",
+    "ascospores": "Ascosporen", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporen",
+    "cladosporium": "Cladosporium", "trees": "Bäume", "weeds": "Kräuter", "cypress-pine": "Schmuckzypresse",
+    "japanese-cedar": "Sicheltanne", "japanese-cypress": "Hinoki-Zypresse", "juniper": "Wacholder", "cedar": "Sicheltanne, Zypresse"
+  },
+  "kind-1": {
+    "none": "keine", "alder": "Erle", "birch": "Birke", "olive": "Olive", "grass": "Gräser", "mugwort": "Beifuß", "ragweed": "Ambrosia"
+  },
+  "kind-2": {
+    "none": "keine", "alder": "Erle", "birch": "Birke", "olive": "Olive", "grass": "Gräser", "mugwort": "Beifuß", "ragweed": "Ambrosia"
+  },
+  "kind-3": {
+    "none": "keine", "alder": "Erle", "birch": "Birke", "olive": "Olive", "grass": "Gräser", "mugwort": "Beifuß", "ragweed": "Ambrosia"
+  },
+  "world-1": {
+    "none": "keine", "alder": "Erle", "ash": "Esche", "birch": "Birke", "birch-family": "Birkengewächse", "cecropia": "Cecropia",
+    "chestnut": "Edelkastanie", "cypress": "Zypresse", "elm": "Ulme", "hazel": "Hasel", "hickory": "Hickory", "maple": "Ahorn",
+    "oak": "Eiche", "olive": "Olive", "pine": "Kiefer", "pine-family": "Kieferngewächse", "plane": "Platane", "poplar": "Pappel",
+    "spruce": "Fichte", "willow": "Weide", "grass": "Gräser", "bermuda": "Hundszahngras", "mugwort": "Beifuß", "nettle": "Brennnessel",
+    "pellitory": "Glaskraut", "plantain": "Wegerich", "ragweed": "Ambrosia", "mould": "Schimmelpilze", "alternaria": "Alternaria",
+    "ascospores": "Ascosporen", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporen",
+    "cladosporium": "Cladosporium"
+  },
+  "world-2": {
+    "none": "keine", "alder": "Erle", "ash": "Esche", "birch": "Birke", "birch-family": "Birkengewächse", "cecropia": "Cecropia",
+    "chestnut": "Edelkastanie", "cypress": "Zypresse", "elm": "Ulme", "hazel": "Hasel", "hickory": "Hickory", "maple": "Ahorn",
+    "oak": "Eiche", "olive": "Olive", "pine": "Kiefer", "pine-family": "Kieferngewächse", "plane": "Platane", "poplar": "Pappel",
+    "spruce": "Fichte", "willow": "Weide", "grass": "Gräser", "bermuda": "Hundszahngras", "mugwort": "Beifuß", "nettle": "Brennnessel",
+    "pellitory": "Glaskraut", "plantain": "Wegerich", "ragweed": "Ambrosia", "mould": "Schimmelpilze", "alternaria": "Alternaria",
+    "ascospores": "Ascosporen", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporen",
+    "cladosporium": "Cladosporium"
+  },
+  "world-3": {
+    "none": "keine", "alder": "Erle", "ash": "Esche", "birch": "Birke", "birch-family": "Birkengewächse", "cecropia": "Cecropia",
+    "chestnut": "Edelkastanie", "cypress": "Zypresse", "elm": "Ulme", "hazel": "Hasel", "hickory": "Hickory", "maple": "Ahorn",
+    "oak": "Eiche", "olive": "Olive", "pine": "Kiefer", "pine-family": "Kieferngewächse", "plane": "Platane", "poplar": "Pappel",
+    "spruce": "Fichte", "willow": "Weide", "grass": "Gräser", "bermuda": "Hundszahngras", "mugwort": "Beifuß", "nettle": "Brennnessel",
+    "pellitory": "Glaskraut", "plantain": "Wegerich", "ragweed": "Ambrosia", "mould": "Schimmelpilze", "alternaria": "Alternaria",
+    "ascospores": "Ascosporen", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporen",
+    "cladosporium": "Cladosporium"
+  },
+  "google-1": {
+    "none": "keine", "trees": "Bäume", "alder": "Erle", "ash": "Esche", "birch": "Birke", "cypress-pine": "Schmuckzypresse",
+    "elm": "Ulme", "hazel": "Hasel", "japanese-cedar": "Sicheltanne", "japanese-cypress": "Hinoki-Zypresse", "juniper": "Wacholder",
+    "maple": "Ahorn", "oak": "Eiche", "olive": "Olive", "pine": "Kiefer", "poplar": "Pappel", "grass": "Gräser", "weeds": "Kräuter",
+    "mugwort": "Beifuß", "ragweed": "Ambrosia"
+  },
+  "google-2": {
+    "none": "keine", "trees": "Bäume", "alder": "Erle", "ash": "Esche", "birch": "Birke", "cypress-pine": "Schmuckzypresse",
+    "elm": "Ulme", "hazel": "Hasel", "japanese-cedar": "Sicheltanne", "japanese-cypress": "Hinoki-Zypresse", "juniper": "Wacholder",
+    "maple": "Ahorn", "oak": "Eiche", "olive": "Olive", "pine": "Kiefer", "poplar": "Pappel", "grass": "Gräser", "weeds": "Kräuter",
+    "mugwort": "Beifuß", "ragweed": "Ambrosia"
+  },
+  "google-3": {
+    "none": "keine", "trees": "Bäume", "alder": "Erle", "ash": "Esche", "birch": "Birke", "cypress-pine": "Schmuckzypresse",
+    "elm": "Ulme", "hazel": "Hasel", "japanese-cedar": "Sicheltanne", "japanese-cypress": "Hinoki-Zypresse", "juniper": "Wacholder",
+    "maple": "Ahorn", "oak": "Eiche", "olive": "Olive", "pine": "Kiefer", "poplar": "Pappel", "grass": "Gräser", "weeds": "Kräuter",
+    "mugwort": "Beifuß", "ragweed": "Ambrosia"
+  }
+}

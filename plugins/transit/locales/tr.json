@@ -4,7 +4,14 @@
   "another": "Başka bir durak",
   "stop": "Durak ve şehir",
   "only": "Yalnızca şu hatlar veya yönler, örneğin: U5, Pankow",
+  "trafiklab": "Stockholm’de gerçek saatler: trafiklab.se’de ücretsiz hesabım var",
   "refresh": "Yenile",
   "platform": "Peron {{name}}",
+  "cancelled": "iptal",
+  "no_stop": "Bu adda bir durak bulunamadı",
+  "no_stop_in": "{{town}}: bu adda bir durak bulunamadı",
+  "no_departures": "Bu durak için bilinen kalkış yok",
+  "no_times": "Tarife kaynağında önümüzdeki 24 saat için saat bilgisi yok.",
+  "write": "Adı oradaki tarifede yazdığı gibi, orada kullanılan harflerle yazın.",
   "views": { "next": "Sıradaki kalkış", "lines": "Hatlar" }
 }

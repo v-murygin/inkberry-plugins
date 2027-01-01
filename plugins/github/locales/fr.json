@@ -15,5 +15,12 @@
   "today": "Aujourd’hui",
   "days_one": "{{count}} jour",
   "days_many": "{{count}} de jours",
-  "days_other": "{{count}} jours"
+  "days_other": "{{count}} jours",
+  "help": {
+    "token": {
+      "step1": "Donnez au jeton un nom et une date de fin.",
+      "step2": "N’ajoutez aucune autorisation : il ne lit que ce qui est public.",
+      "step3": "Appuyez sur Generate token et copiez le jeton."
+    }
+  }
 }

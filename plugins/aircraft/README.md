@@ -12,7 +12,7 @@ On your phone, open **Plugins** on the pages of your panel, find Aircraft overhe
 
 Every 15 minutes:
 
-- `geocoding-api.open-meteo.com`, the search of Open-Meteo: where the town that you type lies. It learns the town and the language of your panel.
+- `geocoding-api.open-meteo.com`, the search of Open-Meteo: where a town that you type lies. It learns the town and the language of your panel. It is not asked for the town that is filled in.
 - `api.adsb.lol`, adsb.lol, a network of volunteers with receivers: what flies around it. It learns where the town lies.
 - `vrs-standing-data.adsb.lol`, a list of routes: from where and to where the nearest aircraft flies. It learns the number of the flight.
 
@@ -20,7 +20,7 @@ All of them learn the internet address of your home. adsb.lol needs no key and a
 
 ## What you can set
 
-- **Town:** such as `Berlin`. If there are several with this name, add the region or the country after a comma, as in `Portland, Oregon`. For a place that is not the middle of a town, type its latitude and longitude, such as `52.52, 13.41`. Then adsb.lol learns this place, so round it.
+- **Town:** the town of your panel is filled in, with its coordinates. For another one replace all of it, such as `Berlin`. If there are several with this name, add the region or the country after a comma, as in `Portland, Oregon`. For a place that is not the middle of a town, type its latitude and longitude, such as `52.52, 13.41`. Then adsb.lol learns this place, so round it.
 
 You can add it several times, each with a town of its own.
 

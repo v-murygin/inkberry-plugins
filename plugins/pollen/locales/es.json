@@ -1,0 +1,113 @@
+{
+  "name": "Polen",
+  "about": "Lo que vuela hoy y los próximos días en tu ciudad: en grande tus alergias, o los tipos más fuertes.",
+  "another": "Polen en otro lugar",
+  "refresh": "Actualizar",
+  "views": { "today": "Hoy", "days": "Próximos días" },
+  "label": {
+    "service": "De dónde vienen los datos",
+    "atmospore-key": "Clave de Atmospore",
+    "google-key": "Clave de Google",
+    "town": "Ciudad, como: Portland, Oregon",
+    "kind-1": "Mi alergia 1 (sin ninguna, se ven los tipos más fuertes)",
+    "kind-2": "Mi alergia 2",
+    "kind-3": "Mi alergia 3",
+    "world-1": "Mi alergia 1 (sin ninguna, se ven los tipos más fuertes)",
+    "world-2": "Mi alergia 2",
+    "world-3": "Mi alergia 3",
+    "google-1": "Mi alergia 1 (sin ninguna, se ven los tipos más fuertes)",
+    "google-2": "Mi alergia 2",
+    "google-3": "Mi alergia 3",
+    "mould": "Mostrar también el moho",
+    "calm": "Mostrar la página también cuando no vuela nada"
+  },
+  "service": {
+    "europe": "Europa (Open-Meteo, sin clave)",
+    "world": "Mundo (Atmospore, clave gratuita)",
+    "google": "Más de 65 países (Google, clave)"
+  },
+  "help": {
+    "atmospore": {"cost": "Gratis y sin tarjeta de pago, pero sin clave no funciona.", "step1": "Elige el plan gratuito y crea una cuenta.", "step2": "Crea una clave en tu cuenta, cópiala y escríbela aquí."},
+    "google": {"cost": "Gratis hasta 5000 consultas al mes; un panel hace unas 125. Google pide una tarjeta de pago, y sin clave no funciona.", "step1": "Pulsa «Enable» en la página que se abre. Antes, Google pide un proyecto con cuenta de facturación.", "step2": "En «Google Maps Platform», abre «Keys & Credentials» y pulsa «Create credentials» y luego «API key».", "step3": "En «Select API restrictions», deja solo «Pollen API», para que la clave no sirva para nada más. Pulsa «Create».", "step4": "Copia la clave y escríbela aquí."}
+  },
+  "level": { "none": "nada", "very-low": "muy bajo", "low": "bajo", "moderate": "moderado", "high": "alto", "very-high": "muy alto" },
+  "unknown": "sin datos",
+  "peak": "máximo a las {{time}}",
+  "clear": "Sin polen",
+  "until": "No se espera hasta el {{date}}",
+  "also": "También en el aire:",
+  "unit": "por m³ de aire",
+  "index": "Índice de 0 a 5",
+  "problem": {
+    "place": {"title": "Sin datos para este lugar", "europe": "Open-Meteo solo conoce el polen de Europa. Para otros lugares, elige en el teléfono todo el mundo con una clave gratuita.", "world": "Atmospore no tiene datos de polen para este lugar.", "google": "Google no tiene datos de polen para este lugar."},
+    "silent": {"title": "Sin datos nuevos", "text": "El último pronóstico es demasiado antiguo para mostrarlo."},
+    "kinds": {"title": "No se conoce aquí", "text": "El servicio no tiene datos de estos tipos para este lugar."}
+  },
+  "kind": {
+    "alder": "Aliso", "ash": "Fresno", "birch": "Abedul", "birch-family": "Betuláceas", "cecropia": "Guarumo", "chestnut": "Castaño",
+    "cypress": "Ciprés", "elm": "Olmo", "hazel": "Avellano", "hickory": "Nogal americano", "maple": "Arce", "oak": "Roble",
+    "olive": "Olivo", "pine": "Pino", "pine-family": "Pináceas", "plane": "Plátano de sombra", "poplar": "Álamo", "spruce": "Pícea",
+    "willow": "Sauce", "grass": "Gramíneas", "bermuda": "Grama común", "mugwort": "Artemisa", "nettle": "Ortiga",
+    "pellitory": "Parietaria", "plantain": "Llantén", "ragweed": "Ambrosía", "mould": "Moho", "alternaria": "Alternaria",
+    "ascospores": "Ascosporas", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporas",
+    "cladosporium": "Cladosporium", "trees": "Árboles", "weeds": "Malezas", "cypress-pine": "Ciprés australiano",
+    "japanese-cedar": "Cedro japonés", "japanese-cypress": "Ciprés japonés", "juniper": "Enebro", "cedar": "Cedro japonés, ciprés"
+  },
+  "kind-1": {
+    "none": "ninguna", "alder": "Aliso", "birch": "Abedul", "olive": "Olivo", "grass": "Gramíneas", "mugwort": "Artemisa",
+    "ragweed": "Ambrosía"
+  },
+  "kind-2": {
+    "none": "ninguna", "alder": "Aliso", "birch": "Abedul", "olive": "Olivo", "grass": "Gramíneas", "mugwort": "Artemisa",
+    "ragweed": "Ambrosía"
+  },
+  "kind-3": {
+    "none": "ninguna", "alder": "Aliso", "birch": "Abedul", "olive": "Olivo", "grass": "Gramíneas", "mugwort": "Artemisa",
+    "ragweed": "Ambrosía"
+  },
+  "world-1": {
+    "none": "ninguna", "alder": "Aliso", "ash": "Fresno", "birch": "Abedul", "birch-family": "Betuláceas", "cecropia": "Guarumo",
+    "chestnut": "Castaño", "cypress": "Ciprés", "elm": "Olmo", "hazel": "Avellano", "hickory": "Nogal americano", "maple": "Arce",
+    "oak": "Roble", "olive": "Olivo", "pine": "Pino", "pine-family": "Pináceas", "plane": "Plátano de sombra", "poplar": "Álamo",
+    "spruce": "Pícea", "willow": "Sauce", "grass": "Gramíneas", "bermuda": "Grama común", "mugwort": "Artemisa", "nettle": "Ortiga",
+    "pellitory": "Parietaria", "plantain": "Llantén", "ragweed": "Ambrosía", "mould": "Moho", "alternaria": "Alternaria",
+    "ascospores": "Ascosporas", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporas",
+    "cladosporium": "Cladosporium"
+  },
+  "world-2": {
+    "none": "ninguna", "alder": "Aliso", "ash": "Fresno", "birch": "Abedul", "birch-family": "Betuláceas", "cecropia": "Guarumo",
+    "chestnut": "Castaño", "cypress": "Ciprés", "elm": "Olmo", "hazel": "Avellano", "hickory": "Nogal americano", "maple": "Arce",
+    "oak": "Roble", "olive": "Olivo", "pine": "Pino", "pine-family": "Pináceas", "plane": "Plátano de sombra", "poplar": "Álamo",
+    "spruce": "Pícea", "willow": "Sauce", "grass": "Gramíneas", "bermuda": "Grama común", "mugwort": "Artemisa", "nettle": "Ortiga",
+    "pellitory": "Parietaria", "plantain": "Llantén", "ragweed": "Ambrosía", "mould": "Moho", "alternaria": "Alternaria",
+    "ascospores": "Ascosporas", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporas",
+    "cladosporium": "Cladosporium"
+  },
+  "world-3": {
+    "none": "ninguna", "alder": "Aliso", "ash": "Fresno", "birch": "Abedul", "birch-family": "Betuláceas", "cecropia": "Guarumo",
+    "chestnut": "Castaño", "cypress": "Ciprés", "elm": "Olmo", "hazel": "Avellano", "hickory": "Nogal americano", "maple": "Arce",
+    "oak": "Roble", "olive": "Olivo", "pine": "Pino", "pine-family": "Pináceas", "plane": "Plátano de sombra", "poplar": "Álamo",
+    "spruce": "Pícea", "willow": "Sauce", "grass": "Gramíneas", "bermuda": "Grama común", "mugwort": "Artemisa", "nettle": "Ortiga",
+    "pellitory": "Parietaria", "plantain": "Llantén", "ragweed": "Ambrosía", "mould": "Moho", "alternaria": "Alternaria",
+    "ascospores": "Ascosporas", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporas",
+    "cladosporium": "Cladosporium"
+  },
+  "google-1": {
+    "none": "ninguna", "trees": "Árboles", "alder": "Aliso", "ash": "Fresno", "birch": "Abedul", "cypress-pine": "Ciprés australiano",
+    "elm": "Olmo", "hazel": "Avellano", "japanese-cedar": "Cedro japonés", "japanese-cypress": "Ciprés japonés", "juniper": "Enebro",
+    "maple": "Arce", "oak": "Roble", "olive": "Olivo", "pine": "Pino", "poplar": "Álamo", "grass": "Gramíneas", "weeds": "Malezas",
+    "mugwort": "Artemisa", "ragweed": "Ambrosía"
+  },
+  "google-2": {
+    "none": "ninguna", "trees": "Árboles", "alder": "Aliso", "ash": "Fresno", "birch": "Abedul", "cypress-pine": "Ciprés australiano",
+    "elm": "Olmo", "hazel": "Avellano", "japanese-cedar": "Cedro japonés", "japanese-cypress": "Ciprés japonés", "juniper": "Enebro",
+    "maple": "Arce", "oak": "Roble", "olive": "Olivo", "pine": "Pino", "poplar": "Álamo", "grass": "Gramíneas", "weeds": "Malezas",
+    "mugwort": "Artemisa", "ragweed": "Ambrosía"
+  },
+  "google-3": {
+    "none": "ninguna", "trees": "Árboles", "alder": "Aliso", "ash": "Fresno", "birch": "Abedul", "cypress-pine": "Ciprés australiano",
+    "elm": "Olmo", "hazel": "Avellano", "japanese-cedar": "Cedro japonés", "japanese-cypress": "Ciprés japonés", "juniper": "Enebro",
+    "maple": "Arce", "oak": "Roble", "olive": "Olivo", "pine": "Pino", "poplar": "Álamo", "grass": "Gramíneas", "weeds": "Malezas",
+    "mugwort": "Artemisa", "ragweed": "Ambrosía"
+  }
+}

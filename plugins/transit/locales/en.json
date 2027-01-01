@@ -4,7 +4,14 @@
   "another": "Another stop",
   "stop": "Stop and town",
   "only": "Only these lines or directions, such as: U5, Pankow",
+  "trafiklab": "Real times in Stockholm: I have a free account at trafiklab.se",
   "refresh": "Refresh",
   "platform": "Platform {{name}}",
+  "cancelled": "cancelled",
+  "no_stop": "No stop of this name was found",
+  "no_stop_in": "No stop of this name was found in {{town}}",
+  "no_departures": "No departures are known for this stop",
+  "no_times": "The source of the timetables has no times for it in the next 24 hours.",
+  "write": "Write the name as it stands on the timetable there, in the letters used there.",
   "views": { "next": "Next departure", "lines": "Lines" }
 }

@@ -1,9 +1,0 @@
-{
-  "name": "Odjazdy w Norwegii",
-  "about": "Najbliższe pociągi, autobusy, tramwaje i statki z przystanku w Norwegii.",
-  "another": "Inny przystanek",
-  "stop": "Nazwa przystanku",
-  "refresh": "Odśwież",
-  "cancelled": "odwołany",
-  "platform": "Peron {{name}}"
-}

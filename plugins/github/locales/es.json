@@ -15,5 +15,12 @@
   "today": "Hoy",
   "days_one": "{{count}} día",
   "days_many": "{{count}} de días",
-  "days_other": "{{count}} días"
+  "days_other": "{{count}} días",
+  "help": {
+    "token": {
+      "step1": "Ponle al token un nombre y una fecha de fin.",
+      "step2": "No le des permisos: solo lee lo que es público.",
+      "step3": "Pulsa Generate token y copia el token."
+    }
+  }
 }
