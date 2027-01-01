@@ -1,0 +1,821 @@
+{
+ "data": {
+  "sea": {
+   "days": [
+    {
+     "from": "2026-12-31T22:00:00Z",
+     "hours": [
+      {
+       "end": "2026-12-31T23:00:00Z",
+       "from": 251,
+       "period": 4.6,
+       "three": 0,
+       "time": "2026-12-31T22:00:00Z",
+       "water": 19,
+       "wave": 0.2,
+       "wind": 6.8,
+       "wind_from": 302
+      },
+      {
+       "end": "2027-01-01T00:00:00Z",
+       "from": 249,
+       "period": 4.5,
+       "three": 0,
+       "time": "2026-12-31T23:00:00Z",
+       "water": 19,
+       "wave": 0.18,
+       "wind": 7.1,
+       "wind_from": 300
+      },
+      {
+       "end": "2027-01-01T01:00:00Z",
+       "from": 247,
+       "period": 4.45,
+       "three": 0,
+       "time": "2027-01-01T00:00:00Z",
+       "water": 19,
+       "wave": 0.18,
+       "wind": 7.1,
+       "wind_from": 300
+      },
+      {
+       "end": "2027-01-01T02:00:00Z",
+       "from": 246,
+       "period": 4.4,
+       "three": 0,
+       "time": "2027-01-01T01:00:00Z",
+       "water": 19,
+       "wave": 0.18,
+       "wind": 7.2,
+       "wind_from": 297
+      },
+      {
+       "end": "2027-01-01T03:00:00Z",
+       "from": 245,
+       "period": 4.35,
+       "three": 0,
+       "time": "2027-01-01T02:00:00Z",
+       "water": 19,
+       "wave": 0.16,
+       "wind": 7.2,
+       "wind_from": 297
+      },
+      {
+       "end": "2027-01-01T04:00:00Z",
+       "from": 244,
+       "period": 4.3,
+       "three": 0,
+       "time": "2027-01-01T03:00:00Z",
+       "water": 19,
+       "wave": 0.16,
+       "wind": 7.4,
+       "wind_from": 299
+      },
+      {
+       "end": "2027-01-01T05:00:00Z",
+       "from": 243,
+       "period": 4.25,
+       "three": 0,
+       "time": "2027-01-01T04:00:00Z",
+       "water": 19,
+       "wave": 0.16,
+       "wind": 7.6,
+       "wind_from": 301
+      },
+      {
+       "end": "2027-01-01T06:00:00Z",
+       "from": 243,
+       "period": 4.25,
+       "three": 0,
+       "time": "2027-01-01T05:00:00Z",
+       "water": 19,
+       "wave": 0.14,
+       "wind": 7.4,
+       "wind_from": 299
+      },
+      {
+       "end": "2027-01-01T07:00:00Z",
+       "from": 242,
+       "period": 4.25,
+       "three": 0,
+       "time": "2027-01-01T06:00:00Z",
+       "water": 19,
+       "wave": 0.14,
+       "wind": 6.9,
+       "wind_from": 298
+      },
+      {
+       "end": "2027-01-01T08:00:00Z",
+       "from": 242,
+       "period": 4.25,
+       "three": 0,
+       "time": "2027-01-01T07:00:00Z",
+       "water": 19,
+       "wave": 0.14,
+       "wind": 5,
+       "wind_from": 300
+      },
+      {
+       "end": "2027-01-01T09:00:00Z",
+       "from": 242,
+       "period": 4.25,
+       "three": 0,
+       "time": "2027-01-01T08:00:00Z",
+       "water": 19,
+       "wave": 0.14,
+       "wind": 0.8,
+       "wind_from": 243
+      },
+      {
+       "end": "2027-01-01T10:00:00Z",
+       "from": 242,
+       "period": 4.25,
+       "three": 0,
+       "time": "2027-01-01T09:00:00Z",
+       "water": 19,
+       "wave": 0.14,
+       "wind": 4.3,
+       "wind_from": 185
+      },
+      {
+       "end": "2027-01-01T11:00:00Z",
+       "from": 242,
+       "period": 4.3,
+       "three": 0,
+       "time": "2027-01-01T10:00:00Z",
+       "water": 19.1,
+       "wave": 0.14,
+       "wind": 6.6,
+       "wind_from": 189
+      },
+      {
+       "end": "2027-01-01T12:00:00Z",
+       "from": 242,
+       "period": 4.3,
+       "three": 0,
+       "time": "2027-01-01T11:00:00Z",
+       "water": 19.1,
+       "wave": 0.12,
+       "wind": 6.6,
+       "wind_from": 189
+      },
+      {
+       "end": "2027-01-01T13:00:00Z",
+       "from": 242,
+       "period": 4.35,
+       "three": 0,
+       "time": "2027-01-01T12:00:00Z",
+       "water": 19.1,
+       "wave": 0.12,
+       "wind": 5.9,
+       "wind_from": 194
+      },
+      {
+       "end": "2027-01-01T14:00:00Z",
+       "from": 242,
+       "period": 4.4,
+       "three": 0,
+       "time": "2027-01-01T13:00:00Z",
+       "water": 19.1,
+       "wave": 0.12,
+       "wind": 7.6,
+       "wind_from": 185
+      },
+      {
+       "end": "2027-01-01T15:00:00Z",
+       "from": 243,
+       "period": 4.45,
+       "three": 0,
+       "time": "2027-01-01T14:00:00Z",
+       "water": 19.1,
+       "wave": 0.12,
+       "wind": 8.8,
+       "wind_from": 192
+      },
+      {
+       "end": "2027-01-01T16:00:00Z",
+       "from": 243,
+       "period": 4.45,
+       "three": 0,
+       "time": "2027-01-01T15:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 5.5,
+       "wind_from": 212
+      },
+      {
+       "end": "2027-01-01T17:00:00Z",
+       "from": 243,
+       "period": 4.4,
+       "three": 0,
+       "time": "2027-01-01T16:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 3.9,
+       "wind_from": 248
+      },
+      {
+       "end": "2027-01-01T18:00:00Z",
+       "from": 243,
+       "period": 4.35,
+       "three": 0,
+       "time": "2027-01-01T17:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 2.9,
+       "wind_from": 277
+      },
+      {
+       "end": "2027-01-01T19:00:00Z",
+       "from": 243,
+       "period": 4.25,
+       "three": 0,
+       "time": "2027-01-01T18:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 3.3,
+       "wind_from": 311
+      },
+      {
+       "end": "2027-01-01T20:00:00Z",
+       "from": 242,
+       "period": 4.1,
+       "three": 0,
+       "time": "2027-01-01T19:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 3.8,
+       "wind_from": 319
+      },
+      {
+       "end": "2027-01-01T21:00:00Z",
+       "from": 242,
+       "period": 3.95,
+       "three": 0,
+       "time": "2027-01-01T20:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 3.8,
+       "wind_from": 311
+      },
+      {
+       "end": "2027-01-01T22:00:00Z",
+       "from": 241,
+       "period": 3.8,
+       "three": 0,
+       "time": "2027-01-01T21:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 4.7,
+       "wind_from": 302
+      }
+     ]
+    },
+    {
+     "from": "2027-01-01T22:00:00Z",
+     "hours": [
+      {
+       "end": "2027-01-01T23:00:00Z",
+       "from": 241,
+       "period": 3.75,
+       "three": 0,
+       "time": "2027-01-01T22:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 5.4,
+       "wind_from": 312
+      },
+      {
+       "end": "2027-01-02T00:00:00Z",
+       "from": 241,
+       "period": 3.75,
+       "three": 0,
+       "time": "2027-01-01T23:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 5.9,
+       "wind_from": 308
+      },
+      {
+       "end": "2027-01-02T01:00:00Z",
+       "from": 241,
+       "period": 3.75,
+       "three": 0,
+       "time": "2027-01-02T00:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 6.4,
+       "wind_from": 308
+      },
+      {
+       "end": "2027-01-02T02:00:00Z",
+       "from": 241,
+       "period": 3.75,
+       "three": 0,
+       "time": "2027-01-02T01:00:00Z",
+       "water": 19,
+       "wave": 0.12,
+       "wind": 6.2,
+       "wind_from": 306
+      },
+      {
+       "end": "2027-01-02T03:00:00Z",
+       "from": 241,
+       "period": 3.8,
+       "three": 0,
+       "time": "2027-01-02T02:00:00Z",
+       "water": 19,
+       "wave": 0.1,
+       "wind": 6.5,
+       "wind_from": 304
+      },
+      {
+       "end": "2027-01-02T04:00:00Z",
+       "from": 241,
+       "period": 3.8,
+       "three": 0,
+       "time": "2027-01-02T03:00:00Z",
+       "water": 18.9,
+       "wave": 0.1,
+       "wind": 6.2,
+       "wind_from": 306
+      },
+      {
+       "end": "2027-01-02T05:00:00Z",
+       "from": 241,
+       "period": 3.85,
+       "three": 0,
+       "time": "2027-01-02T04:00:00Z",
+       "water": 18.9,
+       "wave": 0.1,
+       "wind": 7.2,
+       "wind_from": 297
+      },
+      {
+       "end": "2027-01-02T06:00:00Z",
+       "from": 242,
+       "period": 3.85,
+       "three": 0,
+       "time": "2027-01-02T05:00:00Z",
+       "water": 18.9,
+       "wave": 0.1,
+       "wind": 7.4,
+       "wind_from": 299
+      },
+      {
+       "end": "2027-01-02T07:00:00Z",
+       "from": 242,
+       "period": 3.9,
+       "three": 0,
+       "time": "2027-01-02T06:00:00Z",
+       "water": 18.9,
+       "wave": 0.1,
+       "wind": 7,
+       "wind_from": 305
+      },
+      {
+       "end": "2027-01-02T08:00:00Z",
+       "from": 242,
+       "period": 3.95,
+       "three": 0,
+       "time": "2027-01-02T07:00:00Z",
+       "water": 18.9,
+       "wave": 0.1,
+       "wind": 5.9,
+       "wind_from": 313
+      },
+      {
+       "end": "2027-01-02T09:00:00Z",
+       "from": 242,
+       "period": 3.95,
+       "three": 0,
+       "time": "2027-01-02T08:00:00Z",
+       "water": 19,
+       "wave": 0.08,
+       "wind": 5.2,
+       "wind_from": 344
+      },
+      {
+       "end": "2027-01-02T10:00:00Z",
+       "from": 242,
+       "period": 4,
+       "three": 0,
+       "time": "2027-01-02T09:00:00Z",
+       "water": 19,
+       "wave": 0.08,
+       "wind": 5.6,
+       "wind_from": 15
+      },
+      {
+       "end": "2027-01-02T11:00:00Z",
+       "from": 242,
+       "period": 4.05,
+       "three": 0,
+       "time": "2027-01-02T10:00:00Z",
+       "water": 19,
+       "wave": 0.08,
+       "wind": 6.9,
+       "wind_from": 51
+      },
+      {
+       "end": "2027-01-02T12:00:00Z",
+       "from": 241,
+       "period": 4.05,
+       "three": 0,
+       "time": "2027-01-02T11:00:00Z",
+       "water": 19,
+       "wave": 0.08,
+       "wind": 7.8,
+       "wind_from": 68
+      },
+      {
+       "end": "2027-01-02T13:00:00Z",
+       "from": 241,
+       "period": 4.1,
+       "three": 0,
+       "time": "2027-01-02T12:00:00Z",
+       "water": 19,
+       "wave": 0.08,
+       "wind": 7.3,
+       "wind_from": 79
+      },
+      {
+       "end": "2027-01-02T14:00:00Z",
+       "from": 241,
+       "period": 4.1,
+       "three": 0,
+       "time": "2027-01-02T13:00:00Z",
+       "water": 19,
+       "wave": 0.08,
+       "wind": 8,
+       "wind_from": 82
+      },
+      {
+       "end": "2027-01-02T15:00:00Z",
+       "from": 240,
+       "period": 4.15,
+       "three": 0,
+       "time": "2027-01-02T14:00:00Z",
+       "water": 19,
+       "wave": 0.08,
+       "wind": 7,
+       "wind_from": 78
+      },
+      {
+       "end": "2027-01-02T16:00:00Z",
+       "from": 240,
+       "period": 4.1,
+       "three": 0,
+       "time": "2027-01-02T15:00:00Z",
+       "water": 19,
+       "wave": 0.08,
+       "wind": 5.9,
+       "wind_from": 52
+      },
+      {
+       "end": "2027-01-02T17:00:00Z",
+       "from": 237,
+       "period": 4,
+       "three": 0,
+       "time": "2027-01-02T16:00:00Z",
+       "water": 19,
+       "wave": 0.08,
+       "wind": 5.5,
+       "wind_from": 32
+      },
+      {
+       "end": "2027-01-02T18:00:00Z",
+       "from": 234,
+       "period": 3.85,
+       "three": 0,
+       "time": "2027-01-02T17:00:00Z",
+       "water": 18.9,
+       "wave": 0.08,
+       "wind": 5,
+       "wind_from": 360
+      },
+      {
+       "end": "2027-01-02T19:00:00Z",
+       "from": 231,
+       "period": 3.7,
+       "three": 0,
+       "time": "2027-01-02T18:00:00Z",
+       "water": 18.9,
+       "wave": 0.08,
+       "wind": 6,
+       "wind_from": 327
+      },
+      {
+       "end": "2027-01-02T20:00:00Z",
+       "from": 201,
+       "period": 3.5,
+       "three": 0,
+       "time": "2027-01-02T19:00:00Z",
+       "water": 18.9,
+       "wave": 0.08,
+       "wind": 6.7,
+       "wind_from": 324
+      },
+      {
+       "end": "2027-01-02T21:00:00Z",
+       "from": 170,
+       "period": 3.25,
+       "three": 0,
+       "time": "2027-01-02T20:00:00Z",
+       "water": 18.9,
+       "wave": 0.1,
+       "wind": 7.7,
+       "wind_from": 319
+      },
+      {
+       "end": "2027-01-02T22:00:00Z",
+       "from": 140,
+       "period": 3,
+       "three": 0,
+       "time": "2027-01-02T21:00:00Z",
+       "water": 18.9,
+       "wave": 0.1,
+       "wind": 7.7,
+       "wind_from": 323
+      }
+     ]
+    },
+    {
+     "from": "2027-01-02T22:00:00Z",
+     "hours": [
+      {
+       "end": "2027-01-02T23:00:00Z",
+       "from": 120,
+       "period": 2.8,
+       "three": 0,
+       "time": "2027-01-02T22:00:00Z",
+       "water": 18.9,
+       "wave": 0.14,
+       "wind": 7.6,
+       "wind_from": 329
+      },
+      {
+       "end": "2027-01-03T00:00:00Z",
+       "from": 99,
+       "period": 2.6,
+       "three": 0,
+       "time": "2027-01-02T23:00:00Z",
+       "water": 18.9,
+       "wave": 0.18,
+       "wind": 7.4,
+       "wind_from": 331
+      },
+      {
+       "end": "2027-01-03T01:00:00Z",
+       "from": 79,
+       "period": 2.55,
+       "three": 0,
+       "time": "2027-01-03T00:00:00Z",
+       "water": 18.9,
+       "wave": 0.22,
+       "wind": 7.9,
+       "wind_from": 330
+      },
+      {
+       "end": "2027-01-03T02:00:00Z",
+       "from": 74,
+       "period": 2.65,
+       "three": 0,
+       "time": "2027-01-03T01:00:00Z",
+       "water": 18.9,
+       "wave": 0.28,
+       "wind": 7.9,
+       "wind_from": 330
+      },
+      {
+       "end": "2027-01-03T03:00:00Z",
+       "from": 70,
+       "period": 2.8,
+       "three": 0,
+       "time": "2027-01-03T02:00:00Z",
+       "water": 18.9,
+       "wave": 0.34,
+       "wind": 8.4,
+       "wind_from": 335
+      },
+      {
+       "end": "2027-01-03T04:00:00Z",
+       "from": 65,
+       "period": 3,
+       "three": 0,
+       "time": "2027-01-03T03:00:00Z",
+       "water": 18.9,
+       "wave": 0.4,
+       "wind": 8.6,
+       "wind_from": 338
+      },
+      {
+       "end": "2027-01-03T05:00:00Z",
+       "from": 64,
+       "period": 3.15,
+       "three": 0,
+       "time": "2027-01-03T04:00:00Z",
+       "water": 18.9,
+       "wave": 0.44,
+       "wind": 9,
+       "wind_from": 337
+      },
+      {
+       "end": "2027-01-03T06:00:00Z",
+       "from": 64,
+       "period": 3.35,
+       "three": 4.4,
+       "time": "2027-01-03T05:00:00Z",
+       "water": 18.9,
+       "wave": 0.48,
+       "wind": 9.4,
+       "wind_from": 337
+      },
+      {
+       "end": "2027-01-03T07:00:00Z",
+       "from": 63,
+       "period": 3.5,
+       "three": 4.6,
+       "time": "2027-01-03T06:00:00Z",
+       "water": 18.9,
+       "wave": 0.52,
+       "wind": 9.9,
+       "wind_from": 341
+      },
+      {
+       "end": "2027-01-03T08:00:00Z",
+       "from": 65,
+       "period": 3.65,
+       "three": 4.4,
+       "time": "2027-01-03T07:00:00Z",
+       "water": 18.9,
+       "wave": 0.56,
+       "wind": 10.9,
+       "wind_from": 354
+      },
+      {
+       "end": "2027-01-03T09:00:00Z",
+       "from": 66,
+       "period": 3.75,
+       "three": 4.2,
+       "time": "2027-01-03T08:00:00Z",
+       "water": 18.9,
+       "wave": 0.58,
+       "wind": 12.2,
+       "wind_from": 14
+      },
+      {
+       "end": "2027-01-03T10:00:00Z",
+       "from": 68,
+       "period": 3.85,
+       "three": 4,
+       "time": "2027-01-03T09:00:00Z",
+       "water": 18.9,
+       "wave": 0.62,
+       "wind": 18.8,
+       "wind_from": 54
+      },
+      {
+       "end": "2027-01-03T11:00:00Z",
+       "from": 69,
+       "period": 3.95,
+       "three": 4.3,
+       "time": "2027-01-03T10:00:00Z",
+       "water": 18.9,
+       "wave": 0.64,
+       "wind": 18.7,
+       "wind_from": 50
+      },
+      {
+       "end": "2027-01-03T12:00:00Z",
+       "from": 71,
+       "period": 4,
+       "three": 4.6,
+       "time": "2027-01-03T11:00:00Z",
+       "water": 18.9,
+       "wave": 0.68,
+       "wind": 19.2,
+       "wind_from": 50
+      },
+      {
+       "end": "2027-01-03T13:00:00Z",
+       "from": 72,
+       "period": 4.1,
+       "three": 5.1,
+       "time": "2027-01-03T12:00:00Z",
+       "water": 18.9,
+       "wave": 0.7,
+       "wind": 18.9,
+       "wind_from": 51
+      },
+      {
+       "end": "2027-01-03T14:00:00Z",
+       "from": 72,
+       "period": 4.2,
+       "three": 0,
+       "time": "2027-01-03T13:00:00Z",
+       "water": 18.9,
+       "wave": 0.72,
+       "wind": 18.4,
+       "wind_from": 50
+      },
+      {
+       "end": "2027-01-03T15:00:00Z",
+       "from": 71,
+       "period": 4.25,
+       "three": 0,
+       "time": "2027-01-03T14:00:00Z",
+       "water": 18.9,
+       "wave": 0.74,
+       "wind": 16,
+       "wind_from": 44
+      },
+      {
+       "end": "2027-01-03T16:00:00Z",
+       "from": 71,
+       "period": 4.35,
+       "three": 0,
+       "time": "2027-01-03T15:00:00Z",
+       "water": 18.9,
+       "wave": 0.76,
+       "wind": 9.9,
+       "wind_from": 19
+      },
+      {
+       "end": "2027-01-03T17:00:00Z",
+       "from": 73,
+       "period": 4.45,
+       "three": 0,
+       "time": "2027-01-03T16:00:00Z",
+       "water": 18.9,
+       "wave": 0.74,
+       "wind": 8.4,
+       "wind_from": 340
+      },
+      {
+       "end": "2027-01-03T18:00:00Z",
+       "from": 74,
+       "period": 4.55,
+       "three": 0,
+       "time": "2027-01-03T17:00:00Z",
+       "water": 18.9,
+       "wave": 0.74,
+       "wind": 8.9,
+       "wind_from": 333
+      },
+      {
+       "end": "2027-01-03T19:00:00Z",
+       "from": 76,
+       "period": 4.6,
+       "three": 0,
+       "time": "2027-01-03T18:00:00Z",
+       "water": 18.9,
+       "wave": 0.72,
+       "wind": 9.9,
+       "wind_from": 327
+      },
+      {
+       "end": "2027-01-03T20:00:00Z",
+       "from": 78,
+       "period": 4.65,
+       "three": 0,
+       "time": "2027-01-03T19:00:00Z",
+       "water": 18.9,
+       "wave": 0.7,
+       "wind": 9.9,
+       "wind_from": 327
+      },
+      {
+       "end": "2027-01-03T21:00:00Z",
+       "from": 81,
+       "period": 4.7,
+       "three": 0,
+       "time": "2027-01-03T20:00:00Z",
+       "water": 18.9,
+       "wave": 0.7,
+       "wind": 9.9,
+       "wind_from": 327
+      },
+      {
+       "end": "2027-01-03T22:00:00Z",
+       "from": 83,
+       "period": 4.7,
+       "three": 0,
+       "time": "2027-01-03T21:00:00Z",
+       "water": 18.8,
+       "wave": 0.68,
+       "wind": 9.8,
+       "wind_from": 324
+      }
+     ]
+    }
+   ],
+   "town": "Larnaca"
+  }
+ },
+ "now": "2027-01-01T03:38:06Z",
+ "settings": {
+  "town": "Larnaca"
+ },
+ "time_zone": "Asia/Nicosia"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "AI-verbruik",
+  "about": "Wat je deze maand aan AI-diensten uitgaf, of hoeveel van een Claude- of Codex-abonnement op is. Vraagt een admin-sleutel of een bestandje thuis.",
+  "another": "Nog een AI-verbruik",
+  "refresh": "Vernieuwen",
+  "spent": "deze maand uitgegeven",
+  "today": "Vandaag",
+  "week": "Deze week",
+  "tokens": "Tokens",
+  "left": "Over",
+  "left_of": "{{left}} van {{limit}} over",
+  "thousand": "{{n}} dzd.",
+  "million": "{{n}} mln",
+  "billion": "{{n}} mld",
+  "used": "verbruikt",
+  "hours_one": "{{count}} uur",
+  "hours_other": "{{count}} uur",
+  "days_one": "{{count}} dag",
+  "days_other": "{{count}} dagen",
+  "weekly": "Week",
+  "until": "nieuw vanaf {{when}}",
+  "not_begun": "niet begonnen",
+  "summary": "{{today}} vandaag",
+  "service": {
+    "anthropic": "Anthropic, wat is uitgegeven",
+    "openai": "OpenAI, wat is uitgegeven",
+    "openrouter": "OpenRouter, wat is uitgegeven",
+    "claude": "Claude, limieten van een abonnement",
+    "codex": "Codex, limieten van een abonnement"
+  },
+  "title": {
+    "anthropic": "Anthropic",
+    "openai": "OpenAI",
+    "openrouter": "OpenRouter",
+    "claude": "Claude",
+    "codex": "Codex"
+  },
+  "label": {
+    "service": "Wat te tonen",
+    "key": "Sleutel. Anthropic en OpenAI vragen een admin-sleutel",
+    "address": "Adres van het bestand, alleen voor een abonnement"
+  },
+  "minutes": "{{n}} minuten"
+}

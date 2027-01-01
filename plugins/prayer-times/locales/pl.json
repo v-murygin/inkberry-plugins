@@ -1,0 +1,66 @@
+{
+  "name": "Czasy modlitw",
+  "about": "Następna modlitwa i pięć pór dnia w twoim mieście, z datą według hidżry.",
+  "another": "Modlitwy gdzie indziej",
+  "prayer": {
+    "fajr": "Fadżr",
+    "sunrise": "Wschód słońca",
+    "dhuhr": "Zuhr",
+    "asr": "Asr",
+    "maghrib": "Maghrib",
+    "isha": "Isza"
+  },
+  "hijri": {
+    "before": "Dzień wcześniej",
+    "same": "Umm al-Kura",
+    "after": "Dzień później"
+  },
+  "date": "{{day}} {{month}} {{year}}",
+  "month": {
+    "1": "Muharram",
+    "2": "Safar",
+    "3": "Rabi al-awwal",
+    "4": "Rabi as-sani",
+    "5": "Dżumada al-ula",
+    "6": "Dżumada al-achira",
+    "7": "Radżab",
+    "8": "Szaban",
+    "9": "Ramadan",
+    "10": "Szawwal",
+    "11": "Zu al-kada",
+    "12": "Zu al-hidżdża"
+  },
+  "label": {
+    "method": "Metoda",
+    "asr": "Asr",
+    "night": "Fadżr i Isza tam, gdzie nie robi się ciemno",
+    "hijri": "Data hidżry"
+  },
+  "method": {
+    "mwl": "Liga Świata Muzułmańskiego",
+    "isna": "Ameryka Północna (ISNA)",
+    "egypt": "Egipt, Urząd Geodezyjny",
+    "makkah": "Umm al-Kura, Mekka",
+    "karachi": "Uniwersytet w Karaczi",
+    "turkey": "Turcja (Diyanet)",
+    "malaysia": "Malezja (JAKIM)",
+    "singapore": "Singapur (MUIS)",
+    "indonesia": "Indonezja (Kemenag)",
+    "dubai": "Dubaj",
+    "kuwait": "Kuwejt",
+    "qatar": "Katar",
+    "morocco": "Maroko",
+    "france": "Francja, 12 stopni",
+    "russia": "Rosja, 16 i 15 stopni",
+    "tehran": "Teheran, Instytut Geofizyki"
+  },
+  "asr": {
+    "standard": "Szafiici, malikici, hanbalici",
+    "hanafi": "Hanafici"
+  },
+  "night": {
+    "angle": "Część nocy według kąta",
+    "seventh": "Jedna siódma nocy",
+    "middle": "Do połowy nocy"
+  }
+}

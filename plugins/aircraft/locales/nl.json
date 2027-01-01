@@ -1,0 +1,17 @@
+{
+  "name": "Vliegtuigen boven je",
+  "about": "Het vliegtuig dat nu het dichtst bij je plaats is: type, hoogte, waarvandaan en waarheen, en een kaart van alles eromheen.",
+  "another": "Andere lucht",
+  "town": "Plaats, zoals: Portland, Oregon",
+  "refresh": "Vernieuwen",
+  "unknown": "Type onbekend",
+  "height": "Hoogte",
+  "distance": "Afstand",
+  "speed": "Snelheid",
+  "flight": "Vlucht",
+  "north": "N",
+  "km": "km",
+  "mi": "mi",
+  "m": "m",
+  "ft": "ft"
+}

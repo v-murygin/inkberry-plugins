@@ -1,0 +1,11 @@
+{%- macro kilo(x) -%}{{ (x / 1000)|number(0 if x|abs >= 100000 or x|abs < 50 else 1) }}{%- endmacro -%}
+{%- set its = data.solar -%}
+{%- if its -%}
+{%- if its.power >= 50 or its.today is none -%}
+{{ kilo(its.power) }} {{ t("kw") }} {{ t("now") }}
+{% if its.today is number %}{{ t("today") }}: {{ kilo(its.today) }} {{ t("kwh") }}{% elif its.battery and its.battery.level is number %}{{ t("battery") }}: {{ its.battery.level }}%{% endif %}
+{%- else -%}
+{{ kilo(its.today) }} {{ t("kwh") }} {{ t("made") }}
+{% if its.battery and its.battery.level is number %}{{ t("battery") }}: {{ its.battery.level }}%{% endif %}
+{%- endif -%}
+{%- endif -%}

@@ -1,0 +1,12 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.20"
+  },
+  "data": {
+    "printer": {
+      "state": "off"
+    }
+  }
+}

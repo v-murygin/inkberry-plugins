@@ -1,0 +1,15 @@
+{#- The same room as on the page: the one that needs fresh air most, otherwise the first. -#}
+{%- set heard = data.air.rooms|rejectattr("silent")|list if data.air else [] -%}
+{%- set ns = namespace(top=heard|first, worst=0) -%}
+{%- for room in heard -%}
+{%- set need = (2 if room.co2 is number and room.co2 >= 975 else 0) + (1 if room.humidity is number and room.humidity >= 65 else 0) -%}
+{%- if need > ns.worst %}{% set ns.top = room %}{% set ns.worst = need %}{% endif -%}
+{%- endfor -%}
+{%- set top = ns.top -%}
+{%- if top -%}
+{%- if top.temperature is number %}{{ top.temperature|degrees }}
+{%- elif top.humidity is number %}{{ top.humidity|number(0) }}%
+{%- elif top.co2 is number %}{{ ((top.co2 / 50)|round * 50)|number(0) }} ppm
+{%- else %}{{ top.pm25|number(0) }} µg/m³{% endif %}
+{{ top.name }}{% if ns.worst %}: {{ t("open") }}{% elif top.humidity is number and top.temperature is number %}, {{ top.humidity|number(0) }}%{% endif %}
+{%- endif -%}

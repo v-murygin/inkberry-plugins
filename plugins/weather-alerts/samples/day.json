@@ -1,0 +1,53 @@
+{
+  "now": "2027-01-01T03:30:00Z",
+  "time_zone": "America/Los_Angeles",
+  "settings": {
+    "calm": true,
+    "town": "Barstow, California"
+  },
+  "data": {
+    "alerts": {
+      "alerts": [
+        {
+          "event": {
+            "en": "Flood Warning"
+          },
+          "from": "2027-01-02T00:00:00Z",
+          "kind": "flood",
+          "step": 3,
+          "text": {
+            "en": "Major flooding is forecast after 8AM PST on January 2nd"
+          },
+          "until": "2027-01-04T12:00:00Z"
+        },
+        {
+          "event": {
+            "en": "Flood Watch"
+          },
+          "from": "2026-12-31T17:59:00Z",
+          "kind": "flood",
+          "step": 3,
+          "text": {
+            "en": "Flooding caused by excessive rainfall continues to be possible."
+          },
+          "until": "2027-01-02T12:00:00Z"
+        },
+        {
+          "event": {
+            "en": "Wind Advisory"
+          },
+          "from": "2027-01-02T06:00:00Z",
+          "kind": "wind",
+          "step": 2,
+          "text": {
+            "en": "Southwest winds 25 to 35 mph with gusts up to 55 mph expected."
+          },
+          "until": "2027-01-03T00:00:00Z"
+        }
+      ],
+      "holds": "2027-01-01T06:31:10Z",
+      "service": "nws",
+      "town": "Barstow, California"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Güneş enerjisi",
+  "about": "Güneş panellerinizin şu an ve bugün ürettiği, batarya ve şebeke; evdeki Fronius’tan veya SolarEdge’den.",
+  "another": "Başka bir çatı",
+  "now": "şu an güneşten",
+  "made": "bugün üretildi",
+  "charge": "bataryada",
+  "today": "Bugün üretilen",
+  "own": "Öz yeterlilik",
+  "home": "Ev",
+  "battery": "Batarya",
+  "charging": "şarj oluyor",
+  "giving": "veriyor",
+  "rest": "beklemede",
+  "full": "dolu",
+  "to_grid": "Şebekeye",
+  "from_grid": "Şebekeden",
+  "kw": "kW",
+  "kwh": "kWh",
+  "refresh": "Yenile",
+  "maker": { "fronius": "Fronius, evden sorulur", "solaredge": "SolarEdge, web sitesinden" },
+  "label": {
+    "maker": "İnvertörünüz",
+    "address": "Fronius: invertörün adresi, örneğin http://192.168.1.30",
+    "key": "SolarEdge: API anahtarı",
+    "site": "SolarEdge: birden çok tesis varsa tesis numarası"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Fête du jour",
+  "about": "À qui souhaiter bonne fête aujourd’hui et demain, dans l’un de 19 pays.",
+  "another": "Fêtes d’ailleurs",
+  "refresh": "Actualiser",
+  "label": {
+    "country": "Pays"
+  },
+  "country": {
+    "panel": "Celui du panneau",
+    "at": "Autriche",
+    "bg": "Bulgarie",
+    "hr": "Croatie",
+    "cz": "Tchéquie",
+    "dk": "Danemark",
+    "ee": "Estonie",
+    "fi": "Finlande",
+    "fr": "France",
+    "de": "Allemagne",
+    "gr": "Grèce",
+    "hu": "Hongrie",
+    "it": "Italie",
+    "lv": "Lettonie",
+    "lt": "Lituanie",
+    "pl": "Pologne",
+    "sk": "Slovaquie",
+    "es": "Espagne",
+    "se": "Suède",
+    "us": "États-Unis"
+  },
+  "tomorrow": "Demain",
+  "none": "Pas de fête aujourd’hui"
+}

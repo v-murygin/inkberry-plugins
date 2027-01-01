@@ -1,0 +1,24 @@
+{
+  "name": "Filament makaraları",
+  "about": "3B yazıcınızın hangi makaraları bitmek üzere: malzeme, renk ve kalan gram, Spoolman’den.",
+  "another": "Diğer makaralar",
+  "refresh": "Yenile",
+  "more": "Devamı",
+  "total_one": "{{count}} makara",
+  "total_other": "{{count}} makara",
+  "few_one": "makarada {{grams}} g’dan az kaldı",
+  "few_other": "makarada {{grams}} g’dan az kaldı",
+  "grams": "{{g}} g",
+  "colour": {
+    "black": "siyah", "white": "beyaz", "grey": "gri", "brown": "kahverengi", "beige": "bej", "red": "kırmızı",
+    "orange": "turuncu", "yellow": "sarı", "green": "yeşil", "turquoise": "turkuaz", "blue": "mavi",
+    "purple": "mor", "pink": "pembe", "clear": "şeffaf", "several": "çok renkli"
+  },
+  "show": { "low": "Yalnızca bitmek üzere olanlar", "all": "Tüm makaralar" },
+  "low": { "100": "100 g", "200": "200 g", "300": "300 g", "500": "500 g" },
+  "label": {
+    "address": "Spoolman adresi, örneğin http://192.168.1.5:7912",
+    "show": "Hangi makaralar",
+    "low": "Bitmek üzere sayılan sınır"
+  }
+}

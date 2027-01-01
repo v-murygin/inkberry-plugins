@@ -1,0 +1,37 @@
+{
+  "name": "KI-Text",
+  "about": "Eine Frage für die Familie, ein Gedanke, ein Gedicht oder was du willst, jeden Tag neu von einer KI. Braucht einen Schlüssel oder ein Modell zu Hause.",
+  "another": "Noch ein KI-Text",
+  "next": "Neuer Text",
+  "by": "von KI geschrieben",
+  "title": {
+    "question": "Frage des Tages",
+    "thought": "Gedanke des Tages",
+    "poem": "Gedicht",
+    "joke": "Witz",
+    "fact": "Schon gewusst?",
+    "own": "Für heute"
+  },
+  "what": {
+    "question": "Eine Frage für die Familie",
+    "thought": "Ein Gedanke für den Tag",
+    "poem": "Ein Gedicht",
+    "joke": "Ein Witz",
+    "fact": "Ein Fakt",
+    "own": "Was ich unten wünsche"
+  },
+  "service": {
+    "gemini": "Google Gemini, auch kostenlos",
+    "openai": "OpenAI",
+    "anthropic": "Anthropic",
+    "other": "Ein anderer, oder Ollama zu Hause"
+  },
+  "label": {
+    "what": "Was geschrieben werden soll",
+    "words": "Dein eigener Wunsch, falls oben gewählt",
+    "service": "Wer schreibt",
+    "key": "API-Schlüssel. Ollama zu Hause braucht keinen",
+    "model": "Modell. Nur für einen anderen Dienst nötig",
+    "address": "Adresse, nur für einen anderen Dienst"
+  }
+}

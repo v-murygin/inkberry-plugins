@@ -1,0 +1,66 @@
+{
+  "name": "Gebedstijden",
+  "about": "Het volgende gebed en de vijf tijden van de dag in je plaats, met de islamitische datum.",
+  "another": "Gebedstijden elders",
+  "prayer": {
+    "fajr": "Fadjr",
+    "sunrise": "Zonsopkomst",
+    "dhuhr": "Dhuhr",
+    "asr": "Asr",
+    "maghrib": "Maghrib",
+    "isha": "Isha"
+  },
+  "hijri": {
+    "before": "Een dag eerder",
+    "same": "Umm al-Qura",
+    "after": "Een dag later"
+  },
+  "date": "{{day}} {{month}} {{year}}",
+  "month": {
+    "1": "Moharram",
+    "2": "Safar",
+    "3": "Rabi al-awwal",
+    "4": "Rabi al-thani",
+    "5": "Djoemada al-oela",
+    "6": "Djoemada al-achira",
+    "7": "Radjab",
+    "8": "Sjabaan",
+    "9": "Ramadan",
+    "10": "Sjawwal",
+    "11": "Dhoe al-qada",
+    "12": "Dhoe al-hidjja"
+  },
+  "label": {
+    "method": "Methode",
+    "asr": "Asr",
+    "night": "Fadjr en Isha waar het niet donker wordt",
+    "hijri": "Islamitische datum"
+  },
+  "method": {
+    "mwl": "Islamitische Wereldliga",
+    "isna": "Noord-Amerika (ISNA)",
+    "egypt": "Egypte, landmeetkundige dienst",
+    "makkah": "Umm al-Qura, Mekka",
+    "karachi": "Universiteit van Karachi",
+    "turkey": "Turkije (Diyanet)",
+    "malaysia": "Maleisië (JAKIM)",
+    "singapore": "Singapore (MUIS)",
+    "indonesia": "Indonesië (Kemenag)",
+    "dubai": "Dubai",
+    "kuwait": "Koeweit",
+    "qatar": "Qatar",
+    "morocco": "Marokko",
+    "france": "Frankrijk, 12 graden",
+    "russia": "Rusland, 16 en 15 graden",
+    "tehran": "Teheran, Instituut voor Geofysica"
+  },
+  "asr": {
+    "standard": "Sjafiieten, malikieten, hanbalieten",
+    "hanafi": "Hanafieten"
+  },
+  "night": {
+    "angle": "Een deel van de nacht volgens de hoek",
+    "seventh": "Een zevende van de nacht",
+    "middle": "Tot het midden van de nacht"
+  }
+}

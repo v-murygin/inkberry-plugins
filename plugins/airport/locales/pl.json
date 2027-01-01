@@ -1,0 +1,39 @@
+{
+  "name": "Tablica lotniska",
+  "about": "Odloty lub przyloty: godzina, miasto, wyjście, opóźnienia i odwołania. Norwegia bez klucza, gdzie indziej z własnym darmowym.",
+  "another": "Inne lotnisko",
+  "label": {
+    "airport": "Kod lotniska, np. OSL lub FRA",
+    "direction": "Co pokazywać",
+    "service": "Usługa",
+    "key": "Klucz AeroDataBox (RapidAPI) lub FlightAware"
+  },
+  "direction": {
+    "departures": "Odloty",
+    "arrivals": "Przyloty"
+  },
+  "service": {
+    "avinor": "Avinor: Norwegia, za darmo, bez klucza",
+    "aerodatabox": "AeroDataBox: cały świat, darmowy klucz, co 4 godziny",
+    "aerodatabox-pro": "AeroDataBox z planem Pro: co 20 minut",
+    "flightaware": "FlightAware: cały świat, co 45 minut"
+  },
+  "title": {
+    "departures": "Odloty {{name}}",
+    "arrivals": "Przyloty {{name}}"
+  },
+  "source": {
+    "avinor": "Flydata fra Avinor",
+    "aerodatabox": "AeroDataBox",
+    "aerodatabox-pro": "AeroDataBox",
+    "flightaware": "FlightAware"
+  },
+  "gate": "Wyjście {{name}}",
+  "belt": "Taśma {{name}}",
+  "late": "opóźniony",
+  "early": "wcześniej",
+  "now": "teraz {{time}}",
+  "cancelled": "Odwołany",
+  "later": "Później",
+  "earlier": "Wcześniej"
+}

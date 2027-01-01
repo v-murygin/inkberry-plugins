@@ -1,0 +1,46 @@
+{
+  "name": "Dépenses en IA",
+  "about": "Ce que vous avez dépensé ce mois en IA, ou la part utilisée d’un abonnement Claude ou Codex. Il faut une clé admin ou un petit fichier chez soi.",
+  "another": "Autres dépenses en IA",
+  "refresh": "Actualiser",
+  "spent": "dépensés ce mois-ci",
+  "today": "Aujourd’hui",
+  "week": "Cette semaine",
+  "tokens": "Jetons",
+  "left": "Reste",
+  "left_of": "Reste {{left}} sur {{limit}}",
+  "thousand": "{{n}} k",
+  "million": "{{n}} M",
+  "billion": "{{n}} Md",
+  "used": "utilisé",
+  "hours_one": "{{count}} heure",
+  "hours_many": "{{count}} d’heures",
+  "hours_other": "{{count}} heures",
+  "days_one": "{{count}} jour",
+  "days_many": "{{count}} de jours",
+  "days_other": "{{count}} jours",
+  "weekly": "Semaine",
+  "until": "repart {{when}}",
+  "not_begun": "pas commencé",
+  "summary": "{{today}} aujourd’hui",
+  "service": {
+    "anthropic": "Anthropic, les dépenses",
+    "openai": "OpenAI, les dépenses",
+    "openrouter": "OpenRouter, les dépenses",
+    "claude": "Claude, limites d’un abonnement",
+    "codex": "Codex, limites d’un abonnement"
+  },
+  "title": {
+    "anthropic": "Anthropic",
+    "openai": "OpenAI",
+    "openrouter": "OpenRouter",
+    "claude": "Claude",
+    "codex": "Codex"
+  },
+  "label": {
+    "service": "Quoi afficher",
+    "key": "Clé. Anthropic et OpenAI demandent une clé admin",
+    "address": "Adresse du fichier, seulement pour un abonnement"
+  },
+  "minutes": "{{n}} minutes"
+}

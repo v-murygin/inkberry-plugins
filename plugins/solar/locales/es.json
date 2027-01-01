@@ -1,0 +1,28 @@
+{
+  "name": "Energía solar",
+  "about": "Lo que dan tus paneles solares ahora y hoy, la batería y la red, con Fronius en casa o SolarEdge.",
+  "another": "Otro tejado",
+  "now": "del sol ahora",
+  "made": "producidos hoy",
+  "charge": "en la batería",
+  "today": "Producido hoy",
+  "own": "Autoabastecido",
+  "home": "Casa",
+  "battery": "Batería",
+  "charging": "carga",
+  "giving": "entrega",
+  "rest": "en reposo",
+  "full": "llena",
+  "to_grid": "A la red",
+  "from_grid": "De la red",
+  "kw": "kW",
+  "kwh": "kWh",
+  "refresh": "Actualizar",
+  "maker": { "fronius": "Fronius, consultado en casa", "solaredge": "SolarEdge, a través de su web" },
+  "label": {
+    "maker": "Tu inversor",
+    "address": "Fronius: dirección del inversor, como http://192.168.1.30",
+    "key": "SolarEdge: clave de API",
+    "site": "SolarEdge: número de la instalación, si tienes varias"
+  }
+}

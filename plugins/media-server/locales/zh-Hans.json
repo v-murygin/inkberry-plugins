@@ -1,0 +1,24 @@
+{
+  "name": "媒体服务器",
+  "about": "你自己的Jellyfin、Plex或Navidrome上新增或正在播放的内容，附封面。",
+  "another": "另一个媒体服务器",
+  "new": "最近添加",
+  "playing": "正在播放",
+  "also": "其他新增",
+  "episode": "第{{season}}季第{{episode}}集",
+  "one": "新的一集",
+  "episodes_other": "{{count}}集更新",
+  "refresh": "刷新",
+  "server": {
+    "jellyfin": "Jellyfin",
+    "plex": "Plex",
+    "navidrome": "Navidrome或其他Subsonic服务器"
+  },
+  "label": {
+    "server": "你的服务器",
+    "address": "带http://或https://的地址，例如http://192.168.1.10:8096",
+    "key": "Jellyfin：API密钥。Plex：令牌。Navidrome：密码",
+    "user": "用户名，仅Navidrome需要",
+    "playing": "显示正在播放的内容"
+  }
+}

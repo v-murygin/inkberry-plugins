@@ -1,0 +1,23 @@
+{
+  "name": "Канал на YouTube",
+  "about": "Подписчики, просмотры и новое видео канала на YouTube. Нужен бесплатный ключ от Google.",
+  "another": "Другой канал",
+  "subscribers_one": "подписчик",
+  "subscribers_few": "подписчика",
+  "subscribers_many": "подписчиков",
+  "subscribers_other": "подписчика",
+  "all_views_one": "просмотр",
+  "all_views_few": "просмотра",
+  "all_views_many": "просмотров",
+  "all_views_other": "просмотра",
+  "views": "Просмотры",
+  "videos": "Видео",
+  "likes": "Лайки",
+  "newest": "Новое видео",
+  "refresh": "Обновить",
+  "unit": { "thousand": "{{n}} тыс.", "million": "{{n}} млн", "billion": "{{n}} млрд" },
+  "label": {
+    "key": "Ключ для YouTube Data API v3",
+    "channel": "Канал, например @YouTube"
+  }
+}

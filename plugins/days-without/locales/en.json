@@ -1,0 +1,21 @@
+{
+  "name": "Days without",
+  "about": "How many days have passed without something or since something, with a record and a button that starts again.",
+  "another": "Another count",
+  "label": {
+    "title": "After the number of days, such as: without smoking",
+    "date": "The first day"
+  },
+  "again": "Start again",
+  "undo": "Undo",
+  "days_one": "day {{title}}",
+  "days_other": "days {{title}}",
+  "count_one": "{{count}} day",
+  "count_other": "{{count}} days",
+  "since": "Since",
+  "record": "Record",
+  "new_record": "A new record",
+  "ask": "Start again?",
+  "once_more": "Press the same button once more, and the count begins at 0. Otherwise nothing changes.",
+  "choose": "Choose the first day on the page of this plugin"
+}

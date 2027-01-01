@@ -1,4 +1,4 @@
-{%- set is_portrait = panel.height > panel.width -%}
+{%- set is_portrait = panel.height >= panel.width -%}
 {%- set today = data.words.days|selectattr("date", "le", day(0))|list|last -%}
 {%- if today -%}
 {%- set kinds = ["adj", "adv", "conj", "interj", "n", "phrase", "prep", "pron", "proper n", "proverb", "v"] -%}

@@ -1,0 +1,77 @@
+id = "school-menu"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "calendar"
+looks = ["calendar", "colour", "board"]
+update = "6h"
+sites = ["*.api.nutrislice.com", "menus.healthepro.com"]  # with Nutrislice, every district has a host of its own
+
+[credit]
+name = "Nutrislice and Health-e Pro"
+url = "https://nutrislice.com/"
+
+[[settings]]
+key = "from"
+label = "t:label.from"
+type = "choice"
+options = ["page", "own"]
+default = "page"
+
+[[settings]]
+key = "page"
+label = "t:label.page"
+type = "text"
+default = ""
+
+[[settings]]
+key = "mon"
+label = "t:label.mon"
+type = "text"
+default = ""
+
+[[settings]]
+key = "tue"
+label = "t:label.tue"
+type = "text"
+default = ""
+
+[[settings]]
+key = "wed"
+label = "t:label.wed"
+type = "text"
+default = ""
+
+[[settings]]
+key = "thu"
+label = "t:label.thu"
+type = "text"
+default = ""
+
+[[settings]]
+key = "fri"
+label = "t:label.fri"
+type = "text"
+default = ""
+
+[[settings]]
+key = "sat"
+label = "t:label.sat"
+type = "text"
+default = ""
+
+[[sources]]
+name = "menu"
+load = "load.js"
+every = "12h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

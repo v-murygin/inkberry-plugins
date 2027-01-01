@@ -1,0 +1,19 @@
+{
+  "name": "Achtergrondfoto",
+  "about": "Elke dag een mooie foto bij het thema dat je kiest: bergen, bloemen, vogels, ruimte.",
+  "another": "Ander thema",
+  "label": { "theme": "Thema", "every": "Een nieuwe foto" },
+  "theme": {
+    "mountains": "Bergen",
+    "water": "Zee, meren en watervallen",
+    "forests": "Bossen",
+    "flowers": "Bloemen",
+    "birds": "Vogels",
+    "castles": "Kastelen",
+    "winter": "Winter",
+    "sunsets": "Zonsondergangen",
+    "space": "Ruimte"
+  },
+  "every": { "hour": "Elk uur", "day": "Eén keer per dag" },
+  "next": "Volgende foto"
+}

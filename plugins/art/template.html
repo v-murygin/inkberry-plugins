@@ -1,0 +1,56 @@
+{#- The work keeps its shape as far as it can: the words stand below it or, on a wide panel, beside it. -#}
+{%- set work = data.work -%}
+{%- if work and work.picture -%}
+{%- set W = panel.width -%}
+{%- set H = panel.height -%}
+{%- set is_portrait = H >= W -%}
+{%- set rem = W / 48 if is_portrait else [W / 80, H / 45]|min -%}
+{%- set shape = work.width / work.height -%}
+{%- set is_beside = not is_portrait and shape < 1.9 -%}
+{%- set high = [W / shape, H - (17 if is_portrait else 9) * rem]|min -%}
+{%- set wide = [H * shape, W - 22 * rem]|min -%}
+{%- set room = (W - wide if is_beside else H - high) / rem -%}
+{#- A little may be cut off at the edges, but no more. -#}
+{%- set left = [high * shape / W, W / shape / high]|min if not is_beside else [wide / H / shape, H * shape / wide]|min -%}
+{%- set fit = "cover" if left > 0.88 and not work.about else "contain" -%}
+{%- set is_board = theme == "board" -%}
+{%- set is_line = not is_beside and room < 13 -%}
+{%- set is_tight = not is_beside and room < 24 -%}
+{%- set is_long = work.title|length > 60 -%}
+{#- The longest word has to fit beside the picture. -#}
+{%- set widest = ((room if is_beside else W / rem) - 4.8) / 0.68 / work.title|split(" ")|map("length")|max -%}
+{%- set size = (2.6 if is_tight and is_long and is_board else 3 if is_line or is_long else 5 if is_portrait and room > 24 else 3.8 if is_beside else 3.6) -%}
+{%- set size = [[size, widest]|min, 2.4]|max * (1.2 if is_board else 1) -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+body { flex-direction: {{ "row" if is_beside else "column" }}; }
+img { flex: none; object-fit: {{ fit }}; {% if is_beside %}width: {{ wide }}px; height: 100%;{% else %}width: 100%; height: {{ high }}px;{% endif %} }
+.words { flex: 1; min-width: 0; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; padding: 1rem 2.4rem; }
+.title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 1 if is_line else 7 if is_beside else 2 if is_tight else 4 }}; overflow: hidden; overflow-wrap: anywhere; font-size: {{ size }}rem; line-height: 1.25; font-weight: 700; }
+.by { flex: none; margin-top: {{ ".2rem" if is_line else ".6rem" if is_tight else "1.4rem" }}; font-size: {{ (3 if is_portrait and room > 24 else 2.4) * (1.2 if is_board else 1) }}rem; line-height: 1.3; overflow-wrap: anywhere; }
+.date { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.museum { flex: none; margin-top: {{ ".2rem" if is_line else ".6rem" if is_tight else "1.4rem" }}; font-size: {{ 2.2 if is_board else 1.8 }}rem; line-height: 1.3; }
+</style>
+</head>
+<body>
+<img src="{{ work.picture }}">
+<div class="words">
+  <div class="title">{{ work.title }}</div>
+  {%- if is_line %}
+  <div class="by date">{{ [work.artist, work.date, t("museum." ~ settings.museum)]|select|join(" · ") }}</div>
+  {%- else %}
+  {%- if is_tight %}
+  <div class="by date">{{ [work.artist, work.date]|select|join(", ") }}</div>
+  {%- else %}
+  {% if work.artist %}<div class="by date">{{ work.artist }}</div>{% endif %}
+  {% if work.date %}<div class="by date"{% if work.artist %} style="margin-top: 0"{% endif %}>{{ work.date }}</div>{% endif %}
+  {%- endif %}
+  <div class="museum">{{ t("museum." ~ settings.museum) }}</div>
+  {%- endif %}
+</div>
+</body>
+</html>
+{%- endif -%}

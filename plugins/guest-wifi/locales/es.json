@@ -1,0 +1,15 @@
+{
+  "name": "Wifi para invitados",
+  "about": "Un código QR con el que tus invitados entran en tu wifi, o uno para cualquier texto o enlace.",
+  "another": "Otro código",
+  "code": "Código QR",
+  "wifi": "Apunta con la cámara del teléfono al código para conectarte.",
+  "text": "Apunta con la cámara del teléfono al código.",
+  "label": {
+    "kind": "Qué contiene el código",
+    "network": "Nombre de la wifi",
+    "password": "Contraseña de la wifi",
+    "text": "Texto o enlace, si has elegido eso"
+  },
+  "kind": { "wifi": "Wi-Fi", "text": "Un texto o un enlace" }
+}

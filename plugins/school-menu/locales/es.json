@@ -1,0 +1,20 @@
+{
+  "name": "Menú escolar",
+  "about": "Qué hay de comer en el colegio hoy y mañana. Lo busca en muchos colegios de EE. UU. o muestra tu propia semana.",
+  "another": "Otro colegio",
+  "refresh": "Actualizar",
+  "today": "Hoy",
+  "tomorrow": "Mañana",
+  "with": "con",
+  "label": {
+    "from": "De dónde sale el menú",
+    "page": "Dirección de su página de menú, como https://….nutrislice.com/menu/… o https://menus.healthepro.com/…",
+    "mon": "Menú propio: lunes, como Pasta, ensalada",
+    "tue": "Martes",
+    "wed": "Miércoles",
+    "thu": "Jueves",
+    "fri": "Viernes",
+    "sat": "Sábado"
+  },
+  "from": { "page": "La página de menú del colegio", "own": "Lo que escribo para cada día" }
+}

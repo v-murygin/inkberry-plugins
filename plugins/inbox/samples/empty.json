@@ -1,0 +1,14 @@
+{
+  "now": "2026-12-30T16:20:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "stay": "12h",
+    "topic": "a-long-name-that-nobody-guesses"
+  },
+  "data": {
+    "inbox": {
+      "messages": [],
+      "tables": []
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{#- When it is dark and how full the moon is in large letters. Below it the night as a line of time, with a bar for each planet. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set sky = result -%}
+{%- set light = "#ff0" if panel.color else "#fff" -%}
+{#- Five or six lines and a shower below them leave less for the rest. -#}
+{%- set many = sky.planets|length + 1 -%}
+{%- set is_full = is_square or many > (3 if sky.shower else 4) -%}
+{%- set bar = "2.6rem" if is_portrait and many > 5 and theme == "board" else "2.5rem" if not is_portrait and (many > 5 or (theme == "board" and many > 3)) else "3.2rem" if is_full else "3.4rem" -%}
+{%- macro span(its) -%}
+  {%- if its.at_dusk and its.at_dawn -%}{{ t("all") }}
+  {%- elif its.at_dusk -%}{{ t("until", time=its.to|time) }}
+  {%- elif its.at_dawn -%}{{ t("from", time=its.from|time) }}
+  {%- else -%}{{ its.from|time }} – {{ its.to|time }}{%- endif -%}
+{%- endmacro -%}
+{#- Where it stands at the beginning and at the end, in the bar or beside it. -#}
+{%- macro ways(list) -%}
+  {%- set first, last = list[0]|compass, list[2]|compass -%}
+  <span>{{ first }}</span>{% if last != first %}<svg viewBox="0 0 20 10"><path d="M1 5H18M13 1L18 5L13 9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>{{ last }}</span>{% endif %}
+{%- endmacro -%}
+{%- macro next() -%}
+  <div class="row"><span>{{ t("next", name=t("shower." ~ sky.next.name)) }}</span><em>{{ sky.next.evening|date("day_month") }}</em></div>
+{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.top { flex: none; display: flex; align-items: center; column-gap: 3rem; margin: 1.6rem var(--side) 1.4rem; }
+.dark { flex: 1; min-width: 0; font-size: {{ "3.6rem" if theme == "board" else "3rem" }}; font-weight: 600; line-height: 1.2; }
+.dark b { display: block; margin-top: .4rem; font-size: {{ "9.5rem" if theme == "board" else "7.4rem" }}; font-weight: 800; line-height: 1.05; white-space: nowrap; text-fit: shrink; }
+.moon { flex: none; display: flex; align-items: center; column-gap: 1.6rem; font-size: {{ "3.4rem" if theme == "board" else "2.8rem" }}; font-weight: 600; line-height: 1.2; }
+.moon svg { flex: none; width: 11rem; height: 11rem; }
+{% if is_full %}
+.top { margin: 1rem var(--side) .8rem; }
+.dark b { margin-top: 0; font-size: {{ "8rem" if theme == "board" else "6.4rem" }}; }
+.moon svg { width: 9rem; height: 9rem; }
+{% endif %}
+.moon b { display: block; font-size: {{ "5.4rem" if theme == "board" else "4.4rem" }}; }
+.sheet { min-height: 0; margin-top: 0; {% if theme != "colour" %}border-top: .2rem solid var(--ink);{% endif %} }
+.lines { flex: 1; min-height: 0; display: flex; flex-direction: column; margin: .6rem var(--side) 0; }
+.line-of { flex: 1; max-height: {{ 9 if is_portrait else 6.4 }}rem; min-height: 0; display: flex; align-items: center; column-gap: 1.6rem; font-size: {{ ("3rem" if theme == "board" else "2.5rem") if many > 5 and not is_portrait else "3.8rem" if theme == "board" else "3rem" }}; line-height: 1; white-space: nowrap; }
+.line-of b { flex: none; width: {{ "13rem" if theme == "board" else "14rem" }}; text-fit: shrink; }
+.line-of em { flex: none; width: 19rem; text-align: right; font-weight: 600; text-fit: shrink; }
+.track { flex: 1; min-width: 0; position: relative; height: {{ bar }}; }
+.track::before { content: ""; position: absolute; left: 0; right: 0; top: calc({{ bar }} / 2 - .1rem); height: .2rem; background: var(--ink); }
+.bar { position: absolute; top: 0; height: {{ bar }}; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; padding: 0 .8rem; background: var(--ink); color: var(--paper); font-size: {{ "3rem" if theme == "board" else "2.4rem" }}; font-weight: 700; line-height: 1; }
+.bar.up { background: {{ light }}; border: .3rem solid var(--ink); }
+.beside { position: absolute; top: 0; height: {{ bar }}; display: flex; align-items: center; column-gap: .6rem; padding: 0 .8rem; background: var(--paper); font-size: {{ "3rem" if theme == "board" else "2.4rem" }}; font-weight: 700; line-height: 1; }
+.bar svg, .beside svg { flex: none; width: 2.4rem; height: 1.2rem; }
+.hours { flex: none; display: flex; align-items: center; column-gap: 1.6rem; height: 2.8rem; font-size: {{ "2.4rem" if theme == "board" else "1.9rem" }}; white-space: nowrap; }
+.hours .before { flex: none; width: {{ "13rem" if theme == "board" else "14rem" }}; }
+.hours .after { flex: none; width: 19rem; }
+.hours .track { height: 2.4rem; }
+.hours .track::before { display: none; }
+.hours span { position: absolute; top: 0; transform: translateX(-50%); line-height: 2.4rem; }
+.row { height: 5rem; font-size: {{ "3.8rem" if theme == "board" else "2.9rem" }}; }
+.row span, .row em { line-height: 1.2; }
+.row span { font-weight: 700; text-fit: shrink; }
+.row.on { height: 6rem; }
+.row.on span { flex: none; }
+.row.on em { flex: 1; min-width: 0; text-align: right; text-fit: shrink; }
+.moon i { font-style: normal; }
+.none { flex: 1; display: flex; align-items: center; font-size: {{ "4.4rem" if theme == "board" else "3.6rem" }}; font-weight: 700; }
+.day { flex: 1; }
+.day svg { flex: none; width: 20rem; height: 20rem; }
+.day + .sheet { flex: none; }
+.day + .sheet .row { border-top: 0; }
+{% if is_portrait %}
+.top { display: block; }
+.day { display: flex; flex-direction: column-reverse; align-items: flex-start; justify-content: center; row-gap: 5rem; }
+.day .dark { flex: none; }
+.dark b { font-size: {{ "8.8rem" if theme == "board" else "7rem" }}; }
+.moon { margin-top: 1.6rem; }
+{% if is_full %}
+.top { position: relative; }
+.dark { line-height: 5.4rem; }
+.dark b { line-height: 1.05; }
+.dim span { display: flex; align-items: center; height: 5.4rem; margin-right: 13rem; font-size: {{ "3.2rem" if theme == "board" else "2.4rem" }}; line-height: 1.1; }
+.moon { position: absolute; top: 0; right: 0; margin: 0; }
+.moon svg { width: 5.4rem; height: 5.4rem; }
+.moon i { display: none; }
+.moon b { font-size: {{ "4rem" if theme == "board" else "3.2rem" }}; }
+{% endif %}
+.line-of { flex-wrap: wrap; justify-content: space-between; align-content: center; row-gap: .4rem; }
+.line-of b, .line-of em { width: auto; line-height: 1; }
+{% if many > 5 and theme == "board" %}.line-of { font-size: 3.2rem; row-gap: .2rem; }{% endif %}
+.track { flex: none; width: 100%; }
+.hours .before, .hours .after { display: none; }
+.row.on { height: auto; flex-wrap: wrap; row-gap: .2rem; padding-top: .8rem; padding-bottom: .8rem; }
+.row.on span { flex: none; max-width: 100%; }
+.row.on em { flex: none; width: 100%; text-align: left; white-space: normal; line-height: 1.2; }
+{% if is_square %}
+.line-of { flex-wrap: nowrap; }
+.track, .hours { display: none; }
+.row.on { height: 5.6rem; flex-wrap: nowrap; padding-top: 0; padding-bottom: 0; }
+.row.on em { flex: 1; width: auto; text-align: right; font-size: {{ "2.8rem" if theme == "board" else "2.2rem" }}; line-height: 1; }
+.day { row-gap: 2.4rem; }
+.day svg { width: 15rem; height: 15rem; }
+{% endif %}
+{% endif %}
+</style>
+</head>
+<body{% if panel.color and theme != "board" %} style="--field: #00f; --mark: #00f"{% endif %}>
+<header class="header"><b>{{ t("title") }}</b><span>{{ sky.evening|date("short") }}</span></header>
+{%- if not sky.night %}
+<section class="top day">
+  <div class="dark">{{ t("sun") }}<b>{{ t("bright") }}</b></div>
+  <svg viewBox="-50 -50 100 100"><circle r="24" fill="{{ light }}" stroke="currentColor" stroke-width="3"/><path d="M0-34V-46M0 34V46M-34 0H-46M34 0H46M24-24L33-33M-24-24L-33-33M24 24L33 33M-24 24L-33 33" stroke="currentColor" stroke-width="5"/></svg>
+</section>
+{%- if sky.next %}
+<section class="sheet">{{ next() }}</section>
+{%- endif %}
+{%- else %}
+<section class="top">
+  <div class="dark{% if not sky.dark %} dim{% endif %}">
+    {%- if sky.is_endless and sky.dark and sky.dark.bar[1] - sky.dark.bar[0] > 99 %}{{ t("sunless") }}<b>{{ t("always") }}</b>
+    {%- elif sky.dark %}{{ t("dark") }}<b>{{ sky.dark.from|time }} – {{ sky.dark.to|time }}</b>
+    {%- else %}<span>{{ t("sun_stays") }}</span><b>{{ t("dim") }}</b>{% endif -%}
+  </div>
+  <div class="moon">
+    <svg viewBox="-106 -106 212 212">
+      <g{% if sky.moon.south %} transform="rotate(180)"{% endif %}><circle r="100" fill="{{ light }}"/><path d="{{ sky.moon.shadow }}" fill="#000"/></g>
+      <circle r="102" fill="none" stroke="{{ "#000" if theme == "calendar" else "#fff" }}" stroke-width="6"/>
+    </svg>
+    <div><i>{{ t("moon") }}</i><b>{{ sky.moon.lit }}%</b></div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="lines">
+    {%- for its in sky.planets %}
+    {%- set from, to = its.bar[0], its.bar[1] %}
+    <div class="line-of"><b>{{ t("planet." ~ its.name) }}</b>
+      {%- if is_portrait %}<em>{{ span(its) }}</em>{% endif -%}
+      <div class="track"><div class="bar" style="left: {{ from }}%; width: {{ to - from }}%">{% if to - from >= 38 %}{{ ways(its.ways) }}{% endif %}</div>
+      {%- if to - from < 38 %}<div class="beside" style="{{ "left: " ~ to ~ "%" if to < 62 else "right: " ~ (100 - from) ~ "%" }}">{{ ways(its.ways) }}</div>{% endif -%}</div>
+      {%- if not is_portrait %}<em>{{ span(its) }}</em>{% endif -%}
+    </div>
+    {%- endfor %}
+    {%- if not sky.planets %}
+    <div class="none">{{ t("none") }}</div>
+    {%- endif %}
+    {%- set ups = sky.moon.ups %}
+    <div class="line-of"><b>{{ t("moon") }}</b>
+      {%- set when = t("all") if ups|length == 1 and sky.moon.at_dusk and sky.moon.at_dawn else t("down") if not ups else t("until", time=ups[0].to|time) if sky.moon.at_dusk else t("from", time=ups[0].from|time) if sky.moon.at_dawn else ups[0].from|time ~ " – " ~ ups[0].to|time %}
+      {%- if is_portrait %}<em>{{ when }}</em>{% endif -%}
+      <div class="track">{% for its in ups %}<div class="bar up" style="left: {{ its.bar[0] }}%; width: {{ its.bar[1] - its.bar[0] }}%"></div>{% endfor %}</div>
+      {%- if not is_portrait %}<em>{{ when }}</em>{% endif -%}
+    </div>
+    <div class="hours"><i class="before"></i><div class="track">{% for hour, at in sky.hours %}{% if 4 <= at <= 96 %}<span style="left: {{ at }}%">{{ hour|time }}</span>{% endif %}{% endfor %}</div><i class="after"></i></div>
+  </div>
+  {%- if sky.shower %}
+  <div class="row on"><span>{{ t("shower." ~ sky.shower.name) }}</span><em>{{ t("near", time=sky.shower.best|time) if is_square else t("moonlit", time=sky.shower.best|time) if sky.shower.is_moonlit else t("most", count=sky.shower.count, time=sky.shower.best|time) if sky.shower.count else t("near", time=sky.shower.best|time) }}</em></div>
+  {%- endif %}
+  {%- if sky.next and (sky.planets|length < 5 or is_portrait) %}
+  {{ next() }}
+  {%- endif %}
+</section>
+{%- endif %}
+</body>
+</html>

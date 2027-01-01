@@ -1,0 +1,88 @@
+{
+  "now": "2026-12-31T21:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "list": "best"
+  },
+  "data": {
+    "stories": {
+      "stories": [
+        {
+          "title": "Ladybird is now available for Windows",
+          "points": 1265,
+          "comments": 594
+        },
+        {
+          "title": "How LLMs work, an intuitive and visual guide",
+          "points": 1128,
+          "comments": 241
+        },
+        {
+          "title": "Tell HN: Happy New Year",
+          "points": 737,
+          "comments": 251
+        },
+        {
+          "title": "Cryptographic Algorithm Transitions",
+          "points": 697,
+          "comments": 439
+        },
+        {
+          "title": "Down the USB-C rabbit hole",
+          "points": 509,
+          "comments": 313
+        },
+        {
+          "title": "RSS is the modern web at a more sensible pace",
+          "points": 477,
+          "comments": 207
+        },
+        {
+          "title": "A list of websites that are closed for the holidays",
+          "points": 390,
+          "comments": 236
+        },
+        {
+          "title": "Beating Neural Nets with Code",
+          "points": 327,
+          "comments": 100
+        },
+        {
+          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "points": 274,
+          "comments": 86
+        },
+        {
+          "title": "What Do People Do All Day?",
+          "points": 254,
+          "comments": 213
+        },
+        {
+          "title": "Why I love Julia",
+          "points": 252,
+          "comments": 140
+        },
+        {
+          "title": "A fast, formally verified, and trustworthy Wasm compiler",
+          "points": 216,
+          "comments": 71
+        },
+        {
+          "title": "Terminal Graphics Kit",
+          "points": 212,
+          "comments": 120
+        },
+        {
+          "title": "Niri 26.12 Released",
+          "points": 180,
+          "comments": 81
+        },
+        {
+          "title": "Home Assistant, beyond the light switch",
+          "points": 145,
+          "comments": 80
+        }
+      ]
+    }
+  }
+}

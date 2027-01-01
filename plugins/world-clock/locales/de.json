@@ -1,0 +1,17 @@
+{
+  "name": "Weltzeit",
+  "about": "Wie viele Stunden bis zu sechs Städte vor oder zurück sind, ob die Menschen dort wach sind, und ihr Wetter.",
+  "another": "Andere Städte",
+  "refresh": "Neu laden",
+  "here": "Unser Tag",
+  "same": "gleich",
+  "unknown": "nicht gefunden",
+  "night": "Nacht",
+  "morning": "Morgen",
+  "day": "Tag",
+  "evening": "Abend",
+  "hours": "{{n}} h",
+  "label": {
+    "cities": "Städte, bis zu 6 mit Komma, etwa Tokio, Portland (Oregon)"
+  }
+}

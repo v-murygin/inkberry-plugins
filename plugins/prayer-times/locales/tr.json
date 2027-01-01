@@ -1,0 +1,66 @@
+{
+  "name": "Namaz vakitleri",
+  "about": "Bulunduğunuz yerde sıradaki namaz ve günün beş vakti, Hicri tarihle.",
+  "another": "Başka yerin vakitleri",
+  "prayer": {
+    "fajr": "İmsak",
+    "sunrise": "Güneş",
+    "dhuhr": "Öğle",
+    "asr": "İkindi",
+    "maghrib": "Akşam",
+    "isha": "Yatsı"
+  },
+  "hijri": {
+    "before": "Bir gün önce",
+    "same": "Ümmü’l-Kura",
+    "after": "Bir gün sonra"
+  },
+  "date": "{{day}} {{month}} {{year}}",
+  "month": {
+    "1": "Muharrem",
+    "2": "Safer",
+    "3": "Rebiülevvel",
+    "4": "Rebiülahir",
+    "5": "Cemaziyelevvel",
+    "6": "Cemaziyelahir",
+    "7": "Recep",
+    "8": "Şaban",
+    "9": "Ramazan",
+    "10": "Şevval",
+    "11": "Zilkade",
+    "12": "Zilhicce"
+  },
+  "label": {
+    "method": "Hesaplama yöntemi",
+    "asr": "İkindi",
+    "night": "Karanlık olmayan yerlerde imsak ve yatsı",
+    "hijri": "Hicri tarih"
+  },
+  "method": {
+    "mwl": "Dünya İslam Birliği",
+    "isna": "Kuzey Amerika (ISNA)",
+    "egypt": "Mısır Ölçme Kurumu",
+    "makkah": "Ümmü’l-Kura, Mekke",
+    "karachi": "Karaçi Üniversitesi",
+    "turkey": "Türkiye (Diyanet)",
+    "malaysia": "Malezya (JAKIM)",
+    "singapore": "Singapur (MUIS)",
+    "indonesia": "Endonezya (Kemenag)",
+    "dubai": "Dubai",
+    "kuwait": "Kuveyt",
+    "qatar": "Katar",
+    "morocco": "Fas",
+    "france": "Fransa, 12 derece",
+    "russia": "Rusya, 16 ve 15 derece",
+    "tehran": "Tahran, Jeofizik Enstitüsü"
+  },
+  "asr": {
+    "standard": "Şafii, Maliki, Hanbeli",
+    "hanafi": "Hanefi"
+  },
+  "night": {
+    "angle": "Açıya göre gecenin bir bölümü",
+    "seventh": "Gecenin yedide biri",
+    "middle": "Gece yarısına kadar"
+  }
+}

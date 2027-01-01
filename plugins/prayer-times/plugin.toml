@@ -1,0 +1,41 @@
+id = "prayer-times"
+api = 1
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "calendar"
+looks = ["calendar", "colour", "board"]
+update = "5m"
+uses = ["place"]
+script = "main.js"
+
+[[settings]]
+key = "method"
+label = "t:label.method"
+type = "choice"
+options = ["mwl", "isna", "egypt", "makkah", "karachi", "turkey", "malaysia", "singapore", "indonesia", "dubai", "kuwait", "qatar", "morocco", "france", "russia", "tehran"]
+default = "mwl"
+
+[[settings]]
+key = "asr"
+label = "t:label.asr"
+type = "choice"
+options = ["standard", "hanafi"]
+default = "standard"
+
+[[settings]]
+key = "night"
+label = "t:label.night"
+type = "choice"
+options = ["angle", "seventh", "middle"]
+default = "angle"
+
+[[settings]]
+key = "hijri"
+label = "t:label.hijri"
+type = "choice"
+options = ["before", "same", "after"]
+default = "same"

@@ -1,0 +1,20 @@
+{
+  "name": "Kinofilme",
+  "about": "Neue Filme im Kino in deiner Nähe, demnächst oder gerade beliebt, mit Plakaten. Braucht einen kostenlosen Schlüssel von TMDB.",
+  "label": {
+    "key": "API-Schlüssel von themoviedb.org",
+    "show": "Welche Filme"
+  },
+  "show": {
+    "cinema": "Im Kino",
+    "soon": "Demnächst",
+    "popular": "Gerade beliebt"
+  },
+  "views": {
+    "posters": "Plakate",
+    "film": "Ein Film"
+  },
+  "refresh": "Neu laden",
+  "rating": "{{rating}} von 10",
+  "none": "Zurzeit keine Filme"
+}

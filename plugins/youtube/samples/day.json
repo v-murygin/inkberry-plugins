@@ -1,0 +1,21 @@
+{
+  "now": "2026-12-30T17:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "channel": "@PaperAndInk"
+  },
+  "data": {
+    "channel": {
+      "name": "Paper and Ink",
+      "subscribers": 128000,
+      "views": 14386207,
+      "videos": 212,
+      "newest": {
+        "title": "I built a calendar that needs no light of its own",
+        "time": "2026-12-28T15:00:04Z",
+        "views": 48213,
+        "likes": 3120
+      }
+    }
+  }
+}

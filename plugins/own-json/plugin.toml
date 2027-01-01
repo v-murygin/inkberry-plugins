@@ -1,0 +1,76 @@
+id = "own-json"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "other"
+looks = ["calendar", "colour", "board"]
+update = "5m"
+
+[[settings]]
+key = "address"
+type = "address"
+label = "t:label.address"
+
+[[settings]]
+key = "line1"
+type = "text"
+default = ""
+label = "t:label.line1"
+
+[[settings]]
+key = "line2"
+type = "text"
+default = ""
+label = "t:label.line2"
+
+[[settings]]
+key = "line3"
+type = "text"
+default = ""
+label = "t:label.line3"
+
+[[settings]]
+key = "line4"
+type = "text"
+default = ""
+label = "t:label.line4"
+
+[[settings]]
+key = "line5"
+type = "text"
+default = ""
+label = "t:label.line5"
+
+[[settings]]
+key = "line6"
+type = "text"
+default = ""
+label = "t:label.line6"
+
+[[settings]]
+key = "key"
+type = "secret"
+optional = true
+label = "t:label.key"
+
+[[settings]]
+key = "header"
+type = "text"
+default = "Authorization"
+label = "t:label.header"
+
+[[sources]]
+name = "json"
+load = "load.js"
+every = "5m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

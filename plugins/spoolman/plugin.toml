@@ -1,0 +1,48 @@
+id = "spoolman"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "home"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+
+[[settings]]
+key = "address"
+type = "address"
+label = "t:label.address"
+
+[[settings]]
+key = "show"
+type = "choice"
+options = ["low", "all"]
+default = "low"
+label = "t:label.show"
+
+[[settings]]
+key = "low"
+type = "choice"
+options = ["100", "200", "300", "500"]
+default = "200"
+label = "t:label.low"
+
+[[sources]]
+name = "spools"
+load = "load.js"
+every = "1h"
+
+[[action]]
+id = "more"
+label = "t:more"
+does = "next-page"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

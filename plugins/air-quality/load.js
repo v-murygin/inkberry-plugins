@@ -55,12 +55,18 @@ export async function load({ settings, panel }) {
 async function find(typed, language) {
   const [name, ...rest] = typed.split(",").map((part) => part.trim()).filter(Boolean);
   if (!name) throw new Error("type the name of a town");
-  const { results = [] } = await ask(TOWNS, { name, count: 20, language });
+  const search = async (language) => (await ask(TOWNS, { name, count: 20, language })).results ?? [];
+  const results = await search(language);
   if (!results.length) throw new Error(`no town is called "${name}"`);
   if (!rest.length) return { ...results[0], title: results[0].name };
   // "Portland, Oregon", "Berlin, US"
-  const where = (town) => [town.country_code, town.country, town.admin1, town.admin2].filter(Boolean);
-  const found = results.find((town) => rest.every((part) => where(town).some((its) => its.toLowerCase() === part.toLowerCase())));
+  const fits = (town) => rest.every((part) => [town.country_code, town.country, town.admin1, town.admin2].some((its) => its?.toLowerCase() === part.toLowerCase()));
+  let found = results.find(fits);
+  // The answer names the region in the language of the panel, and people often type it in English.
+  if (!found && language !== "en") {
+    const same = (await search("en")).find(fits);
+    found = results.find(({ id }) => id === same?.id) ?? same;
+  }
   if (found) return { ...found, title: `${found.name}, ${rest.join(", ")}` };
   const known = [...new Set(results.map((town) => town.admin1 ?? town.country))].slice(0, 6);
   throw new Error(`"${name}" is not in "${rest.join(", ")}", but in ${known.join(", ")}`);

@@ -1,0 +1,254 @@
+{
+  "now": "2026-12-30T07:20:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "airport": "OSL",
+    "direction": "departures",
+    "service": "avinor"
+  },
+  "data": {
+    "avinor": [
+      {
+        "number": "SK4490",
+        "to": "LYR",
+        "planned": "2026-12-30T07:25:00Z",
+        "time": "2026-12-30T07:25:00Z",
+        "door": "F33",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "SK4082",
+        "to": "EVE",
+        "planned": "2026-12-30T07:30:00Z",
+        "time": "2026-12-30T07:30:00Z",
+        "door": "A6",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "SK4406",
+        "to": "TOS",
+        "planned": "2026-12-30T07:35:00Z",
+        "time": "2026-12-30T07:35:00Z",
+        "door": "A12",
+        "cancelled": true,
+        "gone": false
+      },
+      {
+        "number": "AY912",
+        "to": "HEL",
+        "planned": "2026-12-30T07:40:00Z",
+        "time": "2026-12-30T07:40:00Z",
+        "door": "E13",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "SK4603",
+        "to": "DUB",
+        "planned": "2026-12-30T07:45:00Z",
+        "time": "2026-12-30T07:45:00Z",
+        "door": "F28",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "SK837",
+        "to": "CDG",
+        "planned": "2026-12-30T07:45:00Z",
+        "time": "2026-12-30T07:45:00Z",
+        "door": "D9",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "DY360",
+        "to": "EVE",
+        "planned": "2026-12-30T07:50:00Z",
+        "time": "2026-12-30T07:50:00Z",
+        "door": "A15",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "DY1632",
+        "to": "VIE",
+        "planned": "2026-12-30T07:55:00Z",
+        "time": "2026-12-30T07:55:00Z",
+        "door": "D7",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "QR180",
+        "to": "DOH",
+        "planned": "2026-12-30T08:00:00Z",
+        "time": "2026-12-30T08:00:00Z",
+        "door": "F34",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "DY1550",
+        "to": "BUD",
+        "planned": "2026-12-30T08:05:00Z",
+        "time": "2026-12-30T08:05:00Z",
+        "door": "D6",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "SK4472",
+        "to": "KKN",
+        "planned": "2026-12-30T07:30:00Z",
+        "time": "2026-12-30T08:10:00Z",
+        "door": "A14",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "SK4697",
+        "to": "LPA",
+        "planned": "2026-12-30T08:10:00Z",
+        "time": "2026-12-30T08:10:00Z",
+        "door": "E14",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "DY310",
+        "to": "KKN",
+        "planned": "2026-12-30T08:15:00Z",
+        "time": "2026-12-30T08:15:00Z",
+        "door": "C4",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "FR1502",
+        "to": "VNO",
+        "planned": "2026-12-30T08:25:00Z",
+        "time": "2026-12-30T08:25:00Z",
+        "door": "D10",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "SK4717",
+        "to": "MXP",
+        "planned": "2026-12-30T08:25:00Z",
+        "time": "2026-12-30T08:25:00Z",
+        "door": "E8",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "KL1198",
+        "to": "AMS",
+        "planned": "2026-12-30T08:30:00Z",
+        "time": "2026-12-30T08:30:00Z",
+        "door": "E9",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "DY1020",
+        "to": "WAW",
+        "planned": "2026-12-30T08:35:00Z",
+        "time": "2026-12-30T08:35:00Z",
+        "door": "E15",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "DY390",
+        "to": "LYR",
+        "planned": "2026-12-30T08:35:00Z",
+        "time": "2026-12-30T08:35:00Z",
+        "door": "F19",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "SK841",
+        "to": "ZRH",
+        "planned": "2026-12-30T08:40:00Z",
+        "time": "2026-12-30T08:40:00Z",
+        "door": "D1",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "DY1800",
+        "to": "AGP",
+        "planned": "2026-12-30T08:50:00Z",
+        "time": "2026-12-30T08:50:00Z",
+        "door": "E2",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "DY1040",
+        "to": "KRK",
+        "planned": "2026-12-30T09:00:00Z",
+        "time": "2026-12-30T09:00:00Z",
+        "door": "E11",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "DY1052",
+        "to": "GDN",
+        "planned": "2026-12-30T09:00:00Z",
+        "time": "2026-12-30T09:00:00Z",
+        "door": "E12",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "SK1455",
+        "to": "CPH",
+        "planned": "2026-12-30T09:00:00Z",
+        "time": "2026-12-30T09:00:00Z",
+        "door": "D11",
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "SK4412",
+        "to": "TOS",
+        "planned": "2026-12-30T09:00:00Z",
+        "time": "2026-12-30T09:00:00Z",
+        "door": "A10",
+        "cancelled": false,
+        "gone": false
+      }
+    ],
+    "places": {
+      "LYR": "Longyearbyen",
+      "EVE": "Harstad/Narvik",
+      "TOS": "Tromsø",
+      "HEL": "Helsinki",
+      "DUB": "Dublin",
+      "CDG": "Paris Charles de Gaulle",
+      "VIE": "Wien",
+      "DOH": "Doha",
+      "BUD": "Budapest",
+      "KKN": "Kirkenes",
+      "LPA": "Gran Canaria",
+      "VNO": "Vilnius",
+      "MXP": "Milano Malpensa",
+      "AMS": "Amsterdam",
+      "WAW": "Warszawa",
+      "ZRH": "Zurich",
+      "AGP": "Malaga",
+      "KRK": "Krakow",
+      "GDN": "Gdansk",
+      "CPH": "København"
+    },
+    "aerodatabox": null,
+    "aerodatabox-pro": null,
+    "flightaware": null
+  }
+}

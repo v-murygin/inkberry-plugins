@@ -1,0 +1,26 @@
+{
+  "name": "Bobines de filament",
+  "about": "Les bobines presque vides de votre imprimante 3D, avec matière, couleur et grammes restants, depuis Spoolman.",
+  "another": "Autres bobines de filament",
+  "refresh": "Actualiser",
+  "more": "Suite",
+  "total_one": "{{count}} bobine",
+  "total_many": "{{count}} de bobines",
+  "total_other": "{{count}} bobines",
+  "few_one": "bobine sous les {{grams}} g",
+  "few_many": "de bobines sous les {{grams}} g",
+  "few_other": "bobines sous les {{grams}} g",
+  "grams": "{{g}} g",
+  "colour": {
+    "black": "noir", "white": "blanc", "grey": "gris", "brown": "marron", "beige": "beige", "red": "rouge",
+    "orange": "orange", "yellow": "jaune", "green": "vert", "turquoise": "turquoise", "blue": "bleu",
+    "purple": "violet", "pink": "rose", "clear": "transparent", "several": "multicolore"
+  },
+  "show": { "low": "Seulement les presque vides", "all": "Toutes les bobines" },
+  "low": { "100": "100 g", "200": "200 g", "300": "300 g", "500": "500 g" },
+  "label": {
+    "address": "Adresse de Spoolman, par exemple http://192.168.1.5:7912",
+    "show": "Quelles bobines",
+    "low": "Presque vide en dessous de"
+  }
+}

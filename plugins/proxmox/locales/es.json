@@ -1,0 +1,21 @@
+{
+  "name": "Proxmox",
+  "about": "Cuántas máquinas funcionan en tu Proxmox VE, cuáles están paradas y cuánta memoria y disco están ocupados. Necesita un token de API.",
+  "another": "Otro Proxmox",
+  "refresh": "Actualizar",
+  "nodes_one": "{{count}} nodo",
+  "nodes_many": "{{count}} de nodos",
+  "nodes_other": "{{count}} nodos",
+  "running_one": "de {{count}} máquina en marcha",
+  "running_many": "de {{count}} de máquinas en marcha",
+  "running_other": "de {{count}} máquinas en marcha",
+  "offline": "{{name}} sin conexión",
+  "stopped": "Paradas: {{names}}",
+  "memory": "Memoria",
+  "storage": "Disco",
+  "label": {
+    "address": "Dirección de Proxmox VE: empieza por https:// y acaba en :8006, como https://192.168.1.20:8006",
+    "token": "ID del token, como inkberry@pve!panel",
+    "secret": "Secreto del token"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "theme": "mountains",
+    "every": "day"
+  },
+  "data": {
+    "hour": null,
+    "day": {
+      "author": "Florian Fuchs",
+      "licence": "CC BY 3.0",
+      "picture": "picture:lake.jpg"
+    }
+  }
+}

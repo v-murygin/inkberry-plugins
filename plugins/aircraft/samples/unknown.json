@@ -1,0 +1,27 @@
+{
+ "data": {
+  "sky": {
+   "count": 1,
+   "nearest": {
+    "name": null,
+    "km": 12.4,
+    "track": 90,
+    "kmh": null,
+    "metres": 300,
+    "route": null,
+    "from": 300,
+    "maker": null,
+    "model": null
+   },
+   "others": [],
+   "time": "2027-01-01T03:34:48Z",
+   "town": null,
+   "until": "2027-01-01T04:34:48Z"
+  }
+ },
+ "now": "2027-01-01T03:34:48Z",
+ "settings": {
+  "town": "52.52, 13.41"
+ },
+ "time_zone": "Europe/Berlin"
+}

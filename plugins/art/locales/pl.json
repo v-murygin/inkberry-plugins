@@ -1,0 +1,20 @@
+{
+  "name": "Sztuka",
+  "about": "Co dzień dzieło z wielkiego muzeum, z tytułem, autorem i rokiem.",
+  "another": "Inne muzeum",
+  "label": { "museum": "Muzeum", "kind": "Rodzaj" },
+  "museum": {
+    "chicago": "Art Institute of Chicago",
+    "cleveland": "Cleveland Museum of Art",
+    "met": "The Met, Nowy Jork",
+    "rijks": "Rijksmuseum, Amsterdam"
+  },
+  "kind": {
+    "fitting": "Co pasuje do panelu",
+    "paintings": "Obrazy",
+    "prints": "Ryciny",
+    "drawings": "Rysunki",
+    "photographs": "Fotografie"
+  },
+  "refresh": "Odśwież"
+}

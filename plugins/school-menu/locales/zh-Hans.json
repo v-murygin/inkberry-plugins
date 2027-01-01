@@ -1,0 +1,20 @@
+{
+  "name": "学校午餐",
+  "about": "学校今天和明天的午餐。可查询美国许多学校的菜单，或显示你自己填写的一周菜单。",
+  "another": "另一所学校",
+  "refresh": "刷新",
+  "today": "今天",
+  "tomorrow": "明天",
+  "with": "配",
+  "label": {
+    "from": "菜单来源",
+    "page": "菜单页面地址，例如https://….nutrislice.com/menu/…或https://menus.healthepro.com/…",
+    "mon": "自填菜单：星期一，例如 面条, 沙拉",
+    "tue": "星期二",
+    "wed": "星期三",
+    "thu": "星期四",
+    "fri": "星期五",
+    "sat": "星期六"
+  },
+  "from": { "page": "学校的菜单页面", "own": "我为每个工作日填写的内容" }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Gebetszeiten",
+  "about": "Das nächste Gebet und die fünf Zeiten des Tages an deinem Ort, mit dem Hidschra-Datum.",
+  "another": "Gebetszeiten anderswo",
+  "prayer": {
+    "fajr": "Fadschr",
+    "sunrise": "Sonnenaufgang",
+    "dhuhr": "Dhuhr",
+    "asr": "Asr",
+    "maghrib": "Maghrib",
+    "isha": "Ischa"
+  },
+  "hijri": {
+    "before": "Einen Tag früher",
+    "same": "Umm al-Qura",
+    "after": "Einen Tag später"
+  },
+  "date": "{{day}}. {{month}} {{year}}",
+  "month": {
+    "1": "Muharram",
+    "2": "Safar",
+    "3": "Rabi al-Awwal",
+    "4": "Rabi ath-Thani",
+    "5": "Dschumada l-Ula",
+    "6": "Dschumada l-Achira",
+    "7": "Radschab",
+    "8": "Schaban",
+    "9": "Ramadan",
+    "10": "Schawwal",
+    "11": "Dhu l-Qada",
+    "12": "Dhu l-Hiddscha"
+  },
+  "label": {
+    "method": "Methode",
+    "asr": "Asr",
+    "night": "Fadschr und Ischa, wo es nicht dunkel wird",
+    "hijri": "Hidschra-Datum"
+  },
+  "method": {
+    "mwl": "Islamische Weltliga",
+    "isna": "Nordamerika (ISNA)",
+    "egypt": "Ägypten, Vermessungsamt",
+    "makkah": "Umm al-Qura, Mekka",
+    "karachi": "Universität Karatschi",
+    "turkey": "Türkei (Diyanet)",
+    "malaysia": "Malaysia (JAKIM)",
+    "singapore": "Singapur (MUIS)",
+    "indonesia": "Indonesien (Kemenag)",
+    "dubai": "Dubai",
+    "kuwait": "Kuwait",
+    "qatar": "Katar",
+    "morocco": "Marokko",
+    "france": "Frankreich, 12 Grad",
+    "russia": "Russland, 16 und 15 Grad",
+    "tehran": "Teheran, Institut für Geophysik"
+  },
+  "asr": {
+    "standard": "Schafiiten, Malikiten, Hanbaliten",
+    "hanafi": "Hanafiten"
+  },
+  "night": {
+    "angle": "Ein Teil der Nacht nach dem Winkel",
+    "seventh": "Ein Siebtel der Nacht",
+    "middle": "Bis zur Mitte der Nacht"
+  }
+}

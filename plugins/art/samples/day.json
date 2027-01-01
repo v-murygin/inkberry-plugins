@@ -1,0 +1,18 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "museum": "chicago",
+    "kind": "prints"
+  },
+  "data": {
+    "work": {
+      "title": "Under the Wave off Kanagawa",
+      "artist": "Katsushika Hokusai",
+      "date": "1830/33",
+      "width": 6645,
+      "height": 4597,
+      "picture": "picture:wave.jpg"
+    }
+  }
+}

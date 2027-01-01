@@ -1,0 +1,39 @@
+{
+  "name": "Painel de voos",
+  "about": "Partidas ou chegadas de um aeroporto: hora, cidade, portão, atrasos e cancelamentos. Noruega sem chave; o resto com uma chave grátis sua.",
+  "another": "Outro aeroporto",
+  "label": {
+    "airport": "Código do aeroporto, como OSL ou FRA",
+    "direction": "O que mostrar",
+    "service": "Serviço",
+    "key": "Chave da AeroDataBox (RapidAPI) ou FlightAware"
+  },
+  "direction": {
+    "departures": "Partidas",
+    "arrivals": "Chegadas"
+  },
+  "service": {
+    "avinor": "Avinor: Noruega, grátis, sem chave",
+    "aerodatabox": "AeroDataBox: mundial, chave grátis, a cada 4 horas",
+    "aerodatabox-pro": "AeroDataBox com o plano Pro: a cada 20 minutos",
+    "flightaware": "FlightAware: mundial, a cada 45 minutos"
+  },
+  "title": {
+    "departures": "Partidas {{name}}",
+    "arrivals": "Chegadas {{name}}"
+  },
+  "source": {
+    "avinor": "Flydata fra Avinor",
+    "aerodatabox": "AeroDataBox",
+    "aerodatabox-pro": "AeroDataBox",
+    "flightaware": "FlightAware"
+  },
+  "gate": "Portão {{name}}",
+  "belt": "Esteira {{name}}",
+  "late": "atrasado",
+  "early": "adiantado",
+  "now": "agora {{time}}",
+  "cancelled": "Cancelado",
+  "later": "Depois",
+  "earlier": "Antes"
+}

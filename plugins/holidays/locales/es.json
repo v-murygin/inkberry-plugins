@@ -1,0 +1,25 @@
+{
+  "name": "Festivos",
+  "about": "Cuántos días faltan para el próximo festivo y las próximas vacaciones escolares de tu país y región.",
+  "another": "Festivos de otro lugar",
+  "refresh": "Actualizar",
+  "label": {
+    "country": "País, nombre en inglés o dos letras; vacío: el del panel",
+    "region": "Región, nombre o código como BE",
+    "school": "También las vacaciones escolares"
+  },
+  "public": "Festivo",
+  "school": "Vacaciones escolares",
+  "today": "Hoy",
+  "tomorrow": "Mañana",
+  "now": "Ahora",
+  "days_one": "día",
+  "days_many": "de días",
+  "days_other": "días",
+  "in_one": "{{count}} día",
+  "in_many": "{{count}} de días",
+  "in_other": "{{count}} días",
+  "until": "hasta el {{date}}",
+  "around": "hacia el {{date}}",
+  "none": "No se conocen festivos en los próximos doce meses"
+}

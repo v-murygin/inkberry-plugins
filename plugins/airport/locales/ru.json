@@ -1,0 +1,39 @@
+{
+  "name": "Табло аэропорта",
+  "about": "Вылеты или прилёты: время, город, выход, задержки и отмены. Норвегия без ключа, другие страны со своим бесплатным ключом.",
+  "another": "Ещё один аэропорт",
+  "label": {
+    "airport": "Код аэропорта, например OSL или FRA",
+    "direction": "Что показывать",
+    "service": "Сервис",
+    "key": "Ключ AeroDataBox (RapidAPI) или FlightAware"
+  },
+  "direction": {
+    "departures": "Вылет",
+    "arrivals": "Прилёт"
+  },
+  "service": {
+    "avinor": "Avinor: Норвегия, бесплатно, без ключа",
+    "aerodatabox": "AeroDataBox: весь мир, бесплатный ключ, раз в 4 часа",
+    "aerodatabox-pro": "AeroDataBox с тарифом Pro: раз в 20 минут",
+    "flightaware": "FlightAware: весь мир, раз в 45 минут"
+  },
+  "title": {
+    "departures": "Вылет {{name}}",
+    "arrivals": "Прилёт {{name}}"
+  },
+  "source": {
+    "avinor": "Flydata fra Avinor",
+    "aerodatabox": "AeroDataBox",
+    "aerodatabox-pro": "AeroDataBox",
+    "flightaware": "FlightAware"
+  },
+  "gate": "Выход {{name}}",
+  "belt": "Лента {{name}}",
+  "late": "задержан",
+  "early": "раньше",
+  "now": "в {{time}}",
+  "cancelled": "Отменён",
+  "later": "Позже",
+  "earlier": "Раньше"
+}

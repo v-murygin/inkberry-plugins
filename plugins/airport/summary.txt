@@ -1,0 +1,4 @@
+{%- set top = data[settings.service]|default([], true)|rejectattr("gone")|rejectattr("cancelled")|selectattr("time", "ge", now)|first -%}
+{%- if top -%}
+{{ t("title." ~ settings.direction, name=settings.airport|trim|upper|replace("İ", "I")) }}: {{ top.time|time }}, {{ top.number }}, {{ data.places[top.to] or top.to if data.places else top.to }}
+{%- endif -%}

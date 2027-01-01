@@ -1,0 +1,46 @@
+id = "holidays"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "calendar"
+looks = ["calendar", "colour", "board"]
+update = "1d"
+sites = ["openholidaysapi.org", "nagerholidays.com"]
+
+[credit]
+name = "OpenHolidays API (ODbL) and Nager.Date"
+url = "https://www.openholidaysapi.org/"
+
+[[settings]]
+key = "country"
+label = "t:label.country"
+type = "text"
+default = ""
+
+[[settings]]
+key = "region"
+label = "t:label.region"
+type = "text"
+default = ""
+
+[[settings]]
+key = "school"
+label = "t:label.school"
+type = "bool"
+default = true
+
+[[sources]]
+name = "holidays"
+load = "load.js"
+every = "1d"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

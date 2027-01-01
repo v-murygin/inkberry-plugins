@@ -1,0 +1,92 @@
+{
+  "now": "2026-12-31T21:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "list": "lobsters"
+  },
+  "data": {
+    "stories": {
+      "stories": [
+        {
+          "title": "I send HTML email, and you probably should, too",
+          "topics": [
+            "unix",
+            "a11y"
+          ]
+        },
+        {
+          "title": "The Mac I Want is Linux",
+          "topics": [
+            "linux",
+            "mac"
+          ]
+        },
+        {
+          "title": "Sysadmins: Just use RSA-4096 and stop caring",
+          "topics": [
+            "security",
+            "cryptography"
+          ]
+        },
+        {
+          "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+          "topics": [
+            "graphics",
+            "netbsd"
+          ]
+        },
+        {
+          "title": "Building a tiny proof checker",
+          "topics": [
+            "formalmethods"
+          ]
+        },
+        {
+          "title": "Maybe We're All A Bit Liable?",
+          "topics": [
+            "security"
+          ]
+        },
+        {
+          "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+          "topics": [
+            "javascript",
+            "law"
+          ]
+        },
+        {
+          "title": "Lobsters Interview with Doug Moen",
+          "topics": [
+            "person",
+            "interview"
+          ]
+        },
+        {
+          "title": "Cookies refreshed: RFC 10025",
+          "topics": [
+            "networking"
+          ]
+        },
+        {
+          "title": "permacomputing 101 (2025)",
+          "topics": [
+            "philosophy"
+          ]
+        },
+        {
+          "title": "Ruby 4.1 changes",
+          "topics": [
+            "ruby"
+          ]
+        },
+        {
+          "title": "Contributing to Firefox in 2026",
+          "topics": [
+            "browsers",
+            "css"
+          ]
+        }
+      ]
+    }
+  }
+}

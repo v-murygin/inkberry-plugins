@@ -1,0 +1,27 @@
+{
+  "name": "Waterstand",
+  "about": "Hoe hoog een rivier staat bij een meetpunt in Duitsland, Engeland of de VS, met de lijn van een week.",
+  "another": "Ander meetpunt",
+  "refresh": "Vernieuwen",
+  "rising": "Stijgt",
+  "falling": "Daalt",
+  "steady": "Stabiel",
+  "day": "in 24 uur",
+  "highest": "Hoogste in 7 dagen",
+  "lowest": "Laagste in 7 dagen",
+  "mark": {
+    "flood": "Hoogwater vanaf",
+    "usual": "Gewoonlijk tot",
+    "mean_high": "Gemiddeld hoogwater"
+  },
+  "unit": { "cm": "cm", "m": "m", "ft": "ft" },
+  "label": {
+    "country": "Land",
+    "gauge": "Meetpunt: naam, of nummer zoals in de VS"
+  },
+  "country": {
+    "de": "Duitsland, vaarwegen",
+    "england": "Engeland",
+    "us": "Verenigde Staten"
+  }
+}

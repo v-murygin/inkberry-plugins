@@ -1,0 +1,17 @@
+{
+  "now": "2027-02-15T16:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "title": "Anna, 5b",
+    "times": "8:00-8:45, 8:50-9:35, 9:55-10:40, 10:45-11:30, 11:45-12:30, 12:35-13:20",
+    "monday": "Maths (204), English (112), PE, PE, Biology (Lab 1)",
+    "tuesday": "German (112), Maths (204), History (210), Art / Music (Hall), English (112), Physics (Lab 2)",
+    "wednesday": "English (112), Geography (210), Maths (204), German (112)",
+    "thursday": "PE, German (112), Maths (204), Biology (Lab 1), Religion / Ethics",
+    "friday": "History (210), English (112), German (112), Maths (204)",
+    "saturday": "",
+    "sunday": "",
+    "week-a": "2027-02-15"
+  },
+  "data": {}
+}

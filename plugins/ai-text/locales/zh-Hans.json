@@ -1,0 +1,37 @@
+{
+  "name": "AI文字",
+  "about": "给家人的问题、一句感悟、一首诗或你想要的内容，AI每天重新撰写。需要密钥，或家中运行的模型。",
+  "another": "另一段AI文字",
+  "next": "换一段",
+  "by": "由AI撰写",
+  "title": {
+    "question": "今日问题",
+    "thought": "今日感悟",
+    "poem": "诗",
+    "joke": "笑话",
+    "fact": "你知道吗？",
+    "own": "今日内容"
+  },
+  "what": {
+    "question": "给家人的一个问题",
+    "thought": "今日感悟",
+    "poem": "一首诗",
+    "joke": "一个笑话",
+    "fact": "一条趣味知识",
+    "own": "按我下面的要求"
+  },
+  "service": {
+    "gemini": "Google Gemini，也可免费使用",
+    "openai": "OpenAI",
+    "anthropic": "Anthropic",
+    "other": "其他服务，或家中的Ollama"
+  },
+  "label": {
+    "what": "写什么",
+    "words": "你自己的要求（如上面选择了此项）",
+    "service": "撰写服务",
+    "key": "API密钥。家中的Ollama不需要",
+    "model": "模型。仅其他服务需要填写",
+    "address": "地址，仅其他服务需要"
+  }
+}

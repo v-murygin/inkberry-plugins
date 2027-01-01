@@ -1,0 +1,39 @@
+{
+  "name": "Flughafentafel",
+  "about": "Abflüge oder Ankünfte: Zeit, Stadt, Gate, was verspätet ist oder ausfällt. Norwegen ohne Schlüssel, sonst mit eigenem kostenlosen.",
+  "another": "Anderer Flughafen",
+  "label": {
+    "airport": "Code des Flughafens, etwa OSL oder FRA",
+    "direction": "Was gezeigt wird",
+    "service": "Dienst",
+    "key": "Schlüssel von AeroDataBox (RapidAPI) oder FlightAware"
+  },
+  "direction": {
+    "departures": "Abflug",
+    "arrivals": "Ankunft"
+  },
+  "service": {
+    "avinor": "Avinor: Norwegen, kostenlos, ohne Schlüssel",
+    "aerodatabox": "AeroDataBox: weltweit, kostenloser Schlüssel, alle 4 Stunden",
+    "aerodatabox-pro": "AeroDataBox mit Tarif Pro: alle 20 Minuten",
+    "flightaware": "FlightAware: weltweit, alle 45 Minuten"
+  },
+  "title": {
+    "departures": "Abflug {{name}}",
+    "arrivals": "Ankunft {{name}}"
+  },
+  "source": {
+    "avinor": "Flydata fra Avinor",
+    "aerodatabox": "AeroDataBox",
+    "aerodatabox-pro": "AeroDataBox",
+    "flightaware": "FlightAware"
+  },
+  "gate": "Gate {{name}}",
+  "belt": "Band {{name}}",
+  "late": "verspätet",
+  "early": "früher",
+  "now": "jetzt {{time}}",
+  "cancelled": "Fällt aus",
+  "later": "Später",
+  "earlier": "Früher"
+}

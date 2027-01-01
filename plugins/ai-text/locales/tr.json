@@ -1,0 +1,37 @@
+{
+  "name": "Yapay zekâ metni",
+  "about": "Aileye bir soru, bir düşünce, bir şiir veya ne isterseniz: yapay zekâ her gün yenisini yazar. Anahtar ya da evde bir model gerekir.",
+  "another": "Başka bir YZ metni",
+  "next": "Yeni metin",
+  "by": "yapay zekâ yazdı",
+  "title": {
+    "question": "Günün sorusu",
+    "thought": "Günün düşüncesi",
+    "poem": "Şiir",
+    "joke": "Fıkra",
+    "fact": "Biliyor muydunuz?",
+    "own": "Bugün için"
+  },
+  "what": {
+    "question": "Aileye bir soru",
+    "thought": "Günün düşüncesi",
+    "poem": "Bir şiir",
+    "joke": "Bir fıkra",
+    "fact": "Bir bilgi",
+    "own": "Aşağıda istediğim şey"
+  },
+  "service": {
+    "gemini": "Google Gemini, ücretsiz de olur",
+    "openai": "OpenAI",
+    "anthropic": "Anthropic",
+    "other": "Başka biri veya evde Ollama"
+  },
+  "label": {
+    "what": "Ne yazılsın",
+    "words": "Yukarıda seçtiyseniz kendi isteğiniz",
+    "service": "Kim yazsın",
+    "key": "API anahtarı. Evdeki Ollama için gerekmez",
+    "model": "Model. Yalnızca başka bir hizmet için gerekir",
+    "address": "Adres, yalnızca başka bir hizmet için"
+  }
+}

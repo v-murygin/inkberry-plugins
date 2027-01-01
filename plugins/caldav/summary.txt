@@ -1,0 +1,16 @@
+{%- set events = data.caldav.events|selectattr("until", "gt", now)|list if data.caldav else [] -%}
+{%- set next = events|selectattr("first", "eq", day(0))|selectattr("start")|first or events|first -%}
+{%- if not data.caldav -%}
+{%- elif not next -%}
+{{ t("nothing") }}
+{%- else -%}
+{%- if next.first > day(0) -%}
+{{ next.first|date("weekday" if next.first <= day(6) else "day_month") }}
+{% if next.start %}{{ next.start|time }} {% endif %}
+{%- elif next.start and next.first == day(0) -%}
+{{ next.start|time }}
+{% else -%}
+{{ next|event_day }}
+{% endif -%}
+{{ next.title or t("busy") }}
+{%- endif %}

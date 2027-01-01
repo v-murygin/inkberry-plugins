@@ -1,0 +1,33 @@
+{
+  "name": "Naamdag",
+  "about": "Wie vandaag en morgen naamdag heeft, in een van 19 landen.",
+  "another": "Naamdagen elders",
+  "refresh": "Vernieuwen",
+  "label": {
+    "country": "Land"
+  },
+  "country": {
+    "panel": "Zoals het paneel",
+    "at": "Oostenrijk",
+    "bg": "Bulgarije",
+    "hr": "Kroatië",
+    "cz": "Tsjechië",
+    "dk": "Denemarken",
+    "ee": "Estland",
+    "fi": "Finland",
+    "fr": "Frankrijk",
+    "de": "Duitsland",
+    "gr": "Griekenland",
+    "hu": "Hongarije",
+    "it": "Italië",
+    "lv": "Letland",
+    "lt": "Litouwen",
+    "pl": "Polen",
+    "sk": "Slowakije",
+    "es": "Spanje",
+    "se": "Zweden",
+    "us": "Verenigde Staten"
+  },
+  "tomorrow": "Morgen",
+  "none": "Vandaag geen naamdag"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "夜空",
+  "about": "今晚肉眼能看到什么：行星的时间和方位、天黑多久、月亮和大型流星雨。",
+  "title": "今晚星空",
+  "dark": "完全天黑",
+  "sun_stays": "太阳仅略低于地平线",
+  "dim": "天不全黑",
+  "sunless": "太阳不升起",
+  "always": "全天黑暗",
+  "sun": "太阳不落",
+  "bright": "没有黑夜",
+  "moon": "月亮",
+  "down": "未升起",
+  "none": "看不到行星",
+  "all": "整夜",
+  "until": "至{{time}}",
+  "from": "{{time}}起",
+  "most_other": "每小时最多{{count}}颗，{{time}}最佳",
+  "near": "流星很多，{{time}}最佳",
+  "moonlit": "{{time}}最佳，但月光较亮",
+  "next": "下一场：{{name}}",
+  "planet": { "mercury": "水星", "venus": "金星", "mars": "火星", "jupiter": "木星", "saturn": "土星" },
+  "shower": {
+    "quadrantids": "象限仪座流星雨",
+    "lyrids": "天琴座流星雨",
+    "eta_aquariids": "宝瓶座η流星雨",
+    "delta_aquariids": "宝瓶座δ流星雨",
+    "perseids": "英仙座流星雨",
+    "orionids": "猎户座流星雨",
+    "geminids": "双子座流星雨"
+  }
+}

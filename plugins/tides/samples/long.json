@@ -1,0 +1,191 @@
+{
+ "data": {
+  "tides": {
+   "days": [
+    {
+     "at": 0,
+     "from": "2027-01-01T00:00:00Z",
+     "length": 1440,
+     "to": "2027-01-02T00:00:00Z"
+    },
+    {
+     "at": 1440,
+     "from": "2027-01-02T00:00:00Z",
+     "length": 1440,
+     "to": "2027-01-03T00:00:00Z"
+    },
+    {
+     "at": 2880,
+     "from": "2027-01-03T00:00:00Z",
+     "length": 1440,
+     "to": "2027-01-04T00:00:00Z"
+    }
+   ],
+   "station": null,
+   "tides": [
+    {
+     "at": -2569,
+     "height": -4.36,
+     "high": false,
+     "time": "2026-12-30T05:10:59Z"
+    },
+    {
+     "at": -2198,
+     "height": 4.44,
+     "high": true,
+     "time": "2026-12-30T11:21:41Z"
+    },
+    {
+     "at": -1818,
+     "height": -4.15,
+     "high": false,
+     "time": "2026-12-30T17:42:23Z"
+    },
+    {
+     "at": -1450,
+     "height": 3.81,
+     "high": true,
+     "time": "2026-12-30T23:50:10Z"
+    },
+    {
+     "at": -1082,
+     "height": -3.9,
+     "high": false,
+     "time": "2026-12-31T05:57:30Z"
+    },
+    {
+     "at": -705,
+     "height": 3.88,
+     "high": true,
+     "time": "2026-12-31T12:14:36Z"
+    },
+    {
+     "at": -335,
+     "height": -4.11,
+     "high": false,
+     "time": "2026-12-31T18:24:32Z"
+    },
+    {
+     "at": 46,
+     "height": 3.32,
+     "high": true,
+     "time": "2027-01-01T00:45:42Z"
+    },
+    {
+     "at": 392,
+     "height": -3.42,
+     "high": false,
+     "time": "2027-01-01T06:32:13Z"
+    },
+    {
+     "at": 784,
+     "height": 2.67,
+     "high": true,
+     "time": "2027-01-01T13:03:56Z"
+    },
+    {
+     "at": 1152,
+     "height": -3.06,
+     "high": false,
+     "time": "2027-01-01T19:11:44Z"
+    },
+    {
+     "at": 1553,
+     "height": 3.07,
+     "high": true,
+     "time": "2027-01-02T01:52:44Z"
+    },
+    {
+     "at": 1912,
+     "height": -3.27,
+     "high": false,
+     "time": "2027-01-02T07:51:49Z"
+    },
+    {
+     "at": 2297,
+     "height": 3.28,
+     "high": true,
+     "time": "2027-01-02T14:17:06Z"
+    },
+    {
+     "at": 2650,
+     "height": -3.5,
+     "high": false,
+     "time": "2027-01-02T20:10:00Z"
+    },
+    {
+     "at": 3045,
+     "height": 3.15,
+     "high": true,
+     "time": "2027-01-03T02:45:27Z"
+    },
+    {
+     "at": 3399,
+     "height": -3.21,
+     "high": false,
+     "time": "2027-01-03T08:39:18Z"
+    },
+    {
+     "at": 3797,
+     "height": 3.05,
+     "high": true,
+     "time": "2027-01-03T15:17:24Z"
+    },
+    {
+     "at": 4155,
+     "height": -3.3,
+     "high": false,
+     "time": "2027-01-03T21:14:47Z"
+    },
+    {
+     "at": 4549,
+     "height": 3.1,
+     "high": true,
+     "time": "2027-01-04T03:49:10Z"
+    },
+    {
+     "at": 4906,
+     "height": -3.17,
+     "high": false,
+     "time": "2027-01-04T09:45:50Z"
+    },
+    {
+     "at": 5302,
+     "height": 3.59,
+     "high": true,
+     "time": "2027-01-04T16:21:50Z"
+    },
+    {
+     "at": 5666,
+     "height": -2.98,
+     "high": false,
+     "time": "2027-01-04T22:26:21Z"
+    },
+    {
+     "at": 6047,
+     "height": 3.94,
+     "high": true,
+     "time": "2027-01-05T04:47:27Z"
+    },
+    {
+     "at": 6422,
+     "height": -3.51,
+     "high": false,
+     "time": "2027-01-05T11:01:56Z"
+    },
+    {
+     "at": 6791,
+     "height": 3.56,
+     "high": true,
+     "time": "2027-01-05T17:11:00Z"
+    }
+   ],
+   "town": "Weston-super-Mare"
+  }
+ },
+ "now": "2027-01-02T23:10:00Z",
+ "settings": {
+  "town": "Weston-super-Mare"
+ },
+ "time_zone": "Europe/London"
+}

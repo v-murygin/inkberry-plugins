@@ -1,0 +1,33 @@
+{
+  "name": "Sterrenhemel",
+  "about": "Wat je vannacht met het blote oog ziet: planeten met tijd en richting, hoe lang het donker is, de maan en grote meteorenzwermen.",
+  "title": "Vannacht",
+  "dark": "Helemaal donker",
+  "sun_stays": "De zon blijft net onder de horizon",
+  "dim": "Niet helemaal donker",
+  "sunless": "De zon komt niet op",
+  "always": "De hele dag donker",
+  "sun": "De zon gaat niet onder",
+  "bright": "Geen nacht",
+  "moon": "Maan",
+  "down": "niet op",
+  "none": "Geen planeet te zien",
+  "all": "de hele nacht",
+  "until": "tot {{time}}",
+  "from": "vanaf {{time}}",
+  "most_one": "tot {{count}} meteoor per uur, het best om {{time}}",
+  "most_other": "tot {{count}} meteoren per uur, het best om {{time}}",
+  "near": "veel meteoren, het best om {{time}}",
+  "moonlit": "het best om {{time}}, maar de maan is fel",
+  "next": "Volgende meteoren: {{name}}",
+  "planet": { "mercury": "Mercurius", "venus": "Venus", "mars": "Mars", "jupiter": "Jupiter", "saturn": "Saturnus" },
+  "shower": {
+    "quadrantids": "Quadrantiden",
+    "lyrids": "Lyriden",
+    "eta_aquariids": "Eta-Aquariden",
+    "delta_aquariids": "Delta-Aquariden",
+    "perseids": "Perseïden",
+    "orionids": "Orioniden",
+    "geminids": "Geminiden"
+  }
+}

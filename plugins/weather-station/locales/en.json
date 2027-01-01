@@ -1,0 +1,23 @@
+{
+  "name": "My weather station",
+  "about": "Temperature, wind, rain and pressure of your own weather station from Ecowitt, Tempest or any that sends to Weather Underground.",
+  "another": "Another station",
+  "refresh": "Refresh",
+  "feels": "Feels like {{degrees}}",
+  "gusts": "gusts {{speed}}",
+  "silent": "No new values since {{day}}, {{time}}",
+  "source": "Data provided by Weather Underground",
+  "value": { "wind": "Wind", "rain": "Rain today", "raining": "Raining, today", "pressure": "Pressure", "humidity": "Humidity" },
+  "unit": { "mm": "mm", "in": "in", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
+  "service": { "ecowitt": "Ecowitt, at home", "tempest": "Tempest", "underground": "Weather Underground" },
+  "wind": { "units": "As the panel", "kmh": "km/h", "mph": "mph", "ms": "m/s" },
+  "pressure": { "units": "As the panel", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
+  "label": {
+    "service": "Where the values come from",
+    "address": "Address, only for Ecowitt, such as http://192.168.1.30",
+    "station": "Station, not for Ecowitt: its number or ID",
+    "key": "Key, not for Ecowitt: token or API key",
+    "wind": "Unit of the wind",
+    "pressure": "Unit of the pressure"
+  }
+}

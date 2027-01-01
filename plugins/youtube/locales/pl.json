@@ -1,0 +1,23 @@
+{
+  "name": "Kanał YouTube",
+  "about": "Subskrybenci, wyświetlenia i najnowszy film z kanału YouTube. Potrzebny darmowy klucz od Google.",
+  "another": "Inny kanał",
+  "subscribers_one": "subskrybent",
+  "subscribers_few": "subskrybentów",
+  "subscribers_many": "subskrybentów",
+  "subscribers_other": "subskrybenta",
+  "all_views_one": "wyświetlenie",
+  "all_views_few": "wyświetlenia",
+  "all_views_many": "wyświetleń",
+  "all_views_other": "wyświetlenia",
+  "views": "Wyświetlenia",
+  "videos": "Filmy",
+  "likes": "Polubienia",
+  "newest": "Najnowszy film",
+  "refresh": "Odśwież",
+  "unit": { "thousand": "{{n}} tys.", "million": "{{n}} mln", "billion": "{{n}} mld" },
+  "label": {
+    "key": "Klucz do YouTube Data API v3",
+    "channel": "Kanał, np. @YouTube"
+  }
+}

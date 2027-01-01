@@ -1,0 +1,17 @@
+{
+ "data": {
+  "sky": {
+   "count": 0,
+   "nearest": null,
+   "others": [],
+   "time": "2027-01-01T03:34:48Z",
+   "town": "New York",
+   "until": "2027-01-01T04:34:48Z"
+  }
+ },
+ "now": "2027-01-01T03:34:48Z",
+ "settings": {
+  "town": "New York"
+ },
+ "time_zone": "America/New_York"
+}

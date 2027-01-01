@@ -1,0 +1,24 @@
+{
+  "name": "Formule 1",
+  "about": "De volgende race met datum en tijd bij jou thuis, de sessies van het weekend en de stand van de coureurs.",
+  "label": { "driver": "Je coureur, zoals Norris" },
+  "views": { "race": "Volgende race", "table": "Coureurs" },
+  "refresh": "Vernieuwen",
+  "round": "Race {{number}} van {{count}}",
+  "season": "Seizoen {{year}}",
+  "today": "vandaag",
+  "tomorrow": "morgen",
+  "days_one": "over {{count}} dag",
+  "days_other": "over {{count}} dagen",
+  "points_one": "{{count}} punt",
+  "points_other": "{{count}} punten",
+  "session": {
+    "practice1": "Training 1",
+    "practice2": "Training 2",
+    "practice3": "Training 3",
+    "sprintquali": "Sprintkwalificatie",
+    "sprint": "Sprint",
+    "quali": "Kwalificatie",
+    "race": "Race"
+  }
+}

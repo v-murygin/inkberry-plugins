@@ -1,0 +1,16 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "theme": "birds",
+    "every": "hour"
+  },
+  "data": {
+    "day": null,
+    "hour": {
+      "author": "Frank-2.0",
+      "licence": "CC0",
+      "picture": "picture:kingfisher.jpg"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Filmy",
+  "about": "Nowe filmy w kinach w okolicy, zapowiedzi lub popularne teraz, z plakatami. Potrzebny darmowy klucz z TMDB.",
+  "label": {
+    "key": "Klucz API z themoviedb.org",
+    "show": "Które filmy"
+  },
+  "show": {
+    "cinema": "W kinach",
+    "soon": "Wkrótce",
+    "popular": "Popularne teraz"
+  },
+  "views": {
+    "posters": "Plakaty",
+    "film": "Jeden film"
+  },
+  "refresh": "Odśwież",
+  "rating": "{{rating}} na 10",
+  "none": "Teraz brak filmów"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Tabella",
+  "about": "Le prime righe di una tabella: un foglio Google pubblicato o un file CSV dal suo indirizzo. Un solo valore è mostrato in grande.",
+  "another": "Un’altra tabella",
+  "refresh": "Aggiorna",
+  "label": {
+    "address": "Indirizzo della tabella, per esempio https://docs.google.com/spreadsheets/d/e/…",
+    "headings": "La prima riga ha le intestazioni"
+  }
+}

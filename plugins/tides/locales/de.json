@@ -1,0 +1,14 @@
+{
+  "name": "Gezeiten",
+  "about": "Hoch- und Niedrigwasser von heute in einem Ort am Meer, mit der Kurve dazwischen.",
+  "another": "Andere Küste",
+  "town": "Ort am Meer, etwa: Portland, Maine",
+  "refresh": "Neu laden",
+  "high": "Hochwasser",
+  "low": "Niedrigwasser",
+  "then_high": "dann Hochwasser",
+  "then_low": "dann Niedrigwasser",
+  "tomorrow": "Morgen",
+  "m": "m",
+  "ft": "ft"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Name day",
+  "about": "Whose name day it is today and tomorrow, in one of 19 countries.",
+  "another": "Name days elsewhere",
+  "refresh": "Refresh",
+  "label": {
+    "country": "Country"
+  },
+  "country": {
+    "panel": "As the panel",
+    "at": "Austria",
+    "bg": "Bulgaria",
+    "hr": "Croatia",
+    "cz": "Czechia",
+    "dk": "Denmark",
+    "ee": "Estonia",
+    "fi": "Finland",
+    "fr": "France",
+    "de": "Germany",
+    "gr": "Greece",
+    "hu": "Hungary",
+    "it": "Italy",
+    "lv": "Latvia",
+    "lt": "Lithuania",
+    "pl": "Poland",
+    "sk": "Slovakia",
+    "es": "Spain",
+    "se": "Sweden",
+    "us": "United States"
+  },
+  "tomorrow": "Tomorrow",
+  "none": "No name day today"
+}

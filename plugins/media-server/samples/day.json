@@ -1,0 +1,62 @@
+{
+  "now": "2026-12-31T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "server": "jellyfin",
+    "address": "http://192.168.1.10:8096",
+    "user": "",
+    "playing": true
+  },
+  "data": {
+    "media": {
+      "is_playing": false,
+      "first": {
+        "kind": "film",
+        "title": "The Cameraman",
+        "by": null,
+        "year": 1928,
+        "season": null,
+        "episode": null,
+        "cover": "picture:cameraman.jpg"
+      },
+      "others": [
+        {
+          "kind": "film",
+          "title": "The Lost World",
+          "by": null,
+          "year": 1925,
+          "season": null,
+          "episode": null,
+          "cover": "picture:world.jpg"
+        },
+        {
+          "kind": "film",
+          "title": "The Phantom of the Opera",
+          "by": null,
+          "year": 1925,
+          "season": null,
+          "episode": null,
+          "cover": "picture:phantom.jpg"
+        },
+        {
+          "kind": "film",
+          "title": "The Thief of Bagdad",
+          "by": null,
+          "year": 1924,
+          "season": null,
+          "episode": null,
+          "cover": "picture:thief.jpg"
+        },
+        {
+          "kind": "film",
+          "title": "Sherlock Jr.",
+          "by": null,
+          "year": 1924,
+          "season": null,
+          "episode": null,
+          "cover": "picture:sherlock.jpg"
+        }
+      ]
+    }
+  }
+}

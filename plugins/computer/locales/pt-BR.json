@@ -1,0 +1,24 @@
+{
+  "name": "Computador",
+  "about": "Quão cheio e ocupado está um computador ou servidor seu, pelo Glances, com um aviso grande se algo estiver acabando.",
+  "another": "Outro computador",
+  "up_one": "ligado há {{count}} dia",
+  "up_many": "ligado há {{count}} de dias",
+  "up_other": "ligado há {{count}} dias",
+  "well": "Tudo em ordem",
+  "disk": "Disco {{name}}",
+  "memory": "Memória",
+  "processor": "Processador",
+  "heat": "Temperatura",
+  "say": {
+    "disk": "O disco {{name}} está quase cheio",
+    "memory": "A memória está quase cheia",
+    "processor": "O processador está muito ocupado",
+    "heat": "Está quente demais"
+  },
+  "refresh": "Atualizar",
+  "label": {
+    "address": "Endereço do Glances, como http://192.168.1.10:61208",
+    "password": "Senha do Glances, se houver"
+  }
+}

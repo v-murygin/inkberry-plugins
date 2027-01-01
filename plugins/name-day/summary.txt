@@ -1,0 +1,8 @@
+{%- if data.names -%}
+{%- set today = data.names.days|selectattr("date", "eq", day(0))|first -%}
+{%- set tomorrow = data.names.days|selectattr("date", "eq", day(1))|first -%}
+{%- if today -%}
+{{ today.names[:3]|listed if today.names else t("none") }}
+{% if tomorrow and tomorrow.names %}{{ t("tomorrow") }}: {{ tomorrow.names[:3]|listed }}{% endif %}
+{%- endif -%}
+{%- endif -%}

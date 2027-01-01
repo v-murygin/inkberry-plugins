@@ -1,0 +1,21 @@
+{
+  "name": "Je eigen waarden",
+  "about": "Tot zes waarden uit een eigen JSON, zoals van Node-RED, een sensor of een script.",
+  "another": "Andere waarden",
+  "missing": "niet gevonden",
+  "found": "eerste waarden",
+  "yes": "ja",
+  "no": "nee",
+  "refresh": "Vernieuwen",
+  "label": {
+    "address": "Adres van de JSON met http:// of https://, zoals http://192.168.1.10:1880/panel",
+    "line1": "Grote waarde: naam = pad eenheid, zoals Stroom = solar.power W",
+    "line2": "Tweede regel, zoals Keuken = rooms.0.temperature °C",
+    "line3": "Derde regel",
+    "line4": "Vierde regel",
+    "line5": "Vijfde regel",
+    "line6": "Zesde regel",
+    "key": "Sleutel, als die nodig is, in zijn geheel: Bearer abc123",
+    "header": "Header voor de sleutel"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Canal do YouTube",
+  "about": "Inscritos, visualizações e o vídeo mais novo de um canal do YouTube. Precisa de uma chave grátis do Google.",
+  "another": "Outro canal",
+  "subscribers_one": "inscrito",
+  "subscribers_many": "de inscritos",
+  "subscribers_other": "inscritos",
+  "all_views_one": "visualização",
+  "all_views_many": "de visualizações",
+  "all_views_other": "visualizações",
+  "views": "Visualizações",
+  "videos": "Vídeos",
+  "likes": "Curtidas",
+  "newest": "Vídeo mais novo",
+  "refresh": "Atualizar",
+  "unit": { "thousand": "{{n}} mil", "million": "{{n}} mi", "billion": "{{n}} bi" },
+  "label": {
+    "key": "Chave da YouTube Data API v3",
+    "channel": "Canal, como @YouTube"
+  }
+}

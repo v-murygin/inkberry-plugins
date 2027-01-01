@@ -1,0 +1,48 @@
+{
+  "name": "Расход на ИИ",
+  "about": "Сколько потрачено на нейросети за месяц или сколько израсходовано из подписки Claude или Codex. Нужен ключ администратора или файл дома.",
+  "another": "Ещё расход на ИИ",
+  "refresh": "Обновить",
+  "spent": "потрачено за месяц",
+  "today": "Сегодня",
+  "week": "За неделю",
+  "tokens": "Токены",
+  "left": "Осталось",
+  "left_of": "Осталось {{left}} из {{limit}}",
+  "thousand": "{{n}} тыс.",
+  "million": "{{n}} млн",
+  "billion": "{{n}} млрд",
+  "used": "израсходовано",
+  "hours_one": "{{count}} час",
+  "hours_few": "{{count}} часа",
+  "hours_many": "{{count}} часов",
+  "hours_other": "{{count}} часа",
+  "days_one": "{{count}} день",
+  "days_few": "{{count}} дня",
+  "days_many": "{{count}} дней",
+  "days_other": "{{count}} дня",
+  "weekly": "Неделя",
+  "until": "заново с {{when}}",
+  "not_begun": "не начато",
+  "summary": "{{today}} сегодня",
+  "service": {
+    "anthropic": "Anthropic: сколько потрачено",
+    "openai": "OpenAI: сколько потрачено",
+    "openrouter": "OpenRouter: сколько потрачено",
+    "claude": "Claude: лимиты подписки",
+    "codex": "Codex: лимиты подписки"
+  },
+  "title": {
+    "anthropic": "Anthropic",
+    "openai": "OpenAI",
+    "openrouter": "OpenRouter",
+    "claude": "Claude",
+    "codex": "Codex"
+  },
+  "label": {
+    "service": "Что показать",
+    "key": "Ключ. Anthropic и OpenAI: ключ администратора",
+    "address": "Адрес файла, только для подписки"
+  },
+  "minutes": "{{n}} мин"
+}

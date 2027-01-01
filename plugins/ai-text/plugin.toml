@@ -1,0 +1,66 @@
+id = "ai-text"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "entertainment"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["api.openai.com", "api.anthropic.com", "generativelanguage.googleapis.com"]
+
+[credit]
+name = "OpenAI, Anthropic, Gemini or your own"
+url = "https://ai.google.dev/gemini-api/docs/openai"
+
+[[settings]]
+key = "what"
+label = "t:label.what"
+type = "choice"
+options = ["question", "thought", "poem", "joke", "fact", "own"]
+default = "question"
+
+[[settings]]
+key = "words"
+label = "t:label.words"
+type = "text"
+default = ""
+
+[[settings]]
+key = "service"
+label = "t:label.service"
+type = "choice"
+options = ["gemini", "openai", "anthropic", "other"]
+default = "gemini"
+
+[[settings]]
+key = "key"
+label = "t:label.key"
+type = "secret"
+optional = true
+
+[[settings]]
+key = "model"
+label = "t:label.model"
+type = "text"
+default = ""
+
+[[settings]]
+key = "address"
+label = "t:label.address"
+type = "address"
+optional = true
+
+[[sources]]
+name = "written"
+load = "load.js"
+every = "1d"
+
+[[action]]
+id = "next"
+label = "t:next"
+does = "refresh"
+repeat = true

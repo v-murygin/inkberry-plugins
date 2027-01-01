@@ -1,0 +1,30 @@
+{
+  "now": "2026-12-31T17:00:00Z",
+  "time_zone": "America/New_York",
+  "settings": {
+    "team": "mlb-yankees",
+    "nhl": "rangers"
+  },
+  "data": {
+    "games": {
+      "league": "NHL",
+      "team": "New York Rangers",
+      "last": {
+        "opponent": "Columbus Blue Jackets",
+        "home": false,
+        "time": "2026-12-30T00:00:00.000Z",
+        "timed": true,
+        "own": 3,
+        "other": 2
+      },
+      "next": {
+        "opponent": "Vegas Golden Knights",
+        "home": true,
+        "time": "2027-01-02T00:00:00.000Z",
+        "timed": true,
+        "own": null,
+        "other": null
+      }
+    }
+  }
+}

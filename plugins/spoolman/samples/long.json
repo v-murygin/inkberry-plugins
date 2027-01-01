@@ -1,0 +1,81 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.5:7912",
+    "show": "low",
+    "low": "200"
+  },
+  "data": {
+    "spools": {
+      "total": 8,
+      "low": 8,
+      "list": [
+        {
+          "id": 1042,
+          "grams": 0,
+          "material": "PLA-CF Carbon Fibre Reinforced High Temperature",
+          "colour": "black",
+          "maker": "Polymer Manufacturing International",
+          "name": "Donaudampfschifffahrtsgesellschaftskapitän Matt Edition"
+        },
+        {
+          "id": 1043,
+          "grams": 3,
+          "material": "PETG",
+          "colour": "turquoise",
+          "maker": null,
+          "name": "Türkis"
+        },
+        {
+          "id": 1044,
+          "grams": 9,
+          "material": null,
+          "colour": null,
+          "maker": null,
+          "name": null
+        },
+        {
+          "id": 1045,
+          "grams": 77,
+          "material": null,
+          "colour": "pink",
+          "maker": null,
+          "name": "Bubblegum"
+        },
+        {
+          "id": 1046,
+          "grams": 88,
+          "material": "PA12",
+          "colour": null,
+          "maker": "Nylon House",
+          "name": null
+        },
+        {
+          "id": 1047,
+          "grams": 120,
+          "material": "PLA",
+          "colour": "purple",
+          "maker": "Filament Works",
+          "name": "Grape"
+        },
+        {
+          "id": 1048,
+          "grams": 130,
+          "material": "PLA",
+          "colour": "beige",
+          "maker": "Filament Works",
+          "name": "Cream"
+        },
+        {
+          "id": 1049,
+          "grams": 150,
+          "material": "PLA",
+          "colour": "green",
+          "maker": "Filament Works",
+          "name": "Lime"
+        }
+      ]
+    }
+  }
+}

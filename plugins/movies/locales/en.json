@@ -1,0 +1,20 @@
+{
+  "name": "Films",
+  "about": "New films in cinemas near you, coming soon or popular now, with their posters. Needs a free key from TMDB.",
+  "label": {
+    "key": "API key from themoviedb.org",
+    "show": "Which films"
+  },
+  "show": {
+    "cinema": "In cinemas",
+    "soon": "Coming soon",
+    "popular": "Popular now"
+  },
+  "views": {
+    "posters": "Posters",
+    "film": "One film"
+  },
+  "refresh": "Refresh",
+  "rating": "{{rating}} of 10",
+  "none": "No films now"
+}

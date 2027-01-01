@@ -1,0 +1,20 @@
+{
+  "name": "Films",
+  "about": "Nieuwe films in bioscopen bij jou in de buurt, binnenkort of nu populair, met posters. Vraagt een gratis sleutel van TMDB.",
+  "label": {
+    "key": "API-sleutel van themoviedb.org",
+    "show": "Welke films"
+  },
+  "show": {
+    "cinema": "In de bioscoop",
+    "soon": "Binnenkort",
+    "popular": "Nu populair"
+  },
+  "views": {
+    "posters": "Posters",
+    "film": "Eén film"
+  },
+  "refresh": "Vernieuwen",
+  "rating": "{{rating}} van 10",
+  "none": "Nu geen films"
+}

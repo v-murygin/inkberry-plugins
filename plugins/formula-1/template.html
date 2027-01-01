@@ -1,0 +1,112 @@
+{#- Two views: `race` shows the next race in large letters with its weekend beside it, `table` the own driver, or the
+    first one, with the table. Between two seasons there is no race: then both show the table. -#}
+{%- set race = data.season.race -%}
+{%- set table = data.season.table -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_low = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set is_race = race and (view != "table" or not table) -%}
+{%- if race or table -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+html { --side: 1.6rem; }
+.header { --side: 2.4rem; }
+.main { flex: 1; min-height: 0; display: flex; {{ "flex-direction: column;" if is_portrait }} }
+.lead { flex: none; box-sizing: border-box; {{ "padding-bottom: 2.4rem;" if is_portrait else "width: 36rem; display: flex; flex-direction: column; padding-bottom: 1.6rem;" }} }
+.lead > * { flex: none; margin-left: 2.4rem; margin-right: {{ "2.4rem" if is_portrait else "1.6rem" }}; }
+.number { margin-top: .22em; font-size: {{ "15rem" if theme == "board" else "13rem" }}; white-space: nowrap; text-fit: shrink; }
+.headline { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; overflow-wrap: anywhere; line-height: 1.15; font-size: {{ (5 if theme == "board" else 4.2) * (0.85 if is_race and race.name|length > 24 else 1) }}rem; }
+/* Letters such as y in the date hang low. */
+.below { margin-top: 2.4rem; }
+.points { margin-top: .8rem; font-size: {{ "3.6rem" if theme == "board" else "2.8rem" }}; line-height: 1.25; }
+.place { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 1 if is_race and race.name|length > 24 else 2 }}; overflow: hidden; {{ "margin-top: .6rem;" if is_portrait else "margin-top: auto;" }} font-size: {{ "2.9rem" if theme == "board" else "2.4rem" }}; line-height: 1.25; }
+.sheet { flex: 1 1 0; min-width: 0; min-height: 0; margin: 0; }
+.row { flex: 1 1 0; min-height: 0; height: auto; margin: 0; max-height: 9rem; padding: 0 1.6rem; }
+.sheet > .row:first-child, .columns > div > .row:first-child { border-top: none; }
+.session { font-size: {{ "3.4rem" if theme == "board" else "2.8rem" }}; column-gap: 1rem; }
+.session b { flex: none; min-width: {{ "15.5rem" if panel.clock == 12 else "12rem" }}; }
+.session span { text-fit: shrink; }
+.columns { flex-direction: row; }
+.columns > div { flex: 1 1 0; min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+.columns > div + div { border-left: .2rem solid var(--ink); }
+.columns .row { font-size: {{ ("2.8rem" if is_portrait else "3rem") if theme == "board" else "2.4rem" }}; column-gap: .6rem; padding: 0 .9rem; }
+.columns .row b { flex: none; min-width: 3rem; font-variant-numeric: tabular-nums; }
+.columns .row b:last-child { min-width: 3.6rem; text-align: right; }
+.columns .row span { text-fit: shrink; line-height: 1.05; }
+{% if not is_race and not is_portrait %}.lead { width: 29rem; }{% endif %}
+{% if is_low %}
+.lead { padding-bottom: 1.2rem; }
+.lead .headline { display: block; white-space: nowrap; text-fit: shrink; font-size: {{ 4.8 if theme == "board" else 4 }}rem; }
+.place { display: none; }
+.session { font-size: {{ 3.2 if theme == "board" else 2.6 }}rem; }
+{% if is_race %}
+.number { font-size: 10.5rem; }
+.below { margin-top: 2rem; }
+.points { margin-top: .2rem; }
+{% else %}
+.lead { display: flex; align-items: center; padding: 1.4rem 0; }
+.number { margin: 0 1.6rem 0 2.4rem; font-size: 8rem; }
+.lead .headline { flex: 1; min-width: 0; margin: 0; }
+.points { margin: 0 2.4rem 0 1.6rem; }
+{% endif %}
+{% endif %}
+</style>
+</head>
+<body>
+{%- if is_race %}
+{%- set days = (race.time or race.date)|days_until %}
+<header class="header"><b>{{ t("name") }}</b><span>{{ t("round", number=race.round, count=race.rounds) }}</span></header>
+<div class="main">
+  <section class="lead">
+    <div class="number">{{ (race.time or race.date)|date("day_month") }}</div>
+    <div class="headline below">{{ race.name }}</div>
+    <div class="points">{% if race.time %}{{ race.time|date("weekday") }} {{ race.time|time }}, {% endif %}{{ t("today") if days <= 0 else t("tomorrow") if days == 1 else t("days", count=days) }}</div>
+    <div class="place">{{ race.circuit }}</div>
+  </section>
+  {%- if race.sessions %}
+  <section class="sheet">
+    {%- set coming = race.sessions|selectattr("time", "gt", now)|first %}
+    {%- for session in race.sessions %}
+    <div class="row session{{ " on" if coming and session.time == coming.time }}"><b>{{ session.time|date("weekday") }} {{ session.time|time }}</b><span>{{ t("session." ~ session.kind) }}</span></div>
+    {%- endfor %}
+  </section>
+  {%- elif race.later %}
+  {#- The times of the sessions are not known long before: then the races after this one. #}
+  <section class="sheet">
+    {%- for other in race.later %}
+    <div class="row session"><b>{{ other.date|date("day_month") }}</b><span>{{ other.name }}</span></div>
+    {%- endfor %}
+  </section>
+  {%- endif %}
+</div>
+{%- else %}
+{%- set own = table.drivers|selectattr("own")|first %}
+{%- set top = own or table.drivers[0] %}
+{%- set rows = table.drivers[:22] %}
+{%- if own and own.place > 22 %}{% set rows = table.drivers[:21] + [own] %}{% endif %}
+{%- set half = (rows|length + 1) // 2 %}
+<header class="header"><b>{{ t("name") }}</b><span>{{ t("season", year=table.season) }}</span></header>
+<div class="main">
+  <section class="lead">
+    <div class="number">{{ top.place }}</div>
+    <div class="headline">{{ top.full }}</div>
+    <div class="points">{{ t("points", count=top.points) if top.points == top.points|int else top.points|number(1) }}</div>
+    <div class="place">{{ top.team }}</div>
+  </section>
+  <section class="sheet columns">
+    {%- for part in [rows[:half], rows[half:]] %}
+    <div>
+      {%- for driver in part %}
+      <div class="row{{ " on" if driver.own }}"><b>{{ driver.place }}</b><span>{{ driver.name }}</span><b>{{ driver.points|number(0 if driver.points == driver.points|int else 1) }}</b></div>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </section>
+</div>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

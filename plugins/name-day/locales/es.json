@@ -1,0 +1,33 @@
+{
+  "name": "Santo del día",
+  "about": "Quién celebra su santo hoy y mañana, en uno de 19 países.",
+  "another": "Santos de otro país",
+  "refresh": "Actualizar",
+  "label": {
+    "country": "País"
+  },
+  "country": {
+    "panel": "El del panel",
+    "at": "Austria",
+    "bg": "Bulgaria",
+    "hr": "Croacia",
+    "cz": "Chequia",
+    "dk": "Dinamarca",
+    "ee": "Estonia",
+    "fi": "Finlandia",
+    "fr": "Francia",
+    "de": "Alemania",
+    "gr": "Grecia",
+    "hu": "Hungría",
+    "it": "Italia",
+    "lv": "Letonia",
+    "lt": "Lituania",
+    "pl": "Polonia",
+    "sk": "Eslovaquia",
+    "es": "España",
+    "se": "Suecia",
+    "us": "Estados Unidos"
+  },
+  "tomorrow": "Mañana",
+  "none": "Hoy no hay santo"
+}

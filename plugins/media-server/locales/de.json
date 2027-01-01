@@ -1,0 +1,25 @@
+{
+  "name": "Medienserver",
+  "about": "Was auf deinem Jellyfin, Plex oder Navidrome neu ist oder gerade läuft, mit den Covern.",
+  "another": "Anderer Medienserver",
+  "new": "Neu hinzugefügt",
+  "playing": "Läuft gerade",
+  "also": "Auch neu",
+  "episode": "Staffel {{season}}, Folge {{episode}}",
+  "one": "Neue Folge",
+  "episodes_one": "{{count}} neue Folge",
+  "episodes_other": "{{count}} neue Folgen",
+  "refresh": "Neu laden",
+  "server": {
+    "jellyfin": "Jellyfin",
+    "plex": "Plex",
+    "navidrome": "Navidrome oder ein anderer für Subsonic"
+  },
+  "label": {
+    "server": "Dein Server",
+    "address": "Adresse mit http:// oder https://, etwa http://192.168.1.10:8096",
+    "key": "Jellyfin: API-Schlüssel. Plex: Token. Navidrome: Passwort",
+    "user": "Benutzername, nur für Navidrome",
+    "playing": "Zeigen, was gerade läuft"
+  }
+}

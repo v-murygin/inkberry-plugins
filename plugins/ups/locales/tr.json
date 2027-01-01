@@ -1,0 +1,33 @@
+{
+  "name": "UPS",
+  "about": "UPS’inizin aküsü, yükü ve kalan süresi; elektrik kesilince büyük uyarıyla, PeaNUT’tan.",
+  "another": "Başka bir UPS",
+  "refresh": "Yenile",
+  "mains": "Şebekede",
+  "charging": "Şebekede, şarj oluyor",
+  "lasts": "Dayanma süresi",
+  "load": "Yük",
+  "charge": "Akü",
+  "left": "{{time}} kaldı",
+  "hours": "{{h}} sa {{m}} dk",
+  "minutes": "{{m}} dk",
+  "state": { "battery": "Aküde", "off": "Kapalı", "lost": "Yanıt yok" },
+  "say": {
+    "mains": "UPS’e elektrik geliyor",
+    "battery": "Şebekede elektrik yok",
+    "off": "UPS güç vermiyor",
+    "lost": "PeaNUT, UPS’e ulaşamıyor"
+  },
+  "note": {
+    "low": "Akü neredeyse boş",
+    "replace": "Akünün değişmesi gerekiyor",
+    "over": "Fazla cihaz takılı",
+    "bypass": "Akü şu an korumuyor"
+  },
+  "label": {
+    "address": "PeaNUT adresi, örneğin http://192.168.1.5:8080",
+    "ups": "UPS’in NUT’taki adı, yalnızca birden çoksa",
+    "user": "PeaNUT isterse kullanıcı adı",
+    "password": "PeaNUT isterse parola"
+  }
+}

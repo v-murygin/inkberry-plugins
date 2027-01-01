@@ -1,0 +1,4 @@
+{%- if data.code -%}
+{{ settings.text if settings.kind == "text" else settings.network }}
+{{ t("code") }}
+{%- endif -%}

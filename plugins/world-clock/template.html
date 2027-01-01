@@ -1,0 +1,97 @@
+{#- A row for each city: the difference, the part of the day there with the hour, and the weather. The strip is the day
+    of this home from midnight to midnight; its dark parts are the nights of the city, and the mark is this hour. -#}
+{%- from "parts.html" import icon -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{%- set cities = result.cities if result else [] -%}
+{%- if cities -%}
+{%- set count = cities|length -%}
+{#- The smallest panels: letters of ten pixels at least, and no strips. -#}
+{%- set rem = panel.width / 48 if is_portrait else [panel.width / 80, panel.height / 45]|min -%}
+{%- set is_tiny = rem < 3.5 -%}
+{%- set least = 10 / rem if is_tiny else 2 -%}
+{%- set has_part = not is_tiny or is_portrait or count <= 4 -%}
+{#- Beside each other, or the strip below the rest: upright, and for one or two cities. -#}
+{%- set is_stacked = is_portrait or count <= 2 -%}
+{%- set size = [([0, 6, 5, 4.4, 4, 3.5, 3.2] if is_portrait else [0, 7.4, 5.6, 4.4, 3.8, 3.1, 2.8])[count], least * 1.1]|max -%}
+{%- set small = [size * 0.6, least]|max -%}
+{%- set ahead = ([0, 10, 7.4, 4.8, 4.6, 4.2, 4] if is_portrait else [0, 9 if theme == "board" else 11, 8.4, 5.4, 5, 4.4, 4.2])[count] * (0.92 if theme == "colour" else 1) -%}
+{%- set most = 1.2 if theme == "board" and count <= 4 else 1.1 if theme == "board" else 1 -%}
+{#- On a square panel the strips have no room between many cities. -#}
+{%- set bar = (7 if count <= 2 else 3.4 if count <= 4 else 2.8) if is_stacked else (5.4 if count <= 4 else 4.2) -%}
+{#- The name has a line of its own. -#}
+{%- set is_wrapped = count <= (2 if is_portrait else 1) or (is_tiny and is_portrait) -%}
+{%- set texts = size * 1.12 + (small * 1.15 if has_part else 0) + (ahead * 1.2 + (0.4 if is_tiny else 1.6) if is_wrapped else 0) -%}
+{%- set high = panel.height * 48 / panel.width - 5 if is_portrait else panel.height / rem - 5 if is_tiny else 90 -%}
+{%- set has_strip = not is_tiny and ((high - 3.4) / count - bar - 1.6) / texts >= 0.9 -%}
+{%- set zoom = [1 if is_tiny else most, ((high - 3.4) / count - bar - 1.6 if has_strip else high / count - 1.6) / texts]|min -%}
+{%- macro strip(city) -%}
+<svg class="strip" viewBox="0 0 1440 100" preserveAspectRatio="none">
+  <rect x="0" y="20" width="1440" height="60" fill="{{ "#ff0" if panel.color else "#fff" }}"/>
+  {%- for night in city.nights %}<rect x="{{ night.from }}" y="20" width="{{ night.length }}" height="60" fill="{{ "#00f" if panel.color and theme != "board" else "#000" }}"/>{% endfor %}
+  <rect x="0" y="20" width="1440" height="60" fill="none" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/>
+  <rect x="{{ result.hour * 60 }}" y="2" width="60" height="96" fill="{{ "#f00" if panel.color else "#000" }}" stroke="#fff" stroke-width="3" vector-effect="non-scaling-stroke"/>
+</svg>
+{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+{% if theme == "colour" and panel.color %}html { --field: #00f; }{% endif %}
+.scale { flex: none; display: flex; align-items: center; height: 3.4rem; margin: 0 var(--side); font-size: {{ (2 if is_stacked else 1.8) * zoom }}rem; font-weight: 600; white-space: nowrap; }
+.hours { position: relative; flex: none; height: 2.4rem; }
+.hours span { position: absolute; width: 8rem; margin-left: -4rem; text-align: center; line-height: 2.4rem; }
+.sheet { margin: 0; min-height: 0; }
+.city { flex: 1 1 0; min-height: 0; box-sizing: border-box; display: flex; border-top: .2rem solid var(--ink); margin: 0 var(--side); }
+.what { min-width: 0; }
+.name { font-size: {{ size * zoom }}rem; font-weight: 700; line-height: 1.12; white-space: nowrap; text-fit: shrink; }
+.part { font-size: {{ small * zoom }}rem; line-height: 1.15; white-space: nowrap; text-fit: shrink; }
+.ahead { flex: none; font-size: {{ ahead * zoom }}rem; font-weight: 800; white-space: nowrap; }
+.strip { display: block; flex: none; }
+.sky { flex: none; display: flex; align-items: center; column-gap: .8rem; font-size: {{ ahead * 0.72 * zoom }}rem; font-weight: 700; white-space: nowrap; }
+.sky .icon { width: {{ ahead * 0.9 }}rem; height: {{ ahead * 0.9 }}rem; }
+{% if is_stacked %}
+.scale > b { display: none; }
+.hours { width: 100%; }
+.city { flex-direction: column; justify-content: space-evenly; padding: .6rem 0; }
+.top { display: flex; align-items: center; column-gap: {{ 1.6 if is_portrait else 4 }}rem; }
+.what { flex: {{ "0 0 100%" if is_wrapped else "1" }}; }
+{% if is_wrapped %}.top { flex-wrap: wrap; row-gap: {{ 0.4 if is_tiny else 1.6 }}rem; } .sky { margin-left: auto; }{% endif %}
+.strip { width: 100%; height: {{ bar }}rem; }
+{% else %}
+.scale b { width: 24.9rem; }
+.hours { width: 24rem; }
+.city { align-items: center; column-gap: .9rem; }
+.top { display: contents; }
+.what { flex: {{ "none; width: 24rem" if has_strip else "1" }}; }
+.strip { order: 1; width: 24rem; height: {{ bar }}rem; }
+.ahead { order: 2; flex: {{ "1" if has_strip else "none" }}; text-align: right; }
+.sky { order: 3; width: {{ 11.4 if count <= 4 else 10 }}rem; justify-content: flex-end; }
+{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ title }}</b><span>{{ now|date("short") }}</span></header>
+{% if has_strip %}<div class="scale"><b>{{ t("here") }}</b><div class="hours">
+  {%- for mark in result.marks %}<span style="left: {{ mark.at }}%">{{ mark.time|time }}</span>{% endfor -%}
+</div></div>{% endif %}
+<section class="sheet">
+  {%- for city in cities %}
+  <div class="city">
+    <div class="top">
+      <div class="what"><div class="name">{{ city.name }}</div>
+        {% if has_part %}<div class="part">{% if city.part %}{{ t(city.part) }}, {% if city.day %}{{ city.from|date("weekday") }} {% endif %}{{ city.from|time }}–{{ city.to|time }}{% else %}{{ t("unknown") }}{% endif %}</div>{% endif %}</div>
+      {%- if city.part %}
+      <div class="ahead">{{ (city.sign ~ city.hours ~ ":" ~ city.minutes if city.minutes else city.sign ~ t("hours", n=city.hours)) if city.hours or city.minutes else t("same") }}</div>
+      <div class="sky">{% if city.weather %}{{ icon(city.weather.code|sky_icon(city.weather.is_day)) }}{{ city.weather.temperature|degrees }}{% endif %}</div>
+      {%- elif not has_part %}
+      <div class="part">{{ t("unknown") }}</div>
+      {%- endif %}
+    </div>
+    {%- if city.part and has_strip %}{{ strip(city) }}{% endif %}
+  </div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

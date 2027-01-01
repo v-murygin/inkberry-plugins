@@ -1,0 +1,19 @@
+{
+  "name": "Fond d’écran",
+  "about": "Une belle photo chaque jour, sur le thème que vous choisissez : montagnes, fleurs, oiseaux, espace.",
+  "another": "Autre thème",
+  "label": { "theme": "Thème", "every": "Une nouvelle photo" },
+  "theme": {
+    "mountains": "Montagnes",
+    "water": "Mer, lacs et cascades",
+    "forests": "Forêts",
+    "flowers": "Fleurs",
+    "birds": "Oiseaux",
+    "castles": "Châteaux",
+    "winter": "Hiver",
+    "sunsets": "Couchers de soleil",
+    "space": "Espace"
+  },
+  "every": { "hour": "Toutes les heures", "day": "Une fois par jour" },
+  "next": "Photo suivante"
+}

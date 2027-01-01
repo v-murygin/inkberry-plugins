@@ -1,0 +1,13 @@
+{
+  "now": "2027-06-21T12:00:00Z",
+  "time_zone": "Europe/Oslo",
+  "settings": {},
+  "data": {
+    "place": {
+      "name": "Tromsø",
+      "latitude": 69.65,
+      "longitude": 18.96,
+      "time_zone": "Europe/Oslo"
+    }
+  }
+}

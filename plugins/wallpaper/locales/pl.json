@@ -1,0 +1,19 @@
+{
+  "name": "Tapeta",
+  "about": "Co dzień piękne zdjęcie na wybrany temat: góry, kwiaty, ptaki, kosmos.",
+  "another": "Inny temat",
+  "label": { "theme": "Temat", "every": "Nowe zdjęcie" },
+  "theme": {
+    "mountains": "Góry",
+    "water": "Morze, jeziora i wodospady",
+    "forests": "Lasy",
+    "flowers": "Kwiaty",
+    "birds": "Ptaki",
+    "castles": "Zamki",
+    "winter": "Zima",
+    "sunsets": "Zachody słońca",
+    "space": "Kosmos"
+  },
+  "every": { "hour": "Co godzinę", "day": "Raz dziennie" },
+  "next": "Następne zdjęcie"
+}

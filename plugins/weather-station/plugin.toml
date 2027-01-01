@@ -1,0 +1,67 @@
+id = "weather-station"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "weather"
+looks = ["calendar", "colour", "board"]
+update = "30m"
+sites = ["swd.weatherflow.com", "api.weather.com"]
+
+[credit]
+name = "Ecowitt, Tempest, Weather Underground"
+url = "https://doc.ecowitt.net/gw-http-api/live-data"
+
+[[settings]]
+key = "service"
+type = "choice"
+options = ["ecowitt", "tempest", "underground"]
+default = "ecowitt"
+label = "t:label.service"
+
+[[settings]]
+key = "address"
+type = "address"
+optional = true
+label = "t:label.address"
+
+[[settings]]
+key = "station"
+type = "text"
+default = ""
+label = "t:label.station"
+
+[[settings]]
+key = "key"
+type = "secret"
+optional = true
+label = "t:label.key"
+
+[[settings]]
+key = "wind"
+type = "choice"
+options = ["units", "kmh", "mph", "ms"]
+default = "units"
+label = "t:label.wind"
+
+[[settings]]
+key = "pressure"
+type = "choice"
+options = ["units", "hpa", "mmhg", "inhg"]
+default = "units"
+label = "t:label.pressure"
+
+[[sources]]
+name = "station"
+load = "load.js"
+every = "30m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

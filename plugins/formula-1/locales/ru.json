@@ -1,0 +1,28 @@
+{
+  "name": "Формула-1",
+  "about": "Следующая гонка с датой и временем у вас дома, заезды уик-энда и таблица пилотов.",
+  "label": { "driver": "Ваш пилот, например Norris" },
+  "views": { "race": "Гонка", "table": "Пилоты" },
+  "refresh": "Обновить",
+  "round": "Этап {{number}} из {{count}}",
+  "season": "Сезон {{year}}",
+  "today": "сегодня",
+  "tomorrow": "завтра",
+  "days_one": "через {{count}} день",
+  "days_few": "через {{count}} дня",
+  "days_many": "через {{count}} дней",
+  "days_other": "через {{count}} дня",
+  "points_one": "{{count}} очко",
+  "points_few": "{{count}} очка",
+  "points_many": "{{count}} очков",
+  "points_other": "{{count}} очка",
+  "session": {
+    "practice1": "Практика 1",
+    "practice2": "Практика 2",
+    "practice3": "Практика 3",
+    "sprintquali": "Спринт-квалификация",
+    "sprint": "Спринт",
+    "quali": "Квалификация",
+    "race": "Гонка"
+  }
+}

@@ -1,0 +1,46 @@
+id = "movies"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "entertainment"
+looks = ["calendar", "colour", "board"]
+update = "3h"
+views = ["posters", "film"]
+sites = ["api.themoviedb.org", "image.tmdb.org"]
+
+[credit]
+name = "TMDB"
+url = "https://www.themoviedb.org"
+
+[[settings]]
+key = "key"
+label = "t:label.key"
+type = "secret"
+
+[[settings]]
+key = "show"
+label = "t:label.show"
+type = "choice"
+options = ["cinema", "soon", "popular"]
+default = "cinema"
+
+[[sources]]
+name = "films"
+load = "load.js"
+every = "3h"
+
+[[action]]
+id = "switch"
+label = "t:views"
+does = "switch-view"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

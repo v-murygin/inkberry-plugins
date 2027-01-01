@@ -1,0 +1,23 @@
+{
+  "name": "Tatiller",
+  "about": "Ülkenizde ve bölgenizde sıradaki resmî tatile ve okul tatiline kaç gün kaldığı.",
+  "another": "Başka yerin tatilleri",
+  "refresh": "Yenile",
+  "label": {
+    "country": "Ülke, adı veya iki harfli kodu; boşsa panelinki",
+    "region": "Bölge, adı veya BE gibi bir kod",
+    "school": "Okul tatilleri de"
+  },
+  "public": "Resmî tatil",
+  "school": "Okul tatili",
+  "today": "Bugün",
+  "tomorrow": "Yarın",
+  "now": "Şimdi",
+  "days_one": "gün",
+  "days_other": "gün",
+  "in_one": "{{count}} gün",
+  "in_other": "{{count}} gün",
+  "until": "bitiş: {{date}}",
+  "around": "{{date}} civarı",
+  "none": "Önümüzdeki on iki ayda bilinen bir tatil yok"
+}

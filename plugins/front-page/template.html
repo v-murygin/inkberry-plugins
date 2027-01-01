@@ -1,0 +1,39 @@
+{#- The view `page` shows the whole page, and on a wide panel its upper part larger beside it. The other four go
+    over the page in large parts: from top to bottom on a wide panel, in two columns on an upright one. -#}
+{%- if data.page and data.page.picture -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{%- set part = {"one": 0, "two": 1, "three": 2, "four": 3}[view] -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+body { flex-direction: row; background: #fff; overflow: hidden; }
+img { display: block; flex: none; }
+{#- The scans are as grey as old paper, and grey becomes dots that hide the letters. #}
+{% if settings.paper == "past" %}img { filter: brightness(1.1) contrast(1.6); }{% endif %}
+{% if view != "page" %}
+{%- if panel.height > panel.width * 1.15 %}
+img { width: 172vw; height: 100vh; object-fit: cover; object-position: 0 {{ 0 if part < 2 else 100 }}%; margin-left: {{ "-72vw" if part % 2 else "0" }}; }
+{%- else %}
+img { width: 100vw; height: 100vh; object-fit: cover; object-position: 0 {{ part * 100 / 3 }}%; }
+{%- endif %}
+{%- elif is_portrait %}
+img { width: 100vw; height: 100vh; object-fit: contain; }
+{%- else %}
+.whole { height: 100vh; width: auto; }
+.top { flex: 1; min-width: 0; height: 100vh; overflow: hidden; border-left: .4rem solid #000; }
+.top img { width: 100%; height: 100%; object-fit: cover; object-position: 0 0; }
+{%- endif %}
+</style>
+</head>
+<body>
+{%- if view == "page" and not is_portrait %}
+<img class="whole" src="{{ data.page.picture }}">
+<div class="top"><img src="{{ data.page.picture }}"></div>
+{%- else %}
+<img src="{{ data.page.picture }}">
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

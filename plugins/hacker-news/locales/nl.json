@@ -1,0 +1,15 @@
+{
+  "name": "Hacker News",
+  "about": "Wat programmeurs lezen en bespreken: de beste berichten van Hacker News of Lobsters.",
+  "another": "Andere berichten",
+  "next": "Meer",
+  "refresh": "Vernieuwen",
+  "points_one": "{{count}} punt",
+  "points_other": "{{count}} punten",
+  "label": { "list": "Berichten" },
+  "list": {
+    "best": "Hacker News, het beste van de laatste dagen",
+    "top": "Hacker News, voorpagina",
+    "lobsters": "Lobsters, voorpagina"
+  }
+}

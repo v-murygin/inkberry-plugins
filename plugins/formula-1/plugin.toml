@@ -1,0 +1,42 @@
+id = "formula-1"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "sport"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+views = ["race", "table"]
+sites = ["api.jolpi.ca"]
+
+[credit]
+name = "Jolpica F1"
+url = "https://github.com/jolpica/jolpica-f1"
+licence = "CC BY-NC-SA 4.0"
+licence_url = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+
+[[settings]]
+key = "driver"
+label = "t:label.driver"
+type = "text"
+default = ""
+
+[[sources]]
+name = "season"
+load = "load.js"
+every = "3h"
+
+[[action]]
+id = "switch"
+label = "t:views"
+does = "switch-view"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

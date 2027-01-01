@@ -1,0 +1,23 @@
+{
+  "name": "Giorni senza",
+  "about": "Quanti giorni sono passati senza qualcosa o da qualcosa, con un record e un pulsante che ricomincia.",
+  "another": "Un altro conteggio",
+  "label": {
+    "title": "Dopo il numero dei giorni, per esempio: senza fumare",
+    "date": "Il primo giorno"
+  },
+  "again": "Ricomincia",
+  "undo": "Annulla",
+  "days_one": "giorno {{title}}",
+  "days_many": "di giorni {{title}}",
+  "days_other": "giorni {{title}}",
+  "count_one": "{{count}} giorno",
+  "count_many": "{{count}} di giorni",
+  "count_other": "{{count}} giorni",
+  "since": "Dal",
+  "record": "Record",
+  "new_record": "Nuovo record",
+  "ask": "Ricominciare?",
+  "once_more": "Premi ancora lo stesso pulsante e il conto riparte da 0. Altrimenti non cambia nulla.",
+  "choose": "Scegli il primo giorno sulla pagina di questo plugin"
+}

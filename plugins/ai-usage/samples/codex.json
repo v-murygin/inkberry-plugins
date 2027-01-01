@@ -1,0 +1,23 @@
+{
+  "now": "2026-12-30T12:10:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "service": "codex"
+  },
+  "data": {
+    "usage": {
+      "windows": [
+        {
+          "minutes": 300,
+          "used": 0,
+          "ends": null
+        },
+        {
+          "minutes": 10080,
+          "used": 100,
+          "ends": "2027-01-02T08:00:00Z"
+        }
+      ]
+    }
+  }
+}

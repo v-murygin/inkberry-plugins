@@ -1,0 +1,23 @@
+{
+  "name": "Días sin",
+  "about": "Cuántos días han pasado sin algo o desde algo, con un récord y un botón que empieza de nuevo.",
+  "another": "Otra cuenta",
+  "label": {
+    "title": "Tras el número de días, como: sin fumar",
+    "date": "El primer día"
+  },
+  "again": "Reiniciar",
+  "undo": "Deshacer",
+  "days_one": "día {{title}}",
+  "days_many": "de días {{title}}",
+  "days_other": "días {{title}}",
+  "count_one": "{{count}} día",
+  "count_many": "{{count}} de días",
+  "count_other": "{{count}} días",
+  "since": "Del",
+  "record": "Récord",
+  "new_record": "Nuevo récord",
+  "ask": "¿Empezar de nuevo?",
+  "once_more": "Pulsa otra vez el mismo botón y la cuenta vuelve a 0. Si no, nada cambia.",
+  "choose": "Elige el primer día en la página de este plugin"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "River level",
+  "about": "How high a river stands at a gauge in Germany, England or the United States, with the line of a week.",
+  "another": "Another gauge",
+  "refresh": "Refresh",
+  "rising": "Rising",
+  "falling": "Falling",
+  "steady": "Steady",
+  "day": "in 24 hours",
+  "highest": "Highest in 7 days",
+  "lowest": "Lowest in 7 days",
+  "mark": {
+    "flood": "Flood from",
+    "usual": "Usual up to",
+    "mean_high": "Mean high water"
+  },
+  "unit": { "cm": "cm", "m": "m", "ft": "ft" },
+  "label": {
+    "country": "Country",
+    "gauge": "Gauge: name, or number as in the USA"
+  },
+  "country": {
+    "de": "Germany, waterways",
+    "england": "England",
+    "us": "United States"
+  }
+}

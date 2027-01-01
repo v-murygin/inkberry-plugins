@@ -1,0 +1,27 @@
+{
+  "name": "Nehir seviyesi",
+  "about": "Almanya, İngiltere veya ABD’deki bir ölçüm istasyonunda nehrin seviyesi, bir haftalık çizgiyle.",
+  "another": "Başka bir istasyon",
+  "refresh": "Yenile",
+  "rising": "Yükseliyor",
+  "falling": "Alçalıyor",
+  "steady": "Sabit",
+  "day": "24 saatte",
+  "highest": "7 günün en yükseği",
+  "lowest": "7 günün en düşüğü",
+  "mark": {
+    "flood": "Taşkın sınırı",
+    "usual": "Olağan üst sınır",
+    "mean_high": "Ortalama yüksek su"
+  },
+  "unit": { "cm": "cm", "m": "m", "ft": "ft" },
+  "label": {
+    "country": "Ülke",
+    "gauge": "İstasyon: adı veya ABD’deki gibi numarası"
+  },
+  "country": {
+    "de": "Almanya, su yolları",
+    "england": "İngiltere",
+    "us": "ABD"
+  }
+}

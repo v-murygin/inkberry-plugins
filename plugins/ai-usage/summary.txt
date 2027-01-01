@@ -1,0 +1,13 @@
+{%- set usage = data.usage -%}
+{%- macro money(value) -%}
+{%- set text = value|number(2 if value < 1000 else 0) -%}
+{{ "$" ~ text if usage.currency == "USD" else text ~ " " ~ usage.currency }}
+{%- endmacro -%}
+{%- if usage and usage.windows -%}
+{%- for part in usage.windows -%}
+{{ ", " if not loop.first }}{{ t("weekly") if part.minutes == 10080 else t("minutes", n=part.minutes) if part.minutes < 60 else t("hours", count=(part.minutes / 60)|int) }} {{ part.used|number(0) }}%
+{%- endfor -%}
+{%- elif usage -%}
+{{ money(usage.spent) }} {{ t("spent") }}
+{{ t("summary", today=money(usage.today)) }}
+{%- endif -%}

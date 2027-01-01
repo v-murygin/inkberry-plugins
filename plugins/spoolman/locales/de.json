@@ -1,0 +1,24 @@
+{
+  "name": "Filamentspulen",
+  "about": "Welche Spulen für deinen 3D-Drucker fast leer sind, mit Material, Farbe und Rest in Gramm, aus Spoolman.",
+  "another": "Weitere Filamentspulen",
+  "refresh": "Neu laden",
+  "more": "Mehr",
+  "total_one": "{{count}} Spule",
+  "total_other": "{{count}} Spulen",
+  "few_one": "Spule hat weniger als {{grams}} g übrig",
+  "few_other": "Spulen haben weniger als {{grams}} g übrig",
+  "grams": "{{g}} g",
+  "colour": {
+    "black": "schwarz", "white": "weiß", "grey": "grau", "brown": "braun", "beige": "beige", "red": "rot",
+    "orange": "orange", "yellow": "gelb", "green": "grün", "turquoise": "türkis", "blue": "blau",
+    "purple": "lila", "pink": "rosa", "clear": "transparent", "several": "mehrfarbig"
+  },
+  "show": { "low": "Nur die fast leeren", "all": "Alle Spulen" },
+  "low": { "100": "100 g", "200": "200 g", "300": "300 g", "500": "500 g" },
+  "label": {
+    "address": "Adresse von Spoolman, etwa http://192.168.1.5:7912",
+    "show": "Welche Spulen",
+    "low": "Fast leer ist weniger als"
+  }
+}

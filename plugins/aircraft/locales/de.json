@@ -1,0 +1,17 @@
+{
+  "name": "Flugzeuge über dir",
+  "about": "Das Flugzeug, das gerade deinem Ort am nächsten ist: Typ, Höhe, woher und wohin, und eine Karte mit allen ringsum.",
+  "another": "Anderer Himmel",
+  "town": "Ort, etwa: Portland, Oregon",
+  "refresh": "Neu laden",
+  "unknown": "Typ unbekannt",
+  "height": "Höhe",
+  "distance": "Entfernung",
+  "speed": "Tempo",
+  "flight": "Flug",
+  "north": "N",
+  "km": "km",
+  "mi": "mi",
+  "m": "m",
+  "ft": "ft"
+}

@@ -1,0 +1,7 @@
+{%- if data.stories -%}
+{%- set top = data.stories.stories|first -%}
+{%- if top -%}
+{{ top.title }}
+{{ t("points", count=top.points) if top.points is number else top.topics|default([])|join(", ") }}
+{%- endif -%}
+{%- endif -%}

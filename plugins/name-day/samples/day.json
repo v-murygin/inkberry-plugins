@@ -1,0 +1,29 @@
+{
+  "now": "2027-05-12T07:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "country": "de"
+  },
+  "data": {
+    "names": {
+      "country": "de",
+      "days": [
+        {
+          "date": "2027-05-12",
+          "names": [
+            "Imelda",
+            "Joana",
+            "Pankratius"
+          ]
+        },
+        {
+          "date": "2027-05-13",
+          "names": [
+            "Rolanda",
+            "Servatius"
+          ]
+        }
+      ]
+    }
+  }
+}

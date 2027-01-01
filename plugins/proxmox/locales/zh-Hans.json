@@ -1,0 +1,17 @@
+{
+  "name": "Proxmox",
+  "about": "你的Proxmox VE上有多少虚拟机在运行、哪些已停止、内存和存储用了多少。需要API令牌。",
+  "another": "另一个Proxmox",
+  "refresh": "刷新",
+  "nodes_other": "{{count}}个节点",
+  "running_other": "/ {{count}}台正在运行",
+  "offline": "{{name}}已离线",
+  "stopped": "已停止：{{names}}",
+  "memory": "内存",
+  "storage": "存储",
+  "label": {
+    "address": "Proxmox VE地址：以https://开头、:8006结尾，例如https://192.168.1.20:8006",
+    "token": "令牌ID，例如inkberry@pve!panel",
+    "secret": "令牌密钥"
+  }
+}

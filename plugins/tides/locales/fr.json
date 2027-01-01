@@ -1,0 +1,14 @@
+{
+  "name": "Marées",
+  "about": "Les pleines et basses mers du jour dans une ville côtière, avec la courbe entre elles.",
+  "another": "Autre côte",
+  "town": "Ville côtière, par exemple : Portland, Maine",
+  "refresh": "Actualiser",
+  "high": "Pleine mer",
+  "low": "Basse mer",
+  "then_high": "puis pleine mer",
+  "then_low": "puis basse mer",
+  "tomorrow": "Demain",
+  "m": "m",
+  "ft": "ft"
+}

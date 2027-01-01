@@ -1,0 +1,15 @@
+{
+  "name": "Hacker News",
+  "about": "Yazılımcıların okuyup tartıştıkları: Hacker News veya Lobsters’ın en iyi haberleri.",
+  "another": "Başka haberler",
+  "next": "Devamı",
+  "refresh": "Yenile",
+  "points_one": "{{count}} puan",
+  "points_other": "{{count}} puan",
+  "label": { "list": "Haberler" },
+  "list": {
+    "best": "Hacker News, son günlerin en iyileri",
+    "top": "Hacker News, ana sayfa",
+    "lobsters": "Lobsters, ana sayfa"
+  }
+}

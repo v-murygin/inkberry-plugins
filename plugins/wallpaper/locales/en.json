@@ -1,0 +1,19 @@
+{
+  "name": "Wallpaper",
+  "about": "A beautiful photo each day, by the theme that you choose: mountains, flowers, birds, space.",
+  "another": "Another theme",
+  "label": { "theme": "Theme", "every": "A new photo" },
+  "theme": {
+    "mountains": "Mountains",
+    "water": "Sea, lakes and waterfalls",
+    "forests": "Forests",
+    "flowers": "Flowers",
+    "birds": "Birds",
+    "castles": "Castles",
+    "winter": "Winter",
+    "sunsets": "Sunsets",
+    "space": "Space"
+  },
+  "every": { "hour": "Every hour", "day": "Once a day" },
+  "next": "Next photo"
+}

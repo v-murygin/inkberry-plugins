@@ -1,0 +1,10 @@
+{%- if data.holidays -%}
+{%- macro line(one, now) -%}
+{%- set left = one.start|days_until -%}
+{{ one.name }}: {{ now if left <= 0 else t("tomorrow") if left == 1 else t("in", count=left) }}
+{%- endmacro -%}
+{%- set days_off = data.holidays.public|selectattr("end", "ge", day(0))|first -%}
+{%- set school = data.holidays.school|selectattr("end", "ge", day(0))|first if settings.school else none -%}
+{% if days_off %}{{ line(days_off, t("today")) }}{% endif %}
+{% if school %}{{ line(school, t("now")) }}{% endif %}
+{%- endif -%}

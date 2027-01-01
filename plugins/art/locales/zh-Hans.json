@@ -1,0 +1,20 @@
+{
+  "name": "艺术品",
+  "about": "每天一件大博物馆的藏品，附标题、作者和年代。",
+  "another": "另一家博物馆",
+  "label": { "museum": "博物馆", "kind": "类别" },
+  "museum": {
+    "chicago": "Art Institute of Chicago",
+    "cleveland": "Cleveland Museum of Art",
+    "met": "The Met，纽约",
+    "rijks": "Rijksmuseum，阿姆斯特丹"
+  },
+  "kind": {
+    "fitting": "适合看板的作品",
+    "paintings": "绘画",
+    "prints": "版画",
+    "drawings": "素描",
+    "photographs": "摄影"
+  },
+  "refresh": "刷新"
+}

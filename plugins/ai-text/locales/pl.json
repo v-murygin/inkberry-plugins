@@ -1,0 +1,37 @@
+{
+  "name": "Tekst od AI",
+  "about": "Pytanie dla rodziny, myśl, wiersz lub to, o co poprosisz, co dzień na nowo od usługi AI. Potrzebny klucz albo model w domu.",
+  "another": "Kolejny tekst od AI",
+  "next": "Nowy tekst",
+  "by": "napisała AI",
+  "title": {
+    "question": "Pytanie dnia",
+    "thought": "Myśl dnia",
+    "poem": "Wiersz",
+    "joke": "Żart",
+    "fact": "Czy wiesz, że…",
+    "own": "Na dziś"
+  },
+  "what": {
+    "question": "Pytanie dla rodziny",
+    "thought": "Myśl na dzień",
+    "poem": "Wiersz",
+    "joke": "Żart",
+    "fact": "Ciekawostka",
+    "own": "To, o co proszę poniżej"
+  },
+  "service": {
+    "gemini": "Google Gemini, także za darmo",
+    "openai": "OpenAI",
+    "anthropic": "Anthropic",
+    "other": "Inna usługa lub Ollama w domu"
+  },
+  "label": {
+    "what": "Co napisać",
+    "words": "Twoja własna prośba, jeśli wybrana wyżej",
+    "service": "Kto pisze",
+    "key": "Klucz API. Ollama w domu go nie potrzebuje",
+    "model": "Model. Potrzebny tylko dla innej usługi",
+    "address": "Adres, tylko dla innej usługi"
+  }
+}

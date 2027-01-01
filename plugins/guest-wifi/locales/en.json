@@ -1,0 +1,15 @@
+{
+  "name": "Guest Wi-Fi",
+  "about": "A QR code with which guests join your Wi-Fi, or one for any text or link.",
+  "another": "Another code",
+  "code": "QR code",
+  "wifi": "Point your phone's camera at the code to join.",
+  "text": "Point your phone's camera at the code.",
+  "label": {
+    "kind": "What the code holds",
+    "network": "Name of the Wi-Fi",
+    "password": "Password of the Wi-Fi",
+    "text": "Text or link, if you have chosen that"
+  },
+  "kind": { "wifi": "Wi-Fi", "text": "A text or a link" }
+}

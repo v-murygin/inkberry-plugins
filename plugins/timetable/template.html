@@ -1,0 +1,79 @@
+{#- When the next school day begins is the main fact; its lessons are rows beside it, or below it upright. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_low = is_portrait and panel.height < panel.width * 1.3 -%}
+{#- More than seven lessons would be too small to read there. -#}
+{%- set lessons = result.lessons[:7] if is_low else result.lessons -%}
+{%- set count = [lessons|length, 1]|max -%}
+{%- set is_full = count > 7 -%}
+{%- set first = lessons[0] if lessons else none -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+{% if theme == "colour" and panel.color %}html { --field: #00f; }{% endif %}
+.choose { margin: auto var(--side); line-height: 1.3; }
+.both { flex: 1; min-height: 0; display: flex; }
+.main { flex: none; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-evenly; width: 29rem; padding: 1rem 2rem 1rem var(--side); }
+.main .headline { margin: 0; font-size: 5rem; white-space: nowrap; text-fit: shrink; }
+.main .number { margin: 2rem 0 0; font-size: 10.5rem; text-fit: shrink; }
+.main p { margin: 2.4rem 0 0; font-size: 3.2rem; font-weight: 700; line-height: 1.2; white-space: nowrap; text-fit: shrink; }
+.sheet { min-width: 0; margin: 0; padding-top: .8rem; --side: 1.6rem; }
+.row { flex: 1; min-height: 0; height: auto; max-height: 9rem; font-size: {{ [3.4, 27 / count]|min }}rem; }
+.row span { line-height: 1.25; }
+.row b:first-child { min-width: {{ "1em" if not first or not first.start else "4.5em" if panel.clock == 12 else "2.9em" }}; }
+.row em { flex: none; max-width: 12rem; overflow: hidden; text-overflow: ellipsis; line-height: 1.3; font-size: .8em; }
+.row:first-child { border-top: none; }
+{% if theme == "board" %}
+.main .headline { font-size: 7rem; }
+.main .number { font-size: 14rem; }
+.main p { font-size: 4.2rem; }
+.row { font-size: {{ [4.4, 32 / count]|min }}rem; }
+.row span { line-height: 1.1; }
+.sheet { border-left: .2rem solid var(--ink); }
+{% endif %}
+{% if is_portrait %}
+.both { flex-direction: column; }
+.main { width: 100%; padding: 2rem var(--side) 2.6rem; }
+.main .number { font-size: {{ "11rem" if is_full else "13rem" }}; }
+.sheet { --side: 2.4rem; padding-top: 0; border-left: none; }
+.row:first-child { border-top: .2rem solid var(--ink); }
+.row em { max-width: 9rem; }
+.lines { display: flex; justify-content: space-between; column-gap: 2rem; }
+{% endif %}
+{% if is_low %}
+.main { padding-top: .8rem; padding-bottom: 1rem; }
+.main .headline { font-size: 4rem; }
+.main .number { margin-top: 1rem; font-size: 8rem; }
+.main p { margin-top: 1rem; font-size: {{ 3 if theme == "board" else 2.6 }}rem; }
+.row { font-size: {{ [3.2 if theme == "board" else 3, 19 / count]|min }}rem; }
+{% endif %}
+</style>
+</head>
+<body>
+{%- if not lessons %}
+<header class="header"><b>{{ settings.title or t("name") }}</b></header>
+<div class="headline choose">{{ t("choose") }}</div>
+{%- else %}
+<header class="header"><b>{{ settings.title or t("name") }}</b><span>{{ result.date|date("short") }}</span></header>
+<div class="both">
+  <section class="main">
+    <div>
+      <div class="headline">{{ t("today") if result.days == 0 else t("tomorrow") if result.days == 1 else result.date|date("weekday_long") }}</div>
+      <div class="number">{{ first.start|time if first.start else t("lessons", count=count) }}</div>
+      <div class="lines">
+        {%- if result.end %}<p>{{ t("until", time=result.end|time) }}</p>{% endif %}
+        {%- if result.week %}<p>{{ t("week." ~ result.week) }}</p>{% endif -%}
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    {%- for one in lessons %}
+    <div class="row"><b>{{ one.start|time if one.start else one.number }}</b><span>{{ one.name }}</span>{% if one.room %}<em>{{ one.room }}</em>{% endif %}</div>
+    {%- endfor %}
+  </section>
+</div>
+{%- endif %}
+</body>
+</html>

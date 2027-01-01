@@ -1,0 +1,23 @@
+{
+  "now": "2026-12-30T12:10:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "service": "claude"
+  },
+  "data": {
+    "usage": {
+      "windows": [
+        {
+          "minutes": 300,
+          "used": 62.4,
+          "ends": "2026-12-30T14:30:00Z"
+        },
+        {
+          "minutes": 10080,
+          "used": 41.2,
+          "ends": "2027-01-02T08:00:00Z"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Tableau",
+  "about": "Les premières lignes d’un tableau : une feuille Google publiée ou un fichier CSV à son adresse. Une valeur seule s’affiche en grand.",
+  "another": "Autre tableau",
+  "refresh": "Actualiser",
+  "label": {
+    "address": "Adresse du tableau, par exemple https://docs.google.com/spreadsheets/d/e/…",
+    "headings": "La première ligne contient les titres"
+  }
+}

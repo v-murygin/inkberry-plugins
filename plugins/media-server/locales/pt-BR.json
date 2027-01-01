@@ -1,0 +1,26 @@
+{
+  "name": "Servidor de mídia",
+  "about": "O que há de novo ou está tocando no seu Jellyfin, Plex ou Navidrome, com as capas.",
+  "another": "Outro servidor de mídia",
+  "new": "Adicionados há pouco",
+  "playing": "Tocando agora",
+  "also": "Também novos",
+  "episode": "Temporada {{season}}, episódio {{episode}}",
+  "one": "Novo episódio",
+  "episodes_one": "{{count}} novo episódio",
+  "episodes_many": "{{count}} de novos episódios",
+  "episodes_other": "{{count}} novos episódios",
+  "refresh": "Atualizar",
+  "server": {
+    "jellyfin": "Jellyfin",
+    "plex": "Plex",
+    "navidrome": "Navidrome, ou outro para Subsonic"
+  },
+  "label": {
+    "server": "Seu servidor",
+    "address": "Endereço com http:// ou https://, como http://192.168.1.10:8096",
+    "key": "Jellyfin: chave de API. Plex: token. Navidrome: senha",
+    "user": "Nome de usuário, só para o Navidrome",
+    "playing": "Mostrar o que está tocando"
+  }
+}

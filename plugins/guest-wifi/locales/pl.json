@@ -1,0 +1,15 @@
+{
+  "name": "Wi-Fi dla gości",
+  "about": "Kod QR, dzięki któremu goście łączą się z twoim Wi-Fi, albo kod dla dowolnego tekstu lub linku.",
+  "another": "Kolejny kod",
+  "code": "Kod QR",
+  "wifi": "Skieruj aparat telefonu na kod, aby się połączyć.",
+  "text": "Skieruj aparat telefonu na kod.",
+  "label": {
+    "kind": "Co zawiera kod",
+    "network": "Nazwa sieci Wi-Fi",
+    "password": "Hasło do Wi-Fi",
+    "text": "Tekst lub link, jeśli wybrany"
+  },
+  "kind": { "wifi": "Wi-Fi", "text": "Tekst lub link" }
+}

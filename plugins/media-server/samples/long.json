@@ -1,0 +1,55 @@
+{
+  "now": "2026-12-31T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "server": "plex",
+    "address": "http://192.168.1.10:32400",
+    "user": "",
+    "playing": true
+  },
+  "data": {
+    "media": {
+      "is_playing": false,
+      "first": {
+        "kind": "episode",
+        "title": "The Strange and Wonderful Adventures of a Lighthouse Keeper",
+        "by": null,
+        "year": null,
+        "season": 12,
+        "episode": 104,
+        "cover": null,
+        "more": 1
+      },
+      "others": [
+        {
+          "kind": "episode",
+          "title": "A Quiet Village",
+          "by": null,
+          "year": null,
+          "season": 2,
+          "episode": 8,
+          "cover": "picture:thief.jpg",
+          "more": 6
+        },
+        {
+          "kind": "album",
+          "title": "Donaudampfschifffahrtsgesellschaft",
+          "by": "Various Artists",
+          "year": 2019,
+          "season": null,
+          "episode": null,
+          "cover": null
+        },
+        {
+          "kind": "film",
+          "title": "Home",
+          "by": null,
+          "year": null,
+          "season": null,
+          "episode": null,
+          "cover": "picture:hills.png"
+        }
+      ]
+    }
+  }
+}

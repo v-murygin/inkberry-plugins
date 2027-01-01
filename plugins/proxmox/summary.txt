@@ -1,0 +1,5 @@
+{%- set its = data.proxmox -%}
+{%- if its and its.nodes -%}
+{{ its.running }} {{ t("running", count=its.total) }}
+{% if its.offline %}{{ t("offline", name=its.offline[0]) }}{% else %}{% for bar in its.bars[:2] %}{{ ", " if not loop.first }}{{ t(bar.kind) }} {{ bar.name }} {{ bar.share }}%{% endfor %}{% endif %}
+{%- endif -%}

@@ -1,0 +1,17 @@
+{
+  "name": "Agenda met wachtwoord",
+  "about": "De volgende afspraken uit Nextcloud, iCloud, Fastmail, Synology of een andere agendaserver (CalDAV).",
+  "another": "Werkagenda",
+  "later": "Later",
+  "earlier": "Eerder",
+  "refresh": "Vernieuwen",
+  "busy": "Bezet",
+  "nothing": "Niets gepland",
+  "missing": "Niet actueel: {{names}}",
+  "label": {
+    "address": "Adres, zoals https://caldav.icloud.com of https://cloud.example.com",
+    "user": "Gebruikersnaam; voor iCloud je e-mailadres",
+    "password": "Wachtwoord, liefst een apart voor deze app",
+    "calendars": "Alleen deze agenda’s, met komma’s: Gezin, Werk"
+  }
+}

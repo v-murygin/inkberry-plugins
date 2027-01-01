@@ -1,0 +1,17 @@
+{
+  "name": "世界时钟",
+  "about": "最多六个城市比你早几小时或晚几小时、那里的人是否醒着，以及当地天气。",
+  "another": "其他城市",
+  "refresh": "刷新",
+  "here": "本地时间",
+  "same": "相同",
+  "unknown": "未找到",
+  "night": "深夜",
+  "morning": "早晨",
+  "day": "白天",
+  "evening": "晚上",
+  "hours": "{{n}}h",
+  "label": {
+    "cities": "城市，最多6个，用逗号分隔，例如Tokyo, Portland (Oregon)"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Caixa de entrada",
+  "about": "Mensagens e valores que seu celular, um script, o Node-RED ou o Home Assistant enviam ao painel, pelo ntfy.",
+  "another": "Outra caixa de entrada",
+  "refresh": "Atualizar",
+  "urgent": "Urgente",
+  "values": "Valores",
+  "yes": "sim",
+  "no": "não",
+  "stay": { "1h": "1 hora", "3h": "3 horas", "12h": "12 horas", "72h": "3 dias, só com servidor próprio" },
+  "label": {
+    "topic": "Tópico: um nome longo que ninguém adivinhe",
+    "stay": "Quanto tempo uma mensagem fica",
+    "server": "Seu próprio servidor ntfy, se tiver, como https://ntfy.example.com",
+    "token": "Token de acesso, só para tópico protegido"
+  }
+}

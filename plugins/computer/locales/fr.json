@@ -1,0 +1,24 @@
+{
+  "name": "Ordinateur",
+  "about": "Le remplissage et la charge de votre ordinateur ou serveur, d’après Glances, avec un grand signe si quelque chose s’épuise.",
+  "another": "Autre ordinateur",
+  "up_one": "allumé depuis {{count}} jour",
+  "up_many": "allumé depuis {{count}} de jours",
+  "up_other": "allumé depuis {{count}} jours",
+  "well": "Tout va bien",
+  "disk": "Disque {{name}}",
+  "memory": "Mémoire",
+  "processor": "Processeur",
+  "heat": "Température",
+  "say": {
+    "disk": "Le disque {{name}} est presque plein",
+    "memory": "La mémoire est presque pleine",
+    "processor": "Le processeur est très chargé",
+    "heat": "La température est trop haute"
+  },
+  "refresh": "Actualiser",
+  "label": {
+    "address": "Adresse de Glances, par exemple http://192.168.1.10:61208",
+    "password": "Mot de passe de Glances, s’il en a un"
+  }
+}

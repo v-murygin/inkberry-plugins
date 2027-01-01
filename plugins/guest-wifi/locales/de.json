@@ -1,0 +1,15 @@
+{
+  "name": "Gäste-WLAN",
+  "about": "Ein QR-Code, mit dem Gäste in dein WLAN kommen, oder einer für beliebigen Text oder Link.",
+  "another": "Noch ein Code",
+  "code": "QR-Code",
+  "wifi": "Zum Verbinden die Handykamera auf den Code richten.",
+  "text": "Richte die Handykamera auf den Code.",
+  "label": {
+    "kind": "Was im Code steht",
+    "network": "Name des WLANs",
+    "password": "Passwort des WLANs",
+    "text": "Text oder Link, falls gewählt"
+  },
+  "kind": { "wifi": "WLAN", "text": "Ein Text oder ein Link" }
+}

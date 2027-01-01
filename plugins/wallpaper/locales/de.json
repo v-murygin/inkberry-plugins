@@ -1,0 +1,19 @@
+{
+  "name": "Hintergrundbild",
+  "about": "Jeden Tag ein schönes Foto zu dem Thema, das du wählst: Berge, Blumen, Vögel, Weltraum.",
+  "another": "Anderes Thema",
+  "label": { "theme": "Thema", "every": "Ein neues Foto" },
+  "theme": {
+    "mountains": "Berge",
+    "water": "Meer, Seen und Wasserfälle",
+    "forests": "Wälder",
+    "flowers": "Blumen",
+    "birds": "Vögel",
+    "castles": "Burgen",
+    "winter": "Winter",
+    "sunsets": "Sonnenuntergänge",
+    "space": "Weltraum"
+  },
+  "every": { "hour": "Jede Stunde", "day": "Einmal am Tag" },
+  "next": "Nächstes Foto"
+}

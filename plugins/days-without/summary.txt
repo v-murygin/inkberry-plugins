@@ -1,0 +1,6 @@
+{%- set start = state.since if state.since and state.date == settings.date else settings.date -%}
+{%- set days = start|days_until -%}
+{%- if days is number and days <= 0 -%}
+{{ t("count", count=0 - days) }}
+{{ settings.title }}
+{%- endif -%}

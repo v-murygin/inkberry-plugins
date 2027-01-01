@@ -1,0 +1,33 @@
+{
+  "name": "Dia do nome",
+  "about": "Quem festeja o dia do seu nome hoje e amanhã, em um de 19 países.",
+  "another": "Dia do nome em outro país",
+  "refresh": "Atualizar",
+  "label": {
+    "country": "País"
+  },
+  "country": {
+    "panel": "O do painel",
+    "at": "Áustria",
+    "bg": "Bulgária",
+    "hr": "Croácia",
+    "cz": "Tchéquia",
+    "dk": "Dinamarca",
+    "ee": "Estônia",
+    "fi": "Finlândia",
+    "fr": "França",
+    "de": "Alemanha",
+    "gr": "Grécia",
+    "hu": "Hungria",
+    "it": "Itália",
+    "lv": "Letônia",
+    "lt": "Lituânia",
+    "pl": "Polônia",
+    "sk": "Eslováquia",
+    "es": "Espanha",
+    "se": "Suécia",
+    "us": "Estados Unidos"
+  },
+  "tomorrow": "Amanhã",
+  "none": "Nenhum nome hoje"
+}

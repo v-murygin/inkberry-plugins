@@ -1,0 +1,53 @@
+id = "solar"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "home"
+looks = ["calendar", "colour", "board"]
+update = "15m"
+sites = ["monitoringapi.solaredge.com"]
+
+[credit]
+name = "SolarEdge, if you choose it"
+url = "https://www.solaredge.com/"
+
+[[settings]]
+key = "maker"
+type = "choice"
+options = ["fronius", "solaredge"]
+default = "fronius"
+label = "t:label.maker"
+
+[[settings]]
+key = "address"
+type = "address"
+optional = true
+label = "t:label.address"
+
+[[settings]]
+key = "key"
+type = "secret"
+optional = true
+label = "t:label.key"
+
+[[settings]]
+key = "site"
+type = "text"
+default = ""
+label = "t:label.site"
+
+[[sources]]
+name = "solar"
+load = "load.js"
+every = "15m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

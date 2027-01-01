@@ -1,0 +1,14 @@
+{%- set days = data.sea.days if data.sea else [] -%}
+{%- set hour = (days[0].hours + days[1].hours + days[2].hours)|selectattr("time", "le", now)|selectattr("end", "gt", now)|first if days else none -%}
+{%- if hour -%}
+{%- set feet = panel.units == "imperial" -%}
+{%- set its = days|selectattr("from", "le", now)|last -%}
+{%- set left = its.hours|selectattr("time", "ge", hour.time)|selectattr("three", "gt", 0)|list -%}
+{{ (hour.wave * (3.28084 if feet else 1))|number(1) }} {{ t("ft" if feet else "m") }}, {{ hour.period|number(0) }} {{ t("s") }}
+{% if left -%}
+{%- set best = left|sort(attribute="three")|last -%}
+{{ t("best") }} {{ best.time|time }}–{{ (its.hours|selectattr("time", "gt", best.time)|list)[1].end|time }}
+{%- elif hour.water is number -%}
+{{ t("water") }} {{ hour.water|degrees }}
+{%- endif -%}
+{%- endif -%}

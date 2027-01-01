@@ -1,0 +1,46 @@
+id = "ups"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "home"
+looks = ["calendar", "colour", "board"]
+update = "5m"
+
+[[settings]]
+key = "address"
+type = "address"
+label = "t:label.address"
+
+[[settings]]
+key = "ups"
+type = "text"
+default = ""
+label = "t:label.ups"
+
+[[settings]]
+key = "user"
+type = "text"
+default = ""
+label = "t:label.user"
+
+[[settings]]
+key = "password"
+type = "secret"
+optional = true
+label = "t:label.password"
+
+[[sources]]
+name = "ups"
+load = "load.js"
+every = "5m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

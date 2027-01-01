@@ -1,0 +1,6 @@
+{%- if data.sky and data.sky.nearest and data.sky.until > now -%}
+{%- set its = data.sky.nearest -%}
+{%- set miles = panel.units == "imperial" -%}
+{{ (its.maker ~ " " if its.maker) ~ its.model if its.model else its.name or t("unknown") }}
+{% if its.route %}{{ its.route.from }} → {{ its.route.to }}{% else %}{{ t("height") }} {{ ((its.metres * 3.28084 if miles else its.metres) / 100)|round|int * 100 }} {{ t("ft" if miles else "m") }}{% endif %}
+{%- endif -%}

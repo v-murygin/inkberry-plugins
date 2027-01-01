@@ -1,0 +1,20 @@
+{
+  "name": "Arte",
+  "about": "Cada día una obra de un gran museo, con su título, artista y año.",
+  "another": "Otro museo",
+  "label": { "museum": "Museo", "kind": "Tipo" },
+  "museum": {
+    "chicago": "Art Institute of Chicago",
+    "cleveland": "Cleveland Museum of Art",
+    "met": "The Met, Nueva York",
+    "rijks": "Rijksmuseum, Ámsterdam"
+  },
+  "kind": {
+    "fitting": "Lo que queda bien en el panel",
+    "paintings": "Pinturas",
+    "prints": "Grabados",
+    "drawings": "Dibujos",
+    "photographs": "Fotografías"
+  },
+  "refresh": "Actualizar"
+}

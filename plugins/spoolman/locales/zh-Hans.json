@@ -1,0 +1,22 @@
+{
+  "name": "耗材料盘",
+  "about": "通过Spoolman查看哪些3D打印耗材快用完了，附材料、颜色和剩余克数。",
+  "another": "更多料盘",
+  "refresh": "刷新",
+  "more": "更多",
+  "total_other": "{{count}}盘",
+  "few_other": "盘耗材不足{{grams}} g",
+  "grams": "{{g}} g",
+  "colour": {
+    "black": "黑色", "white": "白色", "grey": "灰色", "brown": "棕色", "beige": "米色", "red": "红色",
+    "orange": "橙色", "yellow": "黄色", "green": "绿色", "turquoise": "青色", "blue": "蓝色",
+    "purple": "紫色", "pink": "粉色", "clear": "透明", "several": "多色"
+  },
+  "show": { "low": "仅快用完的", "all": "全部料盘" },
+  "low": { "100": "100 g", "200": "200 g", "300": "300 g", "500": "500 g" },
+  "label": {
+    "address": "Spoolman地址，例如http://192.168.1.5:7912",
+    "show": "显示哪些料盘",
+    "low": "低于多少算快用完"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "now": "2026-12-30T09:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "headings": true
+  },
+  "data": {
+    "table": {
+      "headings": [
+        "Date",
+        "Shift",
+        "Who",
+        "Where",
+        "Phone",
+        "Notes"
+      ],
+      "numbers": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "rows": [
+        [
+          "30.12.",
+          "08:00",
+          "Alexandra Papadopoulou",
+          "Reception, ground floor",
+          "555 0101",
+          "Key is with the caretaker, please bring it back before five"
+        ],
+        [
+          "30.12.",
+          "14:00",
+          "Jonas",
+          "Workshop",
+          "555 0102",
+          ""
+        ],
+        [
+          "31.12.",
+          "08:00",
+          "Maximilian von Hohenfelsen",
+          "Reception, ground floor",
+          "555 0103",
+          "Closes at noon"
+        ],
+        [
+          "02.01.",
+          "08:00",
+          "Aylin",
+          "Donaudampfschifffahrtsgesellschaft",
+          "",
+          ""
+        ],
+        [
+          "02.01.",
+          "14:00",
+          "Tom",
+          "Workshop",
+          "555 0105",
+          "Inventory"
+        ],
+        [
+          "03.01.",
+          "08:00",
+          "Mila",
+          "Reception, ground floor",
+          "555 0101",
+          ""
+        ],
+        [
+          "03.01.",
+          "14:00",
+          "Alexandra Papadopoulou",
+          "Workshop",
+          "555 0101",
+          ""
+        ],
+        [
+          "04.01.",
+          "08:00",
+          "Jonas",
+          "Reception, ground floor",
+          "555 0102",
+          ""
+        ],
+        [
+          "04.01.",
+          "14:00",
+          "Aylin",
+          "Workshop",
+          "555 0104",
+          "Delivery at three"
+        ],
+        [
+          "05.01.",
+          "08:00",
+          "Tom",
+          "Reception, ground floor",
+          "555 0105",
+          ""
+        ]
+      ]
+    }
+  }
+}

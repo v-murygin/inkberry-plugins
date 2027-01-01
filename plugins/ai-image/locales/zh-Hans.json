@@ -1,0 +1,31 @@
+{
+  "name": "AI绘画",
+  "about": "每天一次或按下按钮时，由AI画出你写的内容。需要自己的密钥；多数服务按张收费。",
+  "another": "另一张AI绘画",
+  "next": "新图片",
+  "summary": "按你的描述绘制",
+  "service": {
+    "openai": "OpenAI，每张约2美分",
+    "gemini": "Google Gemini，每张约2美分",
+    "pollinations": "Pollinations，每张不到1美分",
+    "cloudflare": "Cloudflare，免费，每天一张"
+  },
+  "style": {
+    "poster": "海报",
+    "papercut": "剪纸",
+    "woodcut": "木刻版画",
+    "watercolour": "水彩",
+    "photo": "照片",
+    "words": "仅按我的描述"
+  },
+  "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
+  "label": {
+    "service": "绘图服务",
+    "key": "该服务的API密钥",
+    "account": "账户ID，仅Cloudflare需要",
+    "words": "画什么。用;分隔的多个想法会轮流使用",
+    "style": "风格",
+    "most": "每天最多几张",
+    "model": "其他模型（如果知道名称）"
+  }
+}

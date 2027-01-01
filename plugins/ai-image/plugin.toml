@@ -1,0 +1,74 @@
+id = "ai-image"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "photos"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+labels = false
+sites = ["api.openai.com", "generativelanguage.googleapis.com", "gen.pollinations.ai", "api.cloudflare.com"]
+
+[credit]
+name = "OpenAI, Gemini, Pollinations, Cloudflare"
+url = "https://developers.openai.com/api/docs/guides/image-generation"
+
+[[settings]]
+key = "service"
+label = "t:label.service"
+type = "choice"
+options = ["openai", "gemini", "pollinations", "cloudflare"]
+default = "openai"
+
+[[settings]]
+key = "key"
+label = "t:label.key"
+type = "secret"
+
+[[settings]]
+key = "account"
+label = "t:label.account"
+type = "text"
+default = ""
+
+[[settings]]
+key = "words"
+label = "t:label.words"
+type = "text"
+default = "A fox under a large moon; A lighthouse in a storm; A market in an old town; A whale among the clouds"
+
+[[settings]]
+key = "style"
+label = "t:label.style"
+type = "choice"
+options = ["poster", "papercut", "woodcut", "watercolour", "photo", "words"]
+default = "poster"
+
+[[settings]]
+key = "most"
+label = "t:label.most"
+type = "choice"
+options = ["1", "2", "3", "5"]
+default = "1"
+
+[[settings]]
+key = "model"
+label = "t:label.model"
+type = "text"
+default = ""
+
+# More often would be a bill. What is not ready yet is asked for again after some minutes by itself.
+[[sources]]
+name = "image"
+load = "load.js"
+every = "1d"
+
+[[action]]
+id = "next"
+label = "t:next"
+does = "refresh"
+repeat = true

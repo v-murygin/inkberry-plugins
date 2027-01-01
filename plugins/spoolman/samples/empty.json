@@ -1,0 +1,16 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.5:7912",
+    "show": "low",
+    "low": "200"
+  },
+  "data": {
+    "spools": {
+      "total": 0,
+      "low": 0,
+      "list": []
+    }
+  }
+}

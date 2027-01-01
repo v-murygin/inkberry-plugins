@@ -1,0 +1,24 @@
+{
+  "name": "室内空气",
+  "about": "来自Shelly、ESPHome或Tasmota传感器的温度、湿度和CO2，以及何时该开窗。",
+  "another": "更多房间",
+  "refresh": "刷新",
+  "open": "该开窗了",
+  "humidity": "湿度",
+  "co2": "CO2",
+  "pm25": "细颗粒物",
+  "silent": "无响应",
+  "kind": { "shelly": "Shelly", "esphome": "ESPHome", "tasmota": "Tasmota" },
+  "label": {
+    "kind": "设备类型",
+    "address-1": "地址，例如http://192.168.1.40",
+    "name-1": "所在房间",
+    "address-2": "第二台设备的地址",
+    "name-2": "所在房间",
+    "address-3": "第三台设备的地址",
+    "name-3": "所在房间",
+    "sensors": "仅ESPHome：传感器名称，用逗号分隔",
+    "user": "用户名（如设备设有密码）",
+    "password": "密码（如设备设有）"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Livello del fiume",
+  "about": "Quanto è alto un fiume a un idrometro in Germania, Inghilterra o negli Stati Uniti, con la linea di una settimana.",
+  "another": "Un altro idrometro",
+  "refresh": "Aggiorna",
+  "rising": "In salita",
+  "falling": "In calo",
+  "steady": "Stabile",
+  "day": "in 24 ore",
+  "highest": "Massimo in 7 giorni",
+  "lowest": "Minimo in 7 giorni",
+  "mark": {
+    "flood": "Piena da",
+    "usual": "Normale fino a",
+    "mean_high": "Piena media"
+  },
+  "unit": { "cm": "cm", "m": "m", "ft": "ft" },
+  "label": {
+    "country": "Paese",
+    "gauge": "Idrometro: nome, o numero come negli Stati Uniti"
+  },
+  "country": {
+    "de": "Germania, vie navigabili",
+    "england": "Inghilterra",
+    "us": "Stati Uniti"
+  }
+}

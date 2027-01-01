@@ -1,0 +1,28 @@
+{
+  "name": "Szpule filamentu",
+  "about": "Które szpule do twojej drukarki 3D są prawie puste: materiał, kolor i reszta w gramach, ze Spoolman.",
+  "another": "Inne szpule filamentu",
+  "refresh": "Odśwież",
+  "more": "Więcej",
+  "total_one": "{{count}} szpula",
+  "total_few": "{{count}} szpule",
+  "total_many": "{{count}} szpul",
+  "total_other": "{{count}} szpuli",
+  "few_one": "szpula ma mniej niż {{grams}} g",
+  "few_few": "szpule mają mniej niż {{grams}} g",
+  "few_many": "szpul ma mniej niż {{grams}} g",
+  "few_other": "szpuli ma mniej niż {{grams}} g",
+  "grams": "{{g}} g",
+  "colour": {
+    "black": "czarny", "white": "biały", "grey": "szary", "brown": "brązowy", "beige": "beżowy", "red": "czerwony",
+    "orange": "pomarańczowy", "yellow": "żółty", "green": "zielony", "turquoise": "turkusowy", "blue": "niebieski",
+    "purple": "fioletowy", "pink": "różowy", "clear": "przezroczysty", "several": "wielokolorowy"
+  },
+  "show": { "low": "Tylko prawie puste", "all": "Wszystkie szpule" },
+  "low": { "100": "100 g", "200": "200 g", "300": "300 g", "500": "500 g" },
+  "label": {
+    "address": "Adres Spoolman, np. http://192.168.1.5:7912",
+    "show": "Które szpule",
+    "low": "Prawie pusta to mniej niż"
+  }
+}

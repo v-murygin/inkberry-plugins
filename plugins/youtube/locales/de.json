@@ -1,0 +1,19 @@
+{
+  "name": "YouTube-Kanal",
+  "about": "Abonnenten, Aufrufe und das neueste Video eines YouTube-Kanals. Braucht einen kostenlosen Schlüssel von Google.",
+  "another": "Anderer Kanal",
+  "subscribers_one": "Abonnent",
+  "subscribers_other": "Abonnenten",
+  "all_views_one": "Aufruf",
+  "all_views_other": "Aufrufe",
+  "views": "Aufrufe",
+  "videos": "Videos",
+  "likes": "Likes",
+  "newest": "Neuestes Video",
+  "refresh": "Neu laden",
+  "unit": { "thousand": "{{n}} Tsd.", "million": "{{n}} Mio.", "billion": "{{n}} Mrd." },
+  "label": {
+    "key": "Schlüssel für die YouTube Data API v3",
+    "channel": "Kanal, etwa @YouTube"
+  }
+}

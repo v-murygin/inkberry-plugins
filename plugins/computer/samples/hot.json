@@ -1,0 +1,23 @@
+{
+  "now": "2027-06-18T11:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.10:61208"
+  },
+  "data": {
+    "computer": {
+      "name": "server",
+      "days": null,
+      "parts": [
+        {
+          "kind": "memory",
+          "percent": 30
+        }
+      ],
+      "heat": {
+        "value": 85,
+        "is_high": true
+      }
+    }
+  }
+}

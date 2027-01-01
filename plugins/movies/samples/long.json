@@ -1,0 +1,53 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "show": "popular"
+  },
+  "data": {
+    "films": {
+      "posters": [
+        {
+          "id": 5,
+          "title": "The Unbelievable but Entirely True Adventures of a Tramp, a Child and a Whole City That Wanted to Part Them",
+          "date": "1921-02-06",
+          "rating": 10.0,
+          "overview": "A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them. A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them. A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them. A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them.",
+          "poster": "picture:kid.jpg"
+        },
+        {
+          "id": 6,
+          "title": "Donaudampfschifffahrtsgesellschaft",
+          "date": "1925-09-06",
+          "rating": null,
+          "overview": "A masked man who lives in the cellars of the Paris Opera makes a young singer a star, and wants her for himself.",
+          "poster": "picture:phantom.jpg"
+        },
+        {
+          "id": 1,
+          "title": "The Thief of Bagdad",
+          "date": "1924-03-18",
+          "rating": 7.6,
+          "overview": "A thief who takes whatever he wants falls in love with the daughter of the caliph. To win her he has to bring back the rarest treasure of the world, by flying horse and magic rope, before his rivals do.",
+          "poster": "picture:thief.jpg"
+        },
+        {
+          "id": 7,
+          "title": "The Unbelievable but Entirely True Adventures of a Tramp, a Child and a Whole City That Wanted to Part Them",
+          "date": "1921-02-06",
+          "rating": 10.0,
+          "overview": "A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them. A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them. A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them. A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them.",
+          "poster": "picture:kid.jpg"
+        }
+      ],
+      "film": {
+        "id": 5,
+        "title": "The Unbelievable but Entirely True Adventures of a Tramp, a Child and a Whole City That Wanted to Part Them",
+        "date": "1921-02-06",
+        "rating": 10.0,
+        "overview": "A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them. A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them. A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them. A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them.",
+        "poster": "picture:kid.jpg"
+      }
+    }
+  }
+}

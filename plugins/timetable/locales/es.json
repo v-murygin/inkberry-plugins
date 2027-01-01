@@ -1,0 +1,28 @@
+{
+  "name": "Horario escolar",
+  "about": "Las clases de hoy y, después de la última, las del siguiente día de clase.",
+  "another": "Otro horario",
+  "label": {
+    "title": "De quién, como: Ana, 5B",
+    "times": "Cuándo empiezan las clases: 8:00, 8:50, 9:55, o 8:00-8:45, 8:50-9:35",
+    "monday": "Lunes, con comas: Matemáticas (204), Inglés, EF",
+    "tuesday": "Martes",
+    "wednesday": "Miércoles",
+    "thursday": "Jueves",
+    "friday": "Viernes",
+    "saturday": "Sábado",
+    "sunday": "Domingo",
+    "week-a": "Si alternan las semanas A y B: un día cualquiera de una semana A"
+  },
+  "today": "Hoy",
+  "tomorrow": "Mañana",
+  "until": "hasta {{time}}",
+  "week": {
+    "a": "Semana A",
+    "b": "Semana B"
+  },
+  "lessons_one": "{{count}} clase",
+  "lessons_many": "{{count}} de clases",
+  "lessons_other": "{{count}} clases",
+  "choose": "Escribe las clases en la página de este plugin, con comas: Matemáticas (204), Inglés, EF"
+}

@@ -1,0 +1,13 @@
+{
+  "now": "2027-12-20T12:00:00Z",
+  "time_zone": "Arctic/Longyearbyen",
+  "settings": {},
+  "data": {
+    "place": {
+      "name": "Longyearbyen",
+      "latitude": 78.22,
+      "longitude": 15.65,
+      "time_zone": "Arctic/Longyearbyen"
+    }
+  }
+}

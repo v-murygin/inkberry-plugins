@@ -1,0 +1,37 @@
+{
+  "name": "Testo IA",
+  "about": "Una domanda per la famiglia, un pensiero, una poesia o ciò che chiedi, scritto ogni giorno da un’IA. Serve una chiave o un modello in casa.",
+  "another": "Un altro testo IA",
+  "next": "Nuovo testo",
+  "by": "scritto da un’IA",
+  "title": {
+    "question": "Domanda del giorno",
+    "thought": "Pensiero del giorno",
+    "poem": "Poesia",
+    "joke": "Barzelletta",
+    "fact": "Lo sapevi?",
+    "own": "Per oggi"
+  },
+  "what": {
+    "question": "Una domanda per la famiglia",
+    "thought": "Un pensiero per la giornata",
+    "poem": "Una poesia",
+    "joke": "Una barzelletta",
+    "fact": "Una curiosità",
+    "own": "Quello che chiedo qui sotto"
+  },
+  "service": {
+    "gemini": "Google Gemini, anche gratis",
+    "openai": "OpenAI",
+    "anthropic": "Anthropic",
+    "other": "Un altro, o Ollama in casa"
+  },
+  "label": {
+    "what": "Che cosa scrivere",
+    "words": "La tua richiesta, se l’hai scelta sopra",
+    "service": "Chi scrive",
+    "key": "Chiave API. Ollama in casa non ne ha bisogno",
+    "model": "Modello. Serve solo per un altro servizio",
+    "address": "Indirizzo, solo per un altro servizio"
+  }
+}

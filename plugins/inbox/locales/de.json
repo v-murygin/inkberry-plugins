@@ -1,0 +1,17 @@
+{
+  "name": "Posteingang",
+  "about": "Nachrichten und Werte, die dein Handy, ein Skript, Node-RED oder Home Assistant über ntfy an das Panel schickt.",
+  "another": "Anderer Posteingang",
+  "refresh": "Neu laden",
+  "urgent": "Dringend",
+  "values": "Werte",
+  "yes": "ja",
+  "no": "nein",
+  "stay": { "1h": "1 Stunde", "3h": "3 Stunden", "12h": "12 Stunden", "72h": "3 Tage, nur mit eigenem Server" },
+  "label": {
+    "topic": "Thema: ein langer Name, den niemand errät",
+    "stay": "Wie lange eine Nachricht bleibt",
+    "server": "Dein eigener ntfy-Server, falls vorhanden, etwa https://ntfy.example.com",
+    "token": "Zugangstoken, nur für ein geschütztes Thema"
+  }
+}

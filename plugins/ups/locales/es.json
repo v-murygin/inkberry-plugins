@@ -1,0 +1,33 @@
+{
+  "name": "SAI",
+  "about": "Batería, carga y autonomía de tu SAI, con un gran aviso cuando se va la luz, según PeaNUT.",
+  "another": "Otro SAI",
+  "refresh": "Actualizar",
+  "mains": "Conectado a la red",
+  "charging": "En la red, cargando",
+  "lasts": "Duraría",
+  "load": "Consumo",
+  "charge": "Batería",
+  "left": "Quedan {{time}}",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "state": { "battery": "En batería", "off": "Apagado", "lost": "Sin respuesta" },
+  "say": {
+    "mains": "El SAI tiene corriente",
+    "battery": "No hay corriente en la red",
+    "off": "El SAI no da corriente",
+    "lost": "PeaNUT no llega al SAI"
+  },
+  "note": {
+    "low": "La batería está casi vacía",
+    "replace": "Hay que cambiar la batería",
+    "over": "Hay demasiadas cosas enchufadas",
+    "bypass": "La batería ahora no protege"
+  },
+  "label": {
+    "address": "Dirección de PeaNUT, como http://192.168.1.5:8080",
+    "ups": "Nombre del SAI en NUT, solo si tienes varios",
+    "user": "Nombre de usuario, si PeaNUT lo pide",
+    "password": "Contraseña, si PeaNUT la pide"
+  }
+}

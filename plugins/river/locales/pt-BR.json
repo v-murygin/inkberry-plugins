@@ -1,0 +1,27 @@
+{
+  "name": "Nível do rio",
+  "about": "A que altura está um rio em um posto na Alemanha, Inglaterra ou Estados Unidos, com a linha de uma semana.",
+  "another": "Outro posto",
+  "refresh": "Atualizar",
+  "rising": "Subindo",
+  "falling": "Baixando",
+  "steady": "Estável",
+  "day": "em 24 horas",
+  "highest": "Máxima em 7 dias",
+  "lowest": "Mínima em 7 dias",
+  "mark": {
+    "flood": "Cheia a partir de",
+    "usual": "Normal até",
+    "mean_high": "Preamar média"
+  },
+  "unit": { "cm": "cm", "m": "m", "ft": "ft" },
+  "label": {
+    "country": "País",
+    "gauge": "Posto: nome, ou número como nos EUA"
+  },
+  "country": {
+    "de": "Alemanha, hidrovias",
+    "england": "Inglaterra",
+    "us": "Estados Unidos"
+  }
+}

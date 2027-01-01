@@ -1,0 +1,25 @@
+{
+  "name": "Jours fériés",
+  "about": "Combien de jours avant le prochain jour férié et les prochaines vacances scolaires de votre pays et région.",
+  "another": "Jours fériés d’ailleurs",
+  "refresh": "Actualiser",
+  "label": {
+    "country": "Pays, nom en anglais ou deux lettres ; vide : celui du panneau",
+    "region": "Région, nom ou code comme BE",
+    "school": "Aussi les vacances scolaires"
+  },
+  "public": "Jour férié",
+  "school": "Vacances scolaires",
+  "today": "Aujourd’hui",
+  "tomorrow": "Demain",
+  "now": "En cours",
+  "days_one": "jour",
+  "days_many": "de jours",
+  "days_other": "jours",
+  "in_one": "{{count}} jour",
+  "in_many": "{{count}} de jours",
+  "in_other": "{{count}} jours",
+  "until": "jusqu’au {{date}}",
+  "around": "vers le {{date}}",
+  "none": "Aucun jour férié connu dans les douze prochains mois"
+}

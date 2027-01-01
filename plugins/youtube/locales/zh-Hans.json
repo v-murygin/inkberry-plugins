@@ -1,0 +1,17 @@
+{
+  "name": "YouTube频道",
+  "about": "YouTube频道的订阅数、观看次数和最新视频。需要Google的免费密钥。",
+  "another": "另一个频道",
+  "subscribers_other": "位订阅者",
+  "all_views_other": "次观看",
+  "views": "观看",
+  "videos": "视频",
+  "likes": "点赞",
+  "newest": "最新视频",
+  "refresh": "刷新",
+  "unit": { "thousand": "{{n}}K", "million": "{{n}}M", "billion": "{{n}}B" },
+  "label": {
+    "key": "YouTube Data API v3的密钥",
+    "channel": "频道，例如@YouTube"
+  }
+}

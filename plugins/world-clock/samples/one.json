@@ -1,0 +1,36 @@
+{
+ "now": "2027-01-01T13:20:00Z",
+ "time_zone": "Europe/Berlin",
+ "settings": {
+  "cities": "Lisbon"
+ },
+ "data": {
+  "world": {
+   "cities": [
+    {
+     "hours": [
+      { "code": 2, "is_day": false, "temperature": 9.7, "time": 1798772400 },
+      { "code": 1, "is_day": false, "temperature": 9.5, "time": 1798776000 },
+      { "code": 1, "is_day": false, "temperature": 9, "time": 1798779600 },
+      { "code": 2, "is_day": false, "temperature": 8.7, "time": 1798783200 },
+      { "code": 3, "is_day": false, "temperature": 8.9, "time": 1798786800 },
+      { "code": 2, "is_day": true, "temperature": 9.2, "time": 1798790400 },
+      { "code": 2, "is_day": true, "temperature": 9.9, "time": 1798794000 },
+      { "code": 2, "is_day": true, "temperature": 11.7, "time": 1798797600 },
+      { "code": 2, "is_day": true, "temperature": 12.9, "time": 1798801200 },
+      { "code": 3, "is_day": true, "temperature": 14.4, "time": 1798804800 },
+      { "code": 2, "is_day": true, "temperature": 14.8, "time": 1798808400 },
+      { "code": 2, "is_day": true, "temperature": 15, "time": 1798812000 }
+     ],
+     "name": "Lisbon",
+     "offset": 0
+    }
+   ]
+  }
+ },
+ "words": {
+  "ru": {
+   "Lisbon": "Лиссабон"
+  }
+ }
+}

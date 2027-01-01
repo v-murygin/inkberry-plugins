@@ -1,0 +1,62 @@
+{
+  "data": {
+    "inbox": {
+      "messages": [
+        {
+          "text": "Back at six. There is soup in the fridge.",
+          "time": "2026-12-30T16:12:00.000Z",
+          "title": "",
+          "urgent": false
+        },
+        {
+          "text": "It has finished. Please hang up the laundry.",
+          "time": "2026-12-30T15:40:00.000Z",
+          "title": "Washing machine",
+          "urgent": true
+        },
+        {
+          "text": "The parcel is at the neighbours on the second floor.",
+          "time": "2026-12-30T13:05:00.000Z",
+          "title": "Parcel",
+          "urgent": false
+        },
+        {
+          "text": "The backup of the photos has finished: 214 new files, 3.1 GB.",
+          "time": "2026-12-30T03:10:00.000Z",
+          "title": "Backup",
+          "urgent": false
+        }
+      ],
+      "tables": []
+    }
+  },
+  "now": "2026-12-30T16:20:00Z",
+  "settings": {
+    "stay": "12h",
+    "topic": "a-long-name-that-nobody-guesses"
+  },
+  "time_zone": "Europe/Berlin",
+  "words": {
+    "ru": {
+      "Washing machine": "Стиральная машина",
+      "It has finished. Please hang up the laundry.": "Готово. Развесьте, пожалуйста, бельё.",
+      "Parcel": "Посылка",
+      "The parcel is at the neighbours on the second floor.": "Посылка у соседей на втором этаже.",
+      "Backup": "Копия",
+      "The backup of the photos has finished: 214 new files, 3.1 GB.": "Фотографии скопированы: 214 новых файлов, 3,1 ГБ.",
+      "Back at six. There is soup in the fridge.": "Буду в шесть. Суп в холодильнике.",
+      "Greenhouse": "Теплица",
+      "Temperature": "Температура",
+      "Humidity": "Влажность",
+      "Door open": "Дверь открыта",
+      "Health": "Здоровье",
+      "Move": "Движение",
+      "Exercise": "Тренировка",
+      "Stand": "Стоя",
+      "Steps": "Шаги",
+      "412/600 kcal": "412/600 ккал",
+      "24/30 min": "24/30 мин",
+      "9/12 h": "9/12 ч"
+    }
+  }
+}

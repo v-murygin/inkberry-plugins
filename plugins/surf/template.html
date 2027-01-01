@@ -1,0 +1,97 @@
+{#- The waves of this hour in large digits with what belongs to them, and below the curve of the day with its best three hours. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set days = data.sea.days or [] -%}
+{%- set hour = (days[0].hours + days[1].hours + days[2].hours)|selectattr("time", "le", now)|selectattr("end", "gt", now)|first if days else none -%}
+{%- if hour -%}
+{%- set feet = panel.units == "imperial" -%}
+{%- macro height(x) -%}{%- set y = x * 3.28084 if feet else x -%}{{ y|number(0 if y >= 9.95 else 1) }} {{ t("ft" if feet else "m") }}{%- endmacro -%}
+{#- The best hours that are still to come: today, or after them tomorrow. -#}
+{%- set its = days|selectattr("from", "le", now)|last -%}
+{%- set left = its.hours|selectattr("time", "ge", hour.time)|selectattr("three", "gt", 0)|list -%}
+{%- set next = days|selectattr("from", "gt", now)|first -%}
+{%- set later = next.hours|selectattr("three", "gt", 0)|list if next else [] -%}
+{%- set over = not left and its.hours|selectattr("three", "gt", 0)|list -%}
+{%- set shown = next if next and next.hours and not left and (later or over) else its -%}
+{%- set best = (left or later)|sort(attribute="three")|last if left or later else none -%}
+{#- The drawing counts in tenths of a rem. -#}
+{%- set width = 480 if is_portrait else [800, 450 * panel.width / panel.height]|max -%}
+{%- set tall = (190 if is_square else 300 if is_portrait else 200) + (0 if is_portrait else [800 * panel.height / panel.width - 450, 0]|max * 0.6) -%}
+{%- set base = 40 -%}
+{%- set top = 112 if theme == "board" else 96 -%}
+{%- set count = shown.hours|length -%}
+{%- set step = width / count -%}
+{%- set high = [shown.hours|map(attribute="wave")|max, 0.5]|max -%}
+{%- macro y(wave) -%}{{ (tall - base - wave * (tall - base - top) / high)|round(1) }}{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.now { flex: none; display: flex; align-items: center; column-gap: 3rem; margin: 1.6rem var(--side) 0; }
+.main { flex: 1; min-width: 0; }
+.main .number { margin: 0; font-size: 13rem; text-fit: shrink; white-space: nowrap; }
+.values { flex: none; display: grid; grid-template-columns: auto auto; gap: 1.2rem 3rem; font-size: 2.4rem; white-space: nowrap; }
+.values b { display: block; margin-top: .3rem; font-size: 3.6rem; line-height: 1.1; }
+.sheet { min-height: 0; justify-content: flex-end; margin-top: 1.6rem; }
+.title { flex: 1; display: flex; align-items: center; margin: 0 var(--side); font-size: 3rem; font-weight: 700; }
+.sea { flex: none; position: relative; width: 100%; height: {{ tall / 10 }}rem; }
+.sea svg { position: absolute; left: 0; top: 0; width: {{ width / 10 }}rem; height: {{ tall / 10 }}rem; }
+.sea div { position: absolute; white-space: nowrap; text-align: center; }
+.best { width: 30rem; margin-left: -15rem; top: .8rem; font-size: 2.4rem; line-height: 1.15; }
+.best b { display: block; font-size: 3.4rem; }
+.clock { width: 10rem; margin-left: -5rem; bottom: .7rem; color: var(--paper); font-size: 2.2rem; font-weight: 700; line-height: 1; }
+{% if theme == "board" %}.main .number { font-size: 14rem; } .values { font-size: 3rem; } .values b { font-size: 4.4rem; line-height: 1; } .title { font-size: 3.8rem; } .best { font-size: 3rem; line-height: 1; } .best b { font-size: 4.4rem; } .clock { font-size: 2.8rem; }{% endif %}
+{% if is_portrait %}
+.now { display: block; }
+.values { margin-top: 2rem; grid-template-columns: 1fr 1fr; }
+{% if is_square %}
+.now { margin-top: 1rem; }
+.main .number { font-size: 11rem; }
+.values { margin-top: 1.4rem; }
+.sheet { margin-top: 0; }
+{% endif %}
+{% endif %}
+</style>
+</head>
+<body{% if panel.color %} class="rain"{% endif %}>
+<header class="header"><b>{{ data.sea.town }}</b><span>{{ now|date("day_month" if is_portrait else "short") }}</span></header>
+<div class="now">
+  <div class="main"><div class="number">{{ height(hour.wave) }}</div></div>
+  <div class="values">
+    <div>{{ t("period") }}<b>{{ hour.period|number(0) }} {{ t("s") }}</b></div>
+    {%- if hour.from is number and not is_square %}<div>{{ t("waves") }}<b>{{ hour.from|compass }}</b></div>{% endif %}
+    {%- if hour.wind is number %}<div>{{ t("wind") }}<b>{{ hour.wind|speed }} {{ hour.wind_from|compass }}</b></div>{% endif %}
+    {%- if hour.water is number and not is_square %}<div>{{ t("water") }}<b>{{ hour.water|degrees }}</b></div>{% endif %}
+  </div>
+</div>
+<section class="sheet">
+  {%- if is_portrait %}<div class="title">{{ t("best" if best else "flat") }}{% if shown.from > now %} · {{ shown.from|date("weekday") }}{% endif %}</div>{% endif %}
+  <div class="sea">
+    <svg viewBox="0 0 {{ width }} {{ tall }}">
+      <path fill="var(--rain)" d="M0 {{ tall }}{% for one in shown.hours %}L{{ (loop.index0 * step)|round(1) }} {{ y(one.wave) }}{% endfor %}H{{ width }}V{{ tall }}Z"/>
+      {%- if best %}
+      {%- set first = shown.hours|selectattr("time", "lt", best.time)|list|length %}
+      {%- set three = shown.hours[first:first + 4] %}
+      <path fill="var(--mark)" stroke="var(--paper)" stroke-width="5" d="M{{ (first * step)|round(1) }} {{ tall - base }}{% for one in three %}L{{ ((first + loop.index0) * step)|round(1) }} {{ y(one.wave) }}{% endfor %}{% if three|length < 4 %}H{{ width }}{% endif %}V{{ tall - base }}Z"/>
+      <path fill="none" stroke="var(--ink)" stroke-width="4" d="M{{ (first * step + 2)|round(1) }} {{ top - 8 }}V{{ top - 18 }}H{{ ((first + 3) * step - 2)|round(1) }}V{{ top - 8 }}"/>
+      {%- endif %}
+    </svg>
+    {%- if best %}
+    {%- set middle = [[(shown.hours|selectattr("time", "lt", best.time)|list|length + 1.5) * step, 155]|max, width - 155]|min / 10 %}
+    {%- set until = shown.hours|selectattr("time", "gt", best.time)|list %}
+    <div class="best" style="left: {{ middle }}rem"><b>{{ best.time|time }}–{{ until[1].end|time }}</b>{{ height(until[0].wave) }}{% if until[0].wind is number %} · {{ t("wind") }} {{ until[0].wind|speed }}{% endif %}</div>
+    {%- endif %}
+    {%- if not is_portrait %}
+    {%- set is_left = not best or middle > 40 %}
+    <div class="best" style="{{ "left: 0; margin-left: var(--side); text-align: left" if is_left else "left: auto; right: 0; margin: 0 var(--side) 0 0; text-align: right" }}"><b>{{ t("best" if best else "flat") }}</b>{% if shown.from > now %}{{ shown.from|date("weekday") }}{% endif %}</div>
+    {%- endif %}
+    {%- for n in [6, 12, 18] if n < count %}
+    <div class="clock" style="left: {{ n * step / 10 }}rem">{{ shown.hours[n].time|time }}</div>
+    {%- endfor %}
+  </div>
+</section>
+</body>
+</html>
+{%- endif -%}

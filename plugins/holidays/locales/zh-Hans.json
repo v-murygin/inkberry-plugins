@@ -1,0 +1,21 @@
+{
+  "name": "节假日",
+  "about": "距离你所在国家和地区的下一个公共假日和学校假期还有多少天。",
+  "another": "其他地区的节假日",
+  "refresh": "刷新",
+  "label": {
+    "country": "国家，名称或两位字母代码；留空则用看板的国家",
+    "region": "地区，名称或代码（如BE）",
+    "school": "同时显示学校假期"
+  },
+  "public": "公共假日",
+  "school": "学校假期",
+  "today": "今天",
+  "tomorrow": "明天",
+  "now": "现在",
+  "days_other": "天",
+  "in_other": "{{count}}天后",
+  "until": "至{{date}}",
+  "around": "{{date}}前后",
+  "none": "未来十二个月没有已知的假期"
+}

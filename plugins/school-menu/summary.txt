@@ -1,0 +1,6 @@
+{%- set days = data.menu.days|selectattr("date", "ge", day(0))|list if data.menu else [] -%}
+{%- if days -%}
+{%- set first = days[0] -%}
+{{ first.mains[0] if first.mains else first.note[0] }}
+{{ t("today") if first.date == day(0) else t("tomorrow") if first.date == day(1) else first.date|date("short") }}{% if first.mains|length > 1 %}: {{ first.mains[1:3]|join(", ") }}{% endif %}
+{%- endif -%}

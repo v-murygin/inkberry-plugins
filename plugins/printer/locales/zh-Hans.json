@@ -1,0 +1,36 @@
+{
+  "name": "3D打印机",
+  "about": "通过Moonraker查看Klipper 3D打印机的进度和完成时间。",
+  "another": "另一台3D打印机",
+  "refresh": "刷新",
+  "layer": "第{{n}}层，共{{all}}层",
+  "ready": "{{time}}完成",
+  "ready_day": "{{day}}{{time}}完成",
+  "printing": "打印中",
+  "paused": "已暂停",
+  "nozzle": "喷嘴",
+  "bed": "热床",
+  "hours": "{{h}}小时{{m}}分钟",
+  "minutes": "{{m}}分钟",
+  "hot": "喷嘴或热床仍然很热",
+  "state": {
+    "standby": "空闲",
+    "complete": "已完成",
+    "cancelled": "已取消",
+    "error": "失败",
+    "halted": "已停止",
+    "off": "已关机"
+  },
+  "say": {
+    "standby": "当前没有打印任务",
+    "complete": "上一个打印件已完成",
+    "cancelled": "上次打印已被手动停止",
+    "error": "上次打印因出错而结束",
+    "halted": "Klipper未运行",
+    "off": "打印机无响应"
+  },
+  "label": {
+    "address": "Mainsail、Fluidd或Moonraker的地址，例如http://192.168.1.20",
+    "key": "API密钥，仅当Moonraker要求时填写"
+  }
+}

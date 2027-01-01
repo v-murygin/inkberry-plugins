@@ -1,0 +1,39 @@
+{
+  "name": "机场航班",
+  "about": "机场的出发或到达航班：时间、城市、登机口、延误和取消。挪威无需密钥，其他地区需用自己的免费密钥。",
+  "another": "另一个机场",
+  "label": {
+    "airport": "机场代码，例如OSL或FRA",
+    "direction": "显示内容",
+    "service": "服务",
+    "key": "AeroDataBox（RapidAPI）或FlightAware的密钥"
+  },
+  "direction": {
+    "departures": "出发",
+    "arrivals": "到达"
+  },
+  "service": {
+    "avinor": "Avinor：挪威，免费，无需密钥",
+    "aerodatabox": "AeroDataBox：全球，免费密钥，每4小时",
+    "aerodatabox-pro": "AeroDataBox Pro套餐：每20分钟",
+    "flightaware": "FlightAware：全球，每45分钟"
+  },
+  "title": {
+    "departures": "{{name}}出发",
+    "arrivals": "{{name}}到达"
+  },
+  "source": {
+    "avinor": "Flydata fra Avinor",
+    "aerodatabox": "AeroDataBox",
+    "aerodatabox-pro": "AeroDataBox",
+    "flightaware": "FlightAware"
+  },
+  "gate": "登机口{{name}}",
+  "belt": "行李转盘{{name}}",
+  "late": "延误",
+  "early": "提前",
+  "now": "改为{{time}}",
+  "cancelled": "已取消",
+  "later": "往后",
+  "earlier": "往前"
+}

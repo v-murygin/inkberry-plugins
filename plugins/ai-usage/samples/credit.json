@@ -1,0 +1,17 @@
+{
+  "now": "2026-12-31T15:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "service": "openrouter"
+  },
+  "data": {
+    "usage": {
+      "month": "2026-12-01",
+      "currency": "USD",
+      "spent": 3.07,
+      "today": 0,
+      "week": 0.42,
+      "left": 16.93
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "now": "2027-06-24T07:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "country": "it"
+  },
+  "data": {
+    "names": {
+      "country": "it",
+      "days": [
+        {
+          "date": "2027-06-24",
+          "names": [
+            "Natività Di San Giovanni Battista"
+          ]
+        },
+        {
+          "date": "2027-06-25",
+          "names": [
+            "Ascensione Del Signore"
+          ]
+        }
+      ]
+    }
+  }
+}

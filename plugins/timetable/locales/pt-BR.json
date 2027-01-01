@@ -1,0 +1,28 @@
+{
+  "name": "Horário escolar",
+  "about": "As aulas de hoje e, depois da última, as do próximo dia de escola.",
+  "another": "Outro horário",
+  "label": {
+    "title": "De quem, como: Ana, 5º B",
+    "times": "Quando começam as aulas: 8:00, 8:50, 9:55, ou 8:00-8:45, 8:50-9:35",
+    "monday": "Segunda, com vírgulas: Matemática (204), Inglês, Ed. Física",
+    "tuesday": "Terça",
+    "wednesday": "Quarta",
+    "thursday": "Quinta",
+    "friday": "Sexta",
+    "saturday": "Sábado",
+    "sunday": "Domingo",
+    "week-a": "Se as semanas A e B alternam: um dia qualquer de uma semana A"
+  },
+  "today": "Hoje",
+  "tomorrow": "Amanhã",
+  "until": "até {{time}}",
+  "week": {
+    "a": "Semana A",
+    "b": "Semana B"
+  },
+  "lessons_one": "{{count}} aula",
+  "lessons_many": "{{count}} de aulas",
+  "lessons_other": "{{count}} aulas",
+  "choose": "Digite as aulas na página deste plugin, com vírgulas: Matemática (204), Inglês, Ed. Física"
+}

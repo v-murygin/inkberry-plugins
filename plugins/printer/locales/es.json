@@ -1,0 +1,36 @@
+{
+  "name": "Impresora 3D",
+  "about": "Cuánto lleva tu impresora 3D con Klipper y cuándo estará lista la pieza, según Moonraker.",
+  "another": "Otra impresora 3D",
+  "refresh": "Actualizar",
+  "layer": "Capa {{n}} de {{all}}",
+  "ready": "Lista a las {{time}}",
+  "ready_day": "Lista {{day}} {{time}}",
+  "printing": "Imprimiendo",
+  "paused": "En pausa",
+  "nozzle": "Boquilla",
+  "bed": "Cama",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "hot": "La boquilla o la cama siguen calientes",
+  "state": {
+    "standby": "Libre",
+    "complete": "Terminada",
+    "cancelled": "Cancelada",
+    "error": "Fallida",
+    "halted": "Detenida",
+    "off": "Apagada"
+  },
+  "say": {
+    "standby": "No se está imprimiendo nada",
+    "complete": "La última impresión está lista",
+    "cancelled": "La última impresión se paró a mano",
+    "error": "La última impresión acabó con un error",
+    "halted": "Klipper no está en marcha",
+    "off": "La impresora no responde"
+  },
+  "label": {
+    "address": "Dirección de Mainsail, Fluidd o Moonraker, como http://192.168.1.20",
+    "key": "Clave de API, solo si Moonraker la pide"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Proxmox",
+  "about": "Сколько машин работает на вашем Proxmox VE, какие остановлены, сколько занято памяти и места. Нужен токен API.",
+  "another": "Другой Proxmox",
+  "refresh": "Обновить",
+  "nodes_one": "{{count}} узел",
+  "nodes_few": "{{count}} узла",
+  "nodes_many": "{{count}} узлов",
+  "nodes_other": "{{count}} узла",
+  "running_one": "из {{count}} машины работает",
+  "running_few": "из {{count}} машин работают",
+  "running_many": "из {{count}} машин работают",
+  "running_other": "из {{count}} машин работают",
+  "offline": "{{name}} не в сети",
+  "stopped": "Остановлены: {{names}}",
+  "memory": "Память",
+  "storage": "Диск",
+  "label": {
+    "address": "Адрес Proxmox VE: начинается с https:// и кончается на :8006, например https://192.168.1.20:8006",
+    "token": "ID токена, например inkberry@pve!panel",
+    "secret": "Секрет токена"
+  }
+}

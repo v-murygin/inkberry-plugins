@@ -1,0 +1,17 @@
+{
+  "name": "Hacker News",
+  "about": "Что читают и обсуждают программисты: лучшее с Hacker News или Lobsters.",
+  "another": "Другие новости",
+  "next": "Ещё",
+  "refresh": "Обновить",
+  "points_one": "{{count}} балл",
+  "points_few": "{{count}} балла",
+  "points_many": "{{count}} баллов",
+  "points_other": "{{count}} балла",
+  "label": { "list": "Новости" },
+  "list": {
+    "best": "Hacker News, лучшее за последние дни",
+    "top": "Hacker News, главная страница",
+    "lobsters": "Lobsters, главная страница"
+  }
+}

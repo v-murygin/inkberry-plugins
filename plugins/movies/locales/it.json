@@ -1,0 +1,20 @@
+{
+  "name": "Film",
+  "about": "I film nuovi al cinema vicino a te, in arrivo o popolari ora, con le locandine. Serve una chiave gratuita di TMDB.",
+  "label": {
+    "key": "Chiave API di themoviedb.org",
+    "show": "Quali film"
+  },
+  "show": {
+    "cinema": "Al cinema",
+    "soon": "Prossimamente",
+    "popular": "Popolari ora"
+  },
+  "views": {
+    "posters": "Locandine",
+    "film": "Un film"
+  },
+  "refresh": "Aggiorna",
+  "rating": "{{rating}} su 10",
+  "none": "Nessun film al momento"
+}

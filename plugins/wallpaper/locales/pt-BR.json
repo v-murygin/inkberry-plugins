@@ -1,0 +1,19 @@
+{
+  "name": "Papel de parede",
+  "about": "Uma bela foto por dia, no tema que você escolher: montanhas, flores, pássaros, espaço.",
+  "another": "Outro tema",
+  "label": { "theme": "Tema", "every": "Nova foto" },
+  "theme": {
+    "mountains": "Montanhas",
+    "water": "Mar, lagos e cachoeiras",
+    "forests": "Florestas",
+    "flowers": "Flores",
+    "birds": "Pássaros",
+    "castles": "Castelos",
+    "winter": "Inverno",
+    "sunsets": "Pores do sol",
+    "space": "Espaço"
+  },
+  "every": { "hour": "A cada hora", "day": "Uma vez por dia" },
+  "next": "Próxima foto"
+}

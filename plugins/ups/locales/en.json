@@ -1,0 +1,33 @@
+{
+  "name": "UPS",
+  "about": "Battery, load and time left of your UPS, with a large warning when the power is out, from PeaNUT.",
+  "another": "Another UPS",
+  "refresh": "Refresh",
+  "mains": "On mains power",
+  "charging": "On mains, charging",
+  "lasts": "Would last",
+  "load": "Load",
+  "charge": "Battery",
+  "left": "{{time}} left",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "state": { "battery": "On battery", "off": "Off", "lost": "No answer" },
+  "say": {
+    "mains": "The UPS has power",
+    "battery": "There is no power from the mains",
+    "off": "The UPS gives no power",
+    "lost": "PeaNUT does not reach the UPS"
+  },
+  "note": {
+    "low": "The battery is nearly empty",
+    "replace": "The battery has to be replaced",
+    "over": "Too much is plugged in",
+    "bypass": "The battery does not protect now"
+  },
+  "label": {
+    "address": "Address of PeaNUT, such as http://192.168.1.5:8080",
+    "ups": "Name of the UPS in NUT, only if you have several",
+    "user": "User name, if PeaNUT asks for one",
+    "password": "Password, if PeaNUT asks for one"
+  }
+}

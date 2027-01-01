@@ -1,0 +1,59 @@
+{
+  "now": "2027-03-02T07:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "country": "DE",
+    "region": "Mecklenburg-Vorpommern"
+  },
+  "data": {
+    "holidays": {
+      "place": "Mecklenburg-Vorpommern",
+      "public": [
+        {
+          "about": false,
+          "start": "2027-06-28",
+          "end": "2027-06-28",
+          "name": "Tag der Erinnerung an die Opfer und des Gedenkens an die Befreiung der Stadt"
+        },
+        {
+          "about": false,
+          "start": "2027-10-03",
+          "end": "2027-10-03",
+          "name": "Tag der Deutschen Einheit"
+        },
+        {
+          "about": false,
+          "start": "2027-10-31",
+          "end": "2027-10-31",
+          "name": "Reformationstag"
+        },
+        {
+          "about": false,
+          "start": "2027-12-25",
+          "end": "2027-12-25",
+          "name": "1. Weihnachtsfeiertag"
+        }
+      ],
+      "school": [
+        {
+          "about": false,
+          "start": "2027-07-05",
+          "end": "2027-08-14",
+          "name": "Sommerferien der allgemeinbildenden und beruflichen Schulen des ganzen Landes"
+        },
+        {
+          "about": false,
+          "start": "2027-10-14",
+          "end": "2027-10-23",
+          "name": "Herbstferien der allgemeinbildenden und beruflichen Schulen"
+        },
+        {
+          "about": false,
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "name": "Weihnachtsferien"
+        }
+      ]
+    }
+  }
+}

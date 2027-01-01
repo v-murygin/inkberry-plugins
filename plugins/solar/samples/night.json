@@ -1,0 +1,21 @@
+{
+  "now": "2027-12-04T20:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "maker": "fronius",
+    "address": "http://192.168.1.30",
+    "site": ""
+  },
+  "data": {
+    "solar": {
+      "power": 0,
+      "today": 3210,
+      "home": 2197,
+      "grid": 1812,
+      "battery": {
+        "level": 9,
+        "power": 385
+      }
+    }
+  }
+}

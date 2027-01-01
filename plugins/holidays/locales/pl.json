@@ -1,0 +1,27 @@
+{
+  "name": "Święta",
+  "about": "Ile dni zostało do najbliższego święta i ferii szkolnych w twoim kraju i regionie.",
+  "another": "Święta gdzie indziej",
+  "refresh": "Odśwież",
+  "label": {
+    "country": "Kraj, nazwa lub dwie litery; puste oznacza kraj panelu",
+    "region": "Region, nazwa lub kod, np. BE",
+    "school": "Także ferie szkolne"
+  },
+  "public": "Święto",
+  "school": "Ferie szkolne",
+  "today": "Dziś",
+  "tomorrow": "Jutro",
+  "now": "Teraz",
+  "days_one": "dzień",
+  "days_few": "dni",
+  "days_many": "dni",
+  "days_other": "dnia",
+  "in_one": "{{count}} dzień",
+  "in_few": "{{count}} dni",
+  "in_many": "{{count}} dni",
+  "in_other": "{{count}} dnia",
+  "until": "do {{date}}",
+  "around": "około {{date}}",
+  "none": "Na najbliższe dwanaście miesięcy nie są znane dni wolne"
+}

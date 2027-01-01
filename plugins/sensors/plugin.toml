@@ -1,0 +1,83 @@
+id = "sensors"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "home"
+looks = ["calendar", "colour", "board"]
+update = "10m"
+
+[[settings]]
+key = "kind"
+type = "choice"
+options = ["shelly", "esphome", "tasmota"]
+default = "shelly"
+label = "t:label.kind"
+
+[[settings]]
+key = "address-1"
+type = "address"
+label = "t:label.address-1"
+
+[[settings]]
+key = "name-1"
+type = "text"
+default = ""
+label = "t:label.name-1"
+
+[[settings]]
+key = "address-2"
+type = "address"
+optional = true
+label = "t:label.address-2"
+
+[[settings]]
+key = "name-2"
+type = "text"
+default = ""
+label = "t:label.name-2"
+
+[[settings]]
+key = "address-3"
+type = "address"
+optional = true
+label = "t:label.address-3"
+
+[[settings]]
+key = "name-3"
+type = "text"
+default = ""
+label = "t:label.name-3"
+
+[[settings]]
+key = "sensors"
+type = "text"
+default = "Temperature, Humidity, CO2"
+label = "t:label.sensors"
+
+[[settings]]
+key = "user"
+type = "text"
+default = "admin"
+label = "t:label.user"
+
+[[settings]]
+key = "password"
+type = "secret"
+optional = true
+label = "t:label.password"
+
+[[sources]]
+name = "air"
+load = "load.py"
+every = "10m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

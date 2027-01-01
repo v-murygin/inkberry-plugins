@@ -1,0 +1,24 @@
+{
+  "name": "Formula 1",
+  "about": "Evinizin saatiyle sıradaki yarışın tarihi, hafta sonunun seansları ve pilotlar sıralaması.",
+  "label": { "driver": "Pilotunuz, örneğin Norris" },
+  "views": { "race": "Sıradaki yarış", "table": "Pilotlar" },
+  "refresh": "Yenile",
+  "round": "{{number}}. yarış, toplam {{count}}",
+  "season": "{{year}} sezonu",
+  "today": "bugün",
+  "tomorrow": "yarın",
+  "days_one": "{{count}} gün sonra",
+  "days_other": "{{count}} gün sonra",
+  "points_one": "{{count}} puan",
+  "points_other": "{{count}} puan",
+  "session": {
+    "practice1": "1. antrenman",
+    "practice2": "2. antrenman",
+    "practice3": "3. antrenman",
+    "sprintquali": "Sprint sıralama",
+    "sprint": "Sprint",
+    "quali": "Sıralama turları",
+    "race": "Yarış"
+  }
+}

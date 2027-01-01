@@ -1,0 +1,22 @@
+{
+  "now": "2026-12-30T07:10:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "kind": "esphome",
+    "address-1": "http://192.168.1.40",
+    "name-1": "",
+    "address-2": "",
+    "name-2": "",
+    "address-3": "",
+    "name-3": "",
+    "sensors": "Temperature, Humidity, CO2",
+    "user": "admin"
+  },
+  "data": {
+    "air": {
+      "rooms": [
+        {"name": "192.168.1.40", "temperature": null, "humidity": null, "co2": 1655, "pm25": null}
+      ]
+    }
+  }
+}

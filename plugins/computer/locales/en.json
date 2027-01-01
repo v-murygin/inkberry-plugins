@@ -1,0 +1,23 @@
+{
+  "name": "Computer",
+  "about": "How full and busy a computer or server of yours is, by Glances, with a large sign if something runs out.",
+  "another": "Another computer",
+  "up_one": "up {{count}} day",
+  "up_other": "up {{count}} days",
+  "well": "All is well",
+  "disk": "Disk {{name}}",
+  "memory": "Memory",
+  "processor": "Processor",
+  "heat": "Temperature",
+  "say": {
+    "disk": "Disk {{name}} is nearly full",
+    "memory": "Memory is nearly full",
+    "processor": "The processor is very busy",
+    "heat": "It is too hot"
+  },
+  "refresh": "Refresh",
+  "label": {
+    "address": "Address of Glances, such as http://192.168.1.10:61208",
+    "password": "Password of Glances, if it has one"
+  }
+}

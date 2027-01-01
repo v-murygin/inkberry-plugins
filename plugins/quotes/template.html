@@ -375,7 +375,7 @@
 } -%}
 {%- set list = quotes[panel.language] or quotes.en -%}
 {%- set text, author, work = list[-("2026-01-01"|days_until) % list|length] -%}
-{%- set is_portrait = panel.height > panel.width -%}
+{%- set is_portrait = panel.height >= panel.width -%}
 {#- The largest letters with which the text fits, word by word. All sizes are in rem. -#}
 {%- set wide = 48 if is_portrait else [80, panel.width * 45 / panel.height]|max -%}
 {%- set high = panel.height * 48 / panel.width if is_portrait else [45, panel.height * 80 / panel.width]|max -%}

@@ -1,0 +1,6 @@
+{%- set ups = data.ups -%}
+{%- if ups -%}
+{%- set parts = [ups.charge ~ "%" if ups.charge is number, t("minutes", m=ups.minutes) if ups.minutes is number, t("load") ~ " " ~ ups.load ~ "%" if ups.load is number]|select -%}
+{{ t("mains") if ups.state == "mains" else t("state." ~ ups.state) }}
+{{ parts|join(", ") or t("say." ~ ups.state) }}
+{%- endif -%}

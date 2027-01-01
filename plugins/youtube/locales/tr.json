@@ -1,0 +1,19 @@
+{
+  "name": "YouTube kanalı",
+  "about": "Bir YouTube kanalının abone ve görüntülenme sayısı ile en yeni videosu. Google’dan ücretsiz bir anahtar gerekir.",
+  "another": "Başka bir kanal",
+  "subscribers_one": "abone",
+  "subscribers_other": "abone",
+  "all_views_one": "görüntülenme",
+  "all_views_other": "görüntülenme",
+  "views": "Görüntülenme",
+  "videos": "Video",
+  "likes": "Beğeni",
+  "newest": "En yeni video",
+  "refresh": "Yenile",
+  "unit": { "thousand": "{{n}} B", "million": "{{n}} Mn", "billion": "{{n}} Mr" },
+  "label": {
+    "key": "YouTube Data API v3 anahtarı",
+    "channel": "Kanal, örneğin @YouTube"
+  }
+}

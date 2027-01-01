@@ -1,0 +1,27 @@
+{
+  "now": "2026-12-31T16:20:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.10:1880/panel",
+    "header": "Authorization",
+    "line1": "What the workshop at the end of the garden says today = says",
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "line5": "",
+    "line6": ""
+  },
+  "data": {
+    "json": {
+      "is_guess": false,
+      "values": [
+        {
+          "name": "What the workshop at the end of the garden says today",
+          "unit": "",
+          "path": "says",
+          "value": "The glue is dry, and the second coat of paint can go on after lunch, if the sun is out by then"
+        }
+      ]
+    }
+  }
+}

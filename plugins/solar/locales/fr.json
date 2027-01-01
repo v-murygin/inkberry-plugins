@@ -1,0 +1,28 @@
+{
+  "name": "Énergie solaire",
+  "about": "Ce que vos panneaux solaires produisent en ce moment et aujourd’hui, la batterie et le réseau, via Fronius chez vous ou SolarEdge.",
+  "another": "Autre toit",
+  "now": "du soleil en ce moment",
+  "made": "produits aujourd’hui",
+  "charge": "dans la batterie",
+  "today": "Produit aujourd’hui",
+  "own": "Autonomie",
+  "home": "Maison",
+  "battery": "Batterie",
+  "charging": "charge",
+  "giving": "débite",
+  "rest": "au repos",
+  "full": "pleine",
+  "to_grid": "Vers le réseau",
+  "from_grid": "Du réseau",
+  "kw": "kW",
+  "kwh": "kWh",
+  "refresh": "Actualiser",
+  "maker": { "fronius": "Fronius, interrogé à la maison", "solaredge": "SolarEdge, via son site" },
+  "label": {
+    "maker": "Votre onduleur",
+    "address": "Fronius : adresse de l’onduleur, par exemple http://192.168.1.30",
+    "key": "SolarEdge : clé d’API",
+    "site": "SolarEdge : numéro du site, si vous en avez plusieurs"
+  }
+}

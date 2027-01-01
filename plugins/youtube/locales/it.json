@@ -1,0 +1,21 @@
+{
+  "name": "Canale YouTube",
+  "about": "Iscritti, visualizzazioni e ultimo video di un canale YouTube. Serve una chiave gratuita di Google.",
+  "another": "Un altro canale",
+  "subscribers_one": "iscritto",
+  "subscribers_many": "di iscritti",
+  "subscribers_other": "iscritti",
+  "all_views_one": "visualizzazione",
+  "all_views_many": "di visualizzazioni",
+  "all_views_other": "visualizzazioni",
+  "views": "Visite",
+  "videos": "Video",
+  "likes": "Mi piace",
+  "newest": "Ultimo video",
+  "refresh": "Aggiorna",
+  "unit": { "thousand": "{{n}} mila", "million": "{{n}} Mln", "billion": "{{n}} Mld" },
+  "label": {
+    "key": "Chiave per la YouTube Data API v3",
+    "channel": "Canale, per esempio @YouTube"
+  }
+}

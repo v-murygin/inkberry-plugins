@@ -1,0 +1,14 @@
+{
+  "name": "Mareas",
+  "about": "La pleamar y la bajamar de hoy en una ciudad costera, con la curva entre ellas.",
+  "another": "Otra costa",
+  "town": "Ciudad costera, como: Portland, Maine",
+  "refresh": "Actualizar",
+  "high": "Pleamar",
+  "low": "Bajamar",
+  "then_high": "luego pleamar",
+  "then_low": "luego bajamar",
+  "tomorrow": "Mañana",
+  "m": "m",
+  "ft": "ft"
+}

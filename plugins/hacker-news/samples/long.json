@@ -1,0 +1,48 @@
+{
+  "now": "2026-12-31T21:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "list": "top"
+  },
+  "data": {
+    "stories": {
+      "stories": [
+        {
+          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+          "points": 205,
+          "comments": 56
+        },
+        {
+          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "points": 274,
+          "comments": 86
+        },
+        {
+          "title": "Example (YC S26) Is Hiring Engineers Who Like Long Titles for Very Short Jobs",
+          "points": 1,
+          "comments": null
+        },
+        {
+          "title": "A fast, formally verified, and trustworthy Wasm compiler",
+          "points": 216,
+          "comments": 71
+        },
+        {
+          "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+          "points": 609,
+          "comments": 306
+        },
+        {
+          "title": "Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch.example.com: a website",
+          "points": 12345,
+          "comments": 10234
+        },
+        {
+          "title": "ARTEX attacks and how to stop them",
+          "points": 186,
+          "comments": 96
+        }
+      ]
+    }
+  }
+}

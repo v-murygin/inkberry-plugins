@@ -1,0 +1,14 @@
+{%- macro short(x) -%}
+  {%- set name, unit = ("billion", 1000000000) if x >= 999500000 else ("million", 1000000) if x >= 999500 else ("thousand", 1000) if x >= 10000 else ("", 1) -%}
+  {%- set value = x / unit -%}
+  {%- set places = 0 if not name or value >= 99.95 else 1 if value >= 9.995 else 2 -%}
+  {%- set places = 0 if value|round(places) == value|round(0) else 1 if value|round(places) == value|round(1) else places -%}
+  {{- t("unit." ~ name, n=value|number(places)) if name else value|number(0) -}}
+{%- endmacro -%}
+{%- set channel = data.channel -%}
+{%- if channel -%}
+{%- set is_open = channel.subscribers is number -%}
+{%- set main = channel.subscribers if is_open else channel.views|default(0, true) -%}
+{{ short(main) }} {{ t("subscribers" if is_open else "all_views", count=main if main < 10000 else 10000) }}
+{{ channel.name }}{{ ": " ~ channel.newest.title if channel.newest }}
+{%- endif -%}

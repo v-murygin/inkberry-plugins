@@ -1,0 +1,127 @@
+{
+  "now": "2026-12-15T12:30:00Z",
+  "time_zone": "America/Chicago",
+  "settings": {
+    "from": "page",
+    "page": "",
+    "mon": "",
+    "tue": "",
+    "wed": "",
+    "thu": "",
+    "fri": "",
+    "sat": ""
+  },
+  "data": {
+    "menu": {
+      "days": [
+        {
+          "date": "2026-12-15",
+          "mains": [
+            "Mandarin Orange Chicken",
+            "Yogurt Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Peas and Carrots",
+            "Fresh Fruit",
+            "Mandarin Orange Cup",
+            "Steamed Whole Grain Rice",
+            "Fortune Cookie"
+          ],
+          "note": null
+        },
+        {
+          "date": "2026-12-16",
+          "mains": [
+            "Jumbo Corn Dog",
+            "Uncrustables Lunch Pack (grades 3 to 5)",
+            "Sunbutter Lunch Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Baked Beans",
+            "Dragon Punch Juice Box",
+            "Fresh Fruit",
+            "Strawberry Apple Crisps",
+            "Craisins"
+          ],
+          "note": null
+        },
+        {
+          "date": "2026-12-17",
+          "mains": [
+            "Chicken Nuggets",
+            "Yogurt Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Mashed Potatoes",
+            "Steamed Corn",
+            "Fresh Fruit",
+            "Pineapple Tidbits"
+          ],
+          "note": null
+        },
+        {
+          "date": "2026-12-18",
+          "mains": [
+            "Galaxy Cheese Pizza",
+            "Uncrustables Lunch Pack (grades 3 to 5)",
+            "Sunbutter Lunch Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Romaine Salad",
+            "Cool Cucumber Coins",
+            "Grape Tomatoes",
+            "Fresh Fruit",
+            "Chilled Peaches",
+            "Mini Chocolate Chip Cookies"
+          ],
+          "note": null
+        },
+        {
+          "date": "2026-12-21",
+          "mains": [
+            "Cinnamon French Toast Sticks",
+            "Sunbutter Lunch Pack (grades 3 to 5)",
+            "Uncrustables Lunch Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Fruity Veggie Juice",
+            "Fresh Fruit",
+            "Assorted Applesauce Cups",
+            "Sausage Links"
+          ],
+          "note": null
+        },
+        {
+          "date": "2026-12-22",
+          "mains": [
+            "Taco Bites",
+            "Yogurt Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Steamed Corn",
+            "Refried Beans",
+            "Fresh Fruit",
+            "Chilled Diced Pears"
+          ],
+          "note": null
+        },
+        {
+          "date": "2026-12-23",
+          "mains": [],
+          "sides": [],
+          "note": [
+            "Early Dismissal/No Lunch"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "mains": [],
+          "sides": [],
+          "note": [
+            "Winter Break/No Classes"
+          ]
+        }
+      ]
+    }
+  }
+}

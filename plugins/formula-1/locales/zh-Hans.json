@@ -1,0 +1,22 @@
+{
+  "name": "一级方程式",
+  "about": "下一场大奖赛在你所在时区的日期和时间、周末各场次和车手积分榜。",
+  "label": { "driver": "你支持的车手，例如Norris" },
+  "views": { "race": "下一场", "table": "车手榜" },
+  "refresh": "刷新",
+  "round": "第{{number}}站，共{{count}}站",
+  "season": "{{year}}赛季",
+  "today": "今天",
+  "tomorrow": "明天",
+  "days_other": "{{count}}天后",
+  "points_other": "{{count}}分",
+  "session": {
+    "practice1": "一练",
+    "practice2": "二练",
+    "practice3": "三练",
+    "sprintquali": "冲刺排位赛",
+    "sprint": "冲刺赛",
+    "quali": "排位赛",
+    "race": "正赛"
+  }
+}

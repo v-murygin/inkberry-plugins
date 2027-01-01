@@ -1,0 +1,33 @@
+{
+  "now": "2026-12-30T07:10:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "kind": "shelly",
+    "address-1": "http://192.168.1.40",
+    "name-1": "",
+    "address-2": "",
+    "name-2": "",
+    "address-3": "",
+    "name-3": "",
+    "sensors": "Temperature, Humidity, CO2",
+    "user": "admin"
+  },
+  "data": {
+    "air": {
+      "rooms": [
+        {"name": "Kitchen", "temperature": 22.1, "humidity": 67.4, "co2": null, "pm25": null},
+        {"name": "Children’s room with the large window to the garden", "temperature": 19.6, "humidity": 54.9, "co2": null, "pm25": null},
+        {"name": "Cellar", "silent": true},
+        {"name": "Bluetooth 3C:2E", "temperature": -3.2, "humidity": 81.0, "co2": null, "pm25": null},
+        {"name": "Donaudampfschifffahrtsgesellschaft", "temperature": 5.5, "humidity": null, "co2": 2140, "pm25": null}
+      ]
+    }
+  },
+  "words": {
+    "ru": {
+      "Kitchen": "Кухня",
+      "Children’s room with the large window to the garden": "Детская с большим окном в сад",
+      "Cellar": "Подвал"
+    }
+  }
+}

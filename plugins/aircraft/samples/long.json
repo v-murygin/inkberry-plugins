@@ -1,0 +1,111 @@
+{
+ "data": {
+  "sky": {
+   "count": 17,
+   "nearest": {
+    "name": "CONDOR88",
+    "km": 38.6,
+    "track": 250,
+    "kmh": 1043,
+    "metres": 12497,
+    "route": {
+     "from": "Santo Domingo de los Colorados",
+     "to": "Frankfurt-am-Main"
+    },
+    "from": 212,
+    "maker": "Bombardier",
+    "model": "Global Express"
+   },
+   "others": [
+    {
+     "from": 21,
+     "km": 5.7,
+     "track": 0
+    },
+    {
+     "from": 297,
+     "km": 8.2,
+     "track": 14
+    },
+    {
+     "from": 260,
+     "km": 13.8,
+     "track": 26
+    },
+    {
+     "from": 256,
+     "km": 14.3,
+     "track": 26
+    },
+    {
+     "from": 352,
+     "km": 15.4,
+     "track": 47
+    },
+    {
+     "from": 157,
+     "km": 15.7,
+     "track": 162
+    },
+    {
+     "from": 115,
+     "km": 19,
+     "track": 300
+    },
+    {
+     "from": 197,
+     "km": 20.6,
+     "track": 33
+    },
+    {
+     "from": 140,
+     "km": 21.2,
+     "track": 86
+    },
+    {
+     "from": 112,
+     "km": 27.1,
+     "track": 301
+    },
+    {
+     "from": 164,
+     "km": 30.5,
+     "track": 53
+    },
+    {
+     "from": 118,
+     "km": 31.6,
+     "track": 92
+    },
+    {
+     "from": 115,
+     "km": 36.2,
+     "track": 302
+    },
+    {
+     "from": 228,
+     "km": 36.2,
+     "track": 62
+    },
+    {
+     "from": 84,
+     "km": 38.9,
+     "track": 48
+    },
+    {
+     "from": 94,
+     "km": 39.1,
+     "track": 45
+    }
+   ],
+   "time": "2027-01-01T03:34:48Z",
+   "town": "Frankfurt am Main",
+   "until": "2027-01-01T04:34:48Z"
+  }
+ },
+ "now": "2027-01-01T03:34:48Z",
+ "settings": {
+  "town": "Frankfurt am Main"
+ },
+ "time_zone": "Europe/Berlin"
+}

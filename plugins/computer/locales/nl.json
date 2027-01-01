@@ -1,0 +1,23 @@
+{
+  "name": "Computer",
+  "about": "Hoe vol en druk een computer of server van jou is, via Glances, met een groot teken als iets op raakt.",
+  "another": "Nog een computer",
+  "up_one": "{{count}} dag aan",
+  "up_other": "{{count}} dagen aan",
+  "well": "Alles in orde",
+  "disk": "Schijf {{name}}",
+  "memory": "Geheugen",
+  "processor": "Processor",
+  "heat": "Temperatuur",
+  "say": {
+    "disk": "Schijf {{name}} is bijna vol",
+    "memory": "Het geheugen is bijna vol",
+    "processor": "De processor heeft het erg druk",
+    "heat": "Het is te heet"
+  },
+  "refresh": "Vernieuwen",
+  "label": {
+    "address": "Adres van Glances, zoals http://192.168.1.10:61208",
+    "password": "Wachtwoord van Glances, als dat er is"
+  }
+}

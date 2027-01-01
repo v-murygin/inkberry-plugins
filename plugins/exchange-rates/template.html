@@ -1,6 +1,7 @@
 {#- The first currency that the user named is the main fact, up to seven others are rows.
     A code that the service does not know stays in its row with a dash, so that the user sees the mistake. -#}
 {%- set is_portrait = panel.height > panel.width -%}
+{%- set is_square = not is_portrait and panel.width < panel.height * 1.3 -%}
 {%- set base = settings.base|upper|replace("İ", "I") -%}
 {%- set known = ["EUR", "USD", "GBP", "CHF", "JPY", "CNY", "INR", "CAD", "AUD", "BRL", "MXN", "PLN", "CZK", "SEK", "NOK", "DKK", "TRY", "RUB", "UAH"] -%}
 {%- set ns = namespace(list=[], codes=[]) -%}
@@ -23,7 +24,7 @@
   {{ text[:-3] ~ " " ~ text[-3:] if x >= 10000 else text }}
 {%- endmacro -%}
 {%- macro called(code) %}{{ t("base." ~ code|lower|replace("ı", "i")) if code in known }}{% endmacro -%}
-{%- set others = ns.list|rejectattr("code", "eq", first.code)|list -%}
+{%- set others = (ns.list|rejectattr("code", "eq", first.code)|list)[:4 if is_square else 99] -%}
 {#- The service can be a day ahead of the panel. -#}
 {%- set today = now|date("iso") -%}
 <!doctype html>

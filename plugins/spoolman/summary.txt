@@ -1,0 +1,6 @@
+{%- set spools = data.spools -%}
+{%- if spools and spools.list -%}
+{%- set first = spools.list[0] -%}
+{{ spools.low }} {{ t("few", count=spools.low, grams=settings.low) }}
+{{ t("grams", g=first.grams) }}: {{ [first.material, t("colour." ~ first.colour) if first.colour, (first.name or first.maker) if not first.material]|select|join(" ") }}
+{%- endif -%}

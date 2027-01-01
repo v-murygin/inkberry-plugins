@@ -1,0 +1,73 @@
+{#- The match of an own player comes first, then what is played now, what comes, and the results. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_low = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set basic = settings.plan == "basic" -%}
+{%- set live = data["live-basic" if basic else "live"]|default([], true) -%}
+{%- set playing = live|map(attribute="id")|list -%}
+{%- set coming = data.upcoming|default([], true)|rejectattr("id", "in", playing)|selectattr("until")|selectattr("until", "ge", now)|list -%}
+{%- set done = data["results-basic" if basic else "results"]|default([], true)|rejectattr("id", "in", playing)|list -%}
+{%- set all = live|selectattr("own")|chain(coming|selectattr("own"), done|selectattr("own"), live|rejectattr("own"), coming|rejectattr("own"), done|rejectattr("own"))|list -%}
+{%- set top = all|first -%}
+{%- macro state(its) %}{{ "live" if its.id in playing else "done" if its.winner or its.ended or its.sets else "coming" }}{% endmacro -%}
+{%- macro name(its, i, names) %}<span class="name{% if its.mine[i] %} mine{% endif %}{% if its.winner and its.winner != i + 1 %} lost{% endif %}">{{ names[i] }}</span>{% endmacro -%}
+{%- macro when(its) %}{% if its.start|date("iso") != now|date("iso") %}{{ its.start|date("weekday") }} {% endif %}{{ its.start|time }}{% endmacro -%}
+{%- if top -%}
+{%- set top_state = state(top) -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.header span { flex: none; }
+.mine { background: var(--mark); color: var(--on-mark); padding: 0 0.8rem; }
+.first { flex: none; padding: 1rem 2.4rem 1.2rem; {% if theme == "colour" %}background: var(--field); color: #fff; {% endif %}}
+{% if theme == "colour" %}.first .mine { background: #fff; color: #000; }{% endif %}
+.side { display: flex; align-items: center; gap: 1.2rem; height: {{ "8rem" if is_portrait else "7rem" }}; font-weight: 700; }
+.side .name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: {{ ("4.4rem" if is_portrait else "5.2rem") if theme == "board" else "3.4rem" if is_portrait else "4.2rem" }}; line-height: {{ 1.3 if theme == "board" else 1.4 }}; }
+.side .sets { flex: none; margin-left: auto; display: flex; }
+.side .sets b { width: {{ "3.9rem" if is_portrait else "5.2rem" }}; text-align: center; font-size: {{ "5.6rem" if is_portrait else "6.6rem" }}; line-height: 1; }
+.side .many b { width: {{ "3.6rem" if is_portrait else "5rem" }}; font-size: {{ "3rem" if is_portrait else "4.2rem" }}; }
+.side .sets .less, .side .lost { font-weight: 400; }
+.note { margin: 0; font-size: {{ "3rem" if theme == "board" else "2.4rem" }}; line-height: 1.3; }
+.at { font-size: {{ "11rem" if is_portrait else "9rem" }}; line-height: 1.05; font-weight: 700; white-space: nowrap; text-fit: shrink; {% if theme == "board" %}color: var(--mark); {% endif %}}
+.pair .side { height: {{ "6rem" if is_portrait else "5.4rem" }}; }
+.sheet .row { flex: 1; max-height: {{ "13rem" if is_portrait else "7rem" }}; gap: 1.4rem; }
+.row > b, .row > em { flex: none; width: {{ "9rem" if is_portrait else "13rem" }}; text-align: left; font-weight: 700; white-space: {{ "normal" if is_portrait else "nowrap" }}; line-height: 1.3; }
+.row .who { flex: 1; min-width: 0; display: flex; {% if is_portrait %}flex-direction: column; align-items: flex-start; {% else %}gap: 0.7rem; {% endif %}line-height: 1.45; }
+.row .name { flex: 0 1 auto; min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row i { font-style: normal; }
+.row .lost { font-weight: 400; }
+.row .score { flex: none; font-weight: 700; line-height: 1.45; }
+{% if is_portrait %}.row .score span { display: block; text-align: right; }{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ top.tournament or t("name") }}</b>{% if top.round %}<span>{{ t("round." ~ top.round) }}</span>{% endif %}</header>
+<section class="first">
+  {%- if top_state == "coming" %}
+  <div class="at">{{ when(top) }}</div>
+  <div class="pair">{% for i in [0, 1] %}<div class="side">{{ name(top, i, top.names) }}</div>{% endfor %}</div>
+  {%- else %}
+  {%- for i in [0, 1] %}
+  <div class="side">{{ name(top, i, top.names) }}<span class="sets{% if top.sets|length > 3 %} many{% endif %}">{% for set in top.sets %}<b{% if set[i] < set[1 - i] %} class="less"{% endif %}>{{ set[i] }}</b>{% endfor %}</span></div>
+  {%- endfor %}
+  <p class="note">{% if top_state == "live" %}{{ t("now") }}{% else %}{{ t("ended." ~ (top.ended or "completed")) }}{% if top.start %}, {{ top.start|date("day_month") }}{% endif %}{% endif %}</p>
+  {%- endif %}
+</section>
+<section class="sheet">
+  {%- for its in paged(all|reject("eq", top)|list, 2 if is_low else 4 if is_portrait else 3).rows %}
+  {%- set its_state = state(its) %}
+  <div class="row">
+    {%- if its_state == "live" %}<em>{{ t("live") }}</em>{% elif its_state == "coming" %}<b>{{ when(its) }}</b>{% else %}<b>{{ its.start|date("weekday") if its.start }}</b>{% endif -%}
+    <span class="who">{{ name(its, 0, its.short) }}{% if not is_portrait %}<i>–</i>{% endif %}{{ name(its, 1, its.short) }}</span>
+    {%- if its.ended and not its.sets %}<span class="score">{{ t("ended." ~ its.ended) }}</span>
+    {%- elif is_portrait %}<span class="score">{% for i in [0, 1] %}<span>{% for set in its.sets %}{{ set[i] }}{% if not loop.last %}&ensp;{% endif %}{% endfor %}</span>{% endfor %}</span>
+    {%- else %}<span class="score">{% for set in its.sets %}{{ set[0] }}–{{ set[1] }}{% if not loop.last %}&ensp;{% endif %}{% endfor %}</span>{% endif -%}
+  </div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

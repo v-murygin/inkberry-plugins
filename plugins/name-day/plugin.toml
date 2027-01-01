@@ -1,0 +1,35 @@
+id = "name-day"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "calendar"
+looks = ["calendar", "colour", "board"]
+update = "1d"
+sites = ["nameday.abalin.net"]
+
+[credit]
+name = "International Nameday API"
+url = "https://nameday.abalin.net/"
+
+[[settings]]
+key = "country"
+label = "t:label.country"
+type = "choice"
+options = ["panel", "at", "bg", "hr", "cz", "dk", "ee", "fi", "fr", "de", "gr", "hu", "it", "lv", "lt", "pl", "sk", "es", "se", "us"]
+default = "panel"
+
+[[sources]]
+name = "names"
+load = "load.js"
+every = "1d"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

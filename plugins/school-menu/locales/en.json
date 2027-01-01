@@ -1,0 +1,20 @@
+{
+  "name": "School menu",
+  "about": "What there is for lunch at school today and tomorrow. Finds it for many schools in the USA, or shows your own week.",
+  "another": "Another school",
+  "refresh": "Refresh",
+  "today": "Today",
+  "tomorrow": "Tomorrow",
+  "with": "with",
+  "label": {
+    "from": "Where the menu comes from",
+    "page": "Address of its menu page, such as https://….nutrislice.com/menu/… or https://menus.healthepro.com/…",
+    "mon": "Own menu: Monday, such as Pasta, salad",
+    "tue": "Tuesday",
+    "wed": "Wednesday",
+    "thu": "Thursday",
+    "fri": "Friday",
+    "sat": "Saturday"
+  },
+  "from": { "page": "The menu page of the school", "own": "What I write for each weekday" }
+}

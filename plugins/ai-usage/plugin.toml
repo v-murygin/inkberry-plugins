@@ -1,0 +1,47 @@
+id = "ai-usage"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "work"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["api.anthropic.com", "api.openai.com", "openrouter.ai"]
+
+[credit]
+name = "Anthropic, OpenAI, OpenRouter"
+url = "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api"
+
+[[settings]]
+key = "service"
+label = "t:label.service"
+type = "choice"
+options = ["anthropic", "openai", "openrouter", "claude", "codex"]
+default = "anthropic"
+
+[[settings]]
+key = "key"
+label = "t:label.key"
+type = "secret"
+optional = true
+
+[[settings]]
+key = "address"
+label = "t:label.address"
+type = "address"
+optional = true
+
+[[sources]]
+name = "usage"
+load = "load.js"
+every = "1h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

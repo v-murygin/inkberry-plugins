@@ -1,0 +1,77 @@
+{%- if data.written and data.written.text -%}
+{%- set verses = data.written.text|lines -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{%- set rem = panel.width / 48 if is_portrait else [panel.width / 80, panel.height / 45]|min -%}
+{#- The room for the text, in rem. -#}
+{%- set width, height = panel.width / rem - 5, panel.height / rem - 11.5 -%}
+
+{#- How wide each word is, in parts of the size of the letters and rather too much than too little. Those of the board
+are narrow. A line can end after each Chinese sign, so each is a word. -#}
+{%- set scale = 0.62 if theme == "board" else 0.92 -%}
+{%- set all = namespace(lines=[]) -%}
+{%- for verse in verses -%}
+  {%- set its = namespace(words=[]) -%}
+  {%- for word in verse|split -%}
+    {%- set this = namespace(width=0) -%}
+    {%- for letter in word|list -%}
+      {%- if letter >= "⺀" -%}
+        {%- set its.words = its.words + ([this.width] if this.width else []) + [0.8] -%}
+        {%- set this.width = 0 -%}
+      {%- else -%}
+        {%- set this.width = this.width + scale * (
+          0.38 if letter in ".,:;'’!()/|ijlI" else
+          0.56 if letter in "frstzгзсть-?1" else
+          1.1 if letter in "mw%@—MWжмшщыюЖМФШЩЫЮ" else
+          0.78 if letter in "&0ийнпфцъ" or letter != letter|lower else
+          0.64) -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- set its.words = its.words + ([this.width] if this.width else []) -%}
+  {%- endfor -%}
+  {%- set all.lines = all.lines + [its.words] -%}
+{%- endfor -%}
+
+{#- The largest letters with which the text fits. -#}
+{%- set found = namespace(size=0, most=1, fits=false) -%}
+{%- for size in [14, 12, 10.6, 9.4, 8.6, 8, 7.4, 6.8, 6.2, 5.8, 5.4, 5, 4.6, 4.2, 3.8, 3.5, 3.2, 2.9, 2.6, 2.4] -%}
+  {%- if not found.size -%}
+    {%- set most = width / size -%}
+    {%- set page = namespace(lines=0, fits=true) -%}
+    {%- for words in all.lines -%}
+      {%- set page.lines = page.lines + 1 -%}
+      {%- set line = namespace(width=0) -%}
+      {%- for word in words -%}
+        {%- if line.width and line.width + 0.3 + word > most -%}
+          {%- set page.lines = page.lines + 1 -%}
+          {%- set line.width = 0 -%}
+        {%- endif -%}
+        {%- set line.width = line.width + (0.3 if line.width else 0) + word -%}
+        {%- if word > most -%}{%- set page.fits = false -%}{%- endif -%}
+      {%- endfor -%}
+    {%- endfor -%}
+    {%- set page.fits = page.fits and page.lines * size * 1.25 <= height -%}
+    {%- if size == 2.4 or page.fits -%}
+      {%- set found.fits = page.fits -%}
+      {%- set found.size = size -%}
+      {%- set found.most = (height / (size * 1.25))|int -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.written { flex: 1; min-height: 0; display: flex; align-items: center; margin: 0 var(--side); font-size: {{ found.size }}rem; font-weight: 700; line-height: 1.25; }
+.written .verses { flex: 1; min-width: 0; }
+.written .verse { padding-left: 2rem; text-indent: -2rem; }
+.written .all { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ found.most }}; overflow: hidden; white-space: pre-line; overflow-wrap: anywhere; }
+</style>
+</head>
+<body class="sun">
+<header class="header"><b>{{ t("title." ~ settings.what) }}</b><span>{{ t("by") }}</span></header>
+{#- What goes on in the next line is indented, so that the verses stay apart. -#}
+<section class="written">{% if verses|length > 1 and found.fits %}<div class="verses">{% for verse in verses %}<div class="verse">{{ verse }}</div>{% endfor %}</div>{% else %}<div class="all">{{ verses|join("\n") }}</div>{% endif %}</section>
+</body>
+</html>
+{%- endif -%}

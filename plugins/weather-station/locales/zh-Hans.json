@@ -1,0 +1,23 @@
+{
+  "name": "我的气象站",
+  "about": "来自你自己的气象站（Ecowitt、Tempest或任何上传到Weather Underground的设备）的气温、风、降雨和气压。",
+  "another": "另一个气象站",
+  "refresh": "刷新",
+  "feels": "体感{{degrees}}",
+  "gusts": "阵风{{speed}}",
+  "silent": "自{{day}} {{time}}起没有新数据",
+  "source": "数据来自Weather Underground",
+  "value": { "wind": "风", "rain": "今日降雨", "raining": "正在下雨，今日", "pressure": "气压", "humidity": "湿度" },
+  "unit": { "mm": "mm", "in": "in", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
+  "service": { "ecowitt": "Ecowitt，在家中读取", "tempest": "Tempest", "underground": "Weather Underground" },
+  "wind": { "units": "跟随看板", "kmh": "km/h", "mph": "mi/h", "ms": "m/s" },
+  "pressure": { "units": "跟随看板", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
+  "label": {
+    "service": "数据来源",
+    "address": "地址，仅Ecowitt需要，例如http://192.168.1.30",
+    "station": "气象站（Ecowitt除外）：编号或ID",
+    "key": "密钥（Ecowitt除外）：令牌或API密钥",
+    "wind": "风速单位",
+    "pressure": "气压单位"
+  }
+}

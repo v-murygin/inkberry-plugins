@@ -1,6 +1,8 @@
 {#- The price of this hour in large letters, the cheapest three hours in a row that are still ahead,
     and a column for each hour of today and, once its prices are known, of tomorrow. -#}
-{%- set is_portrait = panel.height > panel.width -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has room for the columns of one day. -#}
+{%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}
 {%- set hours = data.prices.hours or [] -%}
 {%- set current = hours|selectattr("from", "le", now)|selectattr("to", "gt", now)|first -%}
 {%- if current -%}
@@ -62,7 +64,7 @@
   </div>
 </div>
 <section class="sheet">
-  {%- for its in ns.days %}
+  {%- for its in ns.days[:1 if is_square else 2] %}
   {%- set count = its.hours|length %}
   {%- set own = its.hours|map(attribute="price")|list %}
   <div class="day">

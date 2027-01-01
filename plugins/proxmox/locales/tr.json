@@ -1,0 +1,19 @@
+{
+  "name": "Proxmox",
+  "about": "Proxmox VE’nizde kaç makine çalışıyor, hangileri durdu, bellek ve depolama ne kadar dolu. Bir API anahtarı gerekir.",
+  "another": "Başka bir Proxmox",
+  "refresh": "Yenile",
+  "nodes_one": "{{count}} düğüm",
+  "nodes_other": "{{count}} düğüm",
+  "running_one": "/ {{count}} makine çalışıyor",
+  "running_other": "/ {{count}} makine çalışıyor",
+  "offline": "{{name}} çevrimdışı",
+  "stopped": "Duran: {{names}}",
+  "memory": "Bellek",
+  "storage": "Depolama",
+  "label": {
+    "address": "Proxmox VE adresi: https:// ile başlar, :8006 ile biter, örneğin https://192.168.1.20:8006",
+    "token": "Anahtar kimliği, örneğin inkberry@pve!panel",
+    "secret": "Anahtarın gizli değeri"
+  }
+}

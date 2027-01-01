@@ -1,0 +1,33 @@
+{
+  "name": "Gece gökyüzü",
+  "about": "Bu gece çıplak gözle görülebilenler: gezegenler (saat ve yön), karanlığın süresi, Ay ve büyük meteor yağmurları.",
+  "title": "Bu gece gökyüzü",
+  "dark": "Tam karanlık",
+  "sun_stays": "Güneş ufkun hemen altında kalıyor",
+  "dim": "Tam kararmıyor",
+  "sunless": "Güneş doğmuyor",
+  "always": "Gün boyu karanlık",
+  "sun": "Güneş batmıyor",
+  "bright": "Gece yok",
+  "moon": "Ay",
+  "down": "ufkun altında",
+  "none": "Görünen gezegen yok",
+  "all": "gece boyu",
+  "until": "{{time}} öncesi",
+  "from": "{{time}} sonrası",
+  "most_one": "saatte en çok {{count}} meteor, en iyi saat {{time}}",
+  "most_other": "saatte en çok {{count}} meteor, en iyi saat {{time}}",
+  "near": "çok meteor var, en iyi saat {{time}}",
+  "moonlit": "en iyi saat {{time}}, ama Ay parlak",
+  "next": "Sıradaki meteorlar: {{name}}",
+  "planet": { "mercury": "Merkür", "venus": "Venüs", "mars": "Mars", "jupiter": "Jüpiter", "saturn": "Satürn" },
+  "shower": {
+    "quadrantids": "Kuadrantidler",
+    "lyrids": "Liridler",
+    "eta_aquariids": "Eta Kova",
+    "delta_aquariids": "Delta Kova",
+    "perseids": "Perseidler",
+    "orionids": "Orionidler",
+    "geminids": "Geminidler"
+  }
+}

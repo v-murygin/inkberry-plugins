@@ -1,0 +1,31 @@
+{
+  "name": "AI-afbeelding",
+  "about": "Eens per dag, of op een druk, tekent een AI-dienst wat je hebt geschreven. Vraagt een eigen sleutel; meestal kost elke afbeelding geld.",
+  "another": "Nog een AI-afbeelding",
+  "next": "Nieuw beeld",
+  "summary": "Getekend naar jouw woorden",
+  "service": {
+    "openai": "OpenAI, ongeveer 2 cent per stuk",
+    "gemini": "Google Gemini, ongeveer 2 cent per stuk",
+    "pollinations": "Pollinations, minder dan een cent",
+    "cloudflare": "Cloudflare, gratis, één per dag"
+  },
+  "style": {
+    "poster": "Poster",
+    "papercut": "Knipkunst",
+    "woodcut": "Houtsnede",
+    "watercolour": "Aquarel",
+    "photo": "Foto",
+    "words": "Alleen mijn woorden"
+  },
+  "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
+  "label": {
+    "service": "Wie tekent",
+    "key": "API-sleutel van deze dienst",
+    "account": "Account-ID, alleen voor Cloudflare",
+    "words": "Wat getekend moet worden. Meer ideeën met ; wisselen elkaar af",
+    "style": "Stijl",
+    "most": "Afbeeldingen per dag, hoogstens",
+    "model": "Ander model, als je de naam kent"
+  }
+}

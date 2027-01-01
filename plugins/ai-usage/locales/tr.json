@@ -1,0 +1,44 @@
+{
+  "name": "Yapay zekâ kullanımı",
+  "about": "Bu ay yapay zekâya ne harcadığınız veya Claude ya da Codex aboneliğinizin ne kadarının kullanıldığı. Yönetici anahtarı ya da evde bir dosya gerekir.",
+  "another": "Başka bir YZ kullanımı",
+  "refresh": "Yenile",
+  "spent": "bu ay harcandı",
+  "today": "Bugün",
+  "week": "Bu hafta",
+  "tokens": "Token",
+  "left": "Kalan",
+  "left_of": "{{limit}} içinden {{left}} kaldı",
+  "thousand": "{{n}} B",
+  "million": "{{n}} Mn",
+  "billion": "{{n}} Mr",
+  "used": "kullanılan",
+  "hours_one": "{{count}} saat",
+  "hours_other": "{{count}} saat",
+  "days_one": "{{count}} gün",
+  "days_other": "{{count}} gün",
+  "weekly": "Hafta",
+  "until": "yenilenir: {{when}}",
+  "not_begun": "başlamadı",
+  "summary": "bugün {{today}}",
+  "service": {
+    "anthropic": "Anthropic, harcanan",
+    "openai": "OpenAI, harcanan",
+    "openrouter": "OpenRouter, harcanan",
+    "claude": "Claude, abonelik sınırları",
+    "codex": "Codex, abonelik sınırları"
+  },
+  "title": {
+    "anthropic": "Anthropic",
+    "openai": "OpenAI",
+    "openrouter": "OpenRouter",
+    "claude": "Claude",
+    "codex": "Codex"
+  },
+  "label": {
+    "service": "Ne gösterilsin",
+    "key": "Anahtar. Anthropic ve OpenAI yönetici anahtarı ister",
+    "address": "Dosyanın adresi, yalnızca abonelik için"
+  },
+  "minutes": "{{n}} dk"
+}

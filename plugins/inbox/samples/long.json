@@ -1,0 +1,131 @@
+{
+  "now": "2026-12-30T16:20:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "stay": "12h",
+    "topic": "a-long-name-that-nobody-guesses"
+  },
+  "data": {
+    "inbox": {
+      "messages": [
+        {
+          "title": "",
+          "time": "2026-12-30T15:05:00.000Z",
+          "text": "Donaudampfschifffahrtsgesellschaftskapitänsmütze liegt noch im Flur, bitte heute vor 18 Uhr zur Reinigung bringen und den Zettel mit der Nummer 4711 nicht vergessen, sonst gibt es sie erst nach den Feiertagen wieder. Der Laden ist gleich neben dem Bahnhof, zweiter Eingang, und nimmt nur Bargeld.",
+          "urgent": false
+        },
+        {
+          "title": "Ein ziemlich langer Titel einer Nachricht, die schon älter ist",
+          "time": "2026-12-30T14:05:00.000Z",
+          "text": "Donaudampfschifffahrtsgesellschaftskapitänsmütze liegt noch im Flur, bitte heute vor 18 Uhr zur Reinigung bringen und den Zettel mit der Nummer 4711 nicht vergessen, sonst gibt es sie erst nach den Feiertagen wieder. Der Laden ist gleich neben dem Bahnhof, zweiter Eingang, und nimmt nur Bargeld.",
+          "urgent": true
+        },
+        {
+          "title": "Ein ziemlich langer Titel einer Nachricht, die schon älter ist",
+          "time": "2026-12-30T13:05:00.000Z",
+          "text": "Donaudampfschifffahrtsgesellschaftskapitänsmütze liegt noch im Flur, bitte heute vor 18 Uhr zur Reinigung bringen und den Zettel mit der Nummer 4711 nicht vergessen, sonst gibt es sie erst nach den Feiertagen wieder. Der Laden ist gleich neben dem Bahnhof, zweiter Eingang, und nimmt nur Bargeld.",
+          "urgent": false
+        },
+        {
+          "title": "Ein ziemlich langer Titel einer Nachricht, die schon älter ist",
+          "time": "2026-12-30T12:05:00.000Z",
+          "text": "Donaudampfschifffahrtsgesellschaftskapitänsmütze liegt noch im Flur, bitte heute vor 18 Uhr zur Reinigung bringen und den Zettel mit der Nummer 4711 nicht vergessen, sonst gibt es sie erst nach den Feiertagen wieder. Der Laden ist gleich neben dem Bahnhof, zweiter Eingang, und nimmt nur Bargeld.",
+          "urgent": false
+        },
+        {
+          "title": "Ein ziemlich langer Titel einer Nachricht, die schon älter ist",
+          "time": "2026-12-29T11:05:00.000Z",
+          "text": "Donaudampfschifffahrtsgesellschaftskapitänsmütze liegt noch im Flur, bitte heute vor 18 Uhr zur Reinigung bringen und den Zettel mit der Nummer 4711 nicht vergessen, sonst gibt es sie erst nach den Feiertagen wieder. Der Laden ist gleich neben dem Bahnhof, zweiter Eingang, und nimmt nur Bargeld.",
+          "urgent": false
+        },
+        {
+          "title": "Ein ziemlich langer Titel einer Nachricht, die schon älter ist",
+          "time": "2026-12-29T10:05:00.000Z",
+          "text": "Donaudampfschifffahrtsgesellschaftskapitänsmütze liegt noch im Flur, bitte heute vor 18 Uhr zur Reinigung bringen und den Zettel mit der Nummer 4711 nicht vergessen, sonst gibt es sie erst nach den Feiertagen wieder. Der Laden ist gleich neben dem Bahnhof, zweiter Eingang, und nimmt nur Bargeld.",
+          "urgent": false
+        },
+        {
+          "title": "Ein ziemlich langer Titel einer Nachricht, die schon älter ist",
+          "time": "2026-12-29T09:05:00.000Z",
+          "text": "Donaudampfschifffahrtsgesellschaftskapitänsmütze liegt noch im Flur, bitte heute vor 18 Uhr zur Reinigung bringen und den Zettel mit der Nummer 4711 nicht vergessen, sonst gibt es sie erst nach den Feiertagen wieder. Der Laden ist gleich neben dem Bahnhof, zweiter Eingang, und nimmt nur Bargeld.",
+          "urgent": false
+        },
+        {
+          "title": "Ein ziemlich langer Titel einer Nachricht, die schon älter ist",
+          "time": "2026-12-29T08:05:00.000Z",
+          "text": "Donaudampfschifffahrtsgesellschaftskapitänsmütze liegt noch im Flur, bitte heute vor 18 Uhr zur Reinigung bringen und den Zettel mit der Nummer 4711 nicht vergessen, sonst gibt es sie erst nach den Feiertagen wieder. Der Laden ist gleich neben dem Bahnhof, zweiter Eingang, und nimmt nur Bargeld.",
+          "urgent": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Everything that the sensor in the greenhouse behind the house measures",
+          "time": "2026-12-30T16:10:00.000Z",
+          "rows": [
+            {
+              "name": "A value with a rather long name 1",
+              "value": "a rather long value, 1234567.89 kWh",
+              "share": null
+            },
+            {
+              "name": "A value with a rather long name 2",
+              "value": -25.0,
+              "share": null
+            },
+            {
+              "name": "A value with a rather long name 3",
+              "value": -37.5,
+              "share": null
+            },
+            {
+              "name": "A value with a rather long name 4",
+              "value": -50.0,
+              "share": null
+            },
+            {
+              "name": "A value with a rather long name 5",
+              "value": -62.5,
+              "share": null
+            },
+            {
+              "name": "A value with a rather long name 6",
+              "value": -75.0,
+              "share": null
+            },
+            {
+              "name": "A value with a rather long name 7",
+              "value": -87.5,
+              "share": null
+            },
+            {
+              "name": "A value with a rather long name 8",
+              "value": -100.0,
+              "share": null
+            },
+            {
+              "name": "A value with a rather long name 9",
+              "value": -112.5,
+              "share": null
+            },
+            {
+              "name": "A value with a rather long name 10",
+              "value": -125.0,
+              "share": null
+            }
+          ]
+        },
+        {
+          "title": "Next",
+          "time": "2026-12-30T16:00:00.000Z",
+          "rows": [
+            {
+              "name": "a",
+              "value": true,
+              "share": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

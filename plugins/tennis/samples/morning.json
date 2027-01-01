@@ -1,0 +1,239 @@
+{
+  "now": "2026-12-30T07:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "plan": "free",
+    "tour": "both",
+    "level": "large",
+    "player-1": "rivera",
+    "player-2": ""
+  },
+  "data": {
+    "live": [],
+    "upcoming": [
+      {
+        "id": 103,
+        "tournament": "Northern Open",
+        "round": "QF",
+        "start": "2026-12-30T10:30:00Z",
+        "until": "2026-12-30T11:30:00Z",
+        "names": [
+          "Sofia Marino",
+          "Ida Nyberg"
+        ],
+        "short": [
+          "S. Marino",
+          "I. Nyberg"
+        ],
+        "mine": [
+          false,
+          false
+        ],
+        "own": false,
+        "sets": [],
+        "winner": 0,
+        "ended": null
+      },
+      {
+        "id": 104,
+        "tournament": "Northern Open",
+        "round": "QF",
+        "start": "2026-12-30T12:00:00Z",
+        "until": "2026-12-30T13:00:00Z",
+        "names": [
+          "Tomás Rivera",
+          "Alexander van der Berg"
+        ],
+        "short": [
+          "T. Rivera",
+          "A. van der Berg"
+        ],
+        "mine": [
+          true,
+          false
+        ],
+        "own": true,
+        "sets": [],
+        "winner": 0,
+        "ended": null
+      },
+      {
+        "id": 105,
+        "tournament": "Northern Open",
+        "round": "QF",
+        "start": "2026-12-30T18:00:00Z",
+        "until": "2026-12-30T19:00:00Z",
+        "names": [
+          "Elena Petrova",
+          "Lucía Fernández"
+        ],
+        "short": [
+          "E. Petrova",
+          "L. Fernández"
+        ],
+        "mine": [
+          false,
+          false
+        ],
+        "own": false,
+        "sets": [],
+        "winner": 0,
+        "ended": null
+      },
+      {
+        "id": 106,
+        "tournament": "Northern Open",
+        "round": "SF",
+        "start": "2026-12-31T10:00:00Z",
+        "until": "2026-12-31T11:00:00Z",
+        "names": [
+          "Milan Novak",
+          "Hugo Laurent"
+        ],
+        "short": [
+          "M. Novak",
+          "H. Laurent"
+        ],
+        "mine": [
+          false,
+          false
+        ],
+        "own": false,
+        "sets": [],
+        "winner": 0,
+        "ended": null
+      }
+    ],
+    "results": [
+      {
+        "id": 107,
+        "tournament": "Northern Open",
+        "round": "QF",
+        "start": "2026-12-29T18:00:00Z",
+        "until": "2026-12-29T19:00:00Z",
+        "names": [
+          "Hugo Laurent",
+          "Ben Carter"
+        ],
+        "short": [
+          "H. Laurent",
+          "B. Carter"
+        ],
+        "mine": [
+          false,
+          false
+        ],
+        "own": false,
+        "sets": [
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "winner": 1,
+        "ended": null
+      },
+      {
+        "id": 108,
+        "tournament": "Northern Open",
+        "round": "R16",
+        "start": "2026-12-29T15:00:00Z",
+        "until": "2026-12-29T16:00:00Z",
+        "names": [
+          "David Kim",
+          "Milan Novak"
+        ],
+        "short": [
+          "D. Kim",
+          "M. Novak"
+        ],
+        "mine": [
+          false,
+          false
+        ],
+        "own": false,
+        "sets": [
+          [
+            3,
+            6
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "winner": 2,
+        "ended": "retired"
+      },
+      {
+        "id": 109,
+        "tournament": "Northern Open",
+        "round": "R16",
+        "start": "2026-12-29T12:00:00Z",
+        "until": "2026-12-29T13:00:00Z",
+        "names": [
+          "Clara Weiss",
+          "Anna Lindqvist"
+        ],
+        "short": [
+          "C. Weiss",
+          "A. Lindqvist"
+        ],
+        "mine": [
+          false,
+          false
+        ],
+        "own": false,
+        "sets": [
+          [
+            4,
+            6
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "winner": 2,
+        "ended": null
+      },
+      {
+        "id": 110,
+        "tournament": "Northern Open",
+        "round": "R16",
+        "start": "2026-12-29T11:00:00Z",
+        "until": "2026-12-29T12:00:00Z",
+        "names": [
+          "Eva Horvat",
+          "Sofia Marino"
+        ],
+        "short": [
+          "E. Horvat",
+          "S. Marino"
+        ],
+        "mine": [
+          false,
+          false
+        ],
+        "own": false,
+        "sets": [],
+        "winner": 2,
+        "ended": "walkover"
+      }
+    ],
+    "live-basic": null,
+    "results-basic": null
+  }
+}

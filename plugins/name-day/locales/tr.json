@@ -1,0 +1,33 @@
+{
+  "name": "İsim günü",
+  "about": "19 ülkeden birinde bugün ve yarın kimin isim günü olduğu.",
+  "another": "Başka yerde isim günü",
+  "refresh": "Yenile",
+  "label": {
+    "country": "Ülke"
+  },
+  "country": {
+    "panel": "Panelinki",
+    "at": "Avusturya",
+    "bg": "Bulgaristan",
+    "hr": "Hırvatistan",
+    "cz": "Çekya",
+    "dk": "Danimarka",
+    "ee": "Estonya",
+    "fi": "Finlandiya",
+    "fr": "Fransa",
+    "de": "Almanya",
+    "gr": "Yunanistan",
+    "hu": "Macaristan",
+    "it": "İtalya",
+    "lv": "Letonya",
+    "lt": "Litvanya",
+    "pl": "Polonya",
+    "sk": "Slovakya",
+    "es": "İspanya",
+    "se": "İsveç",
+    "us": "ABD"
+  },
+  "tomorrow": "Yarın",
+  "none": "Bugün isim günü yok"
+}

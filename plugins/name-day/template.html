@@ -1,0 +1,53 @@
+{#- The names of today, each in a line of its own if they are few, and those of tomorrow below. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_low = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set days = data.names.days if data.names else [] -%}
+{%- set today = days|selectattr("date", "eq", day(0))|first -%}
+{%- set tomorrow = days|selectattr("date", "eq", day(1))|first -%}
+{%- if today -%}
+{%- set names = today.names -%}
+{%- set ns = namespace(widest=1) -%}
+{%- for name in names if name|length > ns.widest -%}{%- set ns.widest = [ns.widest, name|length]|max -%}{%- endfor -%}
+{%- set in_lines = names and names|length <= (4 if is_portrait else 3) and ns.widest <= 16 -%}
+{%- set width = 43 if is_portrait else 75 -%}
+{%- set letter = 0.44 if theme == "board" else 0.62 -%}
+{%- set most = [13, 11, 8.4, 8.4][names|length - 1] if in_lines and not is_portrait else 11 -%}
+{%- set size = [most, width / (ns.widest * letter), 27 / (names|length * 1.08) if is_low else 99]|min if in_lines else 0 -%}
+{%- set text = names|listed if names else t("none") -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.names { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; margin: 1rem var(--side); font-weight: {{ 700 if theme == "colour" else 800 }}; line-height: 1.08; color: {{ "var(--mark)" if theme == "board" else "inherit" }}; }
+.names div { flex: none; }
+.names .line-of { white-space: nowrap; font-size: {{ size }}rem; }
+.names .text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 4 if is_low else 9 if is_portrait else 5 }}; overflow: hidden; overflow-wrap: anywhere; line-height: 1.2; font-size: {{ (6 if text|length <= 60 else 4.4) + (1 if theme == "board" else 0) }}rem; }
+.sheet { flex: none; margin-top: 0; }
+.row { height: auto; min-height: 6rem; padding-top: 1rem; padding-bottom: 1rem; font-size: 3.4rem; white-space: normal; }
+.row b:first-child { flex: none; }
+.row span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 4 if is_portrait and not is_low else 2 }}; line-height: 1.25; }
+{% if theme == "board" %}.row { font-size: 4.4rem; } .row span { line-height: 1.15; }{% endif %}
+{% if is_portrait %}.row { flex-direction: column; align-items: flex-start; row-gap: .6rem; padding-top: 1.6rem; padding-bottom: 1.6rem; } .row span { flex: none; }{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ t("name") }}{% if not is_portrait %} · {{ t("country." ~ data.names.country) }}{% endif %}</b><span>{{ now|date("short") }}</span></header>
+<section class="names">
+  {%- if in_lines %}
+  {%- for name in names %}
+  <div class="line-of">{{ name }}</div>
+  {%- endfor %}
+  {%- else %}
+  <div class="text">{{ text }}</div>
+  {%- endif %}
+</section>
+{%- if tomorrow %}
+<section class="sheet">
+  <div class="row"><b>{{ t("tomorrow") }}</b><span>{{ tomorrow.names|listed if tomorrow.names else "–" }}</span></div>
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

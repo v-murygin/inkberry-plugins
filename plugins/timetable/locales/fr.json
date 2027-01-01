@@ -1,0 +1,28 @@
+{
+  "name": "Emploi du temps",
+  "about": "Les cours du jour et, après le dernier, ceux du prochain jour de classe.",
+  "another": "Autre emploi du temps",
+  "label": {
+    "title": "Pour qui, par exemple : Anna, 5e B",
+    "times": "Début des cours : 8:00, 8:50, 9:55, ou 8:00-8:45, 8:50-9:35",
+    "monday": "Lundi, avec des virgules : Maths (204), Anglais, EPS",
+    "tuesday": "Mardi",
+    "wednesday": "Mercredi",
+    "thursday": "Jeudi",
+    "friday": "Vendredi",
+    "saturday": "Samedi",
+    "sunday": "Dimanche",
+    "week-a": "Si les semaines A et B alternent : un jour d’une semaine A"
+  },
+  "today": "Aujourd’hui",
+  "tomorrow": "Demain",
+  "until": "jusqu’à {{time}}",
+  "week": {
+    "a": "Semaine A",
+    "b": "Semaine B"
+  },
+  "lessons_one": "{{count}} cours",
+  "lessons_many": "{{count}} de cours",
+  "lessons_other": "{{count}} cours",
+  "choose": "Saisissez les cours sur la page de ce plugin, avec des virgules : Maths (204), Anglais, EPS"
+}

@@ -1,0 +1,27 @@
+{
+  "now": "2027-10-02T06:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "service": "ecowitt",
+    "station": "",
+    "wind": "units",
+    "pressure": "units"
+  },
+  "data": {
+    "station": {
+      "name": null,
+      "time": "2027-10-02T06:00:00Z",
+      "holds": "2027-10-02T08:00:00Z",
+      "temperature": -11.8,
+      "feels": -17.2,
+      "humidity": 100,
+      "wind": 104.6,
+      "gust": 128.2,
+      "from": 203,
+      "rain": 112.4,
+      "rate": 3.2,
+      "pressure": 981.2,
+      "trend": null
+    }
+  }
+}

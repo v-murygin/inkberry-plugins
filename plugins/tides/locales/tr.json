@@ -1,0 +1,14 @@
+{
+  "name": "Gelgit",
+  "about": "Deniz kıyısındaki bir şehirde bugünkü yüksek ve alçak su, aradaki eğriyle.",
+  "another": "Başka bir kıyı",
+  "town": "Deniz kıyısındaki şehir, örneğin: Portland, Maine",
+  "refresh": "Yenile",
+  "high": "Yüksek su",
+  "low": "Alçak su",
+  "then_high": "sonra yüksek su",
+  "then_low": "sonra alçak su",
+  "tomorrow": "Yarın",
+  "m": "m",
+  "ft": "ft"
+}

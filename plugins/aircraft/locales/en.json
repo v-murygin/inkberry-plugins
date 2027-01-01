@@ -1,0 +1,17 @@
+{
+  "name": "Aircraft overhead",
+  "about": "The aircraft nearest to your town now: type, height, from where and to where, and a map of all around it.",
+  "another": "Another sky",
+  "town": "Town, such as: Portland, Oregon",
+  "refresh": "Refresh",
+  "unknown": "Type not known",
+  "height": "Height",
+  "distance": "Distance",
+  "speed": "Speed",
+  "flight": "Flight",
+  "north": "N",
+  "km": "km",
+  "mi": "mi",
+  "m": "m",
+  "ft": "ft"
+}

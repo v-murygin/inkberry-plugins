@@ -1,0 +1,17 @@
+{
+  "now": "2026-12-31T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "server": "jellyfin",
+    "address": "http://192.168.1.10:8096",
+    "user": "",
+    "playing": true
+  },
+  "data": {
+    "media": {
+      "is_playing": false,
+      "first": null,
+      "others": []
+    }
+  }
+}

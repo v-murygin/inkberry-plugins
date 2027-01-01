@@ -1,0 +1,17 @@
+{
+  "now": "2027-02-16T06:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "title": "Maximiliane-Alexandra, class 10 of the evening school",
+    "times": "7:30, 8:20, 9:15, 10:10, 11:05, 12:00, 13:30, 14:25, 15:20, 16:15",
+    "monday": "Maths (204), English (112), PE, PE, Biology (Lab 1)",
+    "tuesday": "Vergleichende Literaturwissenschaft (Auditorium maximum), Maths, -, Chemistry (Laboratory 12), English, Donaudampfschifffahrtskunde, History, Art (3) / Music (4), PE, 18:30 Choir, Theatre",
+    "wednesday": "English (112), Geography (210), Maths (204), German (112)",
+    "thursday": "PE, German (112), Maths (204), Biology (Lab 1), Religion / Ethics",
+    "friday": "History (210), English (112), German (112), Maths (204)",
+    "saturday": "",
+    "sunday": "",
+    "week-a": "2027-02-15"
+  },
+  "data": {}
+}

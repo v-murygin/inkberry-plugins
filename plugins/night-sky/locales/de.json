@@ -1,0 +1,33 @@
+{
+  "name": "Nachthimmel",
+  "about": "Was heute Nacht mit bloßem Auge zu sehen ist: Planeten mit Zeit und Richtung, wie lange es dunkel ist, Mond und große Meteorströme.",
+  "title": "Heute Nacht",
+  "dark": "Ganz dunkel",
+  "sun_stays": "Die Sonne bleibt knapp unter dem Horizont",
+  "dim": "Nicht ganz dunkel",
+  "sunless": "Die Sonne geht nicht auf",
+  "always": "Den ganzen Tag dunkel",
+  "sun": "Die Sonne geht nicht unter",
+  "bright": "Keine Nacht",
+  "moon": "Mond",
+  "down": "nicht zu sehen",
+  "none": "Kein Planet zu sehen",
+  "all": "die ganze Nacht",
+  "until": "bis {{time}}",
+  "from": "ab {{time}}",
+  "most_one": "bis zu {{count}} Meteor pro Stunde, am besten um {{time}}",
+  "most_other": "bis zu {{count}} Meteore pro Stunde, am besten um {{time}}",
+  "near": "viele Meteore, am besten um {{time}}",
+  "moonlit": "am besten um {{time}}, doch der Mond ist hell",
+  "next": "Nächste Meteore: {{name}}",
+  "planet": { "mercury": "Merkur", "venus": "Venus", "mars": "Mars", "jupiter": "Jupiter", "saturn": "Saturn" },
+  "shower": {
+    "quadrantids": "Quadrantiden",
+    "lyrids": "Lyriden",
+    "eta_aquariids": "Eta-Aquariiden",
+    "delta_aquariids": "Delta-Aquariiden",
+    "perseids": "Perseiden",
+    "orionids": "Orioniden",
+    "geminids": "Geminiden"
+  }
+}

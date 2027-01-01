@@ -1,0 +1,21 @@
+{
+  "name": "Kendi değerleriniz",
+  "about": "Node-RED, bir sensör veya bir betik gibi size ait herhangi bir JSON’dan en fazla altı değer.",
+  "another": "Başka değerler",
+  "missing": "bulunamadı",
+  "found": "ilk değerler",
+  "yes": "evet",
+  "no": "hayır",
+  "refresh": "Yenile",
+  "label": {
+    "address": "JSON’un http:// veya https:// ile adresi, örneğin http://192.168.1.10:1880/panel",
+    "line1": "Büyük değer: ad = yol birim, örneğin Güç = solar.power W",
+    "line2": "İkinci satır, örneğin Mutfak = rooms.0.temperature °C",
+    "line3": "Üçüncü satır",
+    "line4": "Dördüncü satır",
+    "line5": "Beşinci satır",
+    "line6": "Altıncı satır",
+    "key": "Gerekiyorsa anahtarın tamamı: Bearer abc123",
+    "header": "Anahtar için HTTP başlığı"
+  }
+}

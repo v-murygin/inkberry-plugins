@@ -1,0 +1,10 @@
+{
+  "name": "Table",
+  "about": "The first lines of a table: a published Google Sheet, or any CSV file by its address. A single value is shown large.",
+  "another": "Another table",
+  "refresh": "Refresh",
+  "label": {
+    "address": "Address of the table, such as https://docs.google.com/spreadsheets/d/e/…",
+    "headings": "The first line has the headings"
+  }
+}

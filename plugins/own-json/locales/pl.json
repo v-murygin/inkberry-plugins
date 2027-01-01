@@ -1,0 +1,21 @@
+{
+  "name": "Twoje wartości",
+  "about": "Do sześciu wartości z własnego pliku JSON, np. z Node-RED, czujnika lub skryptu.",
+  "another": "Inne wartości",
+  "missing": "nie znaleziono",
+  "found": "pierwsze wartości",
+  "yes": "tak",
+  "no": "nie",
+  "refresh": "Odśwież",
+  "label": {
+    "address": "Adres JSON z http:// lub https://, np. http://192.168.1.10:1880/panel",
+    "line1": "Duża wartość: nazwa = ścieżka jednostka, np. Moc = solar.power W",
+    "line2": "Drugi wiersz, np. Kuchnia = rooms.0.temperature °C",
+    "line3": "Trzeci wiersz",
+    "line4": "Czwarty wiersz",
+    "line5": "Piąty wiersz",
+    "line6": "Szósty wiersz",
+    "key": "Klucz, jeśli potrzebny, w całości: Bearer abc123",
+    "header": "Nagłówek dla klucza"
+  }
+}

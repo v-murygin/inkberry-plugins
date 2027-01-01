@@ -1,0 +1,33 @@
+{
+  "name": "Zasilacz UPS",
+  "about": "Akumulator, obciążenie i pozostały czas twojego UPS, z dużym ostrzeżeniem przy braku prądu, z PeaNUT.",
+  "another": "Inny UPS",
+  "refresh": "Odśwież",
+  "mains": "Zasilanie z sieci",
+  "charging": "Z sieci, ładuje się",
+  "lasts": "Wystarczy na",
+  "load": "Obciążenie",
+  "charge": "Akumulator",
+  "left": "Zostało {{time}}",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "state": { "battery": "Na baterii", "off": "Wyłączony", "lost": "Brak odpowiedzi" },
+  "say": {
+    "mains": "UPS ma zasilanie",
+    "battery": "Brak prądu w sieci",
+    "off": "UPS nie podaje prądu",
+    "lost": "PeaNUT nie widzi UPS"
+  },
+  "note": {
+    "low": "Akumulator jest prawie pusty",
+    "replace": "Akumulator trzeba wymienić",
+    "over": "Podłączono za dużo",
+    "bypass": "Akumulator teraz nie chroni"
+  },
+  "label": {
+    "address": "Adres PeaNUT, np. http://192.168.1.5:8080",
+    "ups": "Nazwa UPS w NUT, tylko jeśli masz ich kilka",
+    "user": "Nazwa użytkownika, jeśli PeaNUT jej wymaga",
+    "password": "Hasło, jeśli PeaNUT go wymaga"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "now": "2026-12-30T21:05:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "airport": "FRA",
+    "direction": "arrivals",
+    "service": "flightaware"
+  },
+  "data": {
+    "avinor": null,
+    "places": null,
+    "aerodatabox": null,
+    "aerodatabox-pro": null,
+    "flightaware": [
+      {
+        "number": "LH907",
+        "to": "London",
+        "planned": "2026-12-30T21:20:00Z",
+        "time": "2026-12-30T21:50:00Z",
+        "door": null,
+        "cancelled": false,
+        "gone": false
+      },
+      {
+        "number": "LH1139",
+        "to": "Barcelona",
+        "planned": "2026-12-30T21:35:00Z",
+        "time": "2026-12-30T21:35:00Z",
+        "door": "12",
+        "cancelled": true,
+        "gone": false
+      }
+    ]
+  }
+}

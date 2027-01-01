@@ -1,0 +1,24 @@
+{
+  "name": "Ar de casa",
+  "about": "Temperatura, umidade e CO2 dos seus sensores Shelly, ESPHome ou Tasmota, e quando abrir a janela.",
+  "another": "Mais cômodos",
+  "refresh": "Atualizar",
+  "open": "Abra a janela",
+  "humidity": "Umidade",
+  "co2": "CO2",
+  "pm25": "Poeira fina",
+  "silent": "sem resposta",
+  "kind": { "shelly": "Shelly", "esphome": "ESPHome", "tasmota": "Tasmota" },
+  "label": {
+    "kind": "Que aparelhos são",
+    "address-1": "Endereço, como http://192.168.1.40",
+    "name-1": "O cômodo dele",
+    "address-2": "Endereço de um segundo aparelho",
+    "name-2": "O cômodo dele",
+    "address-3": "Endereço de um terceiro aparelho",
+    "name-3": "O cômodo dele",
+    "sensors": "Só para ESPHome: nomes dos sensores, com vírgulas",
+    "user": "Nome de usuário, se os aparelhos tiverem senha",
+    "password": "Senha, se os aparelhos tiverem"
+  }
+}

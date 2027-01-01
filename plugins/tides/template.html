@@ -1,0 +1,110 @@
+{#- The next high or low water in large digits, and below it the curve of today with the time and height of each. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set tides = data.tides.tides or [] -%}
+{%- set today = data.tides.days|default([], true)|selectattr("from", "le", now)|selectattr("to", "gt", now)|first -%}
+{%- set ahead = tides|selectattr("time", "gt", now)|list -%}
+{%- if today and ahead|length > 1 -%}
+{%- set next = ahead[0] -%}
+{%- set feet = panel.units == "imperial" -%}
+{%- macro height(x) -%}
+  {%- set y = (x * (32.8084 if feet else 10))|round / 10 -%}
+  {{ (0 if y == 0 else y)|number(1) }} {{ t("ft" if feet else "m") }}
+{%- endmacro -%}
+{%- macro day_of(time) -%}{%- if time|date("iso") != day(0) -%}{{ time|date("weekday") }} {% endif -%}{%- endmacro -%}
+{#- The drawing counts in tenths of a rem. Between two tides the water follows 3t² - 2t³, which a Bézier curve draws exactly. -#}
+{%- set width = 480 if is_portrait else [800, 450 * panel.width / panel.height]|max -%}
+{%- set tall = (190 if is_square else 235 if is_portrait else 215) + (0 if is_portrait else [800 * panel.height / panel.width - 450, 0]|max * 0.6) -%}
+{%- set top = 92 if theme == "board" else 82 -%}
+{%- set bottom = tall - 30 -%}
+{%- set end = today.at + today.length -%}
+{%- set before = tides|selectattr("at", "le", today.at)|list|last -%}
+{%- set after = tides|selectattr("at", "ge", end)|first -%}
+{%- set own = tides|selectattr("at", "gt", today.at)|selectattr("at", "lt", end)|list -%}
+{%- set shown = ([before] if before else []) + own + ([after] if after else []) -%}
+{%- set high = shown|map(attribute="height")|max -%}
+{%- set low = shown|map(attribute="height")|min -%}
+{%- macro x(at) -%}{{ ((at - today.at) * width / today.length)|round(1) }}{%- endmacro -%}
+{%- macro y(its) -%}{{ (bottom - (its - low) * (bottom - top) / ([high - low, 0.01]|max))|round(1) }}{%- endmacro -%}
+{%- set clock = today.at + ((now[11:13]|int * 60 + now[14:16]|int - today.from[11:13]|int * 60 - today.from[14:16]|int + 1440) % 1440) -%}
+{%- set last = tides|selectattr("time", "le", now)|last -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.next { flex: none; display: flex; align-items: flex-end; justify-content: space-between; column-gap: 3rem; margin: 1.6rem var(--side) 0; }
+.main { flex: 1; min-width: 0; }
+.what { font-size: 3.2rem; font-weight: 700; white-space: nowrap; }
+.next .number { margin: 1.6rem 0 0; font-size: 13rem; text-fit: shrink; }
+.side { flex: none; text-align: right; font-size: 2.6rem; line-height: 1.25; white-space: nowrap; }
+.side b { display: block; font-size: 5rem; line-height: 1.1; }
+.side b + div { margin-top: 1.2rem; }
+.side strong { font-size: 3.2rem; font-weight: 700; }
+.sheet { min-height: 0; justify-content: flex-end; margin-top: {{ 2.4 if is_portrait else 2 }}rem; }
+.sea { flex: none; position: relative; width: 100%; height: {{ tall / 10 }}rem; }
+.sea svg { position: absolute; left: 0; top: 0; width: {{ width / 10 }}rem; height: {{ tall / 10 }}rem; }
+.sea div { position: absolute; width: 11.6rem; margin-left: -5.8rem; text-align: center; font-size: {{ 2.2 if is_portrait else 2.4 }}rem; line-height: 1.15; white-space: nowrap; }
+.sea div b { display: block; font-size: {{ 2.6 if is_portrait and panel.clock == 12 else 3 }}rem; }
+.later { flex: 1; display: flex; flex-direction: column; justify-content: center; row-gap: 1.6rem; margin: 0 var(--side); }
+.later > b { font-size: 3rem; }
+.later .tides { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem {{ 1 if panel.clock == 12 else 2 }}rem; }
+.later .tides div { display: flex; align-items: center; font-size: {{ 2 if panel.clock == 12 else 2.4 }}rem; white-space: nowrap; }
+.later .tides b { margin: 0 {{ 0.7 if panel.clock == 12 else 1.2 }}rem; font-size: {{ 2.5 if panel.clock == 12 else 3.4 }}rem; }
+.later svg { flex: none; width: 1.8rem; height: 1.4rem; fill: currentColor; }
+{% if theme == "board" %}.what { font-size: 4.4rem; } .next .number { font-size: 14rem; } .side { font-size: 3.4rem; } .side b { font-size: 6rem; } .side strong { font-size: 4rem; } .sea div, .later .tides div { font-size: 2.8rem; } .sea div { line-height: 1; } .sea div b { font-size: 3.6rem; } .later > b, .later .tides b { font-size: 4rem; }{% endif %}
+{% if is_portrait %}
+.next { display: block; }
+.side { margin-top: 3rem; text-align: left; }
+.side b + div { margin-top: .8rem; }
+{% if is_square %}
+.next { margin-top: 1rem; }
+.what { font-size: 3rem; }
+.next .number { margin-top: 1rem; font-size: 10rem; }
+.side { display: flex; align-items: baseline; justify-content: space-between; margin-top: 1.4rem; font-size: {{ 3 if theme == "board" else 2.2 }}rem; }
+.side b { font-size: {{ 4 if theme == "board" else 3.2 }}rem; }
+.side strong { font-size: {{ 3.4 if theme == "board" else 2.6 }}rem; }
+.sheet { margin-top: 0; }
+{% endif %}
+{% endif %}
+</style>
+</head>
+<body{% if panel.color %} class="rain"{% endif %}>
+<header class="header"><b>{{ data.tides.town }}{% if data.tides.station and not is_portrait %} · {{ data.tides.station }}{% endif %}</b><span>{{ now|date("day_month" if is_portrait else "short") }}</span></header>
+<div class="next">
+  <div class="main">
+    <div class="what">{{ t("high" if next.high else "low") }}{% if next.time|date("iso") != day(0) %} · {{ next.time|date("weekday") }}{% endif %}</div>
+    <div class="number">{{ next.time|time }}</div>
+  </div>
+  <div class="side"><b>{{ height(next.height) }}</b>
+    <div>{{ t("then_high" if ahead[1].high else "then_low") }} <strong>{{ day_of(ahead[1].time) }}{{ ahead[1].time|time }}</strong></div>
+  </div>
+</div>
+<section class="sheet">
+  {%- if is_portrait and not is_square %}
+  <div class="later"><b>{{ t("tomorrow") }}</b><div class="tides">
+    {%- for its in tides if its.time|date("iso") == day(1) %}{% if loop.index <= 4 %}
+    <div><svg viewBox="0 0 18 14"><path d="{{ "M9 0L18 14H0Z" if its.high else "M9 14L18 0H0Z" }}"/></svg><b>{{ its.time|time }}</b>{{ height(its.height) }}</div>
+    {%- endif %}{% endfor %}
+  </div></div>
+  {%- endif %}
+  <div class="sea">
+    <svg viewBox="0 0 {{ width }} {{ tall }}">
+      <path fill="var(--rain)" d="M{{ x(shown[0].at) }} {{ tall }}V{{ y(shown[0].height) }}
+        {%- for its in shown[1:] %}{% set from = shown[loop.index0] %}{% set third = (its.at - from.at) / 3 %}C{{ x(from.at + third) }} {{ y(from.height) }} {{ x(its.at - third) }} {{ y(its.height) }} {{ x(its.at) }} {{ y(its.height) }}{% endfor %}V{{ tall }}Z"/>
+      {%- if last and next.at > last.at %}
+      {%- set t3 = (clock - last.at) / (next.at - last.at) %}
+      {%- set level = last.height + (next.height - last.height) * (3 * t3 * t3 - 2 * t3 * t3 * t3) %}
+      <circle cx="{{ x(clock) }}" cy="{{ y(level) }}" r="11" fill="var(--mark)" stroke="var(--paper)" stroke-width="5"/>
+      {%- endif %}
+    </svg>
+    {%- for its in own %}
+    {%- set middle = [[(its.at - today.at) * width / today.length, 60]|max, width - 60]|min / 10 %}
+    <div style="left: {{ middle }}rem; bottom: {{ (tall - y(its.height)|float + (14 if its.high or not is_portrait else 26)) / 10 }}rem"><b>{{ its.time|time }}</b>{{ height(its.height) }}</div>
+    {%- endfor %}
+  </div>
+</section>
+</body>
+</html>
+{%- endif -%}

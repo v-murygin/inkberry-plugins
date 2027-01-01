@@ -1,0 +1,25 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.20"
+  },
+  "data": {
+    "printer": {
+      "state": "printing",
+      "name": "spiral vase PLA 0.2mm",
+      "percent": 62,
+      "ready": "2027-01-04T20:10:00.000Z",
+      "nozzle": {
+        "now": 215,
+        "target": 215
+      },
+      "bed": {
+        "now": 60,
+        "target": 60
+      },
+      "layer": 149,
+      "layers": 240
+    }
+  }
+}

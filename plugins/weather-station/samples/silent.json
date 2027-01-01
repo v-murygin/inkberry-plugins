@@ -1,0 +1,27 @@
+{
+  "now": "2027-04-15T05:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "service": "tempest",
+    "station": "67",
+    "wind": "units",
+    "pressure": "units"
+  },
+  "data": {
+    "station": {
+      "name": "Back garden",
+      "time": "2027-04-14T19:42:00Z",
+      "holds": "2027-04-14T21:42:00Z",
+      "temperature": 8.1,
+      "feels": null,
+      "humidity": null,
+      "wind": 3.1,
+      "gust": null,
+      "from": 90,
+      "rain": 2.4,
+      "rate": 2,
+      "pressure": 1008.2,
+      "trend": "steady"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Orario scolastico",
+  "about": "Le lezioni di oggi e, dopo l’ultima, quelle del successivo giorno di scuola.",
+  "another": "Un altro orario",
+  "label": {
+    "title": "Di chi, per esempio: Anna, 5B",
+    "times": "Quando iniziano le lezioni: 8:00, 8:50, 9:55, o 8:00-8:45, 8:50-9:35",
+    "monday": "Lunedì, con virgole: Matematica (204), Inglese, Motoria",
+    "tuesday": "Martedì",
+    "wednesday": "Mercoledì",
+    "thursday": "Giovedì",
+    "friday": "Venerdì",
+    "saturday": "Sabato",
+    "sunday": "Domenica",
+    "week-a": "Se si alternano settimane A e B: un giorno di una settimana A"
+  },
+  "today": "Oggi",
+  "tomorrow": "Domani",
+  "until": "fino a {{time}}",
+  "week": {
+    "a": "Settimana A",
+    "b": "Settimana B"
+  },
+  "lessons_one": "{{count}} lezione",
+  "lessons_many": "{{count}} di lezioni",
+  "lessons_other": "{{count}} lezioni",
+  "choose": "Scrivi le lezioni sulla pagina di questo plugin, con virgole: Matematica (204), Inglese, Motoria"
+}

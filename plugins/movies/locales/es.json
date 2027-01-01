@@ -1,0 +1,20 @@
+{
+  "name": "Películas",
+  "about": "Películas nuevas en cines cerca de ti, próximos estrenos o las populares, con carteles. Necesita una clave gratuita de TMDB.",
+  "label": {
+    "key": "Clave de API de themoviedb.org",
+    "show": "Qué películas"
+  },
+  "show": {
+    "cinema": "En cines",
+    "soon": "Próximamente",
+    "popular": "Populares ahora"
+  },
+  "views": {
+    "posters": "Carteles",
+    "film": "Una película"
+  },
+  "refresh": "Actualizar",
+  "rating": "{{rating}} de 10",
+  "none": "Ahora no hay películas"
+}

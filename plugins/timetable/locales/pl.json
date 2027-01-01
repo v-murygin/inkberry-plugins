@@ -1,0 +1,29 @@
+{
+  "name": "Plan lekcji",
+  "about": "Dzisiejsze lekcje, a po ostatniej te z następnego dnia szkoły.",
+  "another": "Inny plan lekcji",
+  "label": {
+    "title": "Czyj, np.: Ania, 5b",
+    "times": "Kiedy zaczynają się lekcje: 8:00, 8:50, 9:55 lub 8:00-8:45, 8:50-9:35",
+    "monday": "Poniedziałek, po przecinku: Matematyka (204), Angielski, WF",
+    "tuesday": "Wtorek",
+    "wednesday": "Środa",
+    "thursday": "Czwartek",
+    "friday": "Piątek",
+    "saturday": "Sobota",
+    "sunday": "Niedziela",
+    "week-a": "Jeśli tygodnie A i B są na zmianę: dowolny dzień tygodnia A"
+  },
+  "today": "Dziś",
+  "tomorrow": "Jutro",
+  "until": "do {{time}}",
+  "week": {
+    "a": "Tydzień A",
+    "b": "Tydzień B"
+  },
+  "lessons_one": "{{count}} lekcja",
+  "lessons_few": "{{count}} lekcje",
+  "lessons_many": "{{count}} lekcji",
+  "lessons_other": "{{count}} lekcji",
+  "choose": "Wpisz lekcje na stronie tej wtyczki, po przecinku: Matematyka (204), Angielski, WF"
+}

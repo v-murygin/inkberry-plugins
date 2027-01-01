@@ -1,0 +1,20 @@
+{
+  "name": "Films",
+  "about": "Les films nouveaux au cinéma près de chez vous, à venir ou populaires, avec leurs affiches. Il faut une clé TMDB gratuite.",
+  "label": {
+    "key": "Clé d’API de themoviedb.org",
+    "show": "Quels films"
+  },
+  "show": {
+    "cinema": "Au cinéma",
+    "soon": "Bientôt",
+    "popular": "Populaires en ce moment"
+  },
+  "views": {
+    "posters": "Affiches",
+    "film": "Un film"
+  },
+  "refresh": "Actualiser",
+  "rating": "{{rating}} sur 10",
+  "none": "Aucun film en ce moment"
+}

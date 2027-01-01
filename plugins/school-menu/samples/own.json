@@ -1,0 +1,118 @@
+{
+  "now": "2026-12-30T07:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "from": "own",
+    "page": "",
+    "mon": "Pasta with tomato sauce, salad, apple",
+    "tue": "Pancakes, soup",
+    "wed": "Fish, potatoes, peas",
+    "thu": "Vegetable soup, bread",
+    "fri": "Pizza, salad",
+    "sat": ""
+  },
+  "data": {
+    "menu": {
+      "days": [
+        {
+          "date": "2026-12-30",
+          "mains": [
+            "Fish"
+          ],
+          "sides": [
+            "potatoes",
+            "peas"
+          ],
+          "note": null
+        },
+        {
+          "date": "2026-12-31",
+          "mains": [
+            "Vegetable soup"
+          ],
+          "sides": [
+            "bread"
+          ],
+          "note": null
+        },
+        {
+          "date": "2027-01-01",
+          "mains": [
+            "Pizza"
+          ],
+          "sides": [
+            "salad"
+          ],
+          "note": null
+        },
+        {
+          "date": "2027-01-04",
+          "mains": [
+            "Pasta with tomato sauce"
+          ],
+          "sides": [
+            "salad",
+            "apple"
+          ],
+          "note": null
+        },
+        {
+          "date": "2027-01-05",
+          "mains": [
+            "Pancakes"
+          ],
+          "sides": [
+            "soup"
+          ],
+          "note": null
+        },
+        {
+          "date": "2027-01-06",
+          "mains": [
+            "Fish"
+          ],
+          "sides": [
+            "potatoes",
+            "peas"
+          ],
+          "note": null
+        },
+        {
+          "date": "2027-01-07",
+          "mains": [
+            "Vegetable soup"
+          ],
+          "sides": [
+            "bread"
+          ],
+          "note": null
+        },
+        {
+          "date": "2027-01-08",
+          "mains": [
+            "Pizza"
+          ],
+          "sides": [
+            "salad"
+          ],
+          "note": null
+        }
+      ]
+    }
+  },
+  "words": {
+    "ru": {
+      "Pasta with tomato sauce": "Паста с томатным соусом",
+      "Pancakes": "Блины",
+      "Fish": "Рыба",
+      "Vegetable soup": "Овощной суп",
+      "Pizza": "Пицца",
+      "salad": "салат",
+      "apple": "яблоко",
+      "soup": "суп",
+      "potatoes": "картофель",
+      "peas": "горошек",
+      "bread": "хлеб"
+    }
+  }
+}
