@@ -1,13 +1,21 @@
 {
   "format": 1,
+  "first": [
+    "transit",
+    "home-assistant",
+    "feed",
+    "countdown",
+    "quotes",
+    "picture-of-the-day"
+  ],
   "plugins": [
     {
       "id": "ai-image",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/ai-image",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "be1a10ef7efdfcba16bb85a45f89d8f94aa8a8ad842052d5b9f078d61d945e9a",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "c5919277b7d4a7d7e58f3d1513555b6bbd02cde865785266e01d6bef22bcc9d6",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "photos",
@@ -43,7 +51,10 @@
             "whom": "api.openai.com",
             "settings": [
               "service",
-              "key",
+              "openai-key",
+              "gemini-key",
+              "pollinations-key",
+              "cloudflare-token",
               "account",
               "words",
               "style",
@@ -59,7 +70,10 @@
             "whom": "generativelanguage.googleapis.com",
             "settings": [
               "service",
-              "key",
+              "openai-key",
+              "gemini-key",
+              "pollinations-key",
+              "cloudflare-token",
               "account",
               "words",
               "style",
@@ -75,7 +89,10 @@
             "whom": "gen.pollinations.ai",
             "settings": [
               "service",
-              "key",
+              "openai-key",
+              "gemini-key",
+              "pollinations-key",
+              "cloudflare-token",
               "account",
               "words",
               "style",
@@ -91,7 +108,10 @@
             "whom": "api.cloudflare.com",
             "settings": [
               "service",
-              "key",
+              "openai-key",
+              "gemini-key",
+              "pollinations-key",
+              "cloudflare-token",
               "account",
               "words",
               "style",
@@ -112,10 +132,10 @@
     {
       "id": "ai-text",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/ai-text",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "e51f8bcd16c5e3e24999c7d8f4b1862b5f1e1025a85ddf9488dc24ead1f61416",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "727d7d2dec4c1a9114aa87a589ad568e4191b41b98c755e6bd5d92bea2a55cf7",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "entertainment",
@@ -153,9 +173,13 @@
               "what",
               "words",
               "service",
-              "key",
+              "gemini-key",
+              "openai-key",
+              "anthropic-key",
               "model",
-              "address"
+              "address",
+              "own-model",
+              "key"
             ],
             "language": true,
             "units": true,
@@ -168,9 +192,13 @@
               "what",
               "words",
               "service",
-              "key",
+              "gemini-key",
+              "openai-key",
+              "anthropic-key",
               "model",
-              "address"
+              "address",
+              "own-model",
+              "key"
             ],
             "language": true,
             "units": true,
@@ -183,9 +211,13 @@
               "what",
               "words",
               "service",
-              "key",
+              "gemini-key",
+              "openai-key",
+              "anthropic-key",
               "model",
-              "address"
+              "address",
+              "own-model",
+              "key"
             ],
             "language": true,
             "units": true,
@@ -201,9 +233,13 @@
               "what",
               "words",
               "service",
-              "key",
+              "gemini-key",
+              "openai-key",
+              "anthropic-key",
               "model",
-              "address"
+              "address",
+              "own-model",
+              "key"
             ],
             "language": true,
             "units": true,
@@ -219,10 +255,10 @@
     {
       "id": "ai-usage",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/ai-usage",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "8cc6e6d06e8ca9b823e6db36266cdc6c55808f1bd99cd4f9c133f3d883fc87fa",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "8a5d44acf3a1c76a03bbaa97c6d8c15f2d7e6f0c2e9c8d975d36e9de83eeef98",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "work",
@@ -258,7 +294,9 @@
             "whom": "api.anthropic.com",
             "settings": [
               "service",
-              "key",
+              "anthropic-key",
+              "openai-key",
+              "openrouter-key",
               "address"
             ],
             "language": true,
@@ -270,7 +308,9 @@
             "whom": "api.openai.com",
             "settings": [
               "service",
-              "key",
+              "anthropic-key",
+              "openai-key",
+              "openrouter-key",
               "address"
             ],
             "language": true,
@@ -282,7 +322,9 @@
             "whom": "openrouter.ai",
             "settings": [
               "service",
-              "key",
+              "anthropic-key",
+              "openai-key",
+              "openrouter-key",
               "address"
             ],
             "language": true,
@@ -297,7 +339,9 @@
             "host_from": "address",
             "settings": [
               "service",
-              "key",
+              "anthropic-key",
+              "openai-key",
+              "openrouter-key",
               "address"
             ],
             "language": true,
@@ -312,75 +356,12 @@
       "picture": "ai-usage-3aaf1c8e.png"
     },
     {
-      "id": "air-quality",
-      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/air-quality",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "0262e38778d1a2f85766ea06400949e8d82d6d97f3726870588b70c57edff9da",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
-      "author": "Inkberry contributors",
-      "licence": "MIT",
-      "category": "weather",
-      "name": {
-        "de": "Luft, Sonne und Pollen",
-        "en": "Air, sun and pollen",
-        "es": "Aire, sol y polen",
-        "fr": "Air, soleil et pollens",
-        "it": "Aria, sole e pollini",
-        "nl": "Lucht, zon en pollen",
-        "pl": "Powietrze, słońce, pyłki",
-        "pt-BR": "Ar, sol e pólen",
-        "ru": "Воздух, солнце и пыльца",
-        "tr": "Hava, güneş ve polen",
-        "zh-Hans": "空气、阳光与花粉"
-      },
-      "about": {
-        "de": "Luftqualität, UV-Index und Pollen von heute in deinem Ort, jeweils mit einem Wort, das den Wert einordnet.",
-        "en": "Air quality, UV index and pollen of today in your town, each with a word for what it means.",
-        "es": "La calidad del aire, el índice UV y el polen de hoy en tu ciudad, cada uno con una palabra que lo explica.",
-        "fr": "La qualité de l’air, l’indice UV et les pollens du jour dans votre ville, chacun avec un mot qui l’explique.",
-        "it": "Qualità dell’aria, indice UV e pollini di oggi nella tua città, ciascuno con una parola che ne dice il livello.",
-        "nl": "Luchtkwaliteit, UV-index en pollen van vandaag in je plaats, elk met een woord dat zegt wat het betekent.",
-        "pl": "Jakość powietrza, indeks UV i pyłki dzisiaj w twoim mieście, każde ze słowem, które mówi, co to znaczy.",
-        "pt-BR": "A qualidade do ar, o índice UV e o pólen de hoje na sua cidade, cada um explicado em poucas palavras.",
-        "ru": "Качество воздуха, УФ-индекс и пыльца сегодня в вашем городе, и что означают эти числа.",
-        "tr": "Şehrinizde bugünkü hava kalitesi, UV indeksi ve polen, her biri ne demek olduğunu söyleyen bir sözle.",
-        "zh-Hans": "你所在城市今天的空气质量、紫外线指数和花粉，每项都用一个词说明高低。"
-      },
-      "may": {
-        "sites": [
-          {
-            "whom": "geocoding-api.open-meteo.com",
-            "settings": [
-              "town"
-            ],
-            "language": true,
-            "units": true,
-            "by_script": true,
-            "every_minutes": 180
-          },
-          {
-            "whom": "air-quality-api.open-meteo.com",
-            "settings": [
-              "town"
-            ],
-            "language": true,
-            "units": true,
-            "by_script": true,
-            "every_minutes": 180
-          }
-        ],
-        "script": true
-      },
-      "picture": "air-quality-ad76b416.png"
-    },
-    {
       "id": "aircraft",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/aircraft",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "58a155e6dfe719e4e3c85443f66229a28f539e98bdb3c0fb45d51d0dea15da3f",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "0e015f3157a8d49c954530c96c5f614f9d66102e1b97426a5cd0a8226130d207",
+      "version": "1.0.1",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "travel",
@@ -443,6 +424,9 @@
             "every_minutes": 15
           }
         ],
+        "uses": [
+          "place"
+        ],
         "script": true
       },
       "picture": "aircraft-1023a17b.png"
@@ -450,10 +434,10 @@
     {
       "id": "airport",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/airport",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "b12a6e7cc5381a3587454da938f7025c350fd36bea9c408019a751e3e18a85c0",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "daf1b579bc4e48c5e5205d3c79513c03068373230d61d6f061432cad39ebb83d",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "travel",
@@ -491,7 +475,8 @@
               "airport",
               "direction",
               "service",
-              "key"
+              "aerodatabox-key",
+              "flightaware-key"
             ],
             "language": true,
             "units": true,
@@ -504,7 +489,8 @@
               "airport",
               "direction",
               "service",
-              "key"
+              "aerodatabox-key",
+              "flightaware-key"
             ],
             "language": true,
             "units": true,
@@ -517,7 +503,8 @@
               "airport",
               "direction",
               "service",
-              "key"
+              "aerodatabox-key",
+              "flightaware-key"
             ],
             "language": true,
             "units": true,
@@ -711,79 +698,6 @@
       "picture": "bible-verse-3d376eb5.png"
     },
     {
-      "id": "caldav",
-      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/caldav",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "787fafcbf5b9ea9eeb4e457bf656ba4f4486d975cc0efe55beb9e2f636709eb7",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
-      "author": "Inkberry contributors",
-      "licence": "MIT",
-      "category": "calendar",
-      "name": {
-        "de": "Kalender mit Passwort",
-        "en": "Calendar with a password",
-        "es": "Calendario con contraseña",
-        "fr": "Calendrier protégé",
-        "it": "Calendario con password",
-        "nl": "Agenda met wachtwoord",
-        "pl": "Kalendarz z hasłem",
-        "pt-BR": "Calendário com senha",
-        "ru": "Календарь с паролем",
-        "tr": "Parolalı takvim",
-        "zh-Hans": "带密码的日历"
-      },
-      "about": {
-        "de": "Die nächsten Termine aus Nextcloud, iCloud, Fastmail, Synology oder einem anderen Kalenderserver (CalDAV).",
-        "en": "The next events from Nextcloud, iCloud, Fastmail, Synology or another calendar server (CalDAV).",
-        "es": "Los próximos eventos de Nextcloud, iCloud, Fastmail, Synology u otro servidor de calendarios (CalDAV).",
-        "fr": "Les prochains événements de Nextcloud, iCloud, Fastmail, Synology ou d’un autre serveur d’agendas (CalDAV).",
-        "it": "I prossimi eventi da Nextcloud, iCloud, Fastmail, Synology o da un altro server di calendari (CalDAV).",
-        "nl": "De volgende afspraken uit Nextcloud, iCloud, Fastmail, Synology of een andere agendaserver (CalDAV).",
-        "pl": "Najbliższe wydarzenia z Nextcloud, iCloud, Fastmail, Synology lub innego serwera kalendarzy (CalDAV).",
-        "pt-BR": "Os próximos eventos do Nextcloud, iCloud, Fastmail, Synology ou outro servidor de calendário (CalDAV).",
-        "ru": "Ближайшие события из Nextcloud, iCloud, Fastmail, Synology или другого сервера календарей (CalDAV).",
-        "tr": "Nextcloud, iCloud, Fastmail, Synology veya başka bir takvim sunucusundan (CalDAV) sıradaki etkinlikler.",
-        "zh-Hans": "来自Nextcloud、iCloud、Fastmail、Synology或其他日历服务器（CalDAV）的近期日程。"
-      },
-      "may": {
-        "sites": [
-          {
-            "whom": "*.icloud.com",
-            "settings": [
-              "address",
-              "user",
-              "password",
-              "calendars"
-            ],
-            "language": true,
-            "units": true,
-            "by_script": true,
-            "every_minutes": 30
-          }
-        ],
-        "home": [
-          {
-            "whom": "{{address}}",
-            "host_from": "address",
-            "settings": [
-              "address",
-              "user",
-              "password",
-              "calendars"
-            ],
-            "language": true,
-            "units": true,
-            "by_script": true,
-            "every_minutes": 30
-          }
-        ],
-        "script": true
-      },
-      "key": "needed",
-      "picture": "caldav-b2cdd0e3.png"
-    },
-    {
       "id": "computer",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/computer",
       "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
@@ -972,65 +886,12 @@
       "picture": "days-without-d3f53797.png"
     },
     {
-      "id": "departures",
-      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/departures",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "e586b2ea32c63aebc83a2c44f1c737b96907f3322ede9e3babd8f627daf5905a",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
-      "author": "Inkberry contributors",
-      "licence": "MIT",
-      "category": "travel",
-      "name": {
-        "de": "Abfahrten in Norwegen",
-        "en": "Departures in Norway",
-        "es": "Salidas en Noruega",
-        "fr": "Départs en Norvège",
-        "it": "Partenze in Norvegia",
-        "nl": "Vertrektijden in Noorwegen",
-        "pl": "Odjazdy w Norwegii",
-        "pt-BR": "Partidas na Noruega",
-        "ru": "Отправления в Норвегии",
-        "tr": "Norveç’te kalkışlar",
-        "zh-Hans": "挪威发车时刻"
-      },
-      "about": {
-        "de": "Die nächsten Züge, Busse, Bahnen und Schiffe von einer Haltestelle in Norwegen.",
-        "en": "The next trains, buses, trams and boats from a stop in Norway.",
-        "es": "Los próximos trenes, autobuses, tranvías y barcos de una parada en Noruega.",
-        "fr": "Les prochains trains, bus, trams et bateaux d’un arrêt en Norvège.",
-        "it": "I prossimi treni, autobus, tram e battelli da una fermata in Norvegia.",
-        "nl": "De volgende treinen, bussen, trams en boten vanaf een halte in Noorwegen.",
-        "pl": "Najbliższe pociągi, autobusy, tramwaje i statki z przystanku w Norwegii.",
-        "pt-BR": "Os próximos trens, ônibus, bondes e barcos de uma parada na Noruega.",
-        "ru": "Ближайшие поезда, автобусы, трамваи и катера от остановки в Норвегии.",
-        "tr": "Norveç’teki bir duraktan kalkacak sonraki trenler, otobüsler, tramvaylar ve tekneler.",
-        "zh-Hans": "挪威某一车站接下来的火车、公交、电车和渡轮。"
-      },
-      "may": {
-        "sites": [
-          {
-            "whom": "api.entur.io",
-            "settings": [
-              "stop"
-            ],
-            "language": true,
-            "units": true,
-            "by_script": true,
-            "every_minutes": 10
-          }
-        ],
-        "script": true
-      },
-      "picture": "departures-b0673754.png"
-    },
-    {
       "id": "dns-blocker",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/dns-blocker",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "bc18d709f70d4668e42bd2d5628505b605db6b0cfe3b465c69257f0d4b1e9a1d",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "c4a63c8e687f0912be77a0981ec76df09e8b7516b1c960a004edfd3f19942670",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "home",
@@ -1184,44 +1045,6 @@
         ]
       },
       "picture": "exchange-rates-41cd4b14.png"
-    },
-    {
-      "id": "fact",
-      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/fact",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "c493fdea8cf5b5bab6cac3316f70022c552a0db54554aa54d0d756948b3aebdc",
-      "version": "1.0.0",
-      "author": "Inkberry contributors",
-      "licence": "MIT",
-      "category": "entertainment",
-      "name": {
-        "de": "Fakt des Tages",
-        "en": "Fact",
-        "es": "Dato curioso",
-        "fr": "Le fait du jour",
-        "it": "Curiosità",
-        "nl": "Weetje van de dag",
-        "pl": "Ciekawostka dnia",
-        "pt-BR": "Curiosidade",
-        "ru": "Факт",
-        "tr": "Günün bilgisi",
-        "zh-Hans": "趣味知识"
-      },
-      "about": {
-        "de": "Für jeden Tag ein Fakt, an der Wikipedia geprüft, auf Englisch. Funktioniert ohne Internet.",
-        "en": "A fact for each day, checked against Wikipedia, in English and in Russian. Works without the internet.",
-        "es": "Un dato curioso para cada día, en inglés, comprobado en Wikipedia. Funciona sin internet.",
-        "fr": "Un fait pour chaque jour, en anglais, vérifié dans Wikipédia. Fonctionne sans internet.",
-        "it": "Una curiosità per ogni giorno, in inglese, controllata su Wikipedia. Funziona senza internet.",
-        "nl": "Voor elke dag een weetje, nagekeken in Wikipedia, in het Engels. Werkt zonder internet.",
-        "pl": "Na każdy dzień ciekawostka sprawdzona w Wikipedii, po angielsku. Działa bez internetu.",
-        "pt-BR": "Uma curiosidade em inglês para cada dia, conferida na Wikipédia. Funciona sem internet.",
-        "ru": "Факт на каждый день, сверенный с Википедией, на русском и английском. Работает без интернета.",
-        "tr": "Her güne Vikipedi’den kontrol edilmiş İngilizce bir bilgi. İnternetsiz çalışır.",
-        "zh-Hans": "每天一条英文趣味知识，经维基百科核对。无需联网。"
-      },
-      "may": {},
-      "picture": "fact-2c999155.png"
     },
     {
       "id": "feed",
@@ -1460,10 +1283,10 @@
     {
       "id": "github",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/github",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "f406902891ef1ef035a1c055ee638c2d9625a5d35bd2e1e867ddaa5c27d899b9",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "7df4b2d758c6e903b4e7baf5fe29af170eeb99d69221c4044d58149d4027b3cf",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "work",
@@ -1515,10 +1338,10 @@
     {
       "id": "guest-wifi",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/guest-wifi",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "93007d025c224b7a1dd5e86f667f15920c078b77b2de7b7c74c9daa31f90cc8e",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "e515de8d2228554da1f24dc64a13954d40b0bedea736710aa494d5bb8cdd9b29",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "home",
@@ -1687,10 +1510,10 @@
     {
       "id": "home-assistant",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/home-assistant",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "516c8790016646339b0e4ee1748712a805e3eca181afbdeb334e1166b584fab8",
-      "version": "1.1.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "bb948f7dda13a558be6679bf998a15f419c277d3ce76697c580d3cc08cbea4e9",
+      "version": "1.2.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "home",
@@ -1800,10 +1623,10 @@
     {
       "id": "immich",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/immich",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "3dc0fe06dd0bf3449a58177f743af048b3a7a43df2508c65f8f1f33f6dd020fa",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "eca207199acc8cefae9f590eb447a90d9424bc224782dfc6132d4bb14b7b99da",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "photos",
@@ -1860,10 +1683,10 @@
     {
       "id": "inbox",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/inbox",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "c8e5b17336aa5d61434aa1736717f7601b9c4e0d694dd610b7f585300b1eadeb",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "520f4d4a6214d6a5d34170c962c53a30bf63d1a639ad844c601036482c26dada",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "home",
@@ -1931,44 +1754,6 @@
       "picture": "inbox-290981c7.png"
     },
     {
-      "id": "joke",
-      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/joke",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "41b89245ef0a52170e8e4cec9d0100b1edd1870730408247c2767b3b949bf3f9",
-      "version": "1.0.0",
-      "author": "Inkberry contributors",
-      "licence": "MIT",
-      "category": "entertainment",
-      "name": {
-        "de": "Witz des Tages",
-        "en": "Joke",
-        "es": "Chiste del día",
-        "fr": "Blague du jour",
-        "it": "Barzelletta del giorno",
-        "nl": "Mop van de dag",
-        "pl": "Żart dnia",
-        "pt-BR": "Piada",
-        "ru": "Шутка",
-        "tr": "Günün fıkrası",
-        "zh-Hans": "每日笑话"
-      },
-      "about": {
-        "de": "Für jeden Tag ein harmloser Witz, auf Englisch. Funktioniert ohne Internet.",
-        "en": "A clean joke for each day, in English and in Russian. Works without the internet.",
-        "es": "Un chiste para todos los públicos cada día, en inglés. Funciona sin internet.",
-        "fr": "Une blague tout public chaque jour, en anglais. Fonctionne sans internet.",
-        "it": "Una barzelletta per tutti ogni giorno, in inglese. Funziona senza internet.",
-        "nl": "Voor elke dag een nette mop, in het Engels. Werkt zonder internet.",
-        "pl": "Na każdy dzień grzeczny żart, po angielsku. Działa bez internetu.",
-        "pt-BR": "Uma piada leve em inglês para cada dia. Funciona sem internet.",
-        "ru": "Добрая шутка на каждый день, на русском и английском. Работает без интернета.",
-        "tr": "Her güne İngilizce, temiz bir fıkra. İnternetsiz çalışır.",
-        "zh-Hans": "每天一则健康的英文笑话。无需联网。"
-      },
-      "may": {},
-      "picture": "joke-3c8eab3b.png"
-    },
-    {
       "id": "launches",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/launches",
       "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
@@ -2016,10 +1801,10 @@
     {
       "id": "media-server",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/media-server",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "d9f5f891f9aa8cab9a37343a878da4111da2facf505c8fda918253d2e979db49",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "4245d7e3993d084f4f0e8efc141200d8bea244b569f6414aeb4382de6689c89b",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "entertainment",
@@ -2057,8 +1842,10 @@
             "settings": [
               "server",
               "address",
-              "key",
+              "jellyfin-key",
+              "plex-token",
               "user",
+              "password",
               "playing"
             ],
             "language": true,
@@ -2118,10 +1905,10 @@
     {
       "id": "movies",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/movies",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "c1c3bb65cbff73b6905243a8a9785a35540cafa54fc4f81eb80f588ea6bad71d",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "b1bd42ad3c3bb816ad470e5547b8a48eab1439d7a4777895ec09b092fe4f1335",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "entertainment",
@@ -2393,9 +2180,9 @@
     {
       "id": "picture-of-the-day",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/picture-of-the-day",
-      "commit": "5c1fb8a193dc8168aa30e0894b8cef0df03a1129",
-      "sha256": "86c0abfee6b1c7974453c378a949cb3d93023362b7a70196fcd6eae6fe61809a",
-      "version": "1.0.1",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "f026296d490eccf695c2ead47127967dcdb13cc324e6aadd7051d8d9f4a3e52f",
+      "version": "1.1.0",
       "inkberry": "0.2.0",
       "author": "Inkberry contributors",
       "licence": "MIT",
@@ -2414,22 +2201,45 @@
         "zh-Hans": "每日图片"
       },
       "about": {
-        "de": "Das Bild des Tages von Wikimedia Commons, mit dem, was es zeigt, und wer es gemacht hat.",
-        "en": "The picture of the day of Wikimedia Commons, with what it shows and who made it.",
-        "es": "La imagen del día de Wikimedia Commons, con lo que muestra y quién la hizo.",
-        "fr": "L’image du jour de Wikimedia Commons, avec ce qu’elle montre et son auteur.",
-        "it": "L’immagine del giorno di Wikimedia Commons, con ciò che mostra e chi l’ha fatta.",
-        "nl": "De afbeelding van de dag van Wikimedia Commons, met wat erop staat en wie haar heeft gemaakt.",
-        "pl": "Obraz dnia z Wikimedia Commons, z tym, co przedstawia i kto jest autorem.",
-        "pt-BR": "A imagem do dia do Wikimedia Commons, com o que ela mostra e quem a fez.",
-        "ru": "Картинка дня с Викисклада: что на ней и кто её автор.",
-        "tr": "Wikimedia Commons’ta günün resmi, ne gösterdiği ve kimin yaptığıyla birlikte.",
-        "zh-Hans": "维基共享资源的每日图片，附画面说明和作者。"
+        "de": "Das Bild des Tages der NASA aus dem Weltraum oder das von Wikimedia Commons, mit dem, was es zeigt, und wer es gemacht hat.",
+        "en": "The picture of the day from NASA, of space, or from Wikimedia Commons, with what it shows and who made it.",
+        "es": "La imagen del día de la NASA, sobre el espacio, o la de Wikimedia Commons, con lo que muestra y quién la hizo.",
+        "fr": "L’image du jour de la NASA, sur l’espace, ou celle de Wikimedia Commons, avec ce qu’elle montre et son auteur.",
+        "it": "L’immagine del giorno della NASA, sullo spazio, o quella di Wikimedia Commons, con ciò che mostra e chi l’ha fatta.",
+        "nl": "De afbeelding van de dag van NASA, over de ruimte, of van Wikimedia Commons, met wat erop staat en wie haar heeft gemaakt.",
+        "pl": "Obraz dnia od NASA, o kosmosie, albo z Wikimedia Commons, z tym, co przedstawia i kto jest autorem.",
+        "pt-BR": "A imagem do dia da NASA, sobre o espaço, ou a do Wikimedia Commons, com o que ela mostra e quem a fez.",
+        "ru": "Картинка дня от NASA о космосе или с Викисклада: что на ней и кто её автор.",
+        "tr": "NASA’nın uzaydan ya da Wikimedia Commons’ın günün resmi, ne gösterdiği ve kimin yaptığıyla birlikte.",
+        "zh-Hans": "NASA的每日太空图片，或维基共享资源的每日图片，附画面说明和作者。"
       },
       "may": {
         "sites": [
           {
+            "whom": "science.nasa.gov",
+            "settings": [
+              "from"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "assets.science.nasa.gov",
+            "settings": [
+              "from"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
             "whom": "commons.wikimedia.org",
+            "settings": [
+              "from"
+            ],
             "language": true,
             "units": true,
             "by_script": true,
@@ -2437,6 +2247,9 @@
           },
           {
             "whom": "thumb.wikimedia.org",
+            "settings": [
+              "from"
+            ],
             "language": true,
             "units": true,
             "by_script": true,
@@ -2445,7 +2258,150 @@
         ],
         "script": true
       },
-      "picture": "picture-of-the-day-93c6686f.png"
+      "picture": "picture-of-the-day-e189da8b.png"
+    },
+    {
+      "id": "pollen",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/pollen",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "0701bdc71fac9b1bbf70c446c1cecb2f9a36b510edf3eb4abe3ea26c50252135",
+      "version": "1.0.0",
+      "inkberry": "0.2.1",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "weather",
+      "name": {
+        "de": "Pollenflug",
+        "en": "Pollen",
+        "es": "Polen",
+        "fr": "Pollens",
+        "it": "Pollini",
+        "nl": "Pollen",
+        "pl": "Pyłki",
+        "pt-BR": "Pólen",
+        "ru": "Пыльца",
+        "tr": "Polen",
+        "zh-Hans": "花粉"
+      },
+      "about": {
+        "de": "Was heute und in den nächsten Tagen in deinem Ort fliegt: groß deine eigenen Allergien oder die stärksten Arten.",
+        "en": "What flies in your town today and on the next days: your own allergies in large letters, or the strongest kinds.",
+        "es": "Lo que vuela hoy y los próximos días en tu ciudad: en grande tus alergias, o los tipos más fuertes.",
+        "fr": "Ce qui vole aujourd’hui et les jours suivants dans votre ville : vos allergies en grand, ou les pollens les plus forts.",
+        "it": "Che cosa vola oggi e nei prossimi giorni nella tua città: in grande le tue allergie, o i pollini più forti.",
+        "nl": "Wat er vandaag en de komende dagen in je plaats vliegt: groot je eigen allergieën, of de sterkste soorten.",
+        "pl": "Co pyli dziś i w najbliższych dniach w twoim mieście: dużymi literami twoje alergie albo najsilniejsze rośliny.",
+        "pt-BR": "O que voa hoje e nos próximos dias na sua cidade: em destaque as suas alergias, ou os tipos mais fortes.",
+        "ru": "Что летает в вашем городе сегодня и в ближайшие дни: крупно ваши аллергены или самые сильные виды.",
+        "tr": "Şehrinizde bugün ve önümüzdeki günlerde uçuşan polenler: büyük harflerle kendi alerjileriniz ya da en güçlü türler.",
+        "zh-Hans": "你所在城市今天和未来几天空气中的花粉：用大字显示你的过敏原，或最强的种类。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "geocoding-api.open-meteo.com",
+            "settings": [
+              "service",
+              "atmospore-key",
+              "google-key",
+              "town",
+              "kind-1",
+              "kind-2",
+              "kind-3",
+              "world-1",
+              "world-2",
+              "world-3",
+              "google-1",
+              "google-2",
+              "google-3",
+              "mould",
+              "calm"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "air-quality-api.open-meteo.com",
+            "settings": [
+              "service",
+              "atmospore-key",
+              "google-key",
+              "town",
+              "kind-1",
+              "kind-2",
+              "kind-3",
+              "world-1",
+              "world-2",
+              "world-3",
+              "google-1",
+              "google-2",
+              "google-3",
+              "mould",
+              "calm"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "pollenapi.com",
+            "settings": [
+              "service",
+              "atmospore-key",
+              "google-key",
+              "town",
+              "kind-1",
+              "kind-2",
+              "kind-3",
+              "world-1",
+              "world-2",
+              "world-3",
+              "google-1",
+              "google-2",
+              "google-3",
+              "mould",
+              "calm"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "pollen.googleapis.com",
+            "settings": [
+              "service",
+              "atmospore-key",
+              "google-key",
+              "town",
+              "kind-1",
+              "kind-2",
+              "kind-3",
+              "world-1",
+              "world-2",
+              "world-3",
+              "google-1",
+              "google-2",
+              "google-3",
+              "mould",
+              "calm"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          }
+        ],
+        "uses": [
+          "place"
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "pollen-e653b6fa.png"
     },
     {
       "id": "prayer-times",
@@ -2493,10 +2449,10 @@
     {
       "id": "printer",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/printer",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "61ba0c67d405b0fbfde9ed8d44e74c98cd35ed89e358aba7a870f05542f43de4",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "2d142572fc8b0df38f72d3e6a273851721c54cdc5318fc8d4375e909cb0d91f9",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "home",
@@ -2587,10 +2543,10 @@
     {
       "id": "proxmox",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/proxmox",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "874acd6dcd68679b26803f1ed16458daf9c5b6ef27ccfb13b6e00de6a689dee1",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "4d52b8bc7ec404fc6d8199da60c83e8c021ce0182e71f977dec13e0b6bab96b5",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "home",
@@ -2644,37 +2600,37 @@
     {
       "id": "quotes",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/quotes",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "b32ace401f560a7b87147cc6d11c46471e387c43fdf1f8835e4396b8a297bc69",
-      "version": "1.0.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "60fec1d3c3c09dfdcf207a06b0d5f7fd396d7986abfd5d42f9d09a97644c7ca3",
+      "version": "1.1.0",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "entertainment",
       "name": {
-        "de": "Zitat des Tages",
-        "en": "Quote of the day",
-        "es": "Cita del día",
-        "fr": "Citation du jour",
-        "it": "Citazione del giorno",
-        "nl": "Citaat van de dag",
-        "pl": "Cytat dnia",
-        "pt-BR": "Frase do dia",
-        "ru": "Цитата дня",
-        "tr": "Günün sözü",
-        "zh-Hans": "每日名言"
+        "de": "Zitat, Fakt oder Witz des Tages",
+        "en": "Quote, fact or joke of the day",
+        "es": "Cita, dato o chiste del día",
+        "fr": "Citation, fait ou blague du jour",
+        "it": "Citazione, fatto o battuta del giorno",
+        "nl": "Citaat, weetje of mop van de dag",
+        "pl": "Cytat, ciekawostka lub żart dnia",
+        "pt-BR": "Frase, curiosidade ou piada do dia",
+        "ru": "Цитата, факт или шутка дня",
+        "tr": "Günün sözü, bilgisi veya fıkrası",
+        "zh-Hans": "每日名言、趣味知识或笑话"
       },
       "about": {
-        "de": "Für jeden Tag eine Zeile aus einem großen Buch, Stück oder Gedicht, auf Englisch.",
-        "en": "A line for each day from a great book, play or poem.",
-        "es": "Una frase en inglés para cada día, de un gran libro, obra de teatro o poema.",
-        "fr": "Chaque jour une ligne en anglais tirée d’un grand livre, d’une pièce ou d’un poème.",
-        "it": "Ogni giorno una frase in inglese da un grande libro, dramma o poema.",
-        "nl": "Voor elke dag een regel uit een groot boek, toneelstuk of gedicht, in het Engels.",
-        "pl": "Na każdy dzień zdanie z wielkiej książki, sztuki lub wiersza, po angielsku.",
-        "pt-BR": "Uma frase em inglês para cada dia, de um grande livro, peça ou poema.",
-        "ru": "Строка на каждый день из великой книги, пьесы или стихотворения.",
-        "tr": "Büyük bir kitaptan, oyundan veya şiirden her güne İngilizce bir söz.",
-        "zh-Hans": "每天一句英文名言，出自经典的书籍、戏剧或诗歌。"
+        "de": "Ein Zitat aus einem großen Buch, ein Fakt oder ein harmloser Witz des Tages. Texte auf Englisch und Russisch. Läuft ohne Internet.",
+        "en": "A quote from a great book, a fact or a clean joke of the day. The texts are in English and Russian. Works without the internet.",
+        "es": "Una cita de un gran libro, un dato curioso o un chiste del día. Los textos están en inglés y ruso. Funciona sin internet.",
+        "fr": "Une citation d’un grand livre, un fait ou une blague du jour. Les textes sont en anglais et en russe. Fonctionne sans internet.",
+        "it": "La citazione, la curiosità o la barzelletta del giorno. I testi sono in inglese e in russo. Funziona senza internet.",
+        "nl": "Een citaat uit een groot boek, een weetje of een nette mop van de dag. De teksten zijn in het Engels en Russisch. Werkt zonder internet.",
+        "pl": "Cytat z wielkiej książki, ciekawostka lub grzeczny żart dnia. Teksty są po angielsku i rosyjsku. Działa bez internetu.",
+        "pt-BR": "Uma frase de um grande livro, uma curiosidade ou uma piada leve do dia. Os textos estão em inglês e russo. Funciona sem internet.",
+        "ru": "Цитата из великой книги, факт или добрая шутка дня. Тексты на русском и английском. Работает без интернета.",
+        "tr": "Büyük bir kitaptan günün sözü, günün bilgisi veya günün fıkrası. Metinler İngilizce ve Rusçadır. İnternetsiz çalışır.",
+        "zh-Hans": "每天一句经典名言、一条趣味知识或一则健康的笑话。内容为英文和俄文。无需联网。"
       },
       "may": {},
       "picture": "quotes-279347bf.png"
@@ -2769,10 +2725,10 @@
     {
       "id": "school-menu",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/school-menu",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "6338ec24350c0fc30662bb3143687c0f0081c61b8a2057eaab0d50a0f8fce962",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "ebb2ae4029180550913f50b51d9cd170828514c578a368cf64c4c50afa72586d",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "calendar",
@@ -2846,10 +2802,10 @@
     {
       "id": "sensors",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/sensors",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "ff87ca969b3a9fd0483c9036c669d8885344f3e413c55ed86ea0360e0fef9b7d",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "ad8839bf19336ce0d4d98d2cec5034550ffe115ee843f7a736128951de24c700",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "home",
@@ -3029,10 +2985,10 @@
     {
       "id": "solar",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/solar",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "cce6b9d21099680be488283734e088931db285698682ccfb39dc3fe793a80948",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "7ec62dea1ba79f0ebf756e14642995f1883e771e0e5398cd73aced91e9eb6c62",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "home",
@@ -3100,63 +3056,6 @@
       "picture": "solar-00ba0f08.png"
     },
     {
-      "id": "space",
-      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/space",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "4875874b681d635782859edaae9d6a3eede11d8e9c14bce4c33f2805060f16e9",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
-      "author": "Inkberry contributors",
-      "licence": "MIT",
-      "category": "photos",
-      "name": {
-        "de": "Bild aus dem All",
-        "en": "Picture from space",
-        "es": "Imagen del espacio",
-        "fr": "Image de l’espace",
-        "it": "Immagine dallo spazio",
-        "nl": "Beeld uit de ruimte",
-        "pl": "Obraz z kosmosu",
-        "pt-BR": "Imagem do espaço",
-        "ru": "Картинка из космоса",
-        "tr": "Uzaydan resim",
-        "zh-Hans": "太空图片"
-      },
-      "about": {
-        "de": "Das Astronomiebild des Tages von der NASA, mit seinem Titel.",
-        "en": "The astronomy picture of the day from NASA, with its title.",
-        "es": "La imagen astronómica del día de la NASA, con su título.",
-        "fr": "L’image astronomique du jour de la NASA, avec son titre.",
-        "it": "L’immagine astronomica del giorno della NASA, con il titolo.",
-        "nl": "De astronomieafbeelding van de dag van NASA, met de titel.",
-        "pl": "Astronomiczny obraz dnia od NASA, z tytułem.",
-        "pt-BR": "A imagem astronômica do dia da NASA, com o título.",
-        "ru": "Астрономическая картинка дня от NASA с названием.",
-        "tr": "NASA’dan günün gökbilim resmi, başlığıyla birlikte.",
-        "zh-Hans": "NASA的每日天文图片，附标题。"
-      },
-      "may": {
-        "sites": [
-          {
-            "whom": "science.nasa.gov",
-            "language": true,
-            "units": true,
-            "by_script": true,
-            "every_minutes": 360
-          },
-          {
-            "whom": "assets.science.nasa.gov",
-            "language": true,
-            "units": true,
-            "by_script": true,
-            "every_minutes": 360
-          }
-        ],
-        "script": true
-      },
-      "picture": "space-7c4b2ded.png"
-    },
-    {
       "id": "spoolman",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/spoolman",
       "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
@@ -3215,10 +3114,10 @@
     {
       "id": "stocks",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/stocks",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "6861d5160e84c2a1b93d827a013b1f6c675d0d8fcac8dc6fe2ab8726c464aec8",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "f7820215d419e0215fbc89c7aaa50d72217d4c6904410b78454d44881899b96b",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "finance",
@@ -3270,10 +3169,10 @@
     {
       "id": "surf",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/surf",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "7eef8cff12d2af5ad240f5b391e76a52b4e0c276dd4a14d64fd99c967daea171",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "23ba3bafd7cba3feb9cf6347e4745f39354a9e1a0a5e2154c0972c4a019e1929",
+      "version": "1.0.1",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "weather",
@@ -3336,6 +3235,9 @@
             "every_minutes": 180
           }
         ],
+        "uses": [
+          "place"
+        ],
         "script": true
       },
       "picture": "surf-04bfe800.png"
@@ -3343,10 +3245,10 @@
     {
       "id": "tennis",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/tennis",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "867bae214ef3c8dc924df3a71d6a4946090fb3573921a2f7aeab9cda53991952",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "3ecf6531f410dd733de9ec7e57bb0e0af7f19e402a6bc5704cda707d8b776b85",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "sport",
@@ -3402,10 +3304,10 @@
     {
       "id": "tides",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/tides",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "fdd073235ad579504257f256027b762ea22c839d066808a3ada012dc19130b33",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "85673b38894b51ffb02f26130d2466eb77fe7b553e4a6b84e7a81a98258d8d30",
+      "version": "1.0.1",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "weather",
@@ -3468,6 +3370,9 @@
             "every_minutes": 360
           }
         ],
+        "uses": [
+          "place"
+        ],
         "script": true
       },
       "picture": "tides-d9d7db7c.png"
@@ -3515,10 +3420,10 @@
     {
       "id": "todoist",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/todoist",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "8b10eb3022800c35fc03bfaedf110ef01942cd171f328164083fd9a0901133da",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "1648ae203cbb0e3d08371a08f2b68fe5e198c52265b00d5f3b7fb832dd9df3a2",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "work",
@@ -3570,9 +3475,9 @@
     {
       "id": "transit",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/transit",
-      "commit": "5c1fb8a193dc8168aa30e0894b8cef0df03a1129",
-      "sha256": "1cdfcc88794109ffff3d34d13a53cb8408dc238f359b58ed3bc9f07016ff9b2e",
-      "version": "1.0.1",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "e46aa22d43712e4f8a05915c4c55a29f813d178d5e30c30e07e981629a7bc5c8",
+      "version": "1.1.0",
       "inkberry": "0.2.0",
       "author": "Inkberry contributors",
       "licence": "MIT",
@@ -3609,7 +3514,116 @@
             "whom": "api.transitous.org",
             "settings": [
               "stop",
-              "only"
+              "only",
+              "trafiklab"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "api.entur.io",
+            "settings": [
+              "stop",
+              "only",
+              "trafiklab"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "api.tfl.gov.uk",
+            "settings": [
+              "stop",
+              "only",
+              "trafiklab"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "journeyplanner.integration.sl.se",
+            "settings": [
+              "stop",
+              "only",
+              "trafiklab"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "transport.integration.sl.se",
+            "settings": [
+              "stop",
+              "only",
+              "trafiklab"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "www.wienerlinien.at",
+            "settings": [
+              "stop",
+              "only",
+              "trafiklab"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "rt.data.gov.hk",
+            "settings": [
+              "stop",
+              "only",
+              "trafiklab"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "data.etabus.gov.hk",
+            "settings": [
+              "stop",
+              "only",
+              "trafiklab"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "www.rtd-denver.com",
+            "settings": [
+              "stop",
+              "only",
+              "trafiklab"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "open-data.rtd-denver.com",
+            "settings": [
+              "stop",
+              "only",
+              "trafiklab"
             ],
             "language": true,
             "units": true,
@@ -3682,10 +3696,10 @@
     {
       "id": "us-teams",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/us-teams",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "05a811e4dcfb18fa9577c14addafa4d45ce4e9c1d014c8b784c6209aebfa829a",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "a361143c3868917b2b80d2bd346602f5ec1920427cfd12d4ddc0b7804503bfce",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "sport",
@@ -3720,7 +3734,10 @@
           {
             "whom": "api.balldontlie.io",
             "settings": [
-              "team",
+              "league",
+              "mlb",
+              "nba",
+              "nfl",
               "nhl",
               "api-key"
             ],
@@ -3814,10 +3831,10 @@
     {
       "id": "weather-alerts",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/weather-alerts",
-      "commit": "5c1fb8a193dc8168aa30e0894b8cef0df03a1129",
-      "sha256": "ac1099be5503e6fd716b81b8d7ade5534997e9cf35ea7bba94d64146a3b9d961",
-      "version": "1.0.1",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "0930e1cbfe0e331d3a16d96780491fa009b60b2ca1591b7172befde647b27e82",
+      "version": "1.0.2",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "weather",
@@ -3894,6 +3911,9 @@
             "every_minutes": 15
           }
         ],
+        "uses": [
+          "place"
+        ],
         "script": true
       },
       "picture": "weather-alerts-58799fb2.png"
@@ -3901,10 +3921,10 @@
     {
       "id": "weather-station",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/weather-station",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "e8551f6229a15ae58f1b1fb3233d722aab82091e4f2bf0217638e3b614189d6a",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "c449b27240652feaca2449b0412ddb59a79827fe995a7eeef13df1ab975ffa4a",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "weather",
@@ -3942,6 +3962,7 @@
               "service",
               "address",
               "station",
+              "token",
               "key",
               "wind",
               "pressure"
@@ -3957,6 +3978,7 @@
               "service",
               "address",
               "station",
+              "token",
               "key",
               "wind",
               "pressure"
@@ -3975,6 +3997,7 @@
               "service",
               "address",
               "station",
+              "token",
               "key",
               "wind",
               "pressure"
@@ -4043,9 +4066,9 @@
     {
       "id": "world-clock",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/world-clock",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "8bf63e10a8f975a08e3121658b60fc7bb9310622cfc35059d95d30a35284058e",
-      "version": "1.0.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "7340f165252e70ff3ca267ef68f20cf3aa060e6c963fb78a568accd136b371c5",
+      "version": "1.0.1",
       "inkberry": "0.2.0",
       "author": "Inkberry contributors",
       "licence": "MIT",
@@ -4169,10 +4192,10 @@
     {
       "id": "youtube",
       "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/youtube",
-      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
-      "sha256": "64c7f5ea98003632eb0e4f682aac65a187ee79bf515ca4ce5f4771e80af05da8",
-      "version": "1.0.0",
-      "inkberry": "0.2.0",
+      "commit": "badac9c5becd8b7252fc258ad7f2e608cbd354f9",
+      "sha256": "6f6211eaa2d71d802077cd9f0c704ba3e6c0f9494eb7cb0599b2d0c856a8e649",
+      "version": "1.1.0",
+      "inkberry": "0.2.1",
       "author": "Inkberry contributors",
       "licence": "MIT",
       "category": "work",
