@@ -1,0 +1,8 @@
+{%- if data.board -%}
+{%- set coming = data.board.departures|selectattr("time", "ge", now)|rejectattr("cancelled") -%}
+{%- set top = coming|first -%}
+{%- if top -%}
+{{ top.time|time }}
+{{ top.line or "" }} {{ top.to }}
+{%- endif -%}
+{%- endif -%}

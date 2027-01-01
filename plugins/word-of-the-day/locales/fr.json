@@ -1,0 +1,19 @@
+{
+  "name": "Mot anglais du jour",
+  "about": "Un mot anglais pour chaque jour, avec son sens expliqué en anglais.",
+  "title": "Mot du jour",
+  "refresh": "Actualiser",
+  "kind": {
+    "adj": "adjectif",
+    "adv": "adverbe",
+    "conj": "conjonction",
+    "interj": "interjection",
+    "n": "nom",
+    "phrase": "locution",
+    "prep": "préposition",
+    "pron": "pronom",
+    "proper_n": "nom propre",
+    "proverb": "proverbe",
+    "v": "verbe"
+  }
+}

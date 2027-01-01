@@ -1,0 +1,33 @@
+{
+  "name": "Prezzi delle criptovalute",
+  "about": "Quanto costano Bitcoin e altre monete, con la variazione in un giorno e la linea della settimana.",
+  "another": "Altre monete",
+  "refresh": "Aggiorna",
+  "day": "in 24 ore",
+  "unknown": "non trovata",
+  "label": {
+    "coins": "Monete, fino a 6 nomi separati da virgole",
+    "currency": "Valuta"
+  },
+  "currency": {
+    "eur": "Euro",
+    "usd": "Dollaro statunitense",
+    "gbp": "Sterlina britannica",
+    "chf": "Franco svizzero",
+    "jpy": "Yen giapponese",
+    "cny": "Yuan cinese",
+    "inr": "Rupia indiana",
+    "cad": "Dollaro canadese",
+    "aud": "Dollaro australiano",
+    "brl": "Real brasiliano",
+    "mxn": "Peso messicano",
+    "pln": "Zloty polacco",
+    "czk": "Corona ceca",
+    "sek": "Corona svedese",
+    "nok": "Corona norvegese",
+    "dkk": "Corona danese",
+    "try": "Lira turca",
+    "rub": "Rublo russo",
+    "uah": "Grivnia ucraina"
+  }
+}

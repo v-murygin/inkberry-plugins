@@ -1,0 +1,15 @@
+{
+  "name": "Lançamentos de foguetes",
+  "about": "O próximo lançamento de um foguete ao espaço e os que vêm depois.",
+  "another": "Outros lançamentos",
+  "next": "Próximo lançamento",
+  "views": { "next": "Mais próximo", "list": "Foguetes" },
+  "refresh": "Atualizar",
+  "confirmed": "confirmado",
+  "planned": "previsto",
+  "today": "hoje",
+  "tomorrow": "amanhã",
+  "in_one": "em {{count}} dia",
+  "in_many": "em {{count}} de dias",
+  "in_other": "em {{count}} dias"
+}

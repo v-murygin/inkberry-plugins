@@ -1,0 +1,34 @@
+{
+  "name": "Football",
+  "about": "Le classement d’un championnat ou les tours d’une coupe, avec les derniers résultats et les prochains matchs.",
+  "another": "Autre championnat",
+  "label": { "league": "Championnat", "team": "Votre équipe, par exemple Dortmund" },
+  "league": {
+    "bl1": "Bundesliga",
+    "bl2": "2. Bundesliga",
+    "bl3": "3. Liga",
+    "ffb1": "Bundesliga féminine",
+    "dfb": "Coupe d’Allemagne",
+    "pl": "Premier League",
+    "ere": "Eredivisie",
+    "ucl": "Ligue des champions"
+  },
+  "views": { "table": "Vue d’ensemble", "games": "Matchs" },
+  "refresh": "Actualiser",
+  "points_one": "{{count}} point",
+  "points_many": "{{count}} de points",
+  "points_other": "{{count}} points",
+  "next": "Prochain match",
+  "score": "{{home}}–{{away}}",
+  "extra": "prolongation",
+  "pens": "tirs au but",
+  "round": {
+    "matchday": "Journée {{number}}",
+    "round": "Tour {{number}}",
+    "playoffs": "Barrages",
+    "last16": "Huitièmes de finale",
+    "quarter": "Quarts de finale",
+    "semi": "Demi-finales",
+    "final": "Finale"
+  }
+}

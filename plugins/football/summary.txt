@@ -1,0 +1,12 @@
+{%- if data.league -%}
+{%- set own = data.league.table|selectattr("own")|first -%}
+{%- set top = own or data.league.table|first -%}
+{%- set game = data.league.game or (data.league.next.games|first if data.league.next else data.league.last.games|last if data.league.last else none) -%}
+{%- if top -%}
+{{ top.place }}. {{ top.name }}
+{{ t("points", count=top.points) }}
+{%- elif game -%}
+{{ t("score", home=game.score.home, away=game.score.away) if game.score else game.time|date("day_month") }}
+{{ game.home }} – {{ game.away }}
+{%- endif -%}
+{%- endif -%}

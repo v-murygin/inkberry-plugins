@@ -1,0 +1,28 @@
+id = "picture-of-the-day"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "photos"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+labels = false
+sites = ["commons.wikimedia.org", "thumb.wikimedia.org"]
+
+[credit]
+name = "Wikimedia Commons, Picture of the day"
+url = "https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day"
+
+[[sources]]
+name = "day"
+load = "load.js"
+every = "6h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

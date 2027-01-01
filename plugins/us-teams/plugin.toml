@@ -1,0 +1,58 @@
+id = "us-teams"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "sport"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["api.balldontlie.io"]
+
+[credit]
+name = "BALLDONTLIE"
+url = "https://www.balldontlie.io/"
+
+# The league and the name that the service gives the team, see load.js.
+[[settings]]
+key = "team"
+label = "t:label.team"
+type = "choice"
+options = [
+  "mlb-diamondbacks", "mlb-athletics", "mlb-braves", "mlb-orioles", "mlb-red-sox", "mlb-cubs",
+  "mlb-white-sox", "mlb-reds", "mlb-guardians", "mlb-rockies", "mlb-tigers", "mlb-astros",
+  "mlb-royals", "mlb-angels", "mlb-dodgers", "mlb-marlins", "mlb-brewers", "mlb-twins",
+  "mlb-mets", "mlb-yankees", "mlb-phillies", "mlb-pirates", "mlb-padres", "mlb-giants",
+  "mlb-mariners", "mlb-cardinals", "mlb-rays", "mlb-rangers", "mlb-blue-jays", "mlb-nationals",
+  "nba-hawks", "nba-celtics", "nba-nets", "nba-hornets", "nba-bulls", "nba-cavaliers",
+  "nba-mavericks", "nba-nuggets", "nba-pistons", "nba-warriors", "nba-rockets", "nba-pacers",
+  "nba-clippers", "nba-lakers", "nba-grizzlies", "nba-heat", "nba-bucks", "nba-timberwolves",
+  "nba-pelicans", "nba-knicks", "nba-thunder", "nba-magic", "nba-76ers", "nba-suns",
+  "nba-trail-blazers", "nba-kings", "nba-spurs", "nba-raptors", "nba-jazz", "nba-wizards",
+  "nfl-cardinals", "nfl-falcons", "nfl-ravens", "nfl-bills", "nfl-panthers", "nfl-bears",
+  "nfl-bengals", "nfl-browns", "nfl-cowboys", "nfl-broncos", "nfl-lions", "nfl-packers",
+  "nfl-texans", "nfl-colts", "nfl-jaguars", "nfl-chiefs", "nfl-raiders", "nfl-chargers",
+  "nfl-rams", "nfl-dolphins", "nfl-vikings", "nfl-patriots", "nfl-saints", "nfl-giants",
+  "nfl-jets", "nfl-eagles", "nfl-steelers", "nfl-49ers", "nfl-seahawks", "nfl-buccaneers",
+  "nfl-titans", "nfl-commanders",
+]
+default = "mlb-yankees"
+
+[[settings]]
+key = "api-key"
+label = "t:label.key"
+type = "secret"
+
+[[sources]]
+name = "games"
+load = "load.js"
+every = "3h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

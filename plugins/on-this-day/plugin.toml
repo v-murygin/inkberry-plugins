@@ -1,0 +1,29 @@
+id = "on-this-day"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "news"
+looks = ["calendar", "colour", "board"]
+update = "12h"
+sites = ["*.wikipedia.org"]  # the one in the language of the panel
+
+[credit]
+name = "Wikipedia, On this day"
+url = "https://en.wikipedia.org/wiki/Wikipedia:On_this_day/Today"
+licence = "CC BY-SA 4.0"
+licence_url = "https://creativecommons.org/licenses/by-sa/4.0/"
+
+[[sources]]
+name = "history"
+load = "load.js"
+every = "12h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

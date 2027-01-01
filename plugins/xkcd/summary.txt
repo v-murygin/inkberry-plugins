@@ -1,0 +1,4 @@
+{%- if data.xkcd -%}
+{{ data.xkcd.title }}
+xkcd {{ data.xkcd.number }}
+{%- endif -%}

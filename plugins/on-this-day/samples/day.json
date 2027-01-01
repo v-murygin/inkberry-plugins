@@ -1,0 +1,46 @@
+{
+  "now": "2026-07-20T09:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "data": {
+    "history": {
+      "language": "en",
+      "days": [
+        {
+          "date": "2026-07-20",
+          "events": [
+            {
+              "year": 1976,
+              "age": 50,
+              "text": "The Viking 1 lander became the first spacecraft to successfully land on Mars and perform its mission."
+            },
+            {
+              "year": 1867,
+              "age": 159,
+              "text": "The United States Congress established the Indian Peace Commission to seek peace treaties with a number of Native American tribes."
+            },
+            {
+              "year": 1997,
+              "age": 29,
+              "text": "USS Constitution, one of the United States Navy's original six frigates, sailed for the first time in 116 years after a full restoration."
+            },
+            {
+              "year": 1914,
+              "age": 112,
+              "text": "George V reviewed more than 200 Royal Navy vessels at Spithead, England."
+            },
+            {
+              "year": 1968,
+              "age": 58,
+              "text": "The first games of the Special Olympics, for athletes with intellectual disabilities, were held at Soldier Field in Chicago."
+            },
+            {
+              "year": 2012,
+              "age": 14,
+              "text": "A gunman carried out a mass shooting at a movie theater in Aurora, Colorado, killing 12 people and injuring 58 others."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

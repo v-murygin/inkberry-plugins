@@ -1,0 +1,65 @@
+{#- 1185483 is hard to read: 1 185 483. -#}
+{%- macro big(number) -%}
+{%- set digits = number|string -%}
+{%- for digit in digits %}{{ " " if digits|length > 4 and loop.index0 and (digits|length - loop.index0) % 3 == 0 }}{{ digit }}{% endfor -%}
+{%- endmacro -%}
+{%- set dns = data.dns -%}
+{%- if dns.total -%}
+{%- set share = dns.blocked * 100 / dns.total -%}
+{%- set most = dns.hours|map(attribute="total")|max or 1 -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+/* An hour is a hollow bar, and what was blocked fills it from below. */
+.top { flex: none; display: flex; align-items: flex-end; column-gap: 4rem; margin: 2rem var(--side) .8rem; }
+.top .number { margin: 0; }
+.words { --side: 0; }
+.words .headline { margin-top: 0; }
+.facts b { font-size: 4rem; }
+.key { display: inline-block; box-sizing: border-box; width: 1.6rem; height: 1.6rem; margin-right: .8rem; vertical-align: -.1rem; border: .3rem solid var(--on-field); }
+.key.full { background: var(--on-field); }
+.bars { flex: 1; min-height: 0; display: flex; align-items: flex-end; column-gap: .6rem; margin: 1.6rem var(--side) 0; border-bottom: .3rem solid var(--ink); }
+.bars div { flex: 1; box-sizing: border-box; display: flex; align-items: flex-end; border: .2rem solid var(--ink); border-bottom: none; }
+.bars i { flex: 1; background: var(--mark); }
+.times { flex: none; display: flex; margin: .6rem var(--side) 1rem; font-size: 2rem; white-space: nowrap; }
+.times span { flex: 6; }
+.times span:last-child { flex: 5; }
+@media (max-aspect-ratio: 1/1) {
+  .top { display: block; }
+  .words .headline { margin-top: 2rem; }
+  .facts { margin-top: 2.4rem; }
+}
+{% if theme == "calendar" %}.key { border-color: var(--ink); } .key.full { background: var(--mark); border-color: var(--mark); }{% endif %}
+{% if theme == "board" %}.key.full { background: var(--mark); border-color: var(--mark); } .times { font-size: 2.6rem; }{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ t("service." ~ settings.service) }}</b><span>{{ t("day") }}</span></header>
+<section class="top">
+  <div class="number">{{ share|number(0 if share >= 10 or not dns.blocked else 1) }}%</div>
+  <div class="words">
+    <div class="headline">{{ t("share") }}</div>
+    <div class="facts">
+      <div><i class="key full"></i>{{ t("blocked") }}<b>{{ big(dns.blocked) }}</b></div>
+      <div><i class="key"></i>{{ t("requests") }}<b>{{ big(dns.total) }}</b></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  {%- if not dns.on %}
+  <div class="row on"><span>{{ t("off") }}</span></div>
+  {%- endif %}
+  <div class="bars">
+    {%- for hour in dns.hours %}
+    <div style="height: {{ hour.total * 100 / most }}%{{ "; border: none" if not hour.total }}"><i style="height: {{ hour.blocked * 100 / (hour.total or 1) }}%"></i></div>
+    {%- endfor %}
+  </div>
+  <div class="times">
+    {%- for hour in dns.hours %}{% if loop.index0 % 6 == 0 %}<span>{{ hour.time|time }}</span>{% endif %}{% endfor -%}
+  </div>
+</section>
+</body>
+</html>
+{%- endif -%}

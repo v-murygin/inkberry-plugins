@@ -1,0 +1,9 @@
+{
+  "name": "BD de xkcd",
+  "about": "Une BD en ligne sur l’amour, le sarcasme, les maths et le langage : la dernière, ou une ancienne chaque jour.",
+  "another": "Un xkcd plus ancien",
+  "label": { "comic": "Quelle BD" },
+  "comic": { "newest": "La plus récente", "daily": "Une ancienne chaque jour" },
+  "closer": "Agrandir",
+  "refresh": "Actualiser"
+}

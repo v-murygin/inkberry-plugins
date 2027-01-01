@@ -1,0 +1,16 @@
+{
+  "name": "Avancement de l’année",
+  "about": "La part écoulée de l’année, du mois, de la semaine et d’une période à vous, comme l’année scolaire.",
+  "label": {
+    "title": "Une période à vous, par exemple : Année scolaire",
+    "start": "Son premier jour",
+    "end": "Son dernier jour"
+  },
+  "percent": "{{n}} %",
+  "left_one": "Encore {{count}} jour",
+  "left_many": "Encore {{count}} de jours",
+  "left_other": "Encore {{count}} j",
+  "month": "Mois",
+  "week": "Semaine",
+  "own": "Ma période"
+}

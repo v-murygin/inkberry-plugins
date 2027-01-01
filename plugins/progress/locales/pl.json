@@ -1,0 +1,17 @@
+{
+  "name": "Postęp roku",
+  "about": "Ile minęło z roku, miesiąca i tygodnia, a także z własnego okresu, np. roku szkolnego.",
+  "label": {
+    "title": "Własny okres, np.: Rok szkolny",
+    "start": "Jego pierwszy dzień",
+    "end": "Jego ostatni dzień"
+  },
+  "percent": "{{n}}%",
+  "left_one": "Został {{count}} dzień",
+  "left_few": "Zostały {{count}} dni",
+  "left_many": "Zostało {{count}} dni",
+  "left_other": "Zostało {{count}} dnia",
+  "month": "Miesiąc",
+  "week": "Tydzień",
+  "own": "Mój okres"
+}

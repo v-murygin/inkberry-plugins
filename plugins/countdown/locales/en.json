@@ -1,0 +1,22 @@
+{
+  "name": "Countdown",
+  "about": "The days and weeks that are left until a day that you choose, once or every year.",
+  "another": "Another countdown",
+  "label": { "title": "What you are waiting for", "date": "The day", "repeat": "How often" },
+  "repeat": { "once": "Once", "yearly": "Every year", "birthday": "Birthday, with the age" },
+  "today": "Today",
+  "choose": "Choose a day on the page of this plugin",
+  "until_one": "day until: {{title}}",
+  "until_other": "days until: {{title}}",
+  "left_one": "day left",
+  "left_other": "days left",
+  "that_is": "That is",
+  "and": "and",
+  "weeks_one": "week",
+  "weeks_other": "weeks",
+  "days_one": "day",
+  "days_other": "days",
+  "age": "Turns",
+  "years_one": "year old",
+  "years_other": "years old"
+}

@@ -1,0 +1,42 @@
+id = "image-address"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "photos"
+looks = ["calendar", "colour", "board"]
+update = "15m"
+labels = false
+
+[[settings]]
+key = "address"
+type = "address"
+label = "t:label.address"
+
+[[settings]]
+key = "fit"
+type = "choice"
+options = ["whole", "fill"]
+default = "whole"
+label = "t:label.fit"
+
+[[settings]]
+key = "title"
+type = "text"
+default = ""
+label = "t:label.title"
+
+[[sources]]
+name = "image"
+load = "load.js"
+every = "15m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

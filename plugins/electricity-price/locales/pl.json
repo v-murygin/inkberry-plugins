@@ -1,0 +1,32 @@
+{
+  "name": "Cena prądu",
+  "about": "Giełdowa cena prądu godzina po godzinie, dziś i jutro, z najtańszymi godzinami.",
+  "another": "Inna strefa cenowa",
+  "refresh": "Odśwież",
+  "unit": "ct/kWh",
+  "today": "Dziś",
+  "tomorrow": "Jutro",
+  "cheapest": "Najtańsze trzy godziny",
+  "label": {
+    "zone": "Strefa cenowa",
+    "surcharge": "Dopłata w ct/kWh, przed podatkiem",
+    "tax": "Podatek w %"
+  },
+  "zone": {
+    "at": "Austria",
+    "be": "Belgia",
+    "ch": "Szwajcaria",
+    "cz": "Czechy",
+    "de-lu": "Niemcy i Luksemburg",
+    "dk1": "Dania, zachód (DK1)",
+    "dk2": "Dania, wschód (DK2)",
+    "fr": "Francja",
+    "hu": "Węgry",
+    "it-north": "Włochy, północ",
+    "nl": "Holandia",
+    "no2": "Norwegia, płd.-zach. (NO2)",
+    "pl": "Polska",
+    "se4": "Szwecja, południe (SE4)",
+    "si": "Słowenia"
+  }
+}

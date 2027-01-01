@@ -1,0 +1,43 @@
+name: check
+
+# Every pull request: the plugins that it changes, the gallery, the documents and the skill.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04-arm # like the boards: only there a script is shut in
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: tools/gallery --check
+      - uses: ./.github/actions/inkberry
+        with:
+          ref: ${{ vars.INKBERRY_REF }}
+      - run: tools/documents
+      - name: The plugins that are new or changed
+        run: |
+          set --
+          if git fetch --quiet --depth 1 origin catalog; then
+            git show FETCH_HEAD:plugins.json >"$RUNNER_TEMP/before.json"
+            set -- --before "$RUNNER_TEMP/before.json"
+          fi
+          code=0
+          inkberry catalog check plugins "$@" >"$RUNNER_TEMP/out.txt" 2>&1 || code=$?
+          # GitHub takes some lines of a log as commands, and here a stranger may have written them.
+          mark=$(openssl rand -hex 16)
+          echo "::stop-commands::$mark"
+          cat "$RUNNER_TEMP/out.txt"
+          echo "::$mark::"
+          # Four spaces in front make a block of plain text that nothing in it can end.
+          { echo "What the changed plugins may do, and what is wrong:"; echo; sed 's/^/    /' "$RUNNER_TEMP/out.txt"; } >>"$GITHUB_STEP_SUMMARY"
+          exit "$code"

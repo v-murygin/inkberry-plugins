@@ -1,0 +1,7 @@
+{
+  "name": "On this day",
+  "about": "What happened on this day in other years, from Wikipedia.",
+  "ago_one": "{{count}} year ago",
+  "ago_other": "{{count}} years ago",
+  "refresh": "Refresh"
+}

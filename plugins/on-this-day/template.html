@@ -1,0 +1,71 @@
+{#- The first event is large, those below it are in rows, from old to new. -#}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set today = data.history.days|selectattr("date", "le", day(0))|list|last -%}
+{%- if today and today.events -%}
+{%- set top = today.events[0] -%}
+{#- Which letters and how many rows fit. All sizes are in rem. -#}
+{%- set wide = 48 if is_portrait else [80, panel.width * 45 / panel.height]|max -%}
+{%- set high = panel.height * 48 / panel.width if is_portrait else [45, panel.height * 80 / panel.width]|max -%}
+{#- How many lines a text takes, word by word. Chinese breaks after any sign. -#}
+{%- macro lines(text, size, width) -%}
+  {%- set fits = (width / size / letter)|int -%}
+  {%- if data.history.language == "zh" -%}
+    {{- (text|length / fits)|round(0, "ceil")|int -}}
+  {%- else -%}
+    {%- set line = namespace(count=1, used=0) -%}
+    {%- for word in text|replace("-", "- ")|split(" ") -%}
+      {%- if line.used + word|length > fits -%}{%- set line.count = line.count + 1 -%}{%- set line.used = 0 -%}{%- endif -%}
+      {%- set line.used = line.used + word|length + 1 -%}
+    {%- endfor -%}
+    {{- line.count -}}
+  {%- endif -%}
+{%- endmacro -%}
+{%- set letter = 1.02 if data.history.language == "zh" else 0.37 if theme == "board" else 0.58 if data.history.language == "ru" else 0.54 -%}
+{%- set year = 18 if theme == "board" else 22.5 -%}
+{%- set top_wide = wide - (5 if is_portrait else year + 7.5) -%}
+{%- set ns = namespace(top=2.8, lines=5 if is_portrait else 4, rows=1, size=2.4) -%}
+{%- for size in [3.2, 3.6, 4.2, 4.8] -%}
+  {%- set count = lines(top.text, size, top_wide)|int -%}
+  {%- if count * size * 1.25 <= (17 if is_portrait else 14) -%}{%- set ns.top = size -%}{%- set ns.lines = count -%}{%- endif -%}
+{%- endfor -%}
+{%- set row_wide = wide - (7 if is_portrait else 18) -%}
+{%- set room = high - 5 - (13.5 + ns.lines * ns.top * 1.25 if is_portrait else 15.5) -%}
+{%- for rows, size in [[2, 2.4], [2, 2.8], [2, 3.2], [2, 3.8], [3, 2.4], [3, 2.8], [3, 3.2], [3, 3.6], [4, 2.8], [4, 3.2], [5, 2.8], [5, 3.2]] -%}
+  {%- if rows < today.events|length and (rows <= 3 or is_portrait) and (size > 2.4 or theme != "board" or data.history.language == "zh") -%}
+    {%- set used = namespace(high=0) -%}
+    {%- for event in today.events[1:rows + 1] -%}
+      {%- set used.high = used.high + lines(event.text, size, row_wide)|int * size * 1.25 + (5.4 if is_portrait else 1.6) -%}
+    {%- endfor -%}
+    {%- if used.high <= room -%}{%- set ns.rows = rows -%}{%- set ns.size = size -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.top { flex: none; box-sizing: border-box; margin: 0 var(--side); {% if is_portrait %}padding: 1.8rem 0 1.6rem;{% else %}display: flex; align-items: center; height: 15.5rem;{% endif %} }
+.year { flex: none; {% if is_portrait %}display: flex; align-items: baseline; column-gap: 2rem;{% else %}width: {{ year }}rem;{% endif %} font-size: 9.6rem; font-weight: 700; line-height: .9; }
+.ago { {% if not is_portrait %}margin-top: 1rem; {% endif %}min-width: 0; font-size: {{ 3.2 if theme == "board" else 2.4 }}rem; font-weight: 400; line-height: 1.2; white-space: nowrap; text-fit: shrink; }
+.what { min-width: 0; {{ "margin-top: 1.4rem" if is_portrait else "margin-left: 2.4rem" }}; font-size: {{ ns.top }}rem; font-weight: 600; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ [ns.lines + 1, 5 if is_portrait else 4]|min }}; overflow: hidden; overflow-wrap: anywhere; }
+.sheet { margin-top: 0; }
+.row { flex: 1 1 auto; height: auto; max-height: {{ 24 if is_portrait else 12.4 }}rem; box-sizing: border-box; padding-top: .6rem; padding-bottom: .6rem; font-size: {{ ns.size }}rem; white-space: normal; }
+.row b:first-child { min-width: 9.4rem; font-size: {{ 3.4 if is_portrait else 3.8 }}rem; }
+{% if is_portrait %}.row { flex-direction: column; align-items: stretch; justify-content: center; row-gap: .4rem; } .row span { flex: none; }{% endif %}
+.row span { line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 6 if is_portrait else 4 }}; overflow: hidden; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<header class="header"><b>{{ t("name") }}</b><span>{{ today.date|date("day_month" if is_portrait else "long") }}</span></header>
+<div class="top">
+  <div class="year">{{ top.year }}<div class="ago">{{ t("ago", count=top.age) }}</div></div>
+  <div class="what">{{ top.text }}</div>
+</div>
+<section class="sheet">
+  {%- for event in today.events[1:ns.rows + 1]|sort(attribute="year") %}
+  <div class="row"><b>{{ event.year }}</b><span>{{ event.text }}</span></div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

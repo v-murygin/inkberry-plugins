@@ -1,0 +1,8 @@
+{
+  "name": "Tal día como hoy",
+  "about": "Lo que pasó en un día como hoy en otros años, según Wikipedia.",
+  "ago_one": "hace {{count}} año",
+  "ago_many": "hace {{count}} de años",
+  "ago_other": "hace {{count}} años",
+  "refresh": "Actualizar"
+}

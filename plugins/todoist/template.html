@@ -1,0 +1,55 @@
+{#- The first task large, with its time above it, and the next ones in rows. -#}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set tasks = data.todo.tasks -%}
+{%- set dated = tasks|selectattr("day")|list -%}
+{%- macro when(task) -%}
+{%- if not task.day %}–
+{%- elif task.day == day(0) %}{{ task.time|time if task.time else t("today") }}
+{%- else %}{{ task.day|date("day_month") }}
+{%- endif -%}
+{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.first { flex: none; margin: 1.8rem var(--side) .6rem; }
+.first em { display: block; margin-bottom: .8rem; font-size: 3rem; font-weight: 700; }
+.first div { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 3 if is_portrait or tasks|length == 1 else 2 }}; overflow: hidden; font-size: 5.6rem; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
+.row { flex: 1; max-height: 7.4rem; }
+.row b:first-child { width: {{ 10 if is_portrait else 12 }}rem; text-fit: shrink; }
+{% if is_portrait %}.row span { white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-height: 1.2; overflow-wrap: anywhere; }{% endif %}
+.late { color: var(--warm); }
+/* One task, or none, has the whole page. */
+.alone { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.alone div { font-size: {{ 7 if is_portrait else 8 }}rem; }
+{% if theme == "board" %}
+.first em { font-size: 4rem; }
+.first div { font-size: 6.8rem; line-height: 1.05; color: var(--mark); }
+.row { font-size: {{ 3 if is_portrait else 3.2 }}rem; }
+.row span { line-height: {{ 1.05 if is_portrait else 1.1 }}; }
+.row b:first-child { width: 9rem; }
+.alone div { font-size: 11rem; }
+{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ title }}</b>{% if tasks %}<span>{{ data.todo.count ~ "+" if data.todo.more else t("open", count=data.todo.count) }}</span>{% endif %}</header>
+{%- if tasks %}
+{%- set first = tasks[0] %}
+<section class="first{{ " alone" if tasks|length == 1 }}">
+  {%- if first.day %}<em>{% if first.day < day(0) %}{{ t("overdue") }}, {% endif %}{{ when(first) }}</em>{% endif -%}
+  <div>{{ first.title }}</div>
+</section>
+{%- if tasks|length > 1 %}
+<section class="sheet">
+  {%- for task in tasks[1:7 if is_portrait else 5] %}
+  <div class="row">{% if dated %}<b{% if task.day and task.day < day(0) %} class="late"{% endif %}>{{ when(task) }}</b>{% endif %}<span>{{ task.title }}</span></div>
+  {%- endfor %}
+</section>
+{%- endif %}
+{%- else %}
+<section class="first alone"><div>{{ t("all_done") }}</div></section>
+{%- endif %}
+</body>
+</html>

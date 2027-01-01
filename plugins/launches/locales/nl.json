@@ -1,0 +1,14 @@
+{
+  "name": "Raketlanceringen",
+  "about": "De volgende lancering van een raket naar de ruimte, en die daarna.",
+  "another": "Andere lanceringen",
+  "next": "Volgende lancering",
+  "views": { "next": "Volgende lancering", "list": "Lanceringen" },
+  "refresh": "Vernieuwen",
+  "confirmed": "bevestigd",
+  "planned": "gepland",
+  "today": "vandaag",
+  "tomorrow": "morgen",
+  "in_one": "over {{count}} dag",
+  "in_other": "over {{count}} dagen"
+}

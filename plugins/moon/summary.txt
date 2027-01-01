@@ -1,0 +1,20 @@
+{#- The result of main.js is not here, so this counts the angle from the sun to the moon once more, with the seven largest terms. That is enough for the name of the day. -#}
+{%- macro sin(x) -%}
+{%- set a = (x % 360 + 360) % 360 -%}{%- set h = a if a < 180 else a - 180 -%}{%- set s = 4 * h * (180 - h) / (40500 - h * (180 - h)) -%}
+{{ s if a < 180 else 0 - s }}
+{%- endmacro -%}
+{%- macro angle(d) -%}
+{%- set D, M, N, F = 297.85 + 12.19074912 * d, 357.53 + 0.98560028 * d, 134.96 + 13.06499295 * d, 93.27 + 13.22935024 * d -%}
+{{ (D + 6.289 * sin(N)|float + 1.274 * sin(2 * D - N)|float + 0.658 * sin(2 * D)|float + 0.214 * sin(2 * N)|float - 2.1 * sin(M)|float - 0.114 * sin(2 * F)|float) % 360 }}
+{%- endmacro -%}
+{#- Midnight here, in days since noon of 1 January 2000 in UTC: count the half hours of UTC before it. -#}
+{%- set at = namespace(halves=0) -%}
+{%- for d in [day(-1), day(0)] -%}{%- for h in range(48) if (d ~ "T" ~ ("0" ~ h // 2)[-2:] ~ (":30:00Z" if h % 2 else ":00:00Z"))|date("iso") < day(0) -%}{%- set at.halves = at.halves + 1 -%}{%- endfor -%}{%- endfor -%}
+{%- set midnight = day(-1)|days_until - "2000-01-01"|days_until - 0.5 + at.halves / 48 -%}
+{%- set before, after, evening = angle(midnight)|float, angle(midnight + 1)|float, angle(midnight + 0.875)|float -%}
+{%- if before // 90 != after // 90 -%}
+{{ t("phase." ~ ["new", "first_quarter", "full", "last_quarter"][(after // 90)|int]) }}
+{%- else -%}
+{{ t("phase." ~ ["waxing_crescent", "waxing_gibbous", "waning_gibbous", "waning_crescent"][(after // 90)|int]) }}
+{%- endif %}
+{{ t("lit", n=((1 - sin(evening + 90)|float) * 50)|round|int) }}

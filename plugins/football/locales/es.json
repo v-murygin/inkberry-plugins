@@ -1,0 +1,34 @@
+{
+  "name": "Fútbol",
+  "about": "La clasificación de una liga o las rondas de una copa, con los últimos resultados y los próximos partidos.",
+  "another": "Otra liga",
+  "label": { "league": "Liga", "team": "Tu equipo, como Dortmund" },
+  "league": {
+    "bl1": "Bundesliga",
+    "bl2": "2. Bundesliga",
+    "bl3": "3. Liga",
+    "ffb1": "Bundesliga femenina",
+    "dfb": "Copa de Alemania",
+    "pl": "Premier League",
+    "ere": "Eredivisie",
+    "ucl": "Liga de Campeones"
+  },
+  "views": { "table": "Resumen", "games": "Partidos" },
+  "refresh": "Actualizar",
+  "points_one": "{{count}} punto",
+  "points_many": "{{count}} de puntos",
+  "points_other": "{{count}} puntos",
+  "next": "Próximo partido",
+  "score": "{{home}}–{{away}}",
+  "extra": "prórroga",
+  "pens": "penales",
+  "round": {
+    "matchday": "Jornada {{number}}",
+    "round": "Ronda {{number}}",
+    "playoffs": "Play-offs",
+    "last16": "Octavos de final",
+    "quarter": "Cuartos de final",
+    "semi": "Semifinales",
+    "final": "Final"
+  }
+}

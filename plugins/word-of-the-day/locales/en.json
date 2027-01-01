@@ -1,0 +1,19 @@
+{
+  "name": "English word of the day",
+  "about": "An English word for each day, with its meaning in English.",
+  "title": "Word of the day",
+  "refresh": "Refresh",
+  "kind": {
+    "adj": "adjective",
+    "adv": "adverb",
+    "conj": "conjunction",
+    "interj": "interjection",
+    "n": "noun",
+    "phrase": "phrase",
+    "prep": "preposition",
+    "pron": "pronoun",
+    "proper_n": "proper noun",
+    "proverb": "proverb",
+    "v": "verb"
+  }
+}

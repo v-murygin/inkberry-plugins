@@ -1,0 +1,7 @@
+{%- if data.words -%}
+{%- set today = data.words.days|selectattr("date", "le", day(0))|list|last -%}
+{%- if today -%}
+{{ today.word }}
+{{ today.meanings|first }}
+{%- endif -%}
+{%- endif -%}

@@ -1,0 +1,54 @@
+{#- The next game in large letters, the last one beside it, or below it on an upright panel. -#}
+{%- set next = data.games.next -%}
+{%- set last = data.games.last -%}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- macro place(game) -%}{{ t("home") if game.home else t("away") }}{%- endmacro -%}
+{%- macro result(game) -%}{{ t("won") if game.own > game.other else t("lost") if game.own < game.other else t("tied") }}{%- endmacro -%}
+{%- if next or last -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.main { flex: 1; min-height: 0; display: flex; {{ "flex-direction: column;" if is_portrait }} }
+.next { box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; {{ "flex: 4 1 0; min-height: 0;" if is_portrait else "flex: none; width: 47rem;" }} }
+.main section > * { flex: none; }
+.sheet { min-width: 0; margin: 0; justify-content: center; {{ "flex: 3 1 0; min-height: 0; border-top: .3rem solid var(--ink);" if is_portrait else "border-left: .3rem solid var(--ink);" }} }
+.label { margin: 0 var(--side); font-size: {{ "3rem" if theme == "board" else "2.6rem" }}; line-height: 1.2; }
+/* Signs such as й stand higher than digits, and ф hangs lower. */
+.number { margin-top: .28em; text-fit: shrink; {{ "font-size: 14rem;" if theme == "board" }} }
+.headline { margin-top: 3rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; line-height: 1.15; font-size: {{ "4.8rem" if theme == "board" else "4.2rem" }}; }
+.when { margin: 1rem var(--side) 0; font-size: {{ "3.8rem" if theme == "board" else "3.2rem" }}; font-weight: 700; line-height: 1.2; white-space: nowrap; text-fit: shrink; }
+.sheet .number { font-size: {{ "9rem" if theme == "board" else "8rem" }}; }
+.sheet .headline { margin-top: 2.2rem; font-size: {{ "4rem" if theme == "board" else "3.2rem" }}; }
+.sheet .when { font-size: {{ "3.2rem" if theme == "board" else "2.6rem" }}; }
+</style>
+</head>
+<body>
+<header class="header"><b>{{ data.games.team }}</b><span>{{ data.games.league }}</span></header>
+<div class="main">
+  {%- if next %}
+  {%- set days = next.time|days_until %}
+  <section class="next">
+    <div class="label">{{ t("next") }}</div>
+    <div class="number">{{ t("today") if days == 0 else t("tomorrow") if days == 1 else next.time|date("day_month") }}</div>
+    <div class="headline">{{ next.opponent }}</div>
+    <div class="when">{{ next.time|date("weekday") }}{% if next.timed %} {{ next.time|time }}{% endif %}, {{ place(next) }}</div>
+  </section>
+  {%- endif %}
+  {%- if last %}
+  <section class="{{ "sheet" if next else "next" }}">
+    <div class="label">{{ t("last") }}</div>
+    <div class="number">{{ t("score", own=last.own, other=last.other) }}</div>
+    <div class="headline">{{ last.opponent }}</div>
+    <div class="when">{{ result(last) }}, {{ place(last) }}</div>
+    <div class="label">{{ last.time|date("day_month") }}</div>
+  </section>
+  {%- endif %}
+  {%- if not next %}
+  <section class="sheet"><div class="headline">{{ t("break") }}</div></section>
+  {%- endif %}
+</div>
+</body>
+</html>
+{%- endif -%}

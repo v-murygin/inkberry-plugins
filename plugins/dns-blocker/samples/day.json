@@ -1,0 +1,41 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "service": "pi-hole",
+    "address": "http://192.168.1.5",
+    "user": ""
+  },
+  "data": {
+    "dns": {
+      "total": 19683,
+      "blocked": 3722,
+      "on": true,
+      "hours": [
+        {"time": "2027-01-03T19:00:00.000Z", "total": 620, "blocked": 130},
+        {"time": "2027-01-03T20:00:00.000Z", "total": 824, "blocked": 165},
+        {"time": "2027-01-03T21:00:00.000Z", "total": 995, "blocked": 169},
+        {"time": "2027-01-03T22:00:00.000Z", "total": 1139, "blocked": 205},
+        {"time": "2027-01-03T23:00:00.000Z", "total": 1250, "blocked": 200},
+        {"time": "2027-01-04T00:00:00.000Z", "total": 981, "blocked": 186},
+        {"time": "2027-01-04T01:00:00.000Z", "total": 535, "blocked": 128},
+        {"time": "2027-01-04T02:00:00.000Z", "total": 316, "blocked": 98},
+        {"time": "2027-01-04T03:00:00.000Z", "total": 230, "blocked": 87},
+        {"time": "2027-01-04T04:00:00.000Z", "total": 191, "blocked": 76},
+        {"time": "2027-01-04T05:00:00.000Z", "total": 162, "blocked": 66},
+        {"time": "2027-01-04T06:00:00.000Z", "total": 206, "blocked": 74},
+        {"time": "2027-01-04T07:00:00.000Z", "total": 427, "blocked": 94},
+        {"time": "2027-01-04T08:00:00.000Z", "total": 1201, "blocked": 180},
+        {"time": "2027-01-04T09:00:00.000Z", "total": 1402, "blocked": 224},
+        {"time": "2027-01-04T10:00:00.000Z", "total": 1013, "blocked": 182},
+        {"time": "2027-01-04T11:00:00.000Z", "total": 947, "blocked": 189},
+        {"time": "2027-01-04T12:00:00.000Z", "total": 968, "blocked": 184},
+        {"time": "2027-01-04T13:00:00.000Z", "total": 1062, "blocked": 181},
+        {"time": "2027-01-04T14:00:00.000Z", "total": 1133, "blocked": 204},
+        {"time": "2027-01-04T15:00:00.000Z", "total": 1084, "blocked": 206},
+        {"time": "2027-01-04T16:00:00.000Z", "total": 1228, "blocked": 209},
+        {"time": "2027-01-04T17:00:00.000Z", "total": 1469, "blocked": 235}
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "album": "Holidays",
+    "photos": "favourites",
+    "every": "day",
+    "caption": true
+  },
+  "data": {
+    "hour": null,
+    "day": {
+      "date": "2005-09-17",
+      "place": "Lake Louise, Canada",
+      "width": 2048,
+      "height": 1536,
+      "picture": "picture:day.jpg"
+    }
+  }
+}

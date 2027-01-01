@@ -1,0 +1,481 @@
+{
+ "data": {
+  "league": {
+   "game": {
+    "away": "Brügge",
+    "home": "Stuttgart",
+    "how": null,
+    "own": true,
+    "score": null,
+    "time": "2027-01-19T20:00:00.000Z"
+   },
+   "last": {
+    "games": [
+     {
+      "away": "Sabah",
+      "home": "Villarreal CF",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 4
+      },
+      "time": "2026-12-08T17:45:00.000Z"
+     },
+     {
+      "away": "Feyenoord",
+      "home": "Viking",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 3
+      },
+      "time": "2026-12-08T17:45:00.000Z"
+     },
+     {
+      "away": "Slavia Prag",
+      "home": "Bayern",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 5,
+       "home": 3
+      },
+      "time": "2026-12-08T20:00:00.000Z"
+     },
+     {
+      "away": "Man City",
+      "home": "Barcelona",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 2
+      },
+      "time": "2026-12-08T20:00:00.000Z"
+     },
+     {
+      "away": "Paris",
+      "home": "Villa",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 1
+      },
+      "time": "2026-12-08T20:00:00.000Z"
+     },
+     {
+      "away": "Como 1907",
+      "home": "Real Betis",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 0,
+       "home": 0
+      },
+      "time": "2026-12-09T17:45:00.000Z"
+     },
+     {
+      "away": "Lille",
+      "home": "Stuttgart",
+      "how": null,
+      "own": true,
+      "score": {
+       "away": 1,
+       "home": 0
+      },
+      "time": "2026-12-09T20:00:00.000Z"
+     },
+     {
+      "away": "Inter",
+      "home": "Dortmund",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 2
+      },
+      "time": "2026-12-09T20:00:00.000Z"
+     },
+     {
+      "away": "Atletico Madrid",
+      "home": "PSV",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 1
+      },
+      "time": "2026-12-09T20:00:00.000Z"
+     },
+     {
+      "away": "Porto",
+      "home": "Liverpool",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 1
+      },
+      "time": "2026-12-09T20:00:00.000Z"
+     }
+    ],
+    "kind": "matchday",
+    "long": false,
+    "name": "6.Spieltag",
+    "number": 6
+   },
+   "next": {
+    "games": [
+     {
+      "away": "Atletico Madrid",
+      "home": "Bodö/Glimt",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-19T17:45:00.000Z"
+     },
+     {
+      "away": "Feyenoord",
+      "home": "Galatasaray",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-19T17:45:00.000Z"
+     },
+     {
+      "away": "Brügge",
+      "home": "Stuttgart",
+      "how": null,
+      "own": true,
+      "score": null,
+      "time": "2027-01-19T20:00:00.000Z"
+     },
+     {
+      "away": "LASK",
+      "home": "Real Madrid",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-19T20:00:00.000Z"
+     },
+     {
+      "away": "Liverpool",
+      "home": "Inter",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-19T20:00:00.000Z"
+     },
+     {
+      "away": "Dortmund",
+      "home": "Villa",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-19T20:00:00.000Z"
+     },
+     {
+      "away": "AS Rom",
+      "home": "AEK Athen",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-19T20:00:00.000Z"
+     },
+     {
+      "away": "Slavia Prag",
+      "home": "Porto",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-19T20:00:00.000Z"
+     },
+     {
+      "away": "Bratislava",
+      "home": "Lille",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-19T20:00:00.000Z"
+     },
+     {
+      "away": "Villarreal CF",
+      "home": "Fenerbahçe",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-20T17:45:00.000Z"
+     }
+    ],
+    "kind": "matchday",
+    "long": false,
+    "name": "7. Spieltag",
+    "number": 7
+   },
+   "season": null,
+   "table": [
+    {
+     "full": "Real Madrid",
+     "name": "Real Madrid",
+     "own": false,
+     "place": 1,
+     "points": 18
+    },
+    {
+     "full": "FC Barcelona",
+     "name": "Barcelona",
+     "own": false,
+     "place": 2,
+     "points": 15
+    },
+    {
+     "full": "Paris St. Germain",
+     "name": "Paris",
+     "own": false,
+     "place": 3,
+     "points": 14
+    },
+    {
+     "full": "Como 1907",
+     "name": "Como 1907",
+     "own": false,
+     "place": 4,
+     "points": 13
+    },
+    {
+     "full": "Real Betis",
+     "name": "Real Betis",
+     "own": false,
+     "place": 5,
+     "points": 13
+    },
+    {
+     "full": "Borussia Dortmund",
+     "name": "Dortmund",
+     "own": false,
+     "place": 6,
+     "points": 13
+    },
+    {
+     "full": "FC Liverpool",
+     "name": "Liverpool",
+     "own": false,
+     "place": 7,
+     "points": 12
+    },
+    {
+     "full": "Sporting CP",
+     "name": "Sporting",
+     "own": false,
+     "place": 8,
+     "points": 11
+    },
+    {
+     "full": "FC Arsenal",
+     "name": "Arsenal",
+     "own": false,
+     "place": 9,
+     "points": 11
+    },
+    {
+     "full": "Aston Villa",
+     "name": "Villa",
+     "own": false,
+     "place": 10,
+     "points": 10
+    },
+    {
+     "full": "Manchester City",
+     "name": "Man City",
+     "own": false,
+     "place": 11,
+     "points": 10
+    },
+    {
+     "full": "Galatasaray Istanbul",
+     "name": "Galatasaray",
+     "own": false,
+     "place": 12,
+     "points": 10
+    },
+    {
+     "full": "Inter Mailand",
+     "name": "Inter",
+     "own": false,
+     "place": 13,
+     "points": 9
+    },
+    {
+     "full": "FC Porto",
+     "name": "Porto",
+     "own": false,
+     "place": 14,
+     "points": 9
+    },
+    {
+     "full": "FC Brügge",
+     "name": "Brügge",
+     "own": false,
+     "place": 15,
+     "points": 9
+    },
+    {
+     "full": "Villarreal CF",
+     "name": "Villarreal CF",
+     "own": false,
+     "place": 16,
+     "points": 9
+    },
+    {
+     "full": "Fenerbahçe SK",
+     "name": "Fenerbahçe",
+     "own": false,
+     "place": 17,
+     "points": 9
+    },
+    {
+     "full": "FC Bayern München",
+     "name": "Bayern",
+     "own": false,
+     "place": 18,
+     "points": 8
+    },
+    {
+     "full": "Atletico Madrid",
+     "name": "Atletico Madrid",
+     "own": false,
+     "place": 19,
+     "points": 8
+    },
+    {
+     "full": "Manchester United FC",
+     "name": "Man United",
+     "own": false,
+     "place": 20,
+     "points": 8
+    },
+    {
+     "full": "Shakhtar Donetsk",
+     "name": "Shakhtar Donetsk",
+     "own": false,
+     "place": 21,
+     "points": 7
+    },
+    {
+     "full": "LASK",
+     "name": "LASK",
+     "own": false,
+     "place": 22,
+     "points": 7
+    },
+    {
+     "full": "VfB Stuttgart",
+     "name": "Stuttgart",
+     "own": true,
+     "place": 23,
+     "points": 7
+    },
+    {
+     "full": "Viking",
+     "name": "Viking",
+     "own": false,
+     "place": 24,
+     "points": 7
+    },
+    {
+     "full": "SSC Napoli",
+     "name": "SSC Napoli",
+     "own": false,
+     "place": 25,
+     "points": 7
+    },
+    {
+     "full": "RB Leipzig",
+     "name": "Leipzig",
+     "own": false,
+     "place": 26,
+     "points": 7
+    },
+    {
+     "full": "Lille OSC",
+     "name": "Lille",
+     "own": false,
+     "place": 27,
+     "points": 7
+    },
+    {
+     "full": "FK Bodö/Glimt",
+     "name": "Bodö/Glimt",
+     "own": false,
+     "place": 28,
+     "points": 7
+    },
+    {
+     "full": "AS Rom",
+     "name": "AS Rom",
+     "own": false,
+     "place": 29,
+     "points": 6
+    },
+    {
+     "full": "RC Lens",
+     "name": "Lens",
+     "own": false,
+     "place": 30,
+     "points": 6
+    },
+    {
+     "full": "PSV Eindhoven",
+     "name": "PSV",
+     "own": false,
+     "place": 31,
+     "points": 5
+    },
+    {
+     "full": "Slavia Prag",
+     "name": "Slavia Prag",
+     "own": false,
+     "place": 32,
+     "points": 4
+    },
+    {
+     "full": "AEK Athen",
+     "name": "AEK Athen",
+     "own": false,
+     "place": 33,
+     "points": 4
+    },
+    {
+     "full": "Feyenoord Rotterdam",
+     "name": "Feyenoord",
+     "own": false,
+     "place": 34,
+     "points": 3
+    },
+    {
+     "full": "Sabah",
+     "name": "Sabah",
+     "own": false,
+     "place": 35,
+     "points": 3
+    },
+    {
+     "full": "Slovan Bratislava",
+     "name": "Bratislava",
+     "own": false,
+     "place": 36,
+     "points": 0
+    }
+   ]
+  }
+ },
+ "now": "2027-01-01T02:06:00.608427Z",
+ "settings": {
+  "league": "ucl",
+  "team": "Stuttgart"
+ },
+ "time_zone": "Europe/Berlin"
+}

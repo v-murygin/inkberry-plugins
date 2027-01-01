@@ -1,0 +1,19 @@
+{
+  "name": "Palabra en inglés del día",
+  "about": "Una palabra en inglés para cada día, con su significado en inglés.",
+  "title": "Palabra del día",
+  "refresh": "Actualizar",
+  "kind": {
+    "adj": "adjetivo",
+    "adv": "adverbio",
+    "conj": "conjunción",
+    "interj": "interjección",
+    "n": "sustantivo",
+    "phrase": "locución",
+    "prep": "preposición",
+    "pron": "pronombre",
+    "proper_n": "nombre propio",
+    "proverb": "refrán",
+    "v": "verbo"
+  }
+}

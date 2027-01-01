@@ -1,0 +1,33 @@
+{
+  "name": "Cours des cryptomonnaies",
+  "about": "Ce que valent le Bitcoin et d’autres cryptomonnaies, avec la variation sur un jour et la courbe de la semaine.",
+  "another": "Autres cryptos",
+  "refresh": "Actualiser",
+  "day": "en 24 heures",
+  "unknown": "introuvable",
+  "label": {
+    "coins": "Cryptos, jusqu’à 6 noms séparés par des virgules",
+    "currency": "Devise"
+  },
+  "currency": {
+    "eur": "Euro",
+    "usd": "Dollar américain",
+    "gbp": "Livre sterling",
+    "chf": "Franc suisse",
+    "jpy": "Yen japonais",
+    "cny": "Yuan chinois",
+    "inr": "Roupie indienne",
+    "cad": "Dollar canadien",
+    "aud": "Dollar australien",
+    "brl": "Réal brésilien",
+    "mxn": "Peso mexicain",
+    "pln": "Zloty polonais",
+    "czk": "Couronne tchèque",
+    "sek": "Couronne suédoise",
+    "nok": "Couronne norvégienne",
+    "dkk": "Couronne danoise",
+    "try": "Livre turque",
+    "rub": "Rouble russe",
+    "uah": "Hryvnia ukrainienne"
+  }
+}

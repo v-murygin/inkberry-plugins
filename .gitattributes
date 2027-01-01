@@ -1,0 +1,6 @@
+# GitHub packs the whole repository for whoever installs a plugin. A board needs only the plugins.
+/.github export-ignore
+/docs export-ignore
+/skills export-ignore
+/tools export-ignore
+/plugins/*/picture.png export-ignore

@@ -1,0 +1,17 @@
+{
+  "name": "Mond",
+  "about": "Der Mond, wie er heute aussieht, der Name seiner Phase und wann wieder Vollmond und Neumond ist.",
+  "phase": {
+    "new": "Neumond",
+    "waxing_crescent": "Zunehmende Sichel",
+    "first_quarter": "Erstes Viertel",
+    "waxing_gibbous": "Zunehmender Mond",
+    "full": "Vollmond",
+    "waning_gibbous": "Abnehmender Mond",
+    "last_quarter": "Letztes Viertel",
+    "waning_crescent": "Abnehmende Sichel"
+  },
+  "lit": "{{n}}% beleuchtet",
+  "in_one": "morgen",
+  "in_other": "in {{count}} Tagen"
+}

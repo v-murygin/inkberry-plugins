@@ -1,0 +1,27 @@
+id = "space"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "photos"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["science.nasa.gov", "assets.science.nasa.gov"]
+
+[credit]
+name = "NASA, Astronomy Picture of the Day"
+url = "https://science.nasa.gov/apod/"
+
+[[sources]]
+name = "apod"
+load = "load.js"
+every = "6h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

@@ -1,0 +1,14 @@
+{
+  "name": "Rocket launches",
+  "about": "The next launch of a rocket into space, and those after it.",
+  "another": "Other launches",
+  "next": "Next launch",
+  "views": { "next": "Next launch", "list": "Launches" },
+  "refresh": "Refresh",
+  "confirmed": "confirmed",
+  "planned": "planned",
+  "today": "today",
+  "tomorrow": "tomorrow",
+  "in_one": "in {{count}} day",
+  "in_other": "in {{count}} days"
+}

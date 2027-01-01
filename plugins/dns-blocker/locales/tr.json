@@ -1,0 +1,19 @@
+{
+  "name": "DNS engelleyici",
+  "about": "Pi-hole veya AdGuard Home’unuzun son 24 saatte ne kadarını engellediği, bir grafikle.",
+  "another": "Başka bir DNS engelleyici",
+  "day": "son 24 saat",
+  "share": "oranında istek engellendi",
+  "blocked": "Engellenen",
+  "requests": "İstekler",
+  "off": "Engelleme kapalı",
+  "summary": "{{total}} istekten {{blocked}} tanesi",
+  "refresh": "Yenile",
+  "service": { "pi-hole": "Pi-hole", "adguard": "AdGuard Home" },
+  "label": {
+    "service": "Hangisini kullanıyorsunuz",
+    "address": "Adres, örneğin http://192.168.1.5 veya http://pi-hole.local",
+    "user": "Kullanıcı adı, yalnızca AdGuard Home için",
+    "password": "Parola veya Pi-hole uygulama parolası"
+  }
+}

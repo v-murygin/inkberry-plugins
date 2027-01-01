@@ -1,0 +1,15 @@
+{
+  "name": "GitHub贡献",
+  "about": "过去一年的GitHub贡献格子图，附总数和连续贡献天数。",
+  "another": "另一位GitHub用户",
+  "label": {
+    "token": "GitHub访问令牌，无需任何额外权限",
+    "user": "GitHub用户名，留空表示你自己"
+  },
+  "refresh": "刷新",
+  "total_other": "过去一年的贡献",
+  "streak": "连续",
+  "longest": "最长",
+  "today": "今天",
+  "days_other": "{{count}}天"
+}

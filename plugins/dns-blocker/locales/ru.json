@@ -1,0 +1,19 @@
+{
+  "name": "Блокировщик DNS",
+  "about": "Сколько заблокировал ваш Pi-hole или AdGuard Home за последние 24 часа, с графиком.",
+  "another": "Другой блокировщик DNS",
+  "day": "за 24 часа",
+  "share": "запросов заблокировано",
+  "blocked": "Блокировки",
+  "requests": "Запросы",
+  "off": "Блокировка выключена",
+  "summary": "{{blocked}} из {{total}} запросов",
+  "refresh": "Обновить",
+  "service": { "pi-hole": "Pi-hole", "adguard": "AdGuard Home" },
+  "label": {
+    "service": "Что у вас стоит",
+    "address": "Адрес, например http://192.168.1.5 или http://pi-hole.local",
+    "user": "Имя пользователя, только для AdGuard Home",
+    "password": "Пароль или пароль приложения Pi-hole"
+  }
+}

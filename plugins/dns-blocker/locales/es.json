@@ -1,0 +1,19 @@
+{
+  "name": "Bloqueador DNS",
+  "about": "Cuánto ha bloqueado tu Pi-hole o AdGuard Home en las últimas 24 horas, con un gráfico.",
+  "another": "Otro bloqueador DNS",
+  "day": "últimas 24 horas",
+  "share": "de consultas bloqueadas",
+  "blocked": "Bloqueadas",
+  "requests": "Consultas",
+  "off": "Bloqueo desactivado",
+  "summary": "{{blocked}} de {{total}} consultas",
+  "refresh": "Actualizar",
+  "service": { "pi-hole": "Pi-hole", "adguard": "AdGuard Home" },
+  "label": {
+    "service": "Cuál tienes",
+    "address": "Dirección, como http://192.168.1.5 o http://pi-hole.local",
+    "user": "Nombre de usuario, solo para AdGuard Home",
+    "password": "Contraseña, o una contraseña de aplicación de Pi-hole"
+  }
+}

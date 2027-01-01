@@ -1,0 +1,91 @@
+{#- The grid of a year: a column for each week, a square for each day, the larger the more was done. The days of the present streak have the colour of what matters now.
+    Upright the year stands in two halves. -#}
+{%- set year = data.year -%}
+{%- if year -%}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set start = year.first|days_until -%}
+{%- set total = year.total|number(0) -%}
+{%- set levels = year.levels|list -%}
+{#- Empty places before the first day, so that a column begins with the first day of the week here. -#}
+{%- set lead = ((start - month(0).weeks[0][0]|days_until) % 7 + 7) % 7 -%}
+{%- set weeks = (lead + levels|length + 6) // 7 -%}
+{%- set half = (weeks + 1) // 2 if is_portrait else weeks -%}
+{%- set streak_to = levels|length - (0 if year.today else 1) -%}
+{%- set streak_from = streak_to - year.streak -%}
+
+{%- macro grid(from, to) -%}
+<div class="grid">
+  {%- for w in range(from, to) %}
+  <div class="week">
+    {%- for i in range(w * 7 - lead, w * 7 - lead + 7) %}{% if i < 0 or i >= levels|length %}<i></i>{% else %}<i class="l{{ levels[i] }}{{ " run" if i >= streak_from and i < streak_to }}"></i>{% endif %}{% endfor %}
+  </div>
+  {%- endfor %}
+</div>
+<div class="days"><b>{{ day(start + [from * 7 - lead, 0]|max)|date("day_month") }}</b><b>{{ day(start + [to * 7 - lead, levels|length]|min - 1)|date("day_month") }}</b></div>
+{%- endmacro -%}
+
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header span { max-width: 48rem; overflow: hidden; text-overflow: ellipsis; line-height: 1.3; }
+.top { flex: none; display: flex; align-items: center; column-gap: 4rem; margin: 2rem var(--side) .8rem; }
+.total { flex: 1; min-width: 0; }
+.number { margin: 0; text-fit: shrink; }
+.headline { margin: 2.2rem 0 0; white-space: nowrap; text-fit: shrink; }
+.counts { flex: none; width: 27rem; }
+.counts div { display: flex; align-items: center; justify-content: space-between; column-gap: 1rem; height: 6.2rem; font-size: {{ "3rem" if theme == "board" else "2.2rem" }}; white-space: nowrap; }
+.counts div + div { border-top: .2rem solid var(--ink); }
+.counts b { font-size: {{ "5rem" if theme == "board" else "3.4rem" }}; }
+.sheet { --cell: 1.4rem; align-items: center; justify-content: center; }
+.grid { display: flex; }
+.week { width: var(--cell); }
+.week i { display: flex; align-items: center; justify-content: center; height: var(--cell); }
+.week i::before { content: ""; background: var(--ink); }
+.week .l0::before { width: .2rem; height: .2rem; }
+.week .l1::before { width: .6rem; height: .6rem; }
+.week .l2::before { width: .8rem; height: .8rem; }
+.week .l3::before { width: 1rem; height: 1rem; }
+.week .l4::before { width: 1.2rem; height: 1.2rem; }
+.week .run::before { background: var(--mark); }
+.days { align-self: stretch; display: flex; justify-content: space-between; margin: .9rem var(--side) 0; font-size: {{ "2.4rem" if theme == "board" else "1.9rem" }}; }
+{% if is_portrait %}
+.header span { max-width: 28rem; }
+.top { display: block; }
+.counts { width: auto; margin-top: 2rem; }
+.counts div { height: 5rem; }
+.sheet { --cell: 1.6rem; }
+.week .l4::before { width: 1.4rem; height: 1.4rem; }
+.days + .grid { margin-top: 1.8rem; }
+{% if theme == "board" %}
+.headline { margin-top: 1.8rem; }
+.counts { margin-top: 1.4rem; }
+.counts div { height: 4.8rem; }
+.counts b { font-size: 4.2rem; }
+.days { margin-top: .6rem; }
+.days + .grid { margin-top: 1.4rem; }
+{% endif %}
+{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>GitHub</b><span>{{ year.login }}</span></header>
+<section class="top">
+  <div class="total">
+    <div class="number">{{ total[:-3] ~ " " ~ total[-3:] if year.total >= 10000 else total }}</div>
+    <div class="headline">{{ t("total", count=year.total) }}</div>
+  </div>
+  <div class="counts">
+    <div>{{ t("streak") }}<b>{{ t("days", count=year.streak) }}</b></div>
+    <div>{{ t("longest") }}<b>{{ t("days", count=year.longest) }}</b></div>
+    <div>{{ t("today") }}<b>{{ year.today|number(0) }}</b></div>
+  </div>
+</section>
+<section class="sheet">
+  {{ grid(0, half) }}
+  {%- if is_portrait %}{{ grid(half, weeks) }}{% endif %}
+</section>
+</body>
+</html>
+{%- endif -%}

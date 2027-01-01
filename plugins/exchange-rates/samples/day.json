@@ -1,0 +1,39 @@
+{
+  "now": "2026-12-31T16:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {"base": "eur", "quotes": "USD, GBP, CHF, JPY, PLN"},
+  "data": {
+    "rates": [
+      {"date": "2027-01-02", "base": "EUR", "quote": "AUD", "rate": 1.6361},
+      {"date": "2026-12-31", "base": "EUR", "quote": "BRL", "rate": 6.0418},
+      {"date": "2026-12-31", "base": "EUR", "quote": "BTC", "rate": 2.1752e-05},
+      {"date": "2027-01-02", "base": "EUR", "quote": "CAD", "rate": 1.5292},
+      {"date": "2027-01-02", "base": "EUR", "quote": "CHF", "rate": 0.92158},
+      {"date": "2027-01-02", "base": "EUR", "quote": "CNY", "rate": 7.0693},
+      {"date": "2027-01-02", "base": "EUR", "quote": "CZK", "rate": 24.511},
+      {"date": "2027-01-02", "base": "EUR", "quote": "DKK", "rate": 7.4808},
+      {"date": "2027-01-02", "base": "EUR", "quote": "EUR", "rate": 1.0},
+      {"date": "2027-01-02", "base": "EUR", "quote": "GBP", "rate": 0.83365},
+      {"date": "2027-01-02", "base": "EUR", "quote": "HUF", "rate": 364.08},
+      {"date": "2027-01-02", "base": "EUR", "quote": "IDR", "rate": 19600},
+      {"date": "2026-12-31", "base": "EUR", "quote": "ILS", "rate": 3.5475},
+      {"date": "2027-01-02", "base": "EUR", "quote": "INR", "rate": 99.26},
+      {"date": "2027-01-02", "base": "EUR", "quote": "JPY", "rate": 172.48},
+      {"date": "2027-01-02", "base": "EUR", "quote": "KRW", "rate": 1413.12},
+      {"date": "2026-12-31", "base": "EUR", "quote": "MXN", "rate": 21.207},
+      {"date": "2027-01-02", "base": "EUR", "quote": "NOK", "rate": 10.6139},
+      {"date": "2027-01-02", "base": "EUR", "quote": "NZD", "rate": 1.982},
+      {"date": "2027-01-02", "base": "EUR", "quote": "PLN", "rate": 4.4443},
+      {"date": "2026-12-31", "base": "EUR", "quote": "RON", "rate": 5.3536},
+      {"date": "2027-01-02", "base": "EUR", "quote": "RUB", "rate": 88.45},
+      {"date": "2027-01-02", "base": "EUR", "quote": "SEK", "rate": 11.2314},
+      {"date": "2027-01-02", "base": "EUR", "quote": "SGD", "rate": 1.3809},
+      {"date": "2027-01-02", "base": "EUR", "quote": "THB", "rate": 36.082},
+      {"date": "2027-01-02", "base": "EUR", "quote": "TRY", "rate": 54.917},
+      {"date": "2027-01-02", "base": "EUR", "quote": "UAH", "rate": 48.066},
+      {"date": "2027-01-02", "base": "EUR", "quote": "USD", "rate": 1.0608},
+      {"date": "2027-01-02", "base": "EUR", "quote": "XAU", "rate": 0.00029851},
+      {"date": "2027-01-02", "base": "EUR", "quote": "ZAR", "rate": 19.0426}
+    ]
+  }
+}

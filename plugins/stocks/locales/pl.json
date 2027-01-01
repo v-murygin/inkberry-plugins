@@ -1,0 +1,11 @@
+{
+  "name": "Akcje",
+  "about": "Kursy akcji i funduszy, ze zmianą w ciągu dnia i wykresem z ostatnich tygodni.",
+  "another": "Inne akcje",
+  "refresh": "Odśwież",
+  "unknown": "nie znaleziono",
+  "label": {
+    "symbols": "Symbole, do 8 po przecinku, np. AAPL, SPY",
+    "key": "Darmowy klucz z twelvedata.com"
+  }
+}

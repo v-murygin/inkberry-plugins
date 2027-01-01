@@ -1,0 +1,17 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "service": "pi-hole",
+    "address": "http://192.168.1.5",
+    "user": ""
+  },
+  "data": {
+    "dns": {
+      "total": 0,
+      "blocked": 0,
+      "on": true,
+      "hours": []
+    }
+  }
+}

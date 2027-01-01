@@ -1,0 +1,11 @@
+{
+  "name": "股票",
+  "about": "股票和基金的价格，附当日涨跌和近几周走势线。",
+  "another": "其他股票",
+  "refresh": "刷新",
+  "unknown": "未找到",
+  "label": {
+    "symbols": "代码，最多8个，用逗号分隔，如AAPL, SPY",
+    "key": "twelvedata.com的免费密钥"
+  }
+}

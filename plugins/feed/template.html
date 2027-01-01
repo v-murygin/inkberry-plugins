@@ -1,0 +1,25 @@
+{%- set is_portrait = panel.height > panel.width -%}
+{%- if data.feed.news -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row { flex: 1; max-height: 9rem; }
+.row span { white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+{% if theme == "board" %}.row { font-size: 3rem; } .row span { line-height: 1.2; }{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ data.feed.title }}</b><span>{{ now|date("short") }}</span></header>
+<section class="sheet">
+  {%- for piece in data.feed.news[:9 if is_portrait else 5] %}
+  <div class="row{{ " on" if loop.first }}"><span>{{ piece.title }}</span>
+    {%- if piece.time and not is_portrait %}<em>{{ piece.time|time if piece.time|date("iso") == now|date("iso") else piece.time|date("day_month") }}</em>{% endif -%}
+  </div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

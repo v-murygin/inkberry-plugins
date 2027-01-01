@@ -1,0 +1,39 @@
+{
+  "now": "2026-12-31T16:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {"base": "jpy", "quotes": "uah;aud, GBP idr, XYZ, CZK, KRW, BTC, TRY"},
+  "data": {
+    "rates": [
+      {"date": "2027-01-02", "base": "JPY", "quote": "AUD", "rate": 0.0094861},
+      {"date": "2026-12-31", "base": "JPY", "quote": "BRL", "rate": 0.03503},
+      {"date": "2026-12-31", "base": "JPY", "quote": "BTC", "rate": 1.2612e-07},
+      {"date": "2027-01-02", "base": "JPY", "quote": "CAD", "rate": 0.008866},
+      {"date": "2027-01-02", "base": "JPY", "quote": "CHF", "rate": 0.0053432},
+      {"date": "2027-01-02", "base": "JPY", "quote": "CNY", "rate": 0.040987},
+      {"date": "2027-01-02", "base": "JPY", "quote": "CZK", "rate": 0.14211},
+      {"date": "2027-01-02", "base": "JPY", "quote": "DKK", "rate": 0.043373},
+      {"date": "2027-01-02", "base": "JPY", "quote": "EUR", "rate": 0.0057979},
+      {"date": "2027-01-02", "base": "JPY", "quote": "GBP", "rate": 0.0048334},
+      {"date": "2027-01-02", "base": "JPY", "quote": "HUF", "rate": 2.1109},
+      {"date": "2027-01-02", "base": "JPY", "quote": "IDR", "rate": 113.64},
+      {"date": "2026-12-31", "base": "JPY", "quote": "ILS", "rate": 0.020568},
+      {"date": "2027-01-02", "base": "JPY", "quote": "INR", "rate": 0.57549},
+      {"date": "2027-01-02", "base": "JPY", "quote": "JPY", "rate": 1.0},
+      {"date": "2027-01-02", "base": "JPY", "quote": "KRW", "rate": 8.1931},
+      {"date": "2026-12-31", "base": "JPY", "quote": "MXN", "rate": 0.12295},
+      {"date": "2027-01-02", "base": "JPY", "quote": "NOK", "rate": 0.061538},
+      {"date": "2027-01-02", "base": "JPY", "quote": "NZD", "rate": 0.011492},
+      {"date": "2027-01-02", "base": "JPY", "quote": "PLN", "rate": 0.025768},
+      {"date": "2026-12-31", "base": "JPY", "quote": "RON", "rate": 0.03104},
+      {"date": "2027-01-02", "base": "JPY", "quote": "RUB", "rate": 0.51284},
+      {"date": "2027-01-02", "base": "JPY", "quote": "SEK", "rate": 0.065118},
+      {"date": "2027-01-02", "base": "JPY", "quote": "SGD", "rate": 0.008006},
+      {"date": "2027-01-02", "base": "JPY", "quote": "THB", "rate": 0.2092},
+      {"date": "2027-01-02", "base": "JPY", "quote": "TRY", "rate": 0.3184},
+      {"date": "2027-01-02", "base": "JPY", "quote": "UAH", "rate": 0.27868},
+      {"date": "2027-01-02", "base": "JPY", "quote": "USD", "rate": 0.0061504},
+      {"date": "2027-01-02", "base": "JPY", "quote": "XAU", "rate": 1.7307e-06},
+      {"date": "2027-01-02", "base": "JPY", "quote": "ZAR", "rate": 0.11041}
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+id = "crypto"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "finance"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["api.coinpaprika.com"]
+
+# The terms want exactly these words, with this link.
+[credit]
+name = "Powered by CoinPaprika"
+url = "https://coinpaprika.com"
+
+[[settings]]
+key = "coins"
+label = "t:label.coins"
+type = "text"
+default = "Bitcoin, Ethereum, Solana, XRP"
+
+[[settings]]
+key = "currency"
+label = "t:label.currency"
+type = "choice"
+options = ["eur", "usd", "gbp", "chf", "jpy", "cny", "inr", "cad", "aud", "brl", "mxn", "pln", "czk", "sek", "nok", "dkk", "try", "rub", "uah"]
+default = "usd"
+
+[[sources]]
+name = "crypto"
+load = "load.js"
+every = "1h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

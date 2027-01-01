@@ -1,0 +1,27 @@
+{
+ "now": "2026-12-30T16:58:00Z",
+ "time_zone": "Europe/Berlin",
+ "settings": {
+  "stop": "Alexanderplatz, Berlin",
+  "only": ""
+ },
+ "data": {
+  "board": {
+   "stop": "S+U Alexanderplatz Bhf",
+   "town": "Berlin",
+   "lines": [
+    {
+     "line": "U5",
+     "to": "U Hönow",
+     "times": [
+      {
+       "time": "2026-12-30T16:47:00Z",
+       "cancelled": false,
+       "platform": null
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Tassi di cambio",
+  "about": "Quanto valgono i tuoi soldi in altre valute.",
+  "another": "Altri tassi",
+  "refresh": "Aggiorna",
+  "label": {
+    "base": "La tua valuta",
+    "quotes": "Altre valute, fino a 8 codici come USD, GBP"
+  },
+  "base": {
+    "eur": "Euro",
+    "usd": "Dollaro statunitense",
+    "gbp": "Sterlina britannica",
+    "chf": "Franco svizzero",
+    "jpy": "Yen giapponese",
+    "cny": "Yuan cinese",
+    "inr": "Rupia indiana",
+    "cad": "Dollaro canadese",
+    "aud": "Dollaro australiano",
+    "brl": "Real brasiliano",
+    "mxn": "Peso messicano",
+    "pln": "Zloty polacco",
+    "czk": "Corona ceca",
+    "sek": "Corona svedese",
+    "nok": "Corona norvegese",
+    "dkk": "Corona danese",
+    "try": "Lira turca",
+    "rub": "Rublo russo",
+    "uah": "Grivnia ucraina"
+  }
+}

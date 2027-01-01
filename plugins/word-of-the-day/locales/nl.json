@@ -1,0 +1,19 @@
+{
+  "name": "Engels woord van de dag",
+  "about": "Voor elke dag een Engels woord, met de betekenis in het Engels.",
+  "title": "Woord van de dag",
+  "refresh": "Vernieuwen",
+  "kind": {
+    "adj": "bijvoeglijk naamwoord",
+    "adv": "bijwoord",
+    "conj": "voegwoord",
+    "interj": "tussenwerpsel",
+    "n": "zelfstandig naamwoord",
+    "phrase": "uitdrukking",
+    "prep": "voorzetsel",
+    "pron": "voornaamwoord",
+    "proper_n": "eigennaam",
+    "proverb": "spreekwoord",
+    "v": "werkwoord"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Aandelen",
+  "about": "Koersen van aandelen en fondsen, met de verandering in een dag en de lijn van de laatste weken.",
+  "another": "Andere aandelen",
+  "refresh": "Vernieuwen",
+  "unknown": "niet gevonden",
+  "label": {
+    "symbols": "Symbolen, tot 8 met komma’s, zoals AAPL, SPY",
+    "key": "Gratis sleutel van twelvedata.com"
+  }
+}

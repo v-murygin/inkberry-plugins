@@ -1,0 +1,16 @@
+{
+  "name": "Immich照片",
+  "about": "来自你自己的Immich的照片：某个相册、收藏或全部照片，附日期和地点。",
+  "another": "另一个相册",
+  "label": {
+    "address": "Immich地址，例如http://192.168.1.20:2283",
+    "key": "API密钥，在Immich账户设置中创建",
+    "album": "相册名称（可不填）",
+    "photos": "未指定相册时",
+    "every": "更换照片",
+    "caption": "显示日期和地点"
+  },
+  "photos": { "favourites": "我的收藏", "all": "我的全部照片" },
+  "every": { "hour": "每小时", "day": "每天一次" },
+  "next": "下一张"
+}

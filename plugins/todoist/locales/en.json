@@ -1,0 +1,15 @@
+{
+  "name": "Tasks for Todoist",
+  "about": "Your tasks for today from Todoist. Not created by, affiliated with, or supported by Todoist.",
+  "another": "Other tasks for Todoist",
+  "open_one": "{{count}} task",
+  "open_other": "{{count}} tasks",
+  "today": "Today",
+  "overdue": "Overdue",
+  "all_done": "All done",
+  "refresh": "Refresh",
+  "label": {
+    "token": "API token, from the settings of Todoist under Integrations, Developer",
+    "filter": "Filter of Todoist, such as today | overdue, or #Work for a project"
+  }
+}

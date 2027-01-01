@@ -1,0 +1,32 @@
+{
+  "name": "Prix de l’électricité",
+  "about": "Le prix de l’électricité en bourse heure par heure, aujourd’hui et demain, avec les heures les moins chères.",
+  "another": "Autre zone de prix",
+  "refresh": "Actualiser",
+  "unit": "ct/kWh",
+  "today": "Aujourd’hui",
+  "tomorrow": "Demain",
+  "cheapest": "3 heures les moins chères",
+  "label": {
+    "zone": "Zone de prix",
+    "surcharge": "Supplément en ct/kWh, hors taxe",
+    "tax": "Taxe en %"
+  },
+  "zone": {
+    "at": "Autriche",
+    "be": "Belgique",
+    "ch": "Suisse",
+    "cz": "Tchéquie",
+    "de-lu": "Allemagne et Luxembourg",
+    "dk1": "Danemark, ouest (DK1)",
+    "dk2": "Danemark, est (DK2)",
+    "fr": "France",
+    "hu": "Hongrie",
+    "it-north": "Italie, nord",
+    "nl": "Pays-Bas",
+    "no2": "Norvège, sud-ouest (NO2)",
+    "pl": "Pologne",
+    "se4": "Suède, sud (SE4)",
+    "si": "Slovénie"
+  }
+}

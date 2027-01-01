@@ -1,0 +1,16 @@
+{
+  "name": "Progresso do ano",
+  "about": "Quanto do ano, do mês e da semana já passou, e de um período seu, como o ano letivo.",
+  "label": {
+    "title": "Um período seu, como: Ano letivo",
+    "start": "O primeiro dia",
+    "end": "O último dia"
+  },
+  "percent": "{{n}}%",
+  "left_one": "Falta {{count}} dia",
+  "left_many": "Faltam {{count}} de dias",
+  "left_other": "Faltam {{count}} dias",
+  "month": "Mês",
+  "week": "Semana",
+  "own": "Meu período"
+}

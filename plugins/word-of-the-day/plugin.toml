@@ -1,0 +1,29 @@
+id = "word-of-the-day"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "entertainment"
+looks = ["calendar", "colour", "board"]
+update = "12h"
+sites = ["en.wiktionary.org"]
+
+[credit]
+name = "Wiktionary, Word of the day"
+url = "https://en.wiktionary.org/wiki/Wiktionary:Word_of_the_day"
+licence = "CC BY-SA 4.0"
+licence_url = "https://creativecommons.org/licenses/by-sa/4.0/"
+
+[[sources]]
+name = "words"
+load = "load.js"
+every = "12h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

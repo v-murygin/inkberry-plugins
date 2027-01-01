@@ -1,0 +1,13 @@
+{
+  "now": "2027-01-04T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": { "address": "https://example.com/feed.xml" },
+  "data": {
+    "feed": {
+      "title": "Allotment club",
+      "news": [
+        { "title": "The water is off until April", "time": null }
+      ]
+    }
+  }
+}

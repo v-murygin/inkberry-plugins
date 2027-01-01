@@ -1,0 +1,12 @@
+{
+  "now": "2027-01-04T07:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": { "address": "http://homeassistant.local:8123", "entities": "sensor.balcony" },
+  "data": {
+    "home": {
+      "states": [
+        { "name": "Balcony", "value": -3.5, "places": 1, "unit": "°C" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+id = "football"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "sport"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+views = ["table", "games"]
+sites = ["api.openligadb.de"]
+
+[credit]
+name = "OpenLigaDB"
+url = "https://www.openligadb.de/"
+licence = "ODbL 1.0"
+licence_url = "https://opendatacommons.org/licenses/odbl/1-0/"
+
+[[settings]]
+key = "league"
+label = "t:label.league"
+type = "choice"
+options = ["bl1", "bl2", "bl3", "ffb1", "dfb", "pl", "ere", "ucl"]
+default = "bl1"
+
+[[settings]]
+key = "team"
+label = "t:label.team"
+type = "text"
+default = ""
+
+[[sources]]
+name = "league"
+load = "load.js"
+every = "3h"
+
+[[action]]
+id = "switch"
+label = "t:views"
+does = "switch-view"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

@@ -1,0 +1,19 @@
+{
+  "name": "Englisches Wort des Tages",
+  "about": "Für jeden Tag ein englisches Wort, mit seiner Bedeutung auf Englisch.",
+  "title": "Wort des Tages",
+  "refresh": "Neu laden",
+  "kind": {
+    "adj": "Adjektiv",
+    "adv": "Adverb",
+    "conj": "Konjunktion",
+    "interj": "Interjektion",
+    "n": "Substantiv",
+    "phrase": "Wendung",
+    "prep": "Präposition",
+    "pron": "Pronomen",
+    "proper_n": "Eigenname",
+    "proverb": "Sprichwort",
+    "v": "Verb"
+  }
+}

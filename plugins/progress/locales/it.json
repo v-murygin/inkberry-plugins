@@ -1,0 +1,16 @@
+{
+  "name": "Avanzamento dell’anno",
+  "about": "Quanto è passato dell’anno, del mese, della settimana e di un periodo tuo, come l’anno scolastico.",
+  "label": {
+    "title": "Un periodo tuo, per esempio: Anno scolastico",
+    "start": "Il suo primo giorno",
+    "end": "Il suo ultimo giorno"
+  },
+  "percent": "{{n}}%",
+  "left_one": "Ancora {{count}} giorno",
+  "left_many": "Ancora {{count}} di giorni",
+  "left_other": "Ancora {{count}} gg",
+  "month": "Mese",
+  "week": "Settimana",
+  "own": "Mio periodo"
+}

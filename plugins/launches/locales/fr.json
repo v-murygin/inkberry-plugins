@@ -1,0 +1,15 @@
+{
+  "name": "Lancements de fusées",
+  "about": "Le prochain lancement d’une fusée vers l’espace, et ceux qui suivent.",
+  "another": "Autres lancements",
+  "next": "Prochain lancement",
+  "views": { "next": "Prochain", "list": "Lancements" },
+  "refresh": "Actualiser",
+  "confirmed": "confirmé",
+  "planned": "prévu",
+  "today": "aujourd’hui",
+  "tomorrow": "demain",
+  "in_one": "dans {{count}} jour",
+  "in_many": "dans {{count}} de jours",
+  "in_other": "dans {{count}} jours"
+}

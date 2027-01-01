@@ -1,0 +1,9 @@
+{
+  "name": "Tirinha do xkcd",
+  "about": "Uma webcomic sobre romance, sarcasmo, matemática e linguagem: a mais nova ou uma antiga a cada dia.",
+  "another": "Um xkcd antigo",
+  "label": { "comic": "Qual tirinha" },
+  "comic": { "newest": "A mais nova", "daily": "Uma antiga a cada dia" },
+  "closer": "Ampliar",
+  "refresh": "Atualizar"
+}

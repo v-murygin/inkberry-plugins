@@ -1,0 +1,21 @@
+{
+  "name": "Aktywność na GitHubie",
+  "about": "Rok twojej aktywności na GitHubie jako siatka, z jej liczbą i serią dni.",
+  "another": "Inna osoba na GitHubie",
+  "label": {
+    "token": "Token z GitHuba, bez dodatkowych uprawnień",
+    "user": "Nazwa na GitHubie, puste dla twojej"
+  },
+  "refresh": "Odśwież",
+  "total_one": "kontrybucja w rok",
+  "total_few": "kontrybucje w rok",
+  "total_many": "kontrybucji w rok",
+  "total_other": "kontrybucji w rok",
+  "streak": "Seria",
+  "longest": "Rekord",
+  "today": "Dziś",
+  "days_one": "{{count}} dzień",
+  "days_few": "{{count}} dni",
+  "days_many": "{{count}} dni",
+  "days_other": "{{count}} dnia"
+}

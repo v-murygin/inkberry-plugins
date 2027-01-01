@@ -1,0 +1,6 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": { "fit": "fill", "title": "Harbour" },
+  "data": { "image": { "picture": "picture:day.jpg" } }
+}

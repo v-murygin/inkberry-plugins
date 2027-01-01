@@ -1,0 +1,86 @@
+{#- The price of this hour in large letters, the cheapest three hours in a row that are still ahead,
+    and a column for each hour of today and, once its prices are known, of tomorrow. -#}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set hours = data.prices.hours or [] -%}
+{%- set current = hours|selectattr("from", "le", now)|selectattr("to", "gt", now)|first -%}
+{%- if current -%}
+{%- set ns = namespace(days=[], own=[], best=none, price=0) -%}
+{%- for name in ["today", "tomorrow"] -%}
+  {%- set date = day(loop.index0) -%}
+  {%- set ns.own = [] -%}{%- set ns.best = none -%}
+  {%- for hour in hours if hour.from|date("iso") == date -%}{%- set ns.own = ns.own + [hour] -%}{%- endfor -%}
+  {%- set ahead = ns.own|selectattr("to", "gt", now)|list -%}
+  {%- for n in range([ahead|length - 2, 0]|max) -%}
+    {%- set price = ahead[n].price + ahead[n + 1].price + ahead[n + 2].price -%}
+    {%- if ns.best is none or price < ns.price -%}{%- set ns.price = price -%}{%- set ns.best = {"from": ahead[n].from, "to": ahead[n + 2].to} -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if ns.own -%}{%- set ns.days = ns.days + [{"name": name, "hours": ns.own, "best": ns.best}] -%}{%- endif -%}
+{%- endfor -%}
+{%- set prices = hours|map(attribute="price")|list -%}
+{%- set low = [prices|min, 0]|min -%}
+{%- set span = [[prices|max, 0]|max - low, 0.01]|max -%}
+{%- set zero = -low / span * 100 -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.now { flex: none; display: flex; justify-content: space-between; column-gap: 3rem; margin-right: var(--side); {% if is_portrait %}flex-direction: column;{% endif %} }
+.price { {% if not is_portrait %}flex: 1; min-width: 0;{% endif %} display: flex; align-items: baseline; white-space: nowrap; }
+.price .number { flex: 0 1 auto; min-width: 0; margin-right: 1.4rem; text-fit: shrink; }
+.price span { flex: none; font-size: 2.6rem; }
+.best { flex: none; margin: {{ "2.6rem 0 0 var(--side)" if is_portrait else "2.2rem 0 0" }}; font-size: 2.6rem; line-height: 1.3; white-space: nowrap; }
+.best div { display: flex; align-items: baseline; justify-content: space-between; column-gap: 1.6rem; }
+.best b { font-size: {{ 3.4 if panel.clock == 12 else 4 }}rem; font-weight: 700; }
+.best i { background: currentColor; }
+.strip { background: var(--ink); }
+.best i { align-self: center; width: 3rem; height: .9rem; }
+.best div:first-child { justify-content: flex-start; }
+.sheet { flex: 1; min-height: 0; display: flex; flex-direction: {{ "column" if is_portrait else "row" }}; column-gap: 3rem; row-gap: 1rem; }
+.day { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; margin: 1rem var(--side) .6rem; }
+{% if not is_portrait %}.day + .day { margin-left: 0; } .day:not(:last-child) { margin-right: 0; }{% endif %}
+.what { flex: none; display: flex; justify-content: space-between; font-size: 2.4rem; white-space: nowrap; }
+.what b { font-weight: 700; }
+.bars { flex: 1; min-height: 0; margin-top: 2.2rem; display: flex; }
+.bars > div { position: relative; flex: 1; }
+.bars i { position: absolute; left: 12%; right: 12%; background: var(--ink); }
+.bars u { position: absolute; left: 0; right: 0; bottom: {{ zero }}%; height: .2rem; background: var(--ink); }
+.bars svg { position: absolute; left: 50%; margin-left: -1rem; width: 2rem; height: 1.5rem; }
+.strips { flex: none; height: .9rem; margin-top: .4rem; display: flex; }
+.strips div { flex: 1; }
+.hours { flex: none; position: relative; height: 2.6rem; font-size: 2rem; }
+.hours span { position: absolute; top: .4rem; white-space: nowrap; }
+</style>
+</head>
+<body>
+<header class="header"><b>{{ title }}</b><span>{{ now|date("day_month" if is_portrait else "short") }}</span></header>
+<div class="now">
+  <div class="price"><div class="number">{{ current.price|number(1) }}</div><span>{{ t("unit") }}</span></div>
+  <div class="best"><div><i></i><span>{{ t("cheapest") }}</span></div>
+    {%- for its in ns.days if its.best %}<div><span>{{ t(its.name) }}</span><b>{{ its.best.from|time }}–{{ its.best.to|time }}</b></div>{% endfor -%}
+  </div>
+</div>
+<section class="sheet">
+  {%- for its in ns.days %}
+  {%- set count = its.hours|length %}
+  {%- set own = its.hours|map(attribute="price")|list %}
+  <div class="day">
+    <div class="what"><b>{{ t(its.name) }}</b><span>{{ own|min|number(1) }} … {{ own|max|number(1) }}</span></div>
+    <div class="bars">
+      {%- for hour in its.hours %}
+      {%- set high = hour.price|abs / span * 100 %}
+      {%- set is_now = hour.from == current.from %}
+      <div><i style="bottom: {{ zero if hour.price >= 0 else zero - high }}%; height: {{ high }}%;{% if is_now %} background: var(--mark);{% endif %}"></i><u></u>
+        {%- if is_now %}<svg viewBox="0 0 20 15" style="bottom: {{ zero + (high if hour.price >= 0 else 0) }}%"><path d="M0 0h20L10 13z" fill="currentColor"/></svg>{% endif -%}
+      </div>
+      {%- endfor %}
+    </div>
+    <div class="strips">{% for hour in its.hours %}<div{% if its.best and hour.from >= its.best.from and hour.from < its.best.to %} class="strip"{% endif %}></div>{% endfor %}</div>
+    <div class="hours">{% for hour in its.hours %}{% if loop.index0 % 6 == 0 and count - loop.index0 > 3 %}<span style="left: {{ loop.index0 * 100 / count }}%">{{ hour.from|time }}</span>{% endif %}{% endfor %}</div>
+  </div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

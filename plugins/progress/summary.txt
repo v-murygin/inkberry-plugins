@@ -1,0 +1,5 @@
+{%- set year = day(0)[:4] -%}
+{%- set gone = 0 - (year ~ "-01-01")|days_until -%}
+{%- set left = (year ~ "-12-31")|days_until + 1 -%}
+{{ t("percent", n=gone * 100 // (gone + left)) }}
+{{ t("left", count=left) }}

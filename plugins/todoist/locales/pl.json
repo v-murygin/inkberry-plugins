@@ -1,0 +1,17 @@
+{
+  "name": "Zadania dla Todoist",
+  "about": "Twoje zadania na dziś z Todoist. Wtyczka nie została stworzona przez Todoist, nie jest z nim powiązana ani przez niego wspierana.",
+  "another": "Inne zadania dla Todoist",
+  "open_one": "{{count}} zadanie",
+  "open_few": "{{count}} zadania",
+  "open_many": "{{count}} zadań",
+  "open_other": "{{count}} zadania",
+  "today": "Dziś",
+  "overdue": "Zaległe",
+  "all_done": "Wszystko zrobione",
+  "refresh": "Odśwież",
+  "label": {
+    "token": "Token API, z ustawień Todoist: Integracje, Dla deweloperów",
+    "filter": "Filtr Todoist, np. today | overdue, albo #Work dla projektu"
+  }
+}

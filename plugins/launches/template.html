@@ -1,0 +1,58 @@
+{#- Two views: `next` shows the next launch in large letters, `list` shows several in rows.
+    Only launches whose day is known (precision 0 to 5) and that are still to come. From precision 3 on there is no time, only a day. -#}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set ns = namespace(list=[]) -%}
+{%- for l in data.launches.results or [] -%}
+  {%- if l.net and l.net >= now and l.net_precision and l.net_precision.id <= 5 -%}
+    {%- set ns.list = ns.list + [l] -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if ns.list -%}
+{%- set top = ns.list[0] -%}
+{%- set has_time = top.net_precision.id <= 2 -%}
+{%- set top_day = top.net|date("iso") if has_time else top.net[:10] -%}
+{%- set days = top_day|days_until -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.what { flex: none; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 4 if is_portrait else 2 }}; overflow: hidden; overflow-wrap: anywhere; }
+/* Chinese signs and accents stand higher than digits, and letters such as J and д hang lower: keep both away from the next line. */
+.number { margin-top: .22em; white-space: nowrap; text-fit: shrink; }
+.what { margin-top: 2.2rem; }
+{% if view == "list" or is_portrait %}.row { flex: 1; max-height: 9rem; }{% else %}.row { height: 4.6rem; }{% endif %}
+</style>
+</head>
+<body>
+{%- if view == "list" %}
+<header class="header"><b>{{ t("views.list") }}</b><span>{{ now|date("short") }}</span></header>
+<section class="sheet">
+  {%- for l in ns.list[:9 if is_portrait else 7] %}
+  {%- set timed = l.net_precision.id <= 2 %}
+  <div class="row{{ " on" if loop.first }}"><b>{{ (l.net if timed else l.net[:10])|date("day_month") }}</b><span>{{ l.mission.name if l.mission else l.name }}</span>
+    {%- if timed and not is_portrait %}<em>{{ l.net|time }}</em>{% endif -%}
+  </div>
+  {%- endfor %}
+</section>
+{%- else %}
+<header class="header"><b>{{ t("next") }}</b><span>{% if not is_portrait %}{{ t("confirmed") if top.status and top.status.id == 1 else t("planned") }}{% endif %}</span></header>
+<div class="number">{{ top_day|date("day_month") }}</div>
+<div class="headline what">{{ top.rocket.configuration.name if top.rocket and top.rocket.configuration else top.name }}{% if top.rocket and top.mission %}: {{ top.mission.name }}{% endif %}</div>
+<section class="sheet">
+  <div class="row on">{% if has_time %}<b>{{ top.net|time }}</b>{% endif %}<span>
+    {%- if days == 0 %}{{ t("today") }}{% elif days == 1 %}{{ t("tomorrow") }}{% else %}{{ t("in", count=days) }}{% endif -%}
+  </span></div>
+  {%- if top.pad and top.pad.location %}
+  <div class="row"><span>{{ top.pad.location.name }}</span></div>
+  {%- endif %}
+  {%- if is_portrait %}
+  {%- for l in ns.list[1:5] %}
+  <div class="row"><b>{{ (l.net if l.net_precision.id <= 2 else l.net[:10])|date("day_month") }}</b><span>{{ l.mission.name if l.mission else l.name }}</span></div>
+  {%- endfor %}
+  {%- endif %}
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

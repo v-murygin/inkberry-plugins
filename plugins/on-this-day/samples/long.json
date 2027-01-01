@@ -1,0 +1,31 @@
+{
+  "now": "2026-12-31T09:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "data": {
+    "history": {
+      "language": "de",
+      "days": [
+        {
+          "date": "2026-12-31",
+          "events": [
+            {
+              "year": 1926,
+              "age": 100,
+              "text": "Die Stummfilm-Komödie Der General mit Buster Keaton in der Hauptrolle wird in Tokio uraufgeführt."
+            },
+            {
+              "year": 1751,
+              "age": 275,
+              "text": "In Romeno kommt Johann Baptist Lampi zur Welt; er wird als Porträtmaler hauptsächlich in Wien, Warschau und Petersburg tätig sein."
+            },
+            {
+              "year": 1951,
+              "age": 75,
+              "text": "Der Frachtdampfer Irene Oldendorff sinkt in der Emsmündung, wobei alle 22 Besatzungsmitglieder und ein Lotse ums Leben kommen."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

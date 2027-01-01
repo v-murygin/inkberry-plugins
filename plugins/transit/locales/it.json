@@ -1,0 +1,10 @@
+{
+  "name": "Trasporto pubblico",
+  "about": "I prossimi treni, autobus e tram da una fermata, in molti paesi.",
+  "another": "Un’altra fermata",
+  "stop": "Fermata e città",
+  "only": "Solo queste linee o direzioni, per esempio: U5, Pankow",
+  "refresh": "Aggiorna",
+  "platform": "Binario {{name}}",
+  "views": { "next": "Prossima partenza", "lines": "Linee" }
+}

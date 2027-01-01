@@ -1,0 +1,39 @@
+id = "todoist"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "work"
+looks = ["calendar", "colour", "board"]
+update = "15m"
+sites = ["api.todoist.com"]
+
+[credit]
+name = "Todoist"
+url = "https://www.todoist.com/"
+
+[[settings]]
+key = "token"
+type = "secret"
+label = "t:label.token"
+
+[[settings]]
+key = "filter"
+type = "text"
+default = "today | overdue"
+label = "t:label.filter"
+
+[[sources]]
+name = "todo"
+load = "load.js"
+every = "15m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

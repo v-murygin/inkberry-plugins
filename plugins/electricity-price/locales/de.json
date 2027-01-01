@@ -1,0 +1,32 @@
+{
+  "name": "Strompreis",
+  "about": "Der Börsenstrompreis Stunde für Stunde, heute und morgen, mit den günstigsten Stunden.",
+  "another": "Andere Preiszone",
+  "refresh": "Neu laden",
+  "unit": "ct/kWh",
+  "today": "Heute",
+  "tomorrow": "Morgen",
+  "cheapest": "Günstigste drei Stunden",
+  "label": {
+    "zone": "Preiszone",
+    "surcharge": "Aufschlag in ct/kWh, vor Steuern",
+    "tax": "Steuer in %"
+  },
+  "zone": {
+    "at": "Österreich",
+    "be": "Belgien",
+    "ch": "Schweiz",
+    "cz": "Tschechien",
+    "de-lu": "Deutschland und Luxemburg",
+    "dk1": "Dänemark, West (DK1)",
+    "dk2": "Dänemark, Ost (DK2)",
+    "fr": "Frankreich",
+    "hu": "Ungarn",
+    "it-north": "Italien, Nord",
+    "nl": "Niederlande",
+    "no2": "Norwegen, Südwest (NO2)",
+    "pl": "Polen",
+    "se4": "Schweden, Süd (SE4)",
+    "si": "Slowenien"
+  }
+}

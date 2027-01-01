@@ -1,0 +1,81 @@
+{#- The first currency that the user named is the main fact, up to seven others are rows.
+    A code that the service does not know stays in its row with a dash, so that the user sees the mistake. -#}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set base = settings.base|upper|replace("İ", "I") -%}
+{%- set known = ["EUR", "USD", "GBP", "CHF", "JPY", "CNY", "INR", "CAD", "AUD", "BRL", "MXN", "PLN", "CZK", "SEK", "NOK", "DKK", "TRY", "RUB", "UAH"] -%}
+{%- set ns = namespace(list=[], codes=[]) -%}
+{%- for part in settings.quotes|replace(";", ",")|replace(" ", ",")|upper|replace("İ", "I")|split(",") -%}
+  {%- set code = part|trim -%}
+  {%- if code and code != base and code not in ns.codes and ns.codes|length < 8 -%}
+    {%- set ns.codes = ns.codes + [code] -%}
+    {%- set found = data.rates|default([])|selectattr("quote", "eq", code)|first -%}
+    {%- set ns.list = ns.list + [{"code": code, "rate": found.rate if found else none, "date": found.date if found else none}] -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- set first = ns.list|selectattr("rate")|first -%}
+{%- if first -%}
+{#- One yen or rouble is next to nothing in most other currencies: then the page speaks of a hundred. -#}
+{%- set dollar = data.rates|selectattr("quote", "eq", "USD")|first -%}
+{%- set amount = 100 if dollar and dollar.rate < 0.06 else 1 -%}
+{%- macro price(rate) -%}
+  {%- set x = rate * amount -%}
+  {%- set text = x|number(0 if x >= 1000 else 2 if x >= 10 else 3 if x >= 0.1 else 5 if x >= 0.01 else 7) -%}
+  {{ text[:-3] ~ " " ~ text[-3:] if x >= 10000 else text }}
+{%- endmacro -%}
+{%- macro called(code) %}{{ t("base." ~ code|lower|replace("ı", "i")) if code in known }}{% endmacro -%}
+{%- set others = ns.list|rejectattr("code", "eq", first.code)|list -%}
+{#- The service can be a day ahead of the panel. -#}
+{%- set today = now|date("iso") -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.main { flex: none; display: flex; align-items: center; column-gap: 3rem; margin: 2rem var(--side) 1.4rem; }
+.main .number { flex: 0 1 auto; min-width: 0; margin: 0; font-size: 14rem; text-fit: shrink; }
+.what { flex: 1 0 auto; max-width: 30rem; }
+.what b { display: block; font-size: 6rem; }
+.what div { margin-top: .8rem; font-size: 3.4rem; line-height: 1.15; }
+.sheet { min-height: 0; margin-top: 1rem; }
+.row { flex: 1; max-height: 9rem; font-size: 3.2rem; }
+.row b { font-size: 3.8rem; font-variant-numeric: tabular-nums; }
+.row b:first-child { min-width: 9rem; }
+{% if theme == "board" %}.row { font-size: 3.8rem; } .row b { font-size: 4.6rem; } .what b { font-size: 7rem; } .what div { font-size: 4.4rem; }{% endif %}
+{% if is_portrait %}
+.main { display: block; }
+.what { max-width: none; margin-top: 3rem; }
+.what b { font-size: 5rem; }
+.row { max-height: 12rem; }
+.row span small { display: block; font-size: 2rem; line-height: 1.3; overflow: hidden; text-overflow: ellipsis; }
+.row span b { display: block; }
+{% if theme == "board" %}.row span small { font-size: 2.8rem; }{% endif %}
+{% elif others|length > 4 %}
+.sheet { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(0, 1fr); }
+.row { height: auto; max-height: none; }
+{% endif %}
+{% if not others %}
+.main { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; row-gap: 4rem; }
+.main .number { flex: none; max-width: 100%; font-size: 21rem; }
+.what { flex: none; margin: 0; }
+{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ amount }} {{ base }}{% if base in known and not is_portrait %} · {{ called(base) }}{% endif %}</b><span>{{ (today if first.date > today else first.date)|date("short") }}</span></header>
+<div class="main">
+  <div class="number">{{ price(first.rate) }}</div>
+  <div class="what"><b>{{ first.code }}</b>{% if first.code in known %}<div>{{ called(first.code) }}</div>{% endif %}</div>
+</div>
+{%- if others %}
+<section class="sheet">
+  {%- for one in others %}
+  <div class="row">
+    {%- if is_portrait %}<span><b>{{ one.code }}</b>{% if one.code in known and others|length <= 5 %}<small>{{ called(one.code) }}</small>{% endif %}</span>
+    {%- else %}<b>{{ one.code }}</b><span>{% if others|length <= 4 %}{{ called(one.code) }}{% endif %}</span>
+    {%- endif %}<b>{{ price(one.rate) if one.rate else "–" }}</b></div>
+  {%- endfor %}
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

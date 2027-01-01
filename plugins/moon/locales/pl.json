@@ -1,0 +1,19 @@
+{
+  "name": "Księżyc",
+  "about": "Księżyc, jak wygląda dzisiaj, nazwa jego fazy oraz kiedy znów będzie pełnia i nów.",
+  "phase": {
+    "new": "Nów",
+    "waxing_crescent": "Przybywający sierp",
+    "first_quarter": "Pierwsza kwadra",
+    "waxing_gibbous": "Przybywający Księżyc",
+    "full": "Pełnia",
+    "waning_gibbous": "Ubywający Księżyc",
+    "last_quarter": "Ostatnia kwadra",
+    "waning_crescent": "Ubywający sierp"
+  },
+  "lit": "Oświetlony w {{n}}%",
+  "in_one": "jutro",
+  "in_few": "za {{count}} dni",
+  "in_many": "za {{count}} dni",
+  "in_other": "za {{count}} dnia"
+}

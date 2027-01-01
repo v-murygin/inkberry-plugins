@@ -1,0 +1,18 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "album": "",
+    "photos": "all",
+    "every": "day",
+    "caption": false
+  },
+  "data": {
+    "hour": null,
+    "day": {
+      "width": 2048,
+      "height": 1536,
+      "picture": "picture:day.jpg"
+    }
+  }
+}

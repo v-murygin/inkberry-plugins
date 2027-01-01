@@ -1,0 +1,10 @@
+{
+  "name": "Openbaar vervoer",
+  "about": "De volgende treinen, bussen en trams vanaf een halte, in veel landen.",
+  "another": "Nog een halte",
+  "stop": "Halte en plaats",
+  "only": "Alleen deze lijnen of richtingen, zoals: U5, Pankow",
+  "refresh": "Vernieuwen",
+  "platform": "Spoor {{name}}",
+  "views": { "next": "Volgend vertrek", "lines": "Lijnen" }
+}

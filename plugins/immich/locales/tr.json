@@ -1,0 +1,16 @@
+{
+  "name": "Immich fotoğrafları",
+  "about": "Kendi Immich’inizden fotoğraflar: bir albüm, favorileriniz veya tümü, tarih ve yer bilgisiyle.",
+  "another": "Başka bir albüm",
+  "label": {
+    "address": "Immich adresi, örneğin http://192.168.1.20:2283",
+    "key": "Immich hesap ayarlarınızdaki API anahtarı",
+    "album": "İsterseniz bir albümün adı",
+    "photos": "Albüm yoksa",
+    "every": "Yeni fotoğraf",
+    "caption": "Tarih ve yeri göster"
+  },
+  "photos": { "favourites": "Favorilerim", "all": "Tüm fotoğraflarım" },
+  "every": { "hour": "Saatte bir", "day": "Günde bir" },
+  "next": "Sonraki fotoğraf"
+}

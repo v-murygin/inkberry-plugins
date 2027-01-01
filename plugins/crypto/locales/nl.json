@@ -1,0 +1,33 @@
+{
+  "name": "Cryptokoersen",
+  "about": "Wat bitcoin en andere munten kosten, met de verandering in een dag en de lijn van de week.",
+  "another": "Andere munten",
+  "refresh": "Vernieuwen",
+  "day": "in 24 uur",
+  "unknown": "niet gevonden",
+  "label": {
+    "coins": "Munten, tot 6 namen met komma’s",
+    "currency": "Valuta"
+  },
+  "currency": {
+    "eur": "Euro",
+    "usd": "Amerikaanse dollar",
+    "gbp": "Brits pond",
+    "chf": "Zwitserse frank",
+    "jpy": "Japanse yen",
+    "cny": "Chinese yuan",
+    "inr": "Indiase roepie",
+    "cad": "Canadese dollar",
+    "aud": "Australische dollar",
+    "brl": "Braziliaanse real",
+    "mxn": "Mexicaanse peso",
+    "pln": "Poolse zloty",
+    "czk": "Tsjechische kroon",
+    "sek": "Zweedse kroon",
+    "nok": "Noorse kroon",
+    "dkk": "Deense kroon",
+    "try": "Turkse lira",
+    "rub": "Russische roebel",
+    "uah": "Oekraïense hryvnia"
+  }
+}

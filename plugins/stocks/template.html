@@ -1,0 +1,97 @@
+{#- One symbol fills the page, several are rows with a line of the last 30 days of trade. -#}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set stocks = data.stocks.stocks if data.stocks else [] -%}
+{%- set first = stocks|selectattr("price")|first -%}
+{%- if first -%}
+{%- set units = stocks|selectattr("currency")|map(attribute="currency")|unique|list -%}
+{%- set is_one = stocks|length == 1 -%}
+{#- Price and change stand one above the other where the rows are high enough. -#}
+{%- set is_few = stocks|length <= (5 if is_portrait else 4) -%}
+{%- set is_high = is_portrait or is_few -%}
+{%- macro price(x) -%}
+  {%- set text = x|number(0 if x >= 10000 else 2 if x >= 10 else 3) -%}
+  {{ text[:-3] ~ " " ~ text[-3:] if x >= 10000 else text }}
+{%- endmacro -%}
+{%- macro change(x) -%}
+  {%- if x is number -%}
+  {%- set way = "down" if x <= -0.05 else "up" if x >= 0.05 else "" -%}
+  <span class="change {{ way }}">{% if way %}<svg viewBox="0 0 10 10"><path d="{{ "M0 1H10L5 10Z" if way == "down" else "M0 9H10L5 0Z" }}"/></svg>{% endif %}{{ x|abs|number(1) }}%</span>
+  {%- endif -%}
+{%- endmacro -%}
+{%- macro line(values, width, height) -%}
+  {%- if values and values|length > 1 and values|max > values|min -%}
+  {%- set low = values|min -%}
+  {%- set high = values|max -%}
+  <svg class="chart-line" viewBox="0 0 {{ width }} {{ height }}" style="width: {{ width / 10 }}rem; height: {{ height / 10 }}rem"><polyline points="
+    {%- for x in values %}{{ (4 + loop.index0 * (width - 8) / (values|length - 1))|round(1) }},{{ (4 + (high - x) * (height - 8) / (high - low))|round(1) }} {% endfor -%}
+  "/></svg>
+  {%- endif -%}
+{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.chart-line { flex: none; display: block; }
+.chart-line polyline { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
+.change { flex: none; display: flex; align-items: center; justify-content: flex-end; column-gap: .8rem; overflow: visible; }
+.change svg { width: 1em; height: .8em; fill: currentColor; }
+.sheet { margin-top: 0; min-height: 0; }
+.source { flex: none; padding-top: .4rem; text-align: right; font-size: {{ "2.4rem" if theme == "board" else "1.8rem" }}; line-height: 1.2; }
+.sheet .source { margin: auto var(--side) .6rem; }
+.row { flex: 1; max-height: {{ "17rem" if is_portrait else "12rem" }}; column-gap: 2rem; font-size: 3.2rem; }
+.row:first-child { border-top: none; }
+.row .what { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: space-between; column-gap: 2rem; }
+.row .name { flex: 1; min-width: 0; max-width: 100%; white-space: nowrap; text-fit: shrink; line-height: 1.2; }
+.row .price { flex: none; box-sizing: border-box; width: {{ "20rem" if is_portrait else "21rem" }}; text-align: right; font-variant-numeric: tabular-nums; }
+.row .price small { font-size: .55em; font-weight: 500; }
+.row .down { color: var(--warm); }
+.row .up { color: var(--cold); }
+.row > .change { width: 12rem; }
+{% if is_high %}
+.row .price .change { margin-top: .9rem; line-height: 1; }
+{% if is_few %}
+.row .name, .row .price { font-size: {{ "4.6rem" if is_portrait else "5rem" }}; }
+.row .price .change { font-size: 3.2rem; }
+{% else %}
+.row .name, .row .price { font-size: 3.6rem; }
+.row .price .change { font-size: 2.6rem; }
+{% endif %}
+{% endif %}
+{% if is_portrait %}.row .name { flex: none; } .row .what { flex-direction: column; align-items: flex-start; row-gap: {{ "1rem" if is_few else ".2rem" }}; }{% endif %}
+{% if is_one %}
+.only { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-evenly; margin: 0 var(--side); }
+.only .number { flex: none; margin: 0; font-size: 17rem; text-fit: shrink; }
+.only .change { justify-content: flex-start; font-size: 5rem; font-weight: 700; line-height: 1; }
+.only .facts { align-items: baseline; margin: 0; font-size: 3.6rem; }
+{% endif %}
+</style>
+</head>
+<body>
+{#- Twelve Data wants to be named in these words where others see its prices. -#}
+{%- set source = "Source: Twelve Data" %}
+<header class="header"><b>{{ first.symbol if is_one else title }}</b><span>{% if not is_portrait %}{{ source }} · {% endif %}{% if units|length == 1 %}{{ units[0] }} · {% endif %}{{ first.day|date("day_month") }}</span></header>
+{%- if is_one %}
+<div class="only">
+  <div class="number">{{ price(first.price) }}</div>
+  {{ change(first.change) }}
+  {{ line(first.line, 432 if is_portrait else 752, 220 if is_portrait else 130) }}
+  {%- if is_portrait %}<div class="source">{{ source }}</div>{% endif %}
+</div>
+{%- else %}
+<section class="sheet">
+  {%- for stock in stocks %}
+  <div class="row"><div class="what"><b class="name">{{ stock.symbol }}</b>
+    {{- line(stock.line, 200 if is_portrait or not is_few else 250, 60 if is_few else 34) }}</div>
+    {%- if stock.price %}
+    <b class="price">{{ price(stock.price) }}{% if units|length > 1 and stock.currency %} <small>{{ stock.currency }}</small>{% endif %}{% if is_high %}{{ change(stock.change) }}{% endif %}</b>
+    {%- if not is_high %}<div class="change">{{ change(stock.change) }}</div>{% endif %}
+    {%- else %}<div>{{ t("unknown") }}</div>{% endif -%}
+  </div>
+  {%- endfor %}
+  {%- if is_portrait %}<div class="source">{{ source }}</div>{% endif %}
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

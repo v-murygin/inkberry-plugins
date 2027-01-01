@@ -1,0 +1,11 @@
+{
+  "now": "2027-01-04T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "data": {
+    "apod": {
+      "title": "A quiet planet",
+      "date": "2027-01-04",
+      "picture": "picture:day.png"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Fotos de Immich",
+  "about": "Fotos de tu propio Immich: un álbum, tus favoritas o todas, con la fecha y el lugar.",
+  "another": "Otro álbum",
+  "label": {
+    "address": "Dirección de Immich, como http://192.168.1.20:2283",
+    "key": "Clave de API, de los ajustes de tu cuenta en Immich",
+    "album": "Nombre de un álbum, si quieres uno",
+    "photos": "Sin álbum",
+    "every": "Una foto nueva",
+    "caption": "Mostrar fecha y lugar"
+  },
+  "photos": { "favourites": "Mis favoritas", "all": "Todas mis fotos" },
+  "every": { "hour": "Cada hora", "day": "Una vez al día" },
+  "next": "Foto siguiente"
+}

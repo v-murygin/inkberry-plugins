@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Writes the gallery in README.md from the files of the plugins.
+
+tools/gallery          brings it up to date
+tools/gallery --check  only says whether it is
+"""
+
+import json
+import re
+import sys
+from html import escape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+README = ROOT / "README.md"
+START, END = "<!-- gallery: tools/gallery writes it -->", "<!-- end of the gallery -->"
+# In the order of the phone.
+CATEGORIES = {
+    "calendar": "Calendar", "weather": "Weather", "news": "News", "work": "Work",
+    "finance": "Finance", "travel": "Travel", "sport": "Sport", "entertainment": "Entertainment",
+    "photos": "Photos", "home": "Smart home", "other": "Other",
+}
+COLUMNS = 2
+
+
+def read(folder):
+    # Without a reader for TOML: older versions of Python have none, and `inkberry` has checked the file.
+    manifest = (folder / "plugin.toml").read_text("utf-8")
+    texts = json.loads((folder / "locales/en.json").read_text("utf-8"))
+
+    def value(key):
+        found = re.search(rf'^{key}\s*=\s*"([^"]*)"', manifest, re.MULTILINE)
+        return found.group(1) if found else ""
+
+    def text(key):
+        written = value(key)
+        if not written.startswith("t:"):
+            return written
+        found = texts
+        for part in written[2:].split("."):
+            found = found[part]
+        return found
+
+    kinds = set(re.findall(r'^type\s*=\s*"(\w+)"', manifest, re.MULTILINE))
+    is_online = re.search(r"^\[\[sources\]\]", manifest, re.MULTILINE)
+    marks = []
+    if "secret" in kinds:
+        marks.append("needs a key")
+    if "address" in kinds:
+        marks.append("asks an address of yours")
+    if not is_online:
+        marks.append("works without the internet")
+    return {
+        "id": folder.name, "category": value("category"), "name": text("name"),
+        "about": text("about"), "marks": marks,
+    }
+
+
+def cell(its):
+    link = f"plugins/{its['id']}"
+    marks = f"<br><sub>{escape(' · '.join(its['marks']))}</sub>" if its["marks"] else ""
+    return (
+        f'<td width="{100 // COLUMNS}%" valign="top"><a href="{link}"><img src="{link}/picture.png" '
+        f'alt="{escape(its["name"])} on a panel" width="100%"></a><br>'
+        f'<b><a href="{link}">{escape(its["name"])}</a></b><br>{escape(its["about"])}{marks}</td>'
+    )
+
+
+def gallery():
+    folders = sorted(path.parent for path in (ROOT / "plugins").glob("*/plugin.toml"))
+    plugins = sorted(map(read, folders), key=lambda its: its["name"].lower())
+    groups = {
+        name: [its for its in plugins if its["category"] == word]
+        for word, name in CATEGORIES.items()
+    }
+    groups = {name: group for name, group in groups.items() if group}
+    missing = {its["id"] for its in plugins} - {its["id"] for group in groups.values() for its in group}
+    if missing:
+        sys.exit(f"gallery: no such category in plugin.toml of {', '.join(sorted(missing))}")
+    anchor = lambda name: name.lower().replace(" ", "-")
+    lines = [" · ".join(f"[{name}](#{anchor(name)})" for name in groups)]
+    for name, group in groups.items():
+        lines += ["", f"### {name}", "", "<table>"]
+        for start in range(0, len(group), COLUMNS):
+            lines.append(f"<tr>{''.join(map(cell, group[start:start + COLUMNS]))}</tr>")
+        lines.append("</table>")
+    return "\n".join(lines)
+
+
+def main():
+    old = README.read_text("utf-8")
+    before, rest = old.split(START)
+    _, after = rest.split(END)
+    new = f"{before}{START}\n\n{gallery()}\n\n{END}{after}"
+    if new == old:
+        return
+    if "--check" in sys.argv[1:]:
+        sys.exit("gallery: README.md is not up to date. Run tools/gallery and commit README.md.")
+    README.write_text(new, "utf-8")
+
+
+main()

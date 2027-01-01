@@ -1,0 +1,7 @@
+{
+  "name": "Op deze dag",
+  "about": "Wat er op deze dag in andere jaren gebeurde, uit de Engelstalige Wikipedia.",
+  "ago_one": "{{count}} jaar geleden",
+  "ago_other": "{{count}} jaar geleden",
+  "refresh": "Vernieuwen"
+}

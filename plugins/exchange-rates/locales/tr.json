@@ -1,0 +1,31 @@
+{
+  "name": "Döviz kurları",
+  "about": "Paranızın diğer para birimlerinde ne kadar ettiği.",
+  "another": "Diğer kurlar",
+  "refresh": "Yenile",
+  "label": {
+    "base": "Paranız",
+    "quotes": "Diğer para birimleri, USD, GBP gibi en fazla 8 kod"
+  },
+  "base": {
+    "eur": "Euro",
+    "usd": "ABD doları",
+    "gbp": "İngiliz sterlini",
+    "chf": "İsviçre frangı",
+    "jpy": "Japon yeni",
+    "cny": "Çin yuanı",
+    "inr": "Hindistan rupisi",
+    "cad": "Kanada doları",
+    "aud": "Avustralya doları",
+    "brl": "Brezilya reali",
+    "mxn": "Meksika pesosu",
+    "pln": "Polonya zlotisi",
+    "czk": "Çek korunası",
+    "sek": "İsveç kronu",
+    "nok": "Norveç kronu",
+    "dkk": "Danimarka kronu",
+    "try": "Türk lirası",
+    "rub": "Rus rublesi",
+    "uah": "Ukrayna grivnası"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Piłka nożna",
+  "about": "Tabela ligi lub rundy pucharu, z ostatnimi wynikami i następnymi meczami.",
+  "another": "Inna liga",
+  "label": { "league": "Liga", "team": "Twoja drużyna, np. Dortmund" },
+  "league": {
+    "bl1": "Bundesliga",
+    "bl2": "2. Bundesliga",
+    "bl3": "3. Liga",
+    "ffb1": "Bundesliga kobiet",
+    "dfb": "Puchar Niemiec",
+    "pl": "Premier League",
+    "ere": "Eredivisie",
+    "ucl": "Liga Mistrzów"
+  },
+  "views": { "table": "Przegląd", "games": "Mecze" },
+  "refresh": "Odśwież",
+  "points_one": "{{count}} punkt",
+  "points_few": "{{count}} punkty",
+  "points_many": "{{count}} punktów",
+  "points_other": "{{count}} punktu",
+  "next": "Następny mecz",
+  "score": "{{home}}:{{away}}",
+  "extra": "po dogrywce",
+  "pens": "po karnych",
+  "round": {
+    "matchday": "{{number}}. kolejka",
+    "round": "{{number}}. runda",
+    "playoffs": "Baraże",
+    "last16": "1/8 finału",
+    "quarter": "Ćwierćfinały",
+    "semi": "Półfinały",
+    "final": "Finał"
+  }
+}

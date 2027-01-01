@@ -1,0 +1,32 @@
+{
+  "name": "Electricity price",
+  "about": "The price of electricity on the exchange by the hour, today and tomorrow, with the cheapest hours.",
+  "another": "Another price zone",
+  "refresh": "Refresh",
+  "unit": "ct/kWh",
+  "today": "Today",
+  "tomorrow": "Tomorrow",
+  "cheapest": "Cheapest three hours",
+  "label": {
+    "zone": "Price zone",
+    "surcharge": "Surcharge in ct/kWh, before tax",
+    "tax": "Tax in %"
+  },
+  "zone": {
+    "at": "Austria",
+    "be": "Belgium",
+    "ch": "Switzerland",
+    "cz": "Czechia",
+    "de-lu": "Germany and Luxembourg",
+    "dk1": "Denmark, west (DK1)",
+    "dk2": "Denmark, east (DK2)",
+    "fr": "France",
+    "hu": "Hungary",
+    "it-north": "Italy, north",
+    "nl": "Netherlands",
+    "no2": "Norway, south-west (NO2)",
+    "pl": "Poland",
+    "se4": "Sweden, south (SE4)",
+    "si": "Slovenia"
+  }
+}

@@ -1,0 +1,336 @@
+{
+ "now": "2026-07-20T10:00:00Z",
+ "time_zone": "Europe/Berlin",
+ "settings": {
+  "league": "bl1",
+  "team": "Gladbach"
+ },
+ "data": {
+  "league": {
+   "season": "2025/26",
+   "table": [
+    {
+     "place": 1,
+     "name": "Bayern",
+     "full": "FC Bayern München",
+     "points": 89,
+     "own": false
+    },
+    {
+     "place": 2,
+     "name": "Dortmund",
+     "full": "Borussia Dortmund",
+     "points": 73,
+     "own": false
+    },
+    {
+     "place": 3,
+     "name": "Leipzig",
+     "full": "RB Leipzig",
+     "points": 65,
+     "own": false
+    },
+    {
+     "place": 4,
+     "name": "Stuttgart",
+     "full": "VfB Stuttgart",
+     "points": 62,
+     "own": false
+    },
+    {
+     "place": 5,
+     "name": "Hoffenheim",
+     "full": "TSG Hoffenheim",
+     "points": 61,
+     "own": false
+    },
+    {
+     "place": 6,
+     "name": "Leverkusen",
+     "full": "Bayer 04 Leverkusen",
+     "points": 59,
+     "own": false
+    },
+    {
+     "place": 7,
+     "name": "Freiburg",
+     "full": "SC Freiburg",
+     "points": 47,
+     "own": false
+    },
+    {
+     "place": 8,
+     "name": "Frankfurt",
+     "full": "Eintracht Frankfurt",
+     "points": 44,
+     "own": false
+    },
+    {
+     "place": 9,
+     "name": "Augsburg",
+     "full": "FC Augsburg",
+     "points": 43,
+     "own": false
+    },
+    {
+     "place": 10,
+     "name": "Mainz",
+     "full": "1. FSV Mainz 05",
+     "points": 40,
+     "own": false
+    },
+    {
+     "place": 11,
+     "name": "Union Berlin",
+     "full": "1. FC Union Berlin",
+     "points": 39,
+     "own": false
+    },
+    {
+     "place": 12,
+     "name": "Gladbach",
+     "full": "Borussia Mönchengladbach",
+     "points": 38,
+     "own": true
+    },
+    {
+     "place": 13,
+     "name": "HSV",
+     "full": "Hamburger SV",
+     "points": 38,
+     "own": false
+    },
+    {
+     "place": 14,
+     "name": "Köln",
+     "full": "1. FC Köln",
+     "points": 32,
+     "own": false
+    },
+    {
+     "place": 15,
+     "name": "Bremen",
+     "full": "SV Werder Bremen",
+     "points": 32,
+     "own": false
+    },
+    {
+     "place": 16,
+     "name": "Wolfsburg",
+     "full": "VfL Wolfsburg",
+     "points": 29,
+     "own": false
+    },
+    {
+     "place": 17,
+     "name": "Heidenheim",
+     "full": "1. FC Heidenheim 1846",
+     "points": 26,
+     "own": false
+    },
+    {
+     "place": 18,
+     "name": "St. Pauli",
+     "full": "FC St. Pauli",
+     "points": 26,
+     "own": false
+    }
+   ],
+   "last": {
+    "kind": "matchday",
+    "number": 34,
+    "name": "34. Spieltag",
+    "long": false,
+    "games": [
+     {
+      "home": "Bayern",
+      "away": "Köln",
+      "time": "2026-05-16T13:30:00.000Z",
+      "score": {
+       "home": 5,
+       "away": 1
+      },
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Heidenheim",
+      "away": "Mainz",
+      "time": "2026-05-16T13:30:00.000Z",
+      "score": {
+       "home": 0,
+       "away": 2
+      },
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Leverkusen",
+      "away": "HSV",
+      "time": "2026-05-16T13:30:00.000Z",
+      "score": {
+       "home": 1,
+       "away": 1
+      },
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Frankfurt",
+      "away": "Stuttgart",
+      "time": "2026-05-16T13:30:00.000Z",
+      "score": {
+       "home": 2,
+       "away": 2
+      },
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Freiburg",
+      "away": "Leipzig",
+      "time": "2026-05-16T13:30:00.000Z",
+      "score": {
+       "home": 4,
+       "away": 1
+      },
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Bremen",
+      "away": "Dortmund",
+      "time": "2026-05-16T13:30:00.000Z",
+      "score": {
+       "home": 0,
+       "away": 2
+      },
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Gladbach",
+      "away": "Hoffenheim",
+      "time": "2026-05-16T13:30:00.000Z",
+      "score": {
+       "home": 4,
+       "away": 0
+      },
+      "how": null,
+      "own": true
+     },
+     {
+      "home": "Union Berlin",
+      "away": "Augsburg",
+      "time": "2026-05-16T13:30:00.000Z",
+      "score": {
+       "home": 4,
+       "away": 0
+      },
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "St. Pauli",
+      "away": "Wolfsburg",
+      "time": "2026-05-16T13:30:00.000Z",
+      "score": {
+       "home": 1,
+       "away": 3
+      },
+      "how": null,
+      "own": false
+     }
+    ]
+   },
+   "next": {
+    "kind": "matchday",
+    "number": 1,
+    "name": "1. Spieltag",
+    "long": false,
+    "games": [
+     {
+      "home": "Bayern",
+      "away": "Stuttgart",
+      "time": "2026-08-28T18:30:00.000Z",
+      "score": null,
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Köln",
+      "away": "Hoffenheim",
+      "time": "2026-08-29T13:30:00.000Z",
+      "score": null,
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Leipzig",
+      "away": "Gladbach",
+      "time": "2026-08-29T13:30:00.000Z",
+      "score": null,
+      "how": null,
+      "own": true
+     },
+     {
+      "home": "Mainz",
+      "away": "Paderborn",
+      "time": "2026-08-29T13:30:00.000Z",
+      "score": null,
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Union Berlin",
+      "away": "Frankfurt",
+      "time": "2026-08-29T13:30:00.000Z",
+      "score": null,
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Elversberg",
+      "away": "Leverkusen",
+      "time": "2026-08-29T13:30:00.000Z",
+      "score": null,
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Dortmund",
+      "away": "HSV",
+      "time": "2026-08-29T16:30:00.000Z",
+      "score": null,
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Freiburg",
+      "away": "Bremen",
+      "time": "2026-08-30T13:30:00.000Z",
+      "score": null,
+      "how": null,
+      "own": false
+     },
+     {
+      "home": "Augsburg",
+      "away": "Schalke",
+      "time": "2026-08-30T15:30:00.000Z",
+      "score": null,
+      "how": null,
+      "own": false
+     }
+    ]
+   },
+   "game": {
+    "home": "Leipzig",
+    "away": "Gladbach",
+    "time": "2026-08-29T13:30:00.000Z",
+    "score": null,
+    "how": null,
+    "own": true
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Elektrik fiyatı",
+  "about": "Borsadaki saatlik elektrik fiyatı, bugün ve yarın, en ucuz saatleriyle.",
+  "another": "Başka bir fiyat bölgesi",
+  "refresh": "Yenile",
+  "unit": "ct/kWh",
+  "today": "Bugün",
+  "tomorrow": "Yarın",
+  "cheapest": "En ucuz üç saat",
+  "label": {
+    "zone": "Fiyat bölgesi",
+    "surcharge": "Ek ücret, ct/kWh, vergi öncesi",
+    "tax": "Vergi, % olarak"
+  },
+  "zone": {
+    "at": "Avusturya",
+    "be": "Belçika",
+    "ch": "İsviçre",
+    "cz": "Çekya",
+    "de-lu": "Almanya ve Lüksemburg",
+    "dk1": "Danimarka, batı (DK1)",
+    "dk2": "Danimarka, doğu (DK2)",
+    "fr": "Fransa",
+    "hu": "Macaristan",
+    "it-north": "İtalya, kuzey",
+    "nl": "Hollanda",
+    "no2": "Norveç, güneybatı (NO2)",
+    "pl": "Polonya",
+    "se4": "İsveç, güney (SE4)",
+    "si": "Slovenya"
+  }
+}

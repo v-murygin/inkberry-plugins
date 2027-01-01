@@ -1,0 +1,9 @@
+{
+  "name": "Strip van xkcd",
+  "about": "Een webstrip over romantiek, sarcasme, wiskunde en taal: de nieuwste, of elke dag een oudere.",
+  "another": "Een oudere xkcd",
+  "label": { "comic": "Welke strip" },
+  "comic": { "newest": "De nieuwste", "daily": "Elke dag een oudere" },
+  "closer": "Dichterbij",
+  "refresh": "Vernieuwen"
+}

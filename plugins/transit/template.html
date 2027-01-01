@@ -1,0 +1,78 @@
+{#- Two views: `next` has the next departure in large letters, `lines` only the lines with their next times.
+    What has left since the last answer is passed over. The large one is the next that runs. -#}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set all = data.board.lines or [] -%}
+{%- set ns = namespace(top=none, rest=[], lines=[], runs=[]) -%}
+{%- for its in all -%}
+  {%- for at in its.times if at.time >= now and not at.cancelled -%}
+    {%- if loop.first and (not ns.top or at.time < ns.top.time) -%}{%- set ns.top = {"time": at.time, "platform": at.platform, "line": its.line, "to": its.to} -%}{%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- set top = ns.top if view != "lines" else none -%}
+{#- One or two lines do not fill the page, so then each departure has a row of its own. -#}
+{%- set few = all|length <= 2 -%}
+{#- Beside the large time there is room for the two after it, but not upright and not for "10:45 PM". -#}
+{%- set beside = not few and not is_portrait and panel.clock == 24 -%}
+{%- for its in all -%}
+  {%- set is_top = top and its.line == top.line and its.to == top.to -%}
+  {%- set times = its.times|selectattr("time", "gt" if is_top else "ge", top.time if is_top else now)|list -%}
+  {%- if few -%}
+    {%- for at in times -%}{%- set ns.runs = ns.runs + [{"time": at.time, "cancelled": at.cancelled, "line": its.line, "to": its.to}] -%}{%- endfor -%}
+  {%- elif is_top and beside -%}{%- set ns.rest = times[:2] -%}
+  {%- elif times -%}{%- set ns.lines = ns.lines + [{"line": its.line, "to": its.to, "times": times, "first": times[0].time}] -%}{%- endif -%}
+{%- endfor -%}
+{%- set on_board = 1 if theme == "board" else 0 -%}
+{%- set low = 7 if view == "lines" else 4 - on_board -%}
+{%- set lines = (ns.lines|sort(attribute="first"))[:low if not is_portrait else 8 - on_board if view == "lines" else (5 if (top.line ~ top.to)|length < 20 else 4) - on_board] -%}
+{%- set runs = (ns.runs|sort(attribute="time"))[:low if not is_portrait else 9 if view == "lines" else 6] -%}
+{%- set is_wide = lines|map(attribute="line")|map("length")|max|default(0) > 4 -%}
+{%- set most = (4 if is_portrait or view == "lines" else 3) - (1 if panel.clock == 12 else 0) - (1 if is_wide else 0) -%}
+{%- macro hour(at) -%}{%- if at.cancelled %}<s>{{ at.time|time }}</s>{% else %}<i>{{ at.time|time }}</i>{% endif -%}{%- endmacro -%}
+{%- if ns.top -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.header span { flex: 0 1 auto; max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+i, s { font-style: normal; white-space: nowrap; }
+s { text-decoration: line-through; font-weight: 400; }
+.top { flex: none; display: flex; align-items: center; justify-content: space-between; margin-right: var(--side); }
+.top .number { flex: 1; min-width: 0; white-space: nowrap; text-fit: shrink; }
+.then { flex: none; margin-top: 1.5rem; display: flex; flex-direction: column; text-align: right; font-size: 5rem; line-height: 1.15; font-weight: 700; }
+.where { flex: none; display: flex; align-items: baseline; justify-content: space-between; column-gap: 2rem; margin-right: var(--side); }
+.where .headline { flex: 1; min-width: 0; margin-right: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 2 if is_portrait else 1 }}; line-height: 1.2; overflow: hidden; overflow-wrap: anywhere; }
+.where span { flex: none; font-size: 2.8rem; white-space: nowrap; }
+.row { flex: 1; max-height: {{ 11 if is_portrait and not few else 9 }}rem; }
+.row .short { flex: none; box-sizing: border-box; width: {{ 11 if is_wide else 7 }}rem; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.row em { flex: none; display: flex; column-gap: 1.3rem; font-weight: 700; }
+.both { flex: 1; min-width: 0; display: flex; flex-direction: column; row-gap: .5rem; }
+.both span { flex: none; display: block; }
+{% if is_portrait %}.row em { margin-left: 0; }{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ data.board.stop }}</b>{% if data.board.town and data.board.town not in data.board.stop %}<span>{{ data.board.town }}</span>{% endif %}</header>
+{%- if top %}
+<div class="top"><div class="number">{{ top.time|time }}</div>
+  {%- if ns.rest %}<div class="then">{% for at in ns.rest %}{{ hour(at) }}{% endfor %}</div>{% endif -%}
+</div>
+<div class="where"><div class="headline">{{ top.line }} {{ top.to }}</div>
+  {%- if top.platform and not is_portrait %}<span>{{ t("platform", name=top.platform) }}</span>{% endif -%}
+</div>
+{%- endif %}
+<section class="sheet">
+  {%- for at in runs %}
+  <div class="row"><b>{{ hour(at) }}</b><span>{{ at.line }} {{ at.to }}</span></div>
+  {%- endfor %}
+  {%- for its in lines %}
+  {%- set times %}<em>{% for at in its.times[:most] %}{{ hour(at) }}{% endfor %}</em>{% endset %}
+  <div class="row">{% if its.line %}<b class="short">{{ its.line }}</b>{% endif %}
+    {%- if is_portrait %}<div class="both"><span>{{ its.to }}</span>{{ times }}</div>{% else %}<span>{{ its.to }}</span>{{ times }}{% endif -%}
+  </div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

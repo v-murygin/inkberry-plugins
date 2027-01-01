@@ -1,0 +1,15 @@
+{%- set next = namespace(date=settings.date) -%}
+{%- if settings.repeat != "once" and settings.date and settings.date < day(0) -%}
+  {%- set this_year = day(0)[:4]|int -%}
+  {%- for year in [this_year + 1, this_year] -%}
+    {#- 29 February is 28 February in a year without it. -#}
+    {%- set leap = year % 4 == 0 and (year % 100 != 0 or year % 400 == 0) -%}
+    {%- set date = year ~ ("-02-28" if settings.date[5:] == "02-29" and not leap else settings.date[4:]) -%}
+    {%- if date >= day(0) %}{% set next.date = date %}{% endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- set days = next.date|days_until -%}
+{%- if days is number and days >= 0 -%}
+{{ t("today") if days == 0 else days ~ " " ~ t("days", count=days) }}
+{{ settings.title }}
+{%- endif -%}

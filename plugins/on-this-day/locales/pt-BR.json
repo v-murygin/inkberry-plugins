@@ -1,0 +1,8 @@
+{
+  "name": "Neste dia",
+  "about": "O que aconteceu neste dia em outros anos, segundo a Wikipédia.",
+  "ago_one": "há {{count}} ano",
+  "ago_many": "há {{count}} de anos",
+  "ago_other": "há {{count}} anos",
+  "refresh": "Atualizar"
+}

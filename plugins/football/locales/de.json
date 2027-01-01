@@ -1,0 +1,33 @@
+{
+  "name": "Fußball",
+  "about": "Die Tabelle einer Liga oder die Runden eines Pokals, mit den letzten Ergebnissen und den nächsten Spielen.",
+  "another": "Andere Liga",
+  "label": { "league": "Liga", "team": "Dein Verein, etwa Dortmund" },
+  "league": {
+    "bl1": "Bundesliga",
+    "bl2": "2. Bundesliga",
+    "bl3": "3. Liga",
+    "ffb1": "Frauen-Bundesliga",
+    "dfb": "DFB-Pokal",
+    "pl": "Premier League",
+    "ere": "Eredivisie",
+    "ucl": "Champions League"
+  },
+  "views": { "table": "Übersicht", "games": "Spiele" },
+  "refresh": "Neu laden",
+  "points_one": "{{count}} Punkt",
+  "points_other": "{{count}} Punkte",
+  "next": "Nächstes Spiel",
+  "score": "{{home}}:{{away}}",
+  "extra": "Verlängerung",
+  "pens": "Elfmeterschießen",
+  "round": {
+    "matchday": "{{number}}. Spieltag",
+    "round": "{{number}}. Runde",
+    "playoffs": "Play-offs",
+    "last16": "Achtelfinale",
+    "quarter": "Viertelfinale",
+    "semi": "Halbfinale",
+    "final": "Finale"
+  }
+}

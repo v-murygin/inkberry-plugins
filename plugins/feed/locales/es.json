@@ -1,0 +1,7 @@
+{
+  "name": "Noticias de un feed",
+  "about": "Los últimos titulares de un sitio que tiene un feed RSS o Atom.",
+  "another": "Otro feed",
+  "address": "Dirección del feed",
+  "refresh": "Actualizar"
+}

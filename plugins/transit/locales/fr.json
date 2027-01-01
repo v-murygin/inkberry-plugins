@@ -1,0 +1,10 @@
+{
+  "name": "Transports en commun",
+  "about": "Les prochains trains, bus et trams d’un arrêt, dans de nombreux pays.",
+  "another": "Un autre arrêt",
+  "stop": "Arrêt et ville",
+  "only": "Seulement ces lignes ou directions, par exemple : U5, Pankow",
+  "refresh": "Actualiser",
+  "platform": "Quai {{name}}",
+  "views": { "next": "Prochain départ", "lines": "Lignes" }
+}

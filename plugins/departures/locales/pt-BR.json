@@ -1,0 +1,9 @@
+{
+  "name": "Partidas na Noruega",
+  "about": "Os próximos trens, ônibus, bondes e barcos de uma parada na Noruega.",
+  "another": "Outra parada",
+  "stop": "Nome da parada",
+  "refresh": "Atualizar",
+  "cancelled": "cancelado",
+  "platform": "Plataforma {{name}}"
+}

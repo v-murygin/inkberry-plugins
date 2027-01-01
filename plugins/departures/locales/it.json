@@ -1,0 +1,9 @@
+{
+  "name": "Partenze in Norvegia",
+  "about": "I prossimi treni, autobus, tram e battelli da una fermata in Norvegia.",
+  "another": "Un’altra fermata",
+  "stop": "Nome della fermata",
+  "refresh": "Aggiorna",
+  "cancelled": "cancellato",
+  "platform": "Binario {{name}}"
+}

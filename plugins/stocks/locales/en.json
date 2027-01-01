@@ -1,0 +1,11 @@
+{
+  "name": "Stocks",
+  "about": "Prices of shares and funds, with the change in a day and a line of the last weeks.",
+  "another": "Other stocks",
+  "refresh": "Refresh",
+  "unknown": "not found",
+  "label": {
+    "symbols": "Symbols, up to 8 with commas, like AAPL, SPY",
+    "key": "Free key from twelvedata.com"
+  }
+}

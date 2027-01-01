@@ -1,0 +1,34 @@
+{
+  "name": "Futebol",
+  "about": "A tabela de uma liga ou as fases de uma copa, com os últimos resultados e os próximos jogos.",
+  "another": "Outra liga",
+  "label": { "league": "Liga", "team": "Seu time, como Dortmund" },
+  "league": {
+    "bl1": "Bundesliga",
+    "bl2": "2. Bundesliga",
+    "bl3": "3. Liga",
+    "ffb1": "Bundesliga Feminina",
+    "dfb": "Copa da Alemanha",
+    "pl": "Premier League",
+    "ere": "Eredivisie",
+    "ucl": "Liga dos Campeões"
+  },
+  "views": { "table": "Visão geral", "games": "Jogos" },
+  "refresh": "Atualizar",
+  "points_one": "{{count}} ponto",
+  "points_many": "{{count}} de pontos",
+  "points_other": "{{count}} pontos",
+  "next": "Próximo jogo",
+  "score": "{{home}}–{{away}}",
+  "extra": "prorrogação",
+  "pens": "pênaltis",
+  "round": {
+    "matchday": "Rodada {{number}}",
+    "round": "{{number}}ª fase",
+    "playoffs": "Playoffs",
+    "last16": "Oitavas de final",
+    "quarter": "Quartas de final",
+    "semi": "Semifinais",
+    "final": "Final"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Air, sun and pollen",
+  "about": "Air quality, UV index and pollen of today in your town, each with a word for what it means.",
+  "another": "Another town",
+  "town": "Town, such as: Portland, Oregon",
+  "refresh": "Refresh",
+  "air": "Air now",
+  "most": "Air, highest",
+  "uv": "UV index",
+  "pollen": "Pollen",
+  "none": "none",
+  "quality": {
+    "good": "Good",
+    "fair": "Fair",
+    "moderate": "Moderate",
+    "poor": "Poor",
+    "very_poor": "Very poor",
+    "extremely_poor": "Extremely poor",
+    "sensitive": "Bad for sensitive people",
+    "unhealthy": "Unhealthy",
+    "very_unhealthy": "Very unhealthy",
+    "hazardous": "Hazardous"
+  },
+  "sun": { "low": "low", "moderate": "moderate", "high": "high", "very_high": "very high", "extreme": "extreme" },
+  "amount": { "low": "low", "moderate": "moderate", "high": "high" },
+  "kind": {
+    "alder": "Alder",
+    "birch": "Birch",
+    "grass": "Grasses",
+    "mugwort": "Mugwort",
+    "olive": "Olive",
+    "ragweed": "Ragweed"
+  }
+}

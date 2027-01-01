@@ -1,0 +1,20 @@
+{
+  "now": "2027-01-04T07:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": { "filter": "today | overdue" },
+  "data": {
+    "todo": {
+      "count": 7,
+      "more": false,
+      "tasks": [
+        {"title": "Renew the library card", "day": "2027-01-02", "time": null},
+        {"title": "Call the plumber about the kitchen", "day": "2027-01-04", "time": "2027-01-04T08:30:00.000Z"},
+        {"title": "Send the slides to the team", "day": "2027-01-04", "time": "2027-01-04T11:00:00.000Z"},
+        {"title": "Book train tickets to Hamburg", "day": "2027-01-04", "time": null},
+        {"title": "Water the plants", "day": "2027-01-04", "time": null},
+        {"title": "Order coffee", "day": "2027-01-04", "time": null},
+        {"title": "Read one chapter", "day": "2027-01-04", "time": null}
+      ]
+    }
+  }
+}

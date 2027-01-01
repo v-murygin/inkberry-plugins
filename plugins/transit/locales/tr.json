@@ -1,0 +1,10 @@
+{
+  "name": "Toplu taşıma",
+  "about": "Birçok ülkede, bir duraktan kalkacak sonraki trenler, otobüsler ve tramvaylar.",
+  "another": "Başka bir durak",
+  "stop": "Durak ve şehir",
+  "only": "Yalnızca şu hatlar veya yönler, örneğin: U5, Pankow",
+  "refresh": "Yenile",
+  "platform": "Peron {{name}}",
+  "views": { "next": "Sıradaki kalkış", "lines": "Hatlar" }
+}

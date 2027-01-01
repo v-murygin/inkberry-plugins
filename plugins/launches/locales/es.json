@@ -1,0 +1,15 @@
+{
+  "name": "Lanzamientos de cohetes",
+  "about": "El próximo lanzamiento de un cohete al espacio y los que le siguen.",
+  "another": "Otros lanzamientos",
+  "next": "Próximo lanzamiento",
+  "views": { "next": "Próximo", "list": "Cohetes" },
+  "refresh": "Actualizar",
+  "confirmed": "confirmado",
+  "planned": "previsto",
+  "today": "hoy",
+  "tomorrow": "mañana",
+  "in_one": "en {{count}} día",
+  "in_many": "en {{count}} de días",
+  "in_other": "en {{count}} días"
+}

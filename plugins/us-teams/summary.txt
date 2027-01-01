@@ -1,0 +1,11 @@
+{%- if data.games -%}
+{%- set next = data.games.next -%}
+{%- set last = data.games.last -%}
+{%- if next -%}
+{{ next.time|date("weekday") if next.time|days_until < 7 else next.time|date("day_month") }}{% if next.timed %} {{ next.time|time }}{% endif %}
+{{ next.opponent }}
+{%- elif last -%}
+{{ t("score", own=last.own, other=last.other) }}
+{{ last.opponent }}
+{%- endif -%}
+{%- endif -%}

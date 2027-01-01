@@ -1,0 +1,139 @@
+{#- Two views: `table` shows the place of the own team, or the first one, in large letters with the table beside it.
+    A cup has no table: then the next game is large, and the last results stand beside it. `games` shows two rounds. -#}
+{%- set league = data.league -%}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- macro title(round) -%}
+  {{ t("round." ~ round.kind, number=round.number) if round.kind else round.name }}
+{%- endmacro -%}
+{%- macro when(time) -%}
+  {%- set days = time|days_until -%}
+  {{ time|date("weekday") if days >= 0 and days < 7 else time|date("day_month") }} {{ time|time }}
+{%- endmacro -%}
+{%- macro score(game) -%}
+  {{ t("score", home=game.score.home, away=game.score.away) if game.score else "–" }}
+{%- endmacro -%}
+{%- macro results(round) -%}
+  {%- for game in round.games %}
+  <div class="row game{{ " on" if game.own }}"><span>{{ game.home }}</span><b>{{ score(game) }}</b><span>{{ game.away }}</span></div>
+  {%- endfor %}
+{%- endmacro -%}
+{%- set shown = (league.last.games if league.last else []) + (league.next.games if league.next else []) -%}
+{%- if league.table or shown -%}
+{%- set is_single = not league.table and shown|length == 1 -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+html { --side: 1.6rem; }
+.header { --side: 2.4rem; }
+.main { flex: 1; min-height: 0; display: flex; {{ "flex-direction: column;" if is_portrait }} }
+.sheet { flex: 1 1 0; min-width: 0; min-height: 0; margin: 0; }
+.row { flex: 1 1 0; min-height: 0; max-height: 8rem; height: auto; margin: 0; padding: 0 var(--side); font-size: {{ "3rem" if theme == "board" else "2.4rem" }}; }
+{% if theme == "board" %}
+.row span { line-height: 1.05; }
+.game, .coming { font-size: {{ "2.7rem" if is_portrait else "2.8rem" }}; line-height: .95; }
+.number { font-size: {{ 15 if is_portrait or is_single else 12.5 }}rem; }
+.headline { font-size: 4.4rem; }
+{% endif %}
+.sheet > .title, .columns > div > .row:first-child { border-top: none; }
+.title { flex: none; display: flex; align-items: center; height: {{ "4rem" if is_portrait else "4.4rem" }}; padding: 0 var(--side); font-size: {{ "3.4rem" if theme == "board" else "2.6rem" }}; font-weight: 700; white-space: nowrap; }
+.title span { flex: 1; }
+
+.lead { position: relative; flex: none; box-sizing: border-box; {{ "padding-bottom: 2rem;" if is_portrait or is_single else "width: 29rem; padding-bottom: 1.6rem; display: flex; flex-direction: column;" }} }
+.lead > * { flex: none; margin-left: 2.4rem; margin-right: {{ "2.4rem" if is_portrait else "1.6rem" }}; }
+.number { margin-top: .2em; text-fit: shrink; }
+.headline { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; line-height: 1.15; }
+/* Letters such as ф in the date hang low. */
+.below { margin-top: 2.8rem; }
+.points { margin-top: .6rem; font-size: {{ "3.8rem" if theme == "board" else "2.8rem" }}; }
+.next { {{ "position: absolute; left: 21rem; right: 0; top: 1.8rem;" if is_portrait else "margin-top: auto;" }} font-size: {{ "2.8rem" if theme == "board" else "2.4rem" }}; line-height: {{ "1.2" if theme == "board" else "1.35" }}; white-space: nowrap; }
+.next div { text-fit: shrink; }
+
+.columns { flex-direction: row; }
+.columns > div { flex: 1 1 0; min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+.columns > div + div { border-left: .2rem solid var(--ink); }
+.columns .row { column-gap: .5rem; {{ "padding: 0 .9rem;" if is_portrait }} }
+.columns .row b { flex: none; min-width: 3rem; font-variant-numeric: tabular-nums; }
+.columns .row b:last-child { min-width: 2.8rem; text-align: right; }
+
+.game { column-gap: 1rem; }
+.row span { text-fit: shrink; }
+.game span:first-child { text-align: right; }
+.game b { flex: none; min-width: 5rem; text-align: center; }
+.coming b:first-child { min-width: {{ "13rem" if panel.clock == 12 else "10.5rem" }}; }
+{% if not is_portrait %}.sheet + .sheet { border-left: .2rem solid var(--ink); }{% else %}.sheet + .sheet { border-top: .2rem solid var(--ink); }{% endif %}
+{% if is_single %}
+.lead { {{ "padding-top: 6rem;" if is_portrait else "padding-top: 3rem;" }} }
+.number { font-size: {{ "20rem" if is_portrait else "18rem" }}; }
+.headline { font-size: 6rem; margin-top: 3rem; }
+.points { margin-top: 2rem; }
+{% endif %}
+</style>
+</head>
+<body>
+{%- if view == "games" and not is_single %}
+<header class="header"><b>{{ t("league." ~ settings.league) }}</b></header>
+<div class="main">
+  {%- if league.last %}
+  <section class="sheet">
+    <div class="title"><span>{{ title(league.last) }}</span>{{ league.last.games[0].time|date("day_month") }}</div>
+    {{- results(league.last) }}
+  </section>
+  {%- endif %}
+  {%- if league.next %}
+  <section class="sheet">
+    <div class="title"><span>{{ title(league.next) }}</span>{{ league.next.games[0].time|date("day_month") }}</div>
+    {%- for game in league.next.games %}
+    <div class="row coming{{ " on" if game.own }}"><b>{% if league.next.long %}{{ game.time|date("day_month") }}{% else %}{{ game.time|date("weekday") }} {{ game.time|time }}{% endif %}</b><span>{{ game.home }} – {{ game.away }}</span></div>
+    {%- endfor %}
+  </section>
+  {%- endif %}
+</div>
+{%- else %}
+{%- set round = league.last or league.next %}
+<header class="header"><b>{{ t("league." ~ settings.league) }}</b><span>{{ league.season or title(round if league.table else league.next or round) }}</span></header>
+<div class="main">
+  {%- if league.table %}
+  {%- set own = league.table|selectattr("own")|first %}
+  {%- set top = own or league.table[0] %}
+  {%- set rows = league.table[:20] %}
+  {%- if own and own.place > 20 %}{% set rows = league.table[:19] + [own] %}{% endif %}
+  {%- set half = (rows|length + 1) // 2 %}
+  <section class="lead">
+    <div class="number">{{ top.place }}</div>
+    {#- A word of more than 12 letters does not fit beside the table. #}
+    <div class="headline">{{ top.name if top.full|split(" ")|map("length")|max > 12 else top.full }}</div>
+    <div class="points">{{ t("points", count=top.points) }}</div>
+    {%- if league.game %}
+    <div class="next"><div>{{ t("next") }}</div><b>{{ when(league.game.time) }}</b><div>{{ league.game.home }} – {{ league.game.away }}</div></div>
+    {%- endif %}
+  </section>
+  <section class="sheet columns">
+    {%- for part in [rows[:half], rows[half:]] %}
+    <div>
+      {%- for team in part %}
+      <div class="row{{ " on" if team.own }}"><b>{{ team.place }}</b><span>{{ team.name }}</span><b>{{ team.points }}</b></div>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </section>
+  {%- else %}
+  {%- set game = league.game or (league.next.games[0] if league.next else league.last.games|last) %}
+  <section class="lead">
+    <div class="number">{{ score(game) if game.score else game.time|date("day_month") }}</div>
+    <div class="headline{{ " below" if not game.score }}">{{ game.home }} – {{ game.away }}</div>
+    <div class="points">{% if game.score %}{{ title(league.last) }} · {{ t(game.how) if game.how else game.time|date("day_month") }}{% else %}{{ game.time|time }}{% endif %}</div>
+  </section>
+  {%- if league.last and not is_single %}
+  <section class="sheet">
+    <div class="title"><span>{{ title(league.last) }}</span></div>
+    {{- results(league.last) }}
+  </section>
+  {%- endif %}
+  {%- endif %}
+</div>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

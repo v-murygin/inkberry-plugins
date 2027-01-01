@@ -1,0 +1,12 @@
+{
+  "now": "2027-01-04T07:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": { "filter": "today | overdue" },
+  "data": {
+    "todo": {
+      "count": 0,
+      "more": false,
+      "tasks": []
+    }
+  }
+}

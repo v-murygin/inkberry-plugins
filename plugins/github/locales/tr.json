@@ -1,0 +1,17 @@
+{
+  "name": "GitHub katkıları",
+  "about": "GitHub’daki bir yıllık katkılar bir ızgarada, toplam sayısı ve gün serisiyle.",
+  "another": "GitHub’da başka biri",
+  "label": {
+    "token": "GitHub erişim anahtarı, ek izin gerekmez",
+    "user": "GitHub kullanıcı adı, kendiniz için boş bırakın"
+  },
+  "refresh": "Yenile",
+  "total_one": "yıllık katkı",
+  "total_other": "yıllık katkı",
+  "streak": "Seri",
+  "longest": "En uzun",
+  "today": "Bugün",
+  "days_one": "{{count}} gün",
+  "days_other": "{{count}} gün"
+}

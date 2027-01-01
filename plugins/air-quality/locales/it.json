@@ -1,0 +1,34 @@
+{
+  "name": "Aria, sole e pollini",
+  "about": "Qualità dell’aria, indice UV e pollini di oggi nella tua città, ciascuno con una parola che ne dice il livello.",
+  "another": "Un’altra città",
+  "town": "Città, per esempio: Portland, Oregon",
+  "refresh": "Aggiorna",
+  "air": "Qualità dell’aria",
+  "most": "Aria, massimo",
+  "uv": "Indice UV",
+  "pollen": "Pollini",
+  "none": "assenti",
+  "quality": {
+    "good": "Buona",
+    "fair": "Discreta",
+    "moderate": "Moderata",
+    "poor": "Scarsa",
+    "very_poor": "Molto scarsa",
+    "extremely_poor": "Estremamente scarsa",
+    "sensitive": "Dannosa per i sensibili",
+    "unhealthy": "Dannosa",
+    "very_unhealthy": "Molto dannosa",
+    "hazardous": "Pericolosa"
+  },
+  "sun": { "low": "basso", "moderate": "moderato", "high": "alto", "very_high": "molto alto", "extreme": "estremo" },
+  "amount": { "low": "bassa", "moderate": "media", "high": "alta" },
+  "kind": {
+    "alder": "Ontano",
+    "birch": "Betulla",
+    "grass": "Graminacee",
+    "mugwort": "Artemisia",
+    "olive": "Olivo",
+    "ragweed": "Ambrosia"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Todoist待办",
+  "about": "来自Todoist的今日任务。本插件并非由Todoist开发，与其没有关联，也未获其支持。",
+  "another": "另一份Todoist待办",
+  "open_other": "{{count}}项任务",
+  "today": "今天",
+  "overdue": "已逾期",
+  "all_done": "全部完成",
+  "refresh": "刷新",
+  "label": {
+    "token": "API令牌，在Todoist设置的“集成”中的“开发者”里",
+    "filter": "Todoist过滤器，例如today | overdue，或用#Work表示某个项目"
+  }
+}

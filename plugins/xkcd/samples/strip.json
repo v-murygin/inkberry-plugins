@@ -1,0 +1,17 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "comic": "daily"
+  },
+  "data": {
+    "xkcd": {
+      "number": 404,
+      "title": "The Plant",
+      "alt": "The plant has been moved to the archive. It can still be read, but no longer watered.",
+      "width": 740,
+      "height": 214,
+      "picture": "picture:strip.png"
+    }
+  }
+}

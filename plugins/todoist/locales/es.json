@@ -1,0 +1,16 @@
+{
+  "name": "Tareas para Todoist",
+  "about": "Tus tareas de hoy de Todoist. No está creado, afiliado ni respaldado por Todoist.",
+  "another": "Otras tareas para Todoist",
+  "open_one": "{{count}} tarea",
+  "open_many": "{{count}} de tareas",
+  "open_other": "{{count}} tareas",
+  "today": "Hoy",
+  "overdue": "Atrasada",
+  "all_done": "Todo hecho",
+  "refresh": "Actualizar",
+  "label": {
+    "token": "Token de API, en los ajustes de Todoist, en Integraciones, Desarrollador",
+    "filter": "Filtro de Todoist, como today | overdue, o #Work para un proyecto"
+  }
+}

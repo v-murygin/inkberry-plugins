@@ -1,0 +1,19 @@
+{
+  "name": "Contribuições no GitHub",
+  "about": "Um ano de contribuições no GitHub em uma grade, com o total e a sequência de dias.",
+  "another": "Outra pessoa no GitHub",
+  "label": {
+    "token": "Token do GitHub, sem nenhuma permissão extra",
+    "user": "Nome no GitHub, vazio para o seu próprio"
+  },
+  "refresh": "Atualizar",
+  "total_one": "contribuição em um ano",
+  "total_many": "de contribuições em um ano",
+  "total_other": "contribuições em um ano",
+  "streak": "Sequência",
+  "longest": "Recorde",
+  "today": "Hoje",
+  "days_one": "{{count}} dia",
+  "days_many": "{{count}} de dias",
+  "days_other": "{{count}} dias"
+}

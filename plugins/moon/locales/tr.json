@@ -1,0 +1,17 @@
+{
+  "name": "Ay",
+  "about": "Ay’ın bugünkü görünüşü, evresinin adı ve sonraki dolunay ile yeni ayın ne zaman olacağı.",
+  "phase": {
+    "new": "Yeni ay",
+    "waxing_crescent": "Büyüyen hilal",
+    "first_quarter": "İlk dördün",
+    "waxing_gibbous": "Büyüyen şişkin ay",
+    "full": "Dolunay",
+    "waning_gibbous": "Küçülen şişkin ay",
+    "last_quarter": "Son dördün",
+    "waning_crescent": "Küçülen hilal"
+  },
+  "lit": "%{{n}} aydınlık",
+  "in_one": "yarın",
+  "in_other": "{{count}} gün sonra"
+}

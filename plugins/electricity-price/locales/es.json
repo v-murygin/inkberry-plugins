@@ -1,0 +1,32 @@
+{
+  "name": "Precio de la electricidad",
+  "about": "El precio de la electricidad en el mercado mayorista hora a hora, hoy y mañana, con las horas más baratas.",
+  "another": "Otra zona de precio",
+  "refresh": "Actualizar",
+  "unit": "ct/kWh",
+  "today": "Hoy",
+  "tomorrow": "Mañana",
+  "cheapest": "Tres horas más baratas",
+  "label": {
+    "zone": "Zona de precio",
+    "surcharge": "Recargo en ct/kWh, antes de impuestos",
+    "tax": "Impuesto en %"
+  },
+  "zone": {
+    "at": "Austria",
+    "be": "Bélgica",
+    "ch": "Suiza",
+    "cz": "Chequia",
+    "de-lu": "Alemania y Luxemburgo",
+    "dk1": "Dinamarca, oeste (DK1)",
+    "dk2": "Dinamarca, este (DK2)",
+    "fr": "Francia",
+    "hu": "Hungría",
+    "it-north": "Italia, norte",
+    "nl": "Países Bajos",
+    "no2": "Noruega, suroeste (NO2)",
+    "pl": "Polonia",
+    "se4": "Suecia, sur (SE4)",
+    "si": "Eslovenia"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Foto’s uit Immich",
+  "about": "Foto’s uit je eigen Immich: een album, je favorieten of allemaal, met datum en plaats.",
+  "another": "Ander album",
+  "label": {
+    "address": "Adres van Immich, zoals http://192.168.1.20:2283",
+    "key": "API-sleutel uit je accountinstellingen in Immich",
+    "album": "Naam van een album, als je er een wilt",
+    "photos": "Zonder album",
+    "every": "Een nieuwe foto",
+    "caption": "Datum en plaats tonen"
+  },
+  "photos": { "favourites": "Mijn favorieten", "all": "Al mijn foto’s" },
+  "every": { "hour": "Elk uur", "day": "Eén keer per dag" },
+  "next": "Volgende foto"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Starty rakiet",
+  "about": "Najbliższy start rakiety w kosmos i kolejne po nim.",
+  "another": "Inne starty",
+  "next": "Najbliższy start",
+  "views": { "next": "Najbliższy start", "list": "Starty" },
+  "refresh": "Odśwież",
+  "confirmed": "potwierdzony",
+  "planned": "planowany",
+  "today": "dziś",
+  "tomorrow": "jutro",
+  "in_one": "za {{count}} dzień",
+  "in_few": "za {{count}} dni",
+  "in_many": "za {{count}} dni",
+  "in_other": "za {{count}} dnia"
+}

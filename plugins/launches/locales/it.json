@@ -1,0 +1,15 @@
+{
+  "name": "Lanci di razzi",
+  "about": "Il prossimo lancio di un razzo nello spazio e quelli successivi.",
+  "another": "Altri lanci",
+  "next": "Prossimo lancio",
+  "views": { "next": "Prossimo", "list": "Lanci" },
+  "refresh": "Aggiorna",
+  "confirmed": "confermato",
+  "planned": "previsto",
+  "today": "oggi",
+  "tomorrow": "domani",
+  "in_one": "tra {{count}} giorno",
+  "in_many": "tra {{count}} di giorni",
+  "in_other": "tra {{count}} giorni"
+}

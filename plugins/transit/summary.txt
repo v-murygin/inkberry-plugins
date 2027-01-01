@@ -1,0 +1,12 @@
+{%- set ns = namespace(top=none) -%}
+{%- if data.board -%}
+{%- for its in data.board.lines -%}
+  {%- for at in its.times if at.time >= now and not at.cancelled -%}
+    {%- if loop.first and (not ns.top or at.time < ns.top.time) -%}{%- set ns.top = {"time": at.time, "line": its.line, "to": its.to} -%}{%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- endif -%}
+{%- if ns.top -%}
+{{ ns.top.time|time }}
+{{ ns.top.line }} {{ ns.top.to }}
+{%- endif -%}

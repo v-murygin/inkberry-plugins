@@ -1,0 +1,10 @@
+{%- set found = namespace(l=none) -%}
+{%- if data.launches -%}
+{%- for l in data.launches.results or [] if l.net and l.net >= now and l.net_precision and l.net_precision.id <= 5 -%}
+{%- if loop.first -%}{%- set found.l = l -%}{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+{%- if found.l -%}
+{{ (found.l.net if found.l.net_precision.id <= 2 else found.l.net[:10])|date("day_month") }}
+{{ found.l.name }}
+{%- endif -%}

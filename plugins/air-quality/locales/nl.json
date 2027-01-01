@@ -1,0 +1,34 @@
+{
+  "name": "Lucht, zon en pollen",
+  "about": "Luchtkwaliteit, UV-index en pollen van vandaag in je plaats, elk met een woord dat zegt wat het betekent.",
+  "another": "Andere plaats",
+  "town": "Plaats, zoals: Portland, Oregon",
+  "refresh": "Vernieuwen",
+  "air": "Lucht nu",
+  "most": "Lucht, max.",
+  "uv": "UV-index",
+  "pollen": "Pollen",
+  "none": "geen",
+  "quality": {
+    "good": "Goed",
+    "fair": "Redelijk",
+    "moderate": "Matig",
+    "poor": "Slecht",
+    "very_poor": "Zeer slecht",
+    "extremely_poor": "Extreem slecht",
+    "sensitive": "Ongezond voor gevoeligen",
+    "unhealthy": "Ongezond",
+    "very_unhealthy": "Zeer ongezond",
+    "hazardous": "Gevaarlijk"
+  },
+  "sun": { "low": "laag", "moderate": "matig", "high": "hoog", "very_high": "zeer hoog", "extreme": "extreem" },
+  "amount": { "low": "weinig", "moderate": "matig", "high": "veel" },
+  "kind": {
+    "alder": "Els",
+    "birch": "Berk",
+    "grass": "Grassen",
+    "mugwort": "Bijvoet",
+    "olive": "Olijf",
+    "ragweed": "Ambrosia"
+  }
+}

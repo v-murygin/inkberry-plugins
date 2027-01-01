@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Something is wrong with Inkberry itself
+    url: https://github.com/v-murygin/inkberry/issues/new/choose
+    about: The panel, the pages on the phone, the installer, or what plugins can do.
+  - name: A plugin spies on people or harms them
+    url: https://github.com/v-murygin/inkberry-plugins/security/advisories/new
+    about: Only the maintainers see such a report.

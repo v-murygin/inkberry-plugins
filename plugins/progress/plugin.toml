@@ -1,0 +1,28 @@
+id = "progress"
+api = 1
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "calendar"
+looks = ["calendar", "colour", "board"]
+update = "1d"
+
+[[settings]]
+key = "title"
+label = "t:label.title"
+type = "text"
+default = ""
+
+[[settings]]
+key = "start"
+label = "t:label.start"
+type = "date"
+default = ""
+
+[[settings]]
+key = "end"
+label = "t:label.end"
+type = "date"
+default = ""

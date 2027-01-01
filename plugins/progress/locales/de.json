@@ -1,0 +1,15 @@
+{
+  "name": "Jahresfortschritt",
+  "about": "Wie viel vom Jahr, vom Monat und von der Woche vorbei ist, und von einem eigenen Zeitraum wie einem Schuljahr.",
+  "label": {
+    "title": "Ein eigener Zeitraum, etwa: Schuljahr",
+    "start": "Sein erster Tag",
+    "end": "Sein letzter Tag"
+  },
+  "percent": "{{n}}%",
+  "left_one": "Noch {{count}} Tag",
+  "left_other": "Noch {{count}} Tage",
+  "month": "Monat",
+  "week": "Woche",
+  "own": "Meine Zeit"
+}

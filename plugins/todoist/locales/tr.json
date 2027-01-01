@@ -1,0 +1,15 @@
+{
+  "name": "Todoist için görevler",
+  "about": "Todoist’teki bugünkü görevleriniz. Todoist tarafından yapılmamıştır, onunla bağlantılı değildir ve desteklenmez.",
+  "another": "Todoist için başka görevler",
+  "open_one": "{{count}} görev",
+  "open_other": "{{count}} görev",
+  "today": "Bugün",
+  "overdue": "Gecikmiş",
+  "all_done": "Hepsi bitti",
+  "refresh": "Yenile",
+  "label": {
+    "token": "API anahtarı, Todoist ayarlarında Entegrasyonlar, Geliştirici bölümünden",
+    "filter": "Todoist filtresi, örneğin today | overdue veya bir proje için #Work"
+  }
+}

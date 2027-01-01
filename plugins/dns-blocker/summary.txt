@@ -1,0 +1,11 @@
+{#- 1185483 is hard to read: 1 185 483. -#}
+{%- macro big(number) -%}
+{%- set digits = number|string -%}
+{%- for digit in digits %}{{ " " if digits|length > 4 and loop.index0 and (digits|length - loop.index0) % 3 == 0 }}{{ digit }}{% endfor -%}
+{%- endmacro -%}
+{%- set dns = data.dns -%}
+{%- if dns and dns.total -%}
+{%- set share = dns.blocked * 100 / dns.total -%}
+{{ t("off") if not dns.on else share|number(0 if share >= 10 or not dns.blocked else 1) ~ "% " ~ t("share") }}
+{{ t("summary", blocked=big(dns.blocked), total=big(dns.total)) }}
+{%- endif -%}

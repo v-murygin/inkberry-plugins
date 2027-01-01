@@ -1,0 +1,134 @@
+{
+  "now": "2026-12-30T17:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "data": {
+    "launches": {
+      "results": [
+        {
+          "name": "Falcon 9 Block 5 | USSF-494",
+          "net": "2026-12-30T09:00:00Z",
+          "net_precision": {
+            "id": 1,
+            "name": "Minute",
+            "abbrev": "MIN",
+            "description": "The T-0 is accurate to the minute."
+          },
+          "status": {
+            "id": 1,
+            "name": "Go for Launch"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Falcon 9"
+            }
+          },
+          "mission": {
+            "name": "USSF-494"
+          },
+          "pad": {
+            "name": "Space Launch Complex 4E",
+            "location": {
+              "name": "Vandenberg SFB, CA, USA"
+            }
+          }
+        },
+        {
+          "name": "Falcon 9 Block 5 | NROL-159",
+          "net": "2026-12-31T00:00:00Z",
+          "net_precision": {
+            "id": 5,
+            "name": "Day"
+          },
+          "status": {
+            "id": 2,
+            "name": "To Be Determined"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Falcon 9"
+            }
+          },
+          "mission": {
+            "name": "Demonstration of a Rendezvous-and-Refuelling-Technology Satellite 1"
+          },
+          "pad": {
+            "name": "Space Launch Complex 4E",
+            "location": {
+              "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+            }
+          }
+        },
+        {
+          "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+          "net": "2027-01-07T23:49:00Z",
+          "net_precision": {
+            "id": 1,
+            "name": "Minute",
+            "abbrev": "MIN",
+            "description": "The T-0 is accurate to the minute."
+          },
+          "status": {
+            "id": 8,
+            "name": "To Be Confirmed"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Falcon 9"
+            }
+          },
+          "mission": null,
+          "pad": null
+        },
+        {
+          "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+          "net": "2027-01-10T02:45:00Z",
+          "net_precision": null,
+          "status": {
+            "id": 8,
+            "name": "To Be Confirmed"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Falcon 9"
+            }
+          },
+          "mission": {
+            "name": "USSF-xxx (\"R-10\")"
+          },
+          "pad": {
+            "name": "Space Launch Complex 4E",
+            "location": {
+              "name": "Vandenberg SFB, CA, USA"
+            }
+          }
+        },
+        {
+          "name": "Falcon 9 Block 5 | USSF-494",
+          "net": "2027-02-01T00:00:00Z",
+          "net_precision": {
+            "id": 7,
+            "name": "Month"
+          },
+          "status": {
+            "id": 1,
+            "name": "Go for Launch"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Falcon 9"
+            }
+          },
+          "mission": {
+            "name": "USSF-494"
+          },
+          "pad": {
+            "name": "Space Launch Complex 4E",
+            "location": {
+              "name": "Vandenberg SFB, CA, USA"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

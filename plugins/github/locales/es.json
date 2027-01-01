@@ -1,0 +1,19 @@
+{
+  "name": "Contribuciones de GitHub",
+  "about": "Un año de contribuciones en GitHub como una cuadrícula, con su número y la racha.",
+  "another": "Otra persona en GitHub",
+  "label": {
+    "token": "Token de GitHub, sin ningún permiso adicional",
+    "user": "Nombre en GitHub, vacío para el tuyo"
+  },
+  "refresh": "Actualizar",
+  "total_one": "contribución en un año",
+  "total_many": "de contribuciones en un año",
+  "total_other": "contribuciones en un año",
+  "streak": "Racha",
+  "longest": "Récord",
+  "today": "Hoy",
+  "days_one": "{{count}} día",
+  "days_many": "{{count}} de días",
+  "days_other": "{{count}} días"
+}

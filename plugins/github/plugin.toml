@@ -1,0 +1,39 @@
+id = "github"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "work"
+looks = ["calendar", "colour", "board"]
+update = "3h"
+sites = ["api.github.com"]
+
+[credit]
+name = "GitHub"
+url = "https://github.com/"
+
+[[settings]]
+key = "token"
+label = "t:label.token"
+type = "secret"
+
+[[settings]]
+key = "user"
+label = "t:label.user"
+type = "text"
+default = ""
+
+[[sources]]
+name = "year"
+load = "load.js"
+every = "3h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

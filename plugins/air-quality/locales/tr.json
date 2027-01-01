@@ -1,0 +1,34 @@
+{
+  "name": "Hava, güneş ve polen",
+  "about": "Şehrinizde bugünkü hava kalitesi, UV indeksi ve polen, her biri ne demek olduğunu söyleyen bir sözle.",
+  "another": "Başka bir şehir",
+  "town": "Şehir, örneğin: Portland, Oregon",
+  "refresh": "Yenile",
+  "air": "Şu an hava",
+  "most": "Hava, en yüksek",
+  "uv": "UV indeksi",
+  "pollen": "Polen",
+  "none": "yok",
+  "quality": {
+    "good": "İyi",
+    "fair": "Makul",
+    "moderate": "Orta",
+    "poor": "Kötü",
+    "very_poor": "Çok kötü",
+    "extremely_poor": "Aşırı kötü",
+    "sensitive": "Hassaslar için sağlıksız",
+    "unhealthy": "Sağlıksız",
+    "very_unhealthy": "Kötü",
+    "hazardous": "Tehlikeli"
+  },
+  "sun": { "low": "düşük", "moderate": "orta", "high": "yüksek", "very_high": "çok yüksek", "extreme": "aşırı" },
+  "amount": { "low": "düşük", "moderate": "orta", "high": "yüksek" },
+  "kind": {
+    "alder": "Kızılağaç",
+    "birch": "Huş",
+    "grass": "Çimen",
+    "mugwort": "Pelin",
+    "olive": "Zeytin",
+    "ragweed": "Ambrosia"
+  }
+}

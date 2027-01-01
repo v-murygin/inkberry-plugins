@@ -1,0 +1,14 @@
+{
+  "now": "2027-01-04T07:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": { "filter": "#Shopping" },
+  "data": {
+    "todo": {
+      "count": 1,
+      "more": false,
+      "tasks": [
+        {"title": "Milk", "day": null, "time": null}
+      ]
+    }
+  }
+}

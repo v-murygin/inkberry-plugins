@@ -1,0 +1,16 @@
+{
+  "name": "Attività per Todoist",
+  "about": "Le tue attività di oggi da Todoist. Non è creato, affiliato né supportato da Todoist.",
+  "another": "Altre attività per Todoist",
+  "open_one": "{{count}} attività",
+  "open_many": "{{count}} di attività",
+  "open_other": "{{count}} attività",
+  "today": "Oggi",
+  "overdue": "In ritardo",
+  "all_done": "Tutto fatto",
+  "refresh": "Aggiorna",
+  "label": {
+    "token": "Token API, nelle impostazioni di Todoist in Integrazioni, Sviluppatore",
+    "filter": "Filtro di Todoist, per esempio today | overdue, o #Work per un progetto"
+  }
+}

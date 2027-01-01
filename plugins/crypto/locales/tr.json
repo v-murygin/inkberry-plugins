@@ -1,0 +1,33 @@
+{
+  "name": "Kripto fiyatları",
+  "about": "Bitcoin ve diğer coinlerin fiyatı, bir günlük değişim ve haftalık çizgiyle.",
+  "another": "Diğer coinler",
+  "refresh": "Yenile",
+  "day": "24 saatte",
+  "unknown": "bulunamadı",
+  "label": {
+    "coins": "Coinler, virgülle ayrılmış en fazla 6 İngilizce ad",
+    "currency": "Para birimi"
+  },
+  "currency": {
+    "eur": "Euro",
+    "usd": "ABD doları",
+    "gbp": "İngiliz sterlini",
+    "chf": "İsviçre frangı",
+    "jpy": "Japon yeni",
+    "cny": "Çin yuanı",
+    "inr": "Hindistan rupisi",
+    "cad": "Kanada doları",
+    "aud": "Avustralya doları",
+    "brl": "Brezilya reali",
+    "mxn": "Meksika pesosu",
+    "pln": "Polonya zlotisi",
+    "czk": "Çek korunası",
+    "sek": "İsveç kronu",
+    "nok": "Norveç kronu",
+    "dkk": "Danimarka kronu",
+    "try": "Türk lirası",
+    "rub": "Rus rublesi",
+    "uah": "Ukrayna grivnası"
+  }
+}

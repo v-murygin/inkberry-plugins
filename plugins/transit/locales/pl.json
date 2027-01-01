@@ -1,0 +1,10 @@
+{
+  "name": "Transport publiczny",
+  "about": "Najbliższe pociągi, autobusy i tramwaje z przystanku, w wielu krajach.",
+  "another": "Inny przystanek",
+  "stop": "Przystanek i miasto",
+  "only": "Tylko te linie lub kierunki, np.: U5, Pankow",
+  "refresh": "Odśwież",
+  "platform": "Peron {{name}}",
+  "views": { "next": "Najbliższe", "lines": "Linie" }
+}

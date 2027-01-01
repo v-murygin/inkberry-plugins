@@ -1,0 +1,12 @@
+{
+  "name": "Immagine da un indirizzo",
+  "about": "Un’immagine da un tuo link: una telecamera, un grafico, un fumetto o una pagina disegnata da un altro programma.",
+  "another": "Un’altra immagine",
+  "label": {
+    "address": "Indirizzo di un JPEG o PNG, per esempio http://192.168.1.20/camera.jpg",
+    "fit": "Come mostrarla",
+    "title": "Titolo in alto, se lo vuoi"
+  },
+  "fit": { "whole": "L’immagine intera", "fill": "A tutto pannello, bordi tagliati" },
+  "refresh": "Aggiorna"
+}

@@ -1,0 +1,83 @@
+name: link
+
+# Checks the link in the form for a plugin, as a board would, and tells the author what is missing.
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  # Touches what a stranger wrote, so it may do nothing here.
+  check:
+    if: contains(github.event.issue.labels.*.name, 'plugin')
+    runs-on: ubuntu-24.04-arm # like the boards
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    outputs:
+      state: ${{ steps.check.outputs.state }}
+      text: ${{ steps.check.outputs.text }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/inkberry
+        with:
+          ref: ${{ vars.INKBERRY_REF }}
+      - id: check
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          say() {
+            mark=$(openssl rand -hex 16)
+            { echo "state=$1"; echo "text<<$mark"; cat out.txt; echo; echo "$mark"; } >>"$GITHUB_OUTPUT"
+            stop=$(openssl rand -hex 16)
+            echo "::stop-commands::$stop"
+            cat out.txt
+            echo "::$stop::"
+          }
+          if ! link=$(tools/link); then
+            echo "This is not the link of a page on GitHub, GitLab or Codeberg." >out.txt
+            say missing
+            exit 0
+          fi
+          code=0
+          timeout 600 inkberry check "$link" --publish >all.txt 2>&1 || code=$?
+          [ "$code" != 124 ] || echo "The check took longer than ten minutes." >>all.txt
+          state=ready
+          if [ "$code" != 0 ] || grep -Eq '^for (others|the list):' all.txt; then state=missing; fi
+          # The lines for Home are many, and none of them is a mistake.
+          grep -v '^Home, ' all.txt | tr -d '\000-\010\013-\037' | head -n 100 | cut -c 1-500 >out.txt || true
+          say "$state"
+
+  # May write here, so it only passes the text on, as text.
+  answer:
+    needs: check
+    if: needs.check.outputs.state != ''
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+      STATE: ${{ needs.check.outputs.state }}
+      TEXT: ${{ needs.check.outputs.text }}
+    steps:
+      - run: |
+          if [ "$STATE" = ready ]; then
+            echo "Thank you! The check has found nothing that is missing. Next, we read the files, and that takes a while." >answer.md
+            gh issue edit "$ISSUE" --add-label "ready to read"
+          else
+            echo "Thank you! Something is still missing. Push the correction, then edit this issue: every edit starts the check again. [Share a plugin]($GITHUB_SERVER_URL/$GH_REPO/blob/main/docs/share.md) helps." >answer.md
+            gh issue edit "$ISSUE" --remove-label "ready to read"
+          fi
+          # Four spaces in front make a block of plain text that nothing in it can end.
+          { echo; printf '%s\n' "$TEXT" | sed 's/^/    /'; } >>answer.md
+          gh issue comment "$ISSUE" --body-file answer.md

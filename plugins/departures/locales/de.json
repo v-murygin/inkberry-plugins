@@ -1,0 +1,9 @@
+{
+  "name": "Abfahrten in Norwegen",
+  "about": "Die nächsten Züge, Busse, Bahnen und Schiffe von einer Haltestelle in Norwegen.",
+  "another": "Weitere Haltestelle",
+  "stop": "Name der Haltestelle",
+  "refresh": "Neu laden",
+  "cancelled": "fällt aus",
+  "platform": "Gleis {{name}}"
+}

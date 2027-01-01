@@ -1,0 +1,31 @@
+{
+  "name": "Wechselkurse",
+  "about": "Was dein Geld in anderen Währungen wert ist.",
+  "another": "Andere Kurse",
+  "refresh": "Neu laden",
+  "label": {
+    "base": "Dein Geld",
+    "quotes": "Andere Währungen, bis zu 8 Kürzel wie USD, GBP"
+  },
+  "base": {
+    "eur": "Euro",
+    "usd": "US-Dollar",
+    "gbp": "Britisches Pfund",
+    "chf": "Schweizer Franken",
+    "jpy": "Japanischer Yen",
+    "cny": "Chinesischer Yuan",
+    "inr": "Indische Rupie",
+    "cad": "Kanadischer Dollar",
+    "aud": "Australischer Dollar",
+    "brl": "Brasilianischer Real",
+    "mxn": "Mexikanischer Peso",
+    "pln": "Polnischer Złoty",
+    "czk": "Tschechische Krone",
+    "sek": "Schwedische Krone",
+    "nok": "Norwegische Krone",
+    "dkk": "Dänische Krone",
+    "try": "Türkische Lira",
+    "rub": "Russischer Rubel",
+    "uah": "Ukrainische Hrywnja"
+  }
+}

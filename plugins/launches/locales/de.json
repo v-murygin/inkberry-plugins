@@ -1,0 +1,14 @@
+{
+  "name": "Raketenstarts",
+  "about": "Der nächste Start einer Rakete ins All und die danach.",
+  "another": "Andere Starts",
+  "next": "Nächster Start",
+  "views": { "next": "Nächster Start", "list": "Starts" },
+  "refresh": "Neu laden",
+  "confirmed": "bestätigt",
+  "planned": "geplant",
+  "today": "heute",
+  "tomorrow": "morgen",
+  "in_one": "in {{count}} Tag",
+  "in_other": "in {{count}} Tagen"
+}

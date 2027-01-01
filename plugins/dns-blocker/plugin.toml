@@ -1,0 +1,47 @@
+id = "dns-blocker"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "home"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+
+[[settings]]
+key = "service"
+type = "choice"
+options = ["pi-hole", "adguard"]
+default = "pi-hole"
+label = "t:label.service"
+
+[[settings]]
+key = "address"
+type = "address"
+label = "t:label.address"
+
+[[settings]]
+key = "user"
+type = "text"
+default = ""
+label = "t:label.user"
+
+[[settings]]
+key = "password"
+type = "secret"
+optional = true
+label = "t:label.password"
+
+[[sources]]
+name = "dns"
+load = "load.js"
+every = "1h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

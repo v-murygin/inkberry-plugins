@@ -1,0 +1,9 @@
+{%- if data.stocks -%}
+{%- for stock in (data.stocks.stocks|selectattr("price")|list)[:4] -%}
+{%- if loop.index == 2 %}
+{% elif loop.index > 2 %} · {% endif -%}
+{%- set text = stock.price|number(0 if stock.price >= 10000 else 2 if stock.price >= 10 else 3) -%}
+{{ stock.symbol }} {{ text[:-3] ~ " " ~ text[-3:] if stock.price >= 10000 else text }}
+{%- if stock.change is number %} {{ "+" if stock.change >= 0.05 }}{{ stock.change|number(1) }}%{% endif -%}
+{%- endfor -%}
+{%- endif -%}

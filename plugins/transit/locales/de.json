@@ -1,0 +1,10 @@
+{
+  "name": "Nahverkehr",
+  "about": "Die nächsten Züge, Busse und Bahnen von einer Haltestelle, in vielen Ländern.",
+  "another": "Weitere Haltestelle",
+  "stop": "Haltestelle und Ort",
+  "only": "Nur diese Linien oder Richtungen, etwa: U5, Pankow",
+  "refresh": "Neu laden",
+  "platform": "Gleis {{name}}",
+  "views": { "next": "Nächste Abfahrt", "lines": "Linien" }
+}

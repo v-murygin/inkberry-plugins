@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Checks the documents and the skill: links, the version that they name, and the example in the skill.
+
+The program is `inkberry`, or what the environment INKBERRY names.
+"""
+
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+from urllib.parse import unquote
+
+ROOT = Path(__file__).resolve().parent.parent
+HERE = "https://github.com/v-murygin/inkberry-plugins/blob/main/"
+SKILL = ROOT / "skills/inkberry-plugin"
+wrong = []
+
+
+def headings(path):
+    """The names by which a link can lead to a heading, as GitHub makes them."""
+    text = re.sub(r"^```.*?^```", "", path.read_text("utf-8"), flags=re.MULTILINE | re.DOTALL)
+    found = set()
+    for title in re.findall(r"^#+ (.+)$", text, re.MULTILINE):
+        title = re.sub(r"\[([^]]*)\]\([^)]*\)", r"\1", title)
+        found.add(re.sub(r"[^\w\- ]", "", title.lower()).strip().replace(" ", "-"))
+    return found | set(re.findall(r'(?:id|name)="([^"]+)"', text))
+
+
+def links():
+    for page in sorted(ROOT.rglob("*.md")):
+        text = re.sub(r"^```.*?^```", "", page.read_text("utf-8"), flags=re.MULTILINE | re.DOTALL)
+        text = re.sub(r"`[^`\n]*`", "", text)
+        for link in re.findall(r"\]\(([^)\s]+)\)", text) + re.findall(r'(?:href|src)="([^"]+)"', text):
+            is_here = link.startswith(HERE)
+            if re.match(r"[a-z]+:", link) and not is_here:
+                continue
+            path, _, place = unquote(link.removeprefix(HERE) if is_here else link).partition("#")
+            target = (ROOT if is_here else page.parent) / path if path else page
+            name = page.relative_to(ROOT)
+            if not target.exists():
+                wrong.append(f"{name}: {link} leads nowhere")
+            elif place and target.suffix == ".md" and place not in headings(target):
+                wrong.append(f"{name}: {link} leads to no heading")
+            # The folder of the skill is given away alone.
+            if SKILL in page.parents and not is_here and SKILL not in target.resolve().parents:
+                wrong.append(f"{name}: {link} leads out of the skill")
+
+
+def version():
+    program = (ROOT / "inkberry.version").read_text().strip()
+    for path, sentence in [
+        (SKILL / "SKILL.md", f"compatibility: Describes Inkberry {program}."),
+        (SKILL / "SKILL.md", f"--tag v{program} inkberry"),
+        (ROOT / "docs/first-plugin.md", f"--tag v{program} inkberry"),
+    ]:
+        if sentence not in path.read_text("utf-8"):
+            wrong.append(f"{path.relative_to(ROOT)}: it does not say `{sentence}`")
+
+
+def example():
+    """The plugin that format.md builds, file by file."""
+    text = (SKILL / "references/format.md").read_text("utf-8")
+    files = re.findall(r"^\*\*`news/([^`]+)`\*\*\n\n```\w*\n(.*?)^```", text, re.MULTILINE | re.DOTALL)
+    if len(files) < 5:
+        wrong.append("format.md: the example `news` is not complete")
+        return
+    with tempfile.TemporaryDirectory() as folder:
+        for name, content in files:
+            path = Path(folder, "news", name)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(content, "utf-8")
+        Path(folder, "news/LICENSE").write_text("MIT")
+        check = [os.environ.get("INKBERRY", "inkberry"), "check", f"{folder}/news", "--publish"]
+        done = subprocess.run(check, capture_output=True, text=True)
+        said = [line for line in (done.stdout + done.stderr).splitlines() if not line.startswith("Home, ")]
+        if done.returncode or any(re.match("hint|for ", line) for line in said):
+            wrong.append("format.md: the example `news` has problems:\n  " + "\n  ".join(said))
+
+
+links()
+version()
+example()
+if wrong:
+    sys.exit("\n".join(wrong))
+print("the documents are good")

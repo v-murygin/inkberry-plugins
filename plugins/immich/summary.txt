@@ -1,0 +1,5 @@
+{%- set photo = data[settings.every] -%}
+{%- if photo -%}
+{{ photo.date|date("long_year") if photo.date else title }}
+{{ photo.place }}
+{%- endif -%}

@@ -1,0 +1,9 @@
+{
+  "name": "Tego dnia",
+  "about": "Co wydarzyło się tego dnia w innych latach, z angielskiej Wikipedii.",
+  "ago_one": "{{count}} rok temu",
+  "ago_few": "{{count}} lata temu",
+  "ago_many": "{{count}} lat temu",
+  "ago_other": "{{count}} roku temu",
+  "refresh": "Odśwież"
+}

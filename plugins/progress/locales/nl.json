@@ -1,0 +1,15 @@
+{
+  "name": "Voortgang van het jaar",
+  "about": "Hoeveel van het jaar, de maand en de week voorbij is, en van een eigen periode, zoals een schooljaar.",
+  "label": {
+    "title": "Een eigen periode, zoals: Schooljaar",
+    "start": "De eerste dag",
+    "end": "De laatste dag"
+  },
+  "percent": "{{n}}%",
+  "left_one": "Nog {{count}} dag",
+  "left_other": "Nog {{count}} dagen",
+  "month": "Maand",
+  "week": "Week",
+  "own": "Mijn periode"
+}

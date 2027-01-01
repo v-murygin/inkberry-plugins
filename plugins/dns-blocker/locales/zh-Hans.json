@@ -1,0 +1,19 @@
+{
+  "name": "DNS拦截器",
+  "about": "你的Pi-hole或AdGuard Home在过去24小时里拦截了多少，附图表。",
+  "another": "另一个DNS拦截器",
+  "day": "过去24小时",
+  "share": "的请求被拦截",
+  "blocked": "已拦截",
+  "requests": "请求",
+  "off": "拦截已关闭",
+  "summary": "{{total}}个请求中的{{blocked}}个",
+  "refresh": "刷新",
+  "service": { "pi-hole": "Pi-hole", "adguard": "AdGuard Home" },
+  "label": {
+    "service": "你用的是哪一个",
+    "address": "地址，例如http://192.168.1.5或http://pi-hole.local",
+    "user": "用户名，仅AdGuard Home需要",
+    "password": "密码，或Pi-hole的应用密码"
+  }
+}

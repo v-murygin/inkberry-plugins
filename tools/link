@@ -1,0 +1,6 @@
+#!/bin/sh
+# Prints the link in an issue that the form for a plugin has made, from the environment BODY. Ends
+# with status 1 if it is no link of a page on GitHub, GitLab or Codeberg.
+set -eu
+link=$(printf '%s\n' "$BODY" | tr -d '\r' | awk '/^### / { on = $0 == "### Link"; next } on && NF { print; exit }')
+printf '%s\n' "$link" | grep -Ex 'https://(github\.com|gitlab\.com|codeberg\.org)/[A-Za-z0-9._~/%+-]+'

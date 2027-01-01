@@ -1,0 +1,33 @@
+{
+  "name": "Kryptokurse",
+  "about": "Was Bitcoin und andere Coins kosten, mit der Änderung eines Tages und dem Verlauf der Woche.",
+  "another": "Andere Coins",
+  "refresh": "Neu laden",
+  "day": "in 24 Stunden",
+  "unknown": "nicht gefunden",
+  "label": {
+    "coins": "Coins, bis zu 6 Namen mit Komma",
+    "currency": "Währung"
+  },
+  "currency": {
+    "eur": "Euro",
+    "usd": "US-Dollar",
+    "gbp": "Britisches Pfund",
+    "chf": "Schweizer Franken",
+    "jpy": "Japanischer Yen",
+    "cny": "Chinesischer Yuan",
+    "inr": "Indische Rupie",
+    "cad": "Kanadischer Dollar",
+    "aud": "Australischer Dollar",
+    "brl": "Brasilianischer Real",
+    "mxn": "Mexikanischer Peso",
+    "pln": "Polnischer Złoty",
+    "czk": "Tschechische Krone",
+    "sek": "Schwedische Krone",
+    "nok": "Norwegische Krone",
+    "dkk": "Dänische Krone",
+    "try": "Türkische Lira",
+    "rub": "Russischer Rubel",
+    "uah": "Ukrainische Hrywnja"
+  }
+}

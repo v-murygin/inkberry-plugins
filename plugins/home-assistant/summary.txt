@@ -1,0 +1,11 @@
+{%- macro state(its) -%}
+{%- if its.word %}{{ t("word." ~ its.word) }}
+{%- elif its.time %}{{ "" if its.time|date("iso") == now|date("iso") else its.time|date("day_month") ~ ", " }}{{ its.time|time }}
+{%- elif its.day %}{{ its.day|date("day_month") }}
+{%- elif its.value is none %}–
+{%- else %}{{ its.value|number(its.places) if its.value is number else its.value }}{{ " " ~ its.unit if its.unit }}
+{%- endif -%}
+{%- endmacro -%}
+{%- for its in data.home.states[:2] if data.home -%}
+{{ its.name }} {{ state(its) }}
+{% endfor -%}

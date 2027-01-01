@@ -1,0 +1,31 @@
+{
+  "name": "Wisselkoersen",
+  "about": "Wat je geld waard is in andere valuta’s.",
+  "another": "Andere koersen",
+  "refresh": "Vernieuwen",
+  "label": {
+    "base": "Je geld",
+    "quotes": "Andere valuta’s, tot 8 codes zoals USD, GBP"
+  },
+  "base": {
+    "eur": "Euro",
+    "usd": "Amerikaanse dollar",
+    "gbp": "Brits pond",
+    "chf": "Zwitserse frank",
+    "jpy": "Japanse yen",
+    "cny": "Chinese yuan",
+    "inr": "Indiase roepie",
+    "cad": "Canadese dollar",
+    "aud": "Australische dollar",
+    "brl": "Braziliaanse real",
+    "mxn": "Mexicaanse peso",
+    "pln": "Poolse zloty",
+    "czk": "Tsjechische kroon",
+    "sek": "Zweedse kroon",
+    "nok": "Noorse kroon",
+    "dkk": "Deense kroon",
+    "try": "Turkse lira",
+    "rub": "Russische roebel",
+    "uah": "Oekraïense hryvnia"
+  }
+}

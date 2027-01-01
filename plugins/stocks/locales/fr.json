@@ -1,0 +1,11 @@
+{
+  "name": "Actions en bourse",
+  "about": "Les cours d’actions et de fonds, avec la variation sur un jour et la courbe des dernières semaines.",
+  "another": "Autres actions",
+  "refresh": "Actualiser",
+  "unknown": "introuvable",
+  "label": {
+    "symbols": "Symboles, jusqu’à 8 séparés par des virgules, comme AAPL, SPY",
+    "key": "Clé gratuite de twelvedata.com"
+  }
+}

@@ -1,0 +1,5 @@
+{%- if data.year -%}
+{% set total = data.year.total|number(0) -%}
+{{ total[:-3] ~ " " ~ total[-3:] if data.year.total >= 10000 else total }}
+{{ t("total", count=data.year.total) }}
+{%- endif -%}

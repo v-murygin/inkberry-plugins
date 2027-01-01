@@ -1,0 +1,14 @@
+{
+  "name": "Roket fırlatmaları",
+  "about": "Uzaya gidecek sıradaki roketin fırlatılışı ve sonrakiler.",
+  "another": "Diğer fırlatmalar",
+  "next": "Sıradaki fırlatma",
+  "views": { "next": "Sıradaki fırlatma", "list": "Fırlatmalar" },
+  "refresh": "Yenile",
+  "confirmed": "kesinleşti",
+  "planned": "planlandı",
+  "today": "bugün",
+  "tomorrow": "yarın",
+  "in_one": "{{count}} gün sonra",
+  "in_other": "{{count}} gün sonra"
+}

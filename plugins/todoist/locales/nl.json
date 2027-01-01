@@ -1,0 +1,15 @@
+{
+  "name": "Taken voor Todoist",
+  "about": "Je taken voor vandaag uit Todoist. Niet gemaakt door Todoist, niet verbonden met Todoist en niet door Todoist ondersteund.",
+  "another": "Andere taken voor Todoist",
+  "open_one": "{{count}} taak",
+  "open_other": "{{count}} taken",
+  "today": "Vandaag",
+  "overdue": "Te laat",
+  "all_done": "Alles gedaan",
+  "refresh": "Vernieuwen",
+  "label": {
+    "token": "API-token, uit de instellingen van Todoist onder Integraties, Ontwikkelaar",
+    "filter": "Filter van Todoist, zoals today | overdue, of #Work voor een project"
+  }
+}

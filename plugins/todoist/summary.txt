@@ -1,0 +1,8 @@
+{%- if data.todo -%}
+{%- if data.todo.tasks -%}
+{{ data.todo.count ~ "+" if data.todo.more else t("open", count=data.todo.count) }}
+{{ data.todo.tasks[0].title }}
+{%- else -%}
+{{ t("all_done") }}
+{%- endif -%}
+{%- endif -%}

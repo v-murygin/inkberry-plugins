@@ -1,0 +1,17 @@
+{
+ "now": "2027-01-01T10:00:00Z",
+ "time_zone": "Europe/Berlin",
+ "settings": {
+  "league": "bl1",
+  "team": ""
+ },
+ "data": {
+  "league": {
+   "season": null,
+   "table": [],
+   "last": null,
+   "next": null,
+   "game": null
+  }
+ }
+}

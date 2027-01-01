@@ -1,0 +1,362 @@
+{
+ "data": {
+  "league": {
+   "game": null,
+   "last": {
+    "games": [
+     {
+      "away": "Leeds",
+      "home": "Hull City",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 5,
+       "home": 0
+      },
+      "time": "2026-12-29T19:30:00.000Z"
+     },
+     {
+      "away": "Brighton",
+      "home": "Tottenham",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 1
+      },
+      "time": "2026-12-29T19:30:00.000Z"
+     },
+     {
+      "away": "Man City",
+      "home": "Everton",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 0,
+       "home": 0
+      },
+      "time": "2026-12-29T20:15:00.000Z"
+     },
+     {
+      "away": "Brentford",
+      "home": "Coventry",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 3,
+       "home": 1
+      },
+      "time": "2026-12-30T19:30:00.000Z"
+     },
+     {
+      "away": "Bournemouth",
+      "home": "Crystal Palace",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 0
+      },
+      "time": "2026-12-30T19:30:00.000Z"
+     },
+     {
+      "away": "Arsenal",
+      "home": "Fulham",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 1
+      },
+      "time": "2026-12-30T19:30:00.000Z"
+     },
+     {
+      "away": "Sunderland",
+      "home": "Man United",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 0,
+       "home": 2
+      },
+      "time": "2026-12-30T19:30:00.000Z"
+     },
+     {
+      "away": "Nottm Forest",
+      "home": "Newcastle",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 2
+      },
+      "time": "2026-12-30T19:30:00.000Z"
+     },
+     {
+      "away": "Liverpool",
+      "home": "Villa",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 5,
+       "home": 2
+      },
+      "time": "2026-12-30T20:15:00.000Z"
+     },
+     {
+      "away": "Chelsea FC",
+      "home": "Ipswich",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 4,
+       "home": 0
+      },
+      "time": "2026-12-30T20:15:00.000Z"
+     }
+    ],
+    "kind": "matchday",
+    "long": false,
+    "name": "18. Spieltag",
+    "number": 18
+   },
+   "next": {
+    "games": [
+     {
+      "away": "Everton",
+      "home": "Leeds",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-01T20:00:00.000Z"
+     },
+     {
+      "away": "Man United",
+      "home": "Brighton",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-02T12:30:00.000Z"
+     },
+     {
+      "away": "Ipswich",
+      "home": "Arsenal",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-02T15:00:00.000Z"
+     },
+     {
+      "away": "Crystal Palace",
+      "home": "Brentford",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-02T15:00:00.000Z"
+     },
+     {
+      "away": "Coventry",
+      "home": "Liverpool",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-02T15:00:00.000Z"
+     },
+     {
+      "away": "Fulham",
+      "home": "Nottm Forest",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-02T15:00:00.000Z"
+     },
+     {
+      "away": "Hull City",
+      "home": "Sunderland",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-02T15:00:00.000Z"
+     },
+     {
+      "away": "Villa",
+      "home": "Bournemouth",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-02T17:30:00.000Z"
+     },
+     {
+      "away": "Newcastle",
+      "home": "Chelsea FC",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-03T14:00:00.000Z"
+     },
+     {
+      "away": "Tottenham",
+      "home": "Man City",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-03T16:30:00.000Z"
+     }
+    ],
+    "kind": "matchday",
+    "long": false,
+    "name": "19. Spieltag",
+    "number": 19
+   },
+   "season": null,
+   "table": [
+    {
+     "full": "FC Arsenal",
+     "name": "Arsenal",
+     "own": false,
+     "place": 1,
+     "points": 41
+    },
+    {
+     "full": "Manchester City",
+     "name": "Man City",
+     "own": false,
+     "place": 2,
+     "points": 35
+    },
+    {
+     "full": "Brighton & Hove Albion",
+     "name": "Brighton",
+     "own": false,
+     "place": 3,
+     "points": 34
+    },
+    {
+     "full": "FC Liverpool",
+     "name": "Liverpool",
+     "own": false,
+     "place": 4,
+     "points": 33
+    },
+    {
+     "full": "Leeds United",
+     "name": "Leeds",
+     "own": false,
+     "place": 5,
+     "points": 30
+    },
+    {
+     "full": "Brentford F.C.",
+     "name": "Brentford",
+     "own": false,
+     "place": 6,
+     "points": 29
+    },
+    {
+     "full": "Chelsea FC",
+     "name": "Chelsea FC",
+     "own": false,
+     "place": 7,
+     "points": 29
+    },
+    {
+     "full": "Aston Villa",
+     "name": "Villa",
+     "own": false,
+     "place": 8,
+     "points": 28
+    },
+    {
+     "full": "Newcastle United FC",
+     "name": "Newcastle",
+     "own": false,
+     "place": 9,
+     "points": 26
+    },
+    {
+     "full": "AFC Bournemouth",
+     "name": "Bournemouth",
+     "own": false,
+     "place": 10,
+     "points": 26
+    },
+    {
+     "full": "Hull City",
+     "name": "Hull City",
+     "own": false,
+     "place": 11,
+     "points": 25
+    },
+    {
+     "full": "Tottenham Hotspur FC",
+     "name": "Tottenham",
+     "own": false,
+     "place": 12,
+     "points": 24
+    },
+    {
+     "full": "Nottingham Forest",
+     "name": "Nottm Forest",
+     "own": false,
+     "place": 13,
+     "points": 19
+    },
+    {
+     "full": "Everton FC",
+     "name": "Everton",
+     "own": false,
+     "place": 14,
+     "points": 19
+    },
+    {
+     "full": "Manchester United FC",
+     "name": "Man United",
+     "own": false,
+     "place": 15,
+     "points": 17
+    },
+    {
+     "full": "Sunderland",
+     "name": "Sunderland",
+     "own": false,
+     "place": 16,
+     "points": 17
+    },
+    {
+     "full": "Coventry City",
+     "name": "Coventry",
+     "own": false,
+     "place": 17,
+     "points": 16
+    },
+    {
+     "full": "Fulham FC",
+     "name": "Fulham",
+     "own": false,
+     "place": 18,
+     "points": 13
+    },
+    {
+     "full": "Crystal Palace FC",
+     "name": "Crystal Palace",
+     "own": false,
+     "place": 19,
+     "points": 13
+    },
+    {
+     "full": "Ipswich Town",
+     "name": "Ipswich",
+     "own": false,
+     "place": 20,
+     "points": 13
+    }
+   ]
+  }
+ },
+ "now": "2027-01-01T02:06:02.192625Z",
+ "settings": {
+  "league": "pl",
+  "team": ""
+ },
+ "time_zone": "Europe/Berlin"
+}

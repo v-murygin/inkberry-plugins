@@ -1,0 +1,58 @@
+{#- Page 1 shows the whole comic, with its second text below it or beside it, whichever leaves the comic larger.
+    If its letters are too small then, the next pages go through it in large parts. -#}
+{%- set comic = data.xkcd -%}
+{%- if comic -%}
+{%- set W = panel.width -%}
+{%- set H = panel.height -%}
+{%- set is_portrait = H > W -%}
+{%- set rem = W / 48 if is_portrait else [W / 80, H / 45]|min -%}
+{%- set w = comic.width or 740 -%}
+{%- set h = comic.height or 500 -%}
+{%- set high = H - 5.2 * rem -%}
+{#- Below: a letter of the text is about half as wide as its size. -#}
+{%- set letters = (2.5 if is_portrait else 2.05) * rem -%}
+{%- set lines = [comic.alt|length * letters / 2 // (W - 6 * rem) + 1, 9 if is_portrait else 4]|min -%}
+{%- set below = [(W - 2 * rem) / w, (high - lines * 1.3 * letters - 3.4 * rem) / h]|min -%}
+{%- set beside = 0 if is_portrait else [(W - 29 * rem) / w, (high - 2 * rem) / h]|min -%}
+{%- set scale = [below, beside]|max -%}
+{#- The parts. A picture drawn with more than 3.5 million pixels takes too much memory. -#}
+{%- set is_tall = h / w > high / W -%}
+{%- set close = [W / w if is_tall else high / h, rem / 7.5, (3500000 / w / h) ** 0.5]|min -%}
+{%- set length = h * close - high if is_tall else w * close - W -%}
+{%- set step = (high if is_tall else W) * 0.88 -%}
+{%- set parts = [(length // step)|int + 2, 20]|min if close > scale * 1.15 else 0 -%}
+{%- set pages = paged(range(parts + 1)|list, 1) -%}
+{%- set part = pages.page - 1 -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header b { text-fit: shrink; }
+.paper { flex: 1; min-height: 0; min-width: 0; position: relative; overflow: hidden; display: flex; background: #fff; }
+.whole { box-sizing: border-box; padding: 1rem; }
+.whole img { width: 100%; height: 100%; object-fit: contain; }
+.rest { flex: 1; min-height: 0; display: flex; }
+.rest.below { flex-direction: column; }
+.alt { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.3; overflow-wrap: anywhere; }
+.below .text { flex: none; padding: 1.2rem 2.4rem; }
+.below .alt { font-size: {{ letters }}px; -webkit-line-clamp: {{ 9 if is_portrait else 4 }}; }
+.beside .paper { flex: none; width: {{ w * scale + 3 * rem }}px; }
+.beside .text { flex: 1; min-width: 0; padding: 1.6rem 2.4rem; }
+.beside .alt { {% if comic.alt|length * 1.6 / (W / rem - w * scale / rem - 8) < 8 %}font-size: 3rem; -webkit-line-clamp: {{ ((high / rem - 3.2) / 3.9)|int }};{% else %}font-size: 2.3rem; -webkit-line-clamp: {{ ((high / rem - 3.2) / 2.99)|int }};{% endif %} }
+</style>
+</head>
+<body>
+<header class="header"><b>{{ comic.title }}</b><span>{% if part %}{{ part }}/{{ parts }}{% else %}xkcd.com/{{ comic.number }}{% endif %}</span></header>
+{%- if part %}
+{%- set offset = [(part - 1) * step, length]|min %}
+<div class="paper"><img src="{{ comic.picture }}" style="position: absolute; width: {{ w * close }}px; height: {{ h * close }}px; {% if is_tall %}top: {{ -offset }}px; left: {{ (W - w * close) / 2 }}px{% else %}left: {{ -offset }}px; top: {{ (high - h * close) / 2 }}px{% endif %}"></div>
+{%- else %}
+<div class="rest {{ "beside" if beside > below else "below" }}">
+  <div class="paper whole"><img src="{{ comic.picture }}"></div>
+  {%- if comic.alt %}<div class="text"><div class="alt">{{ comic.alt }}</div></div>{% endif %}
+</div>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

@@ -1,0 +1,7 @@
+{
+  "name": "Tarihte bugün",
+  "about": "Vikipedi’den, başka yıllarda bugün neler olduğu.",
+  "ago_one": "{{count}} yıl önce",
+  "ago_other": "{{count}} yıl önce",
+  "refresh": "Yenile"
+}

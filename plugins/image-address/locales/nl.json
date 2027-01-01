@@ -1,0 +1,12 @@
+{
+  "name": "Afbeelding van een adres",
+  "about": "Een afbeelding van je eigen link: een camera, een grafiek, een strip of een pagina die een ander programma tekent.",
+  "another": "Nog een afbeelding",
+  "label": {
+    "address": "Adres van een JPEG of PNG, zoals http://192.168.1.20/camera.jpg",
+    "fit": "Hoe ze wordt getoond",
+    "title": "Titel erboven, als je er een wilt"
+  },
+  "fit": { "whole": "De hele afbeelding", "fill": "Paneelvullend, randen afgesneden" },
+  "refresh": "Vernieuwen"
+}

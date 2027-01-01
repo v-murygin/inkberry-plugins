@@ -1,0 +1,32 @@
+{
+  "name": "Preço da energia",
+  "about": "O preço da energia elétrica na bolsa, hora a hora, hoje e amanhã, com as horas mais baratas.",
+  "another": "Outra zona de preço",
+  "refresh": "Atualizar",
+  "unit": "ct/kWh",
+  "today": "Hoje",
+  "tomorrow": "Amanhã",
+  "cheapest": "Três horas mais baratas",
+  "label": {
+    "zone": "Zona de preço",
+    "surcharge": "Acréscimo em ct/kWh, antes do imposto",
+    "tax": "Imposto em %"
+  },
+  "zone": {
+    "at": "Áustria",
+    "be": "Bélgica",
+    "ch": "Suíça",
+    "cz": "Tchéquia",
+    "de-lu": "Alemanha e Luxemburgo",
+    "dk1": "Dinamarca, oeste (DK1)",
+    "dk2": "Dinamarca, leste (DK2)",
+    "fr": "França",
+    "hu": "Hungria",
+    "it-north": "Itália, norte",
+    "nl": "Países Baixos",
+    "no2": "Noruega, sudoeste (NO2)",
+    "pl": "Polônia",
+    "se4": "Suécia, sul (SE4)",
+    "si": "Eslovênia"
+  }
+}

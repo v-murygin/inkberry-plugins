@@ -1,0 +1,20 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "album": "",
+    "photos": "favourites",
+    "every": "hour",
+    "caption": true
+  },
+  "data": {
+    "hour": {
+      "date": "1998-04-22",
+      "place": "Llanfairpwllgwyngyll, United Kingdom",
+      "width": 2400,
+      "height": 3150,
+      "picture": "picture:upright.jpg"
+    },
+    "day": null
+  }
+}

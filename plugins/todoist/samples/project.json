@@ -1,0 +1,17 @@
+{
+  "now": "2027-01-04T07:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": { "filter": "#Garden" },
+  "data": {
+    "todo": {
+      "count": 4,
+      "more": false,
+      "tasks": [
+        {"title": "Order seeds for the raised bed", "day": "2027-01-04", "time": null},
+        {"title": "Cut back the apple tree", "day": "2027-01-16", "time": null},
+        {"title": "Clean the tools", "day": "2027-02-01", "time": "2027-02-01T09:00:00.000Z"},
+        {"title": "Find a place for the compost", "day": null, "time": null}
+      ]
+    }
+  }
+}

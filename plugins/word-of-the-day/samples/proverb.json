@@ -1,0 +1,18 @@
+{
+  "now": "2027-01-01T08:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "data": {
+    "words": {
+      "days": [
+        {
+          "date": "2027-01-01",
+          "word": "a good beginning makes a good ending",
+          "kind": "proverb",
+          "meanings": [
+            "Start off on a good basis to enjoy the benefits at the end."
+          ]
+        }
+      ]
+    }
+  }
+}

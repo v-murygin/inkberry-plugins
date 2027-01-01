@@ -1,0 +1,22 @@
+{
+  "now": "2026-12-31T16:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "coins": "Bitcoin",
+    "currency": "eur"
+  },
+  "data": {
+    "crypto": {
+      "coins": [
+        {
+          "change": -3.26,
+          "name": "Bitcoin",
+          "price": 46617.5,
+          "symbol": "BTC",
+          "week": [49669.36, 49322.17, 49636.86, 48484.97, 48458.04, 48590.93, 50370.46, 49250.35]
+        }
+      ],
+      "currency": "EUR"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Transporte público",
+  "about": "Los próximos trenes, autobuses y tranvías de una parada, en muchos países.",
+  "another": "Otra parada",
+  "stop": "Parada y ciudad",
+  "only": "Solo estas líneas o direcciones, como: U5, Pankow",
+  "refresh": "Actualizar",
+  "platform": "Andén {{name}}",
+  "views": { "next": "Próxima salida", "lines": "Líneas" }
+}

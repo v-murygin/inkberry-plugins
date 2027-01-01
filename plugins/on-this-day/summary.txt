@@ -1,0 +1,7 @@
+{%- if data.history -%}
+{%- set today = data.history.days|selectattr("date", "le", day(0))|list|last -%}
+{%- if today and today.events -%}
+{{ today.events[0].year }}
+{{ today.events[0].text }}
+{%- endif -%}
+{%- endif -%}

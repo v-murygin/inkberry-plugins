@@ -1,0 +1,10 @@
+{
+  "name": "Transporte público",
+  "about": "Os próximos trens, ônibus e bondes de uma parada, em muitos países.",
+  "another": "Outra parada",
+  "stop": "Parada e cidade",
+  "only": "Só estas linhas ou destinos, como: U5, Pankow",
+  "refresh": "Atualizar",
+  "platform": "Plataforma {{name}}",
+  "views": { "next": "Próxima partida", "lines": "Linhas" }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Palavra inglesa do dia",
+  "about": "Uma palavra em inglês para cada dia, com o significado em inglês.",
+  "title": "Palavra do dia",
+  "refresh": "Atualizar",
+  "kind": {
+    "adj": "adjetivo",
+    "adv": "advérbio",
+    "conj": "conjunção",
+    "interj": "interjeição",
+    "n": "substantivo",
+    "phrase": "expressão",
+    "prep": "preposição",
+    "pron": "pronome",
+    "proper_n": "nome próprio",
+    "proverb": "provérbio",
+    "v": "verbo"
+  }
+}

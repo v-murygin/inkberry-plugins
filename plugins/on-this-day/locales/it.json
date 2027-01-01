@@ -1,0 +1,8 @@
+{
+  "name": "Accadde oggi",
+  "about": "Che cosa è successo in questo giorno in altri anni, da Wikipedia.",
+  "ago_one": "{{count}} anno fa",
+  "ago_many": "{{count}} di anni fa",
+  "ago_other": "{{count}} anni fa",
+  "refresh": "Aggiorna"
+}

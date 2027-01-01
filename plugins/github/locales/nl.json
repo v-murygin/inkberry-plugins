@@ -1,0 +1,17 @@
+{
+  "name": "GitHub-bijdragen",
+  "about": "Een jaar aan bijdragen op GitHub als raster, met hun aantal en de reeks.",
+  "another": "Nog iemand op GitHub",
+  "label": {
+    "token": "Token van GitHub, zonder extra rechten",
+    "user": "Naam op GitHub, leeg voor je eigen naam"
+  },
+  "refresh": "Vernieuwen",
+  "total_one": "bijdrage in een jaar",
+  "total_other": "bijdragen in een jaar",
+  "streak": "Reeks",
+  "longest": "Langste",
+  "today": "Vandaag",
+  "days_one": "{{count}} dag",
+  "days_other": "{{count}} dagen"
+}

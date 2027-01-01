@@ -1,0 +1,66 @@
+id = "immich"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "photos"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+labels = false
+
+[[settings]]
+key = "address"
+type = "address"
+label = "t:label.address"
+
+[[settings]]
+key = "key"
+type = "secret"
+label = "t:label.key"
+
+[[settings]]
+key = "album"
+type = "text"
+default = ""
+label = "t:label.album"
+
+[[settings]]
+key = "photos"
+type = "choice"
+options = ["favourites", "all"]
+default = "favourites"
+label = "t:label.photos"
+
+[[settings]]
+key = "every"
+type = "choice"
+options = ["hour", "day"]
+default = "day"
+label = "t:label.every"
+
+[[settings]]
+key = "caption"
+type = "bool"
+default = true
+label = "t:label.caption"
+
+# Only the one that the setting `every` names asks Immich.
+[[sources]]
+name = "hour"
+load = "load.js"
+every = "1h"
+
+[[sources]]
+name = "day"
+load = "load.js"
+every = "1d"
+
+[[action]]
+id = "next"
+label = "t:next"
+does = "refresh"
+repeat = true

@@ -1,0 +1,9 @@
+{
+  "name": "Fumetto di xkcd",
+  "about": "Un fumetto online su amore, sarcasmo, matematica e linguaggio: l’ultimo, o uno vecchio ogni giorno.",
+  "another": "Un xkcd più vecchio",
+  "label": { "comic": "Quale fumetto" },
+  "comic": { "newest": "Il più recente", "daily": "Uno vecchio ogni giorno" },
+  "closer": "Ingrandisci",
+  "refresh": "Aggiorna"
+}

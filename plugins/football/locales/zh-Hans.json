@@ -1,0 +1,32 @@
+{
+  "name": "足球",
+  "about": "联赛积分榜或杯赛各轮对阵，附最近赛果和接下来的比赛。",
+  "another": "其他联赛",
+  "label": { "league": "联赛", "team": "你的球队，例如Dortmund" },
+  "league": {
+    "bl1": "德甲",
+    "bl2": "德乙",
+    "bl3": "德丙",
+    "ffb1": "德国女足甲级联赛",
+    "dfb": "德国杯",
+    "pl": "英超",
+    "ere": "荷甲",
+    "ucl": "欧冠"
+  },
+  "views": { "table": "总览", "games": "比赛" },
+  "refresh": "刷新",
+  "points_other": "{{count}}分",
+  "next": "下一场",
+  "score": "{{home}}–{{away}}",
+  "extra": "加时",
+  "pens": "点球",
+  "round": {
+    "matchday": "第{{number}}轮",
+    "round": "第{{number}}轮",
+    "playoffs": "附加赛",
+    "last16": "1/8决赛",
+    "quarter": "1/4决赛",
+    "semi": "半决赛",
+    "final": "决赛"
+  }
+}

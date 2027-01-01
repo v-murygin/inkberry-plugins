@@ -1,0 +1,17 @@
+{
+  "name": "Задачи для Todoist",
+  "about": "Ваши задачи на сегодня из Todoist. Плагин не создан Todoist, не связан с ним и не поддерживается им.",
+  "another": "Другие задачи для Todoist",
+  "open_one": "{{count}} задача",
+  "open_few": "{{count}} задачи",
+  "open_many": "{{count}} задач",
+  "open_other": "{{count}} задачи",
+  "today": "Сегодня",
+  "overdue": "Просрочено",
+  "all_done": "Всё сделано",
+  "refresh": "Обновить",
+  "label": {
+    "token": "Токен API, в настройках Todoist: Интеграции, Для разработчиков",
+    "filter": "Фильтр Todoist, например today | overdue, или #Work для проекта"
+  }
+}

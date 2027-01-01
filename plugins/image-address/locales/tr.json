@@ -1,0 +1,12 @@
+{
+  "name": "Adresten resim",
+  "about": "Kendi bağlantınızdaki bir resim: kamera, grafik, çizgi roman veya başka bir programın çizdiği bir sayfa.",
+  "another": "Başka bir resim",
+  "label": {
+    "address": "Bir JPEG veya PNG adresi, örneğin http://192.168.1.20/camera.jpg",
+    "fit": "Nasıl gösterilsin",
+    "title": "İsterseniz üstünde bir başlık"
+  },
+  "fit": { "whole": "Resmin tamamı", "fill": "Paneli doldurur, kenarlar kesilir" },
+  "refresh": "Yenile"
+}

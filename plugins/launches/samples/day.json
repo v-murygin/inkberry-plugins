@@ -1,0 +1,262 @@
+{
+  "now": "2026-12-30T17:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "data": {
+    "launches": {
+      "results": [
+        {
+          "name": "Falcon 9 Block 5 | USSF-494",
+          "net": "2027-01-04T00:11:00Z",
+          "net_precision": {
+            "id": 1,
+            "name": "Minute",
+            "abbrev": "MIN",
+            "description": "The T-0 is accurate to the minute."
+          },
+          "status": {
+            "id": 1,
+            "name": "Go for Launch"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Falcon 9"
+            }
+          },
+          "mission": {
+            "name": "USSF-494"
+          },
+          "pad": {
+            "name": "Space Launch Complex 4E",
+            "location": {
+              "name": "Vandenberg SFB, CA, USA"
+            }
+          }
+        },
+        {
+          "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+          "net": "2027-01-07T23:49:00Z",
+          "net_precision": {
+            "id": 1,
+            "name": "Minute",
+            "abbrev": "MIN",
+            "description": "The T-0 is accurate to the minute."
+          },
+          "status": {
+            "id": 8,
+            "name": "To Be Confirmed"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Falcon 9"
+            }
+          },
+          "mission": {
+            "name": "Amazon Leo (LF-05)"
+          },
+          "pad": {
+            "name": "Space Launch Complex 40",
+            "location": {
+              "name": "Cape Canaveral SFS, FL, USA"
+            }
+          }
+        },
+        {
+          "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+          "net": "2027-01-10T02:45:00Z",
+          "net_precision": {
+            "id": 1,
+            "name": "Minute",
+            "abbrev": "MIN",
+            "description": "The T-0 is accurate to the minute."
+          },
+          "status": {
+            "id": 8,
+            "name": "To Be Confirmed"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Falcon 9"
+            }
+          },
+          "mission": {
+            "name": "USSF-xxx (\"R-10\")"
+          },
+          "pad": {
+            "name": "Space Launch Complex 4E",
+            "location": {
+              "name": "Vandenberg SFB, CA, USA"
+            }
+          }
+        },
+        {
+          "name": "H3-30 | IGS Optical Time Diversification 1",
+          "net": "2027-01-10T23:00:00Z",
+          "net_precision": {
+            "id": 1,
+            "name": "Minute",
+            "abbrev": "MIN",
+            "description": "The T-0 is accurate to the minute."
+          },
+          "status": {
+            "id": 1,
+            "name": "Go for Launch"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "H3-30"
+            }
+          },
+          "mission": {
+            "name": "IGS Optical Time Diversification 1"
+          },
+          "pad": {
+            "name": "Yoshinobu Launch Complex LP-2",
+            "location": {
+              "name": "Tanegashima Space Center, Japan"
+            }
+          }
+        },
+        {
+          "name": "Falcon 9 Block 5 | NROL-159",
+          "net": "2027-01-12T18:20:00Z",
+          "net_precision": {
+            "id": 1,
+            "name": "Minute",
+            "abbrev": "MIN",
+            "description": "The T-0 is accurate to the minute."
+          },
+          "status": {
+            "id": 1,
+            "name": "Go for Launch"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Falcon 9"
+            }
+          },
+          "mission": {
+            "name": "NROL-159"
+          },
+          "pad": {
+            "name": "Space Launch Complex 4E",
+            "location": {
+              "name": "Vandenberg SFB, CA, USA"
+            }
+          }
+        },
+        {
+          "name": "Long March 12 | SatNet LEO Group TBD?",
+          "net": "2027-01-16T14:00:00Z",
+          "net_precision": {
+            "id": 2,
+            "name": "Hour",
+            "abbrev": "HR",
+            "description": "The T-0 is accurate to the hour."
+          },
+          "status": {
+            "id": 8,
+            "name": "To Be Confirmed"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Long March 12"
+            }
+          },
+          "mission": {
+            "name": "SatNet LEO Group TBD?"
+          },
+          "pad": {
+            "name": "Commercial LC-2",
+            "location": {
+              "name": "Wenchang Space Launch Site, People's Republic of China"
+            }
+          }
+        },
+        {
+          "name": "Atlas V N22 | Starliner-1",
+          "net": "2027-01-19T19:35:00Z",
+          "net_precision": {
+            "id": 1,
+            "name": "Minute",
+            "abbrev": "MIN",
+            "description": "The T-0 is accurate to the minute."
+          },
+          "status": {
+            "id": 1,
+            "name": "Go for Launch"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Atlas V N22"
+            }
+          },
+          "mission": {
+            "name": "Starliner-1"
+          },
+          "pad": {
+            "name": "Space Launch Complex 41",
+            "location": {
+              "name": "Cape Canaveral SFS, FL, USA"
+            }
+          }
+        },
+        {
+          "name": "KAIROS | JSDF SDA Demonstration satellite",
+          "net": "2027-01-22T06:00:00Z",
+          "net_precision": {
+            "id": 1,
+            "name": "Minute",
+            "abbrev": "MIN",
+            "description": "The T-0 is accurate to the minute."
+          },
+          "status": {
+            "id": 1,
+            "name": "Go for Launch"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "KAIROS"
+            }
+          },
+          "mission": {
+            "name": "JSDF SDA Demonstration satellite"
+          },
+          "pad": {
+            "name": "Space One Launch Pad",
+            "location": {
+              "name": "Spaceport Kii, Japan"
+            }
+          }
+        },
+        {
+          "name": "Electron | Aspera",
+          "net": "2027-01-29T00:00:00Z",
+          "net_precision": {
+            "id": 5,
+            "name": "Day",
+            "abbrev": "DAY",
+            "description": "The T-0 is expected on the given day."
+          },
+          "status": {
+            "id": 2,
+            "name": "To Be Determined"
+          },
+          "rocket": {
+            "configuration": {
+              "name": "Electron"
+            }
+          },
+          "mission": {
+            "name": "Aspera"
+          },
+          "pad": {
+            "name": "Unknown Pad",
+            "location": {
+              "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

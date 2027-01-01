@@ -1,0 +1,19 @@
+{
+  "name": "Angielskie słowo dnia",
+  "about": "Na każdy dzień angielskie słowo i jego znaczenie po angielsku.",
+  "title": "Słowo dnia",
+  "refresh": "Odśwież",
+  "kind": {
+    "adj": "przymiotnik",
+    "adv": "przysłówek",
+    "conj": "spójnik",
+    "interj": "wykrzyknik",
+    "n": "rzeczownik",
+    "phrase": "wyrażenie",
+    "prep": "przyimek",
+    "pron": "zaimek",
+    "proper_n": "nazwa własna",
+    "proverb": "przysłowie",
+    "v": "czasownik"
+  }
+}

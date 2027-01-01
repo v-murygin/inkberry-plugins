@@ -1,0 +1,33 @@
+{
+  "name": "Voetbal",
+  "about": "De stand van een competitie of de rondes van een beker, met de laatste uitslagen en de volgende wedstrijden.",
+  "another": "Andere competitie",
+  "label": { "league": "Competitie", "team": "Je club, zoals Dortmund" },
+  "league": {
+    "bl1": "Bundesliga",
+    "bl2": "2. Bundesliga",
+    "bl3": "3. Liga",
+    "ffb1": "Frauen-Bundesliga",
+    "dfb": "DFB-Pokal",
+    "pl": "Premier League",
+    "ere": "Eredivisie",
+    "ucl": "Champions League"
+  },
+  "views": { "table": "Overzicht", "games": "Wedstrijden" },
+  "refresh": "Vernieuwen",
+  "points_one": "{{count}} punt",
+  "points_other": "{{count}} punten",
+  "next": "Volgende wedstrijd",
+  "score": "{{home}}–{{away}}",
+  "extra": "na verlenging",
+  "pens": "na strafschoppen",
+  "round": {
+    "matchday": "Speeldag {{number}}",
+    "round": "Ronde {{number}}",
+    "playoffs": "Play-offs",
+    "last16": "Achtste finales",
+    "quarter": "Kwartfinales",
+    "semi": "Halve finales",
+    "final": "Finale"
+  }
+}

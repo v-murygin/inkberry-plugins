@@ -1,0 +1,8 @@
+{%- set hours = data.prices.hours if data.prices else [] -%}
+{%- set current = hours|selectattr("from", "le", now)|selectattr("to", "gt", now)|first -%}
+{%- if current -%}
+{%- set ahead = hours|selectattr("to", "gt", now)|list -%}
+{%- set best = ahead|sort(attribute="price")|first -%}
+{{ current.price|number(1) }} {{ t("unit") }}
+{{ t(best.from|date("iso") == day(0) and "today" or "tomorrow") }} {{ best.from|time }}: {{ best.price|number(1) }}
+{%- endif -%}

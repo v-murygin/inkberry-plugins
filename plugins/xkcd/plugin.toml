@@ -1,0 +1,43 @@
+id = "xkcd"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "entertainment"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["xkcd.com", "imgs.xkcd.com"]
+
+[credit]
+name = "xkcd by Randall Munroe"
+url = "https://xkcd.com/"
+licence = "CC BY-NC 2.5"
+licence_url = "https://creativecommons.org/licenses/by-nc/2.5/"
+
+[[settings]]
+key = "comic"
+label = "t:label.comic"
+type = "choice"
+options = ["newest", "daily"]
+default = "newest"
+
+[[sources]]
+name = "xkcd"
+load = "load.js"
+every = "6h"
+
+[[action]]
+id = "closer"
+label = "t:closer"
+does = "next-page"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

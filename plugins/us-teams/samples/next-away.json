@@ -1,0 +1,29 @@
+{
+  "now": "2025-09-10T12:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "team": "nfl-buccaneers"
+  },
+  "data": {
+    "games": {
+      "league": "NFL",
+      "team": "Tampa Bay Buccaneers",
+      "last": {
+        "opponent": "Atlanta Falcons",
+        "home": false,
+        "time": "2025-09-07T17:00:00.000Z",
+        "timed": true,
+        "own": 23,
+        "other": 20
+      },
+      "next": {
+        "opponent": "Houston Texans",
+        "home": false,
+        "time": "2025-09-15T23:00:00.000Z",
+        "timed": true,
+        "own": null,
+        "other": null
+      }
+    }
+  }
+}

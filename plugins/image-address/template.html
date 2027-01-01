@@ -1,0 +1,20 @@
+{%- if data.image -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header { height: auto; min-height: 5rem; padding: .6rem var(--side); }
+.header b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; white-space: normal; overflow-wrap: anywhere; }
+.ground { flex: 1; min-height: 0; background: {{ "#000" if theme == "board" else "#fff" }}; }
+img { width: 100%; height: 100%; object-fit: {{ "cover" if settings.fit == "fill" else "contain" }}; }
+</style>
+</head>
+<body>
+{%- if settings.title %}
+<header class="header"><b>{{ settings.title }}</b></header>
+{%- endif %}
+<div class="ground"><img src="{{ data.image.picture }}"></div>
+</body>
+</html>
+{%- endif -%}

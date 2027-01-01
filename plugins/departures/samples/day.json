@@ -1,0 +1,96 @@
+{
+  "now": "2026-12-31T19:25:01.915832Z",
+  "time_zone": "Europe/Oslo",
+  "settings": {},
+  "data": {
+    "board": {
+      "departures": [
+        {
+          "cancelled": false,
+          "line": "RE10",
+          "platform": "5",
+          "time": "2026-12-31T19:31:46Z",
+          "to": "Drammen"
+        },
+        {
+          "cancelled": false,
+          "line": "R13",
+          "platform": "11",
+          "time": "2026-12-31T19:44:00Z",
+          "to": "Dal"
+        },
+        {
+          "cancelled": false,
+          "line": "R13",
+          "platform": "5",
+          "time": "2026-12-31T19:49:00Z",
+          "to": "Drammen"
+        },
+        {
+          "cancelled": true,
+          "line": "L1",
+          "platform": "9",
+          "time": "2026-12-31T20:11:00Z",
+          "to": "Lillestrøm"
+        },
+        {
+          "cancelled": false,
+          "line": "L1",
+          "platform": "7",
+          "time": "2026-12-31T20:11:00Z",
+          "to": "Spikkestad"
+        },
+        {
+          "cancelled": false,
+          "line": "L2",
+          "platform": "18",
+          "time": "2026-12-31T20:16:00Z",
+          "to": "Ski"
+        },
+        {
+          "cancelled": false,
+          "line": "R21",
+          "platform": "17",
+          "time": "2026-12-31T20:22:00Z",
+          "to": "Moss"
+        },
+        {
+          "cancelled": false,
+          "line": "R13",
+          "platform": "11",
+          "time": "2026-12-31T20:44:00Z",
+          "to": "Dal"
+        },
+        {
+          "cancelled": false,
+          "line": "R13",
+          "platform": "5",
+          "time": "2026-12-31T20:49:00Z",
+          "to": "Drammen"
+        },
+        {
+          "cancelled": false,
+          "line": "L1",
+          "platform": "9",
+          "time": "2026-12-31T21:11:00Z",
+          "to": "Lillestrøm"
+        },
+        {
+          "cancelled": false,
+          "line": "L1",
+          "platform": "7",
+          "time": "2026-12-31T21:11:00Z",
+          "to": "Spikkestad"
+        },
+        {
+          "cancelled": false,
+          "line": "L2",
+          "platform": "18",
+          "time": "2026-12-31T21:16:00Z",
+          "to": "Ski"
+        }
+      ],
+      "stop": "Oslo S"
+    }
+  }
+}

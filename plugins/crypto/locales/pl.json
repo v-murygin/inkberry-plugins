@@ -1,0 +1,33 @@
+{
+  "name": "Kursy kryptowalut",
+  "about": "Ile kosztują bitcoin i inne monety, ze zmianą w ciągu doby i wykresem z tygodnia.",
+  "another": "Inne monety",
+  "refresh": "Odśwież",
+  "day": "w 24 godziny",
+  "unknown": "nie znaleziono",
+  "label": {
+    "coins": "Monety, do 6 nazw po przecinku",
+    "currency": "Waluta"
+  },
+  "currency": {
+    "eur": "Euro",
+    "usd": "Dolar amerykański",
+    "gbp": "Funt szterling",
+    "chf": "Frank szwajcarski",
+    "jpy": "Jen japoński",
+    "cny": "Yuan chiński",
+    "inr": "Rupia indyjska",
+    "cad": "Dolar kanadyjski",
+    "aud": "Dolar australijski",
+    "brl": "Real brazylijski",
+    "mxn": "Peso meksykańskie",
+    "pln": "Złoty polski",
+    "czk": "Korona czeska",
+    "sek": "Korona szwedzka",
+    "nok": "Korona norweska",
+    "dkk": "Korona duńska",
+    "try": "Lira turecka",
+    "rub": "Rubel rosyjski",
+    "uah": "Hrywna ukraińska"
+  }
+}

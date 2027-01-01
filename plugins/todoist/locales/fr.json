@@ -1,0 +1,16 @@
+{
+  "name": "Tâches pour Todoist",
+  "about": "Vos tâches du jour dans Todoist. Ni créé ni soutenu par Todoist, et sans lien avec lui.",
+  "another": "Autres tâches pour Todoist",
+  "open_one": "{{count}} tâche",
+  "open_many": "{{count}} de tâches",
+  "open_other": "{{count}} tâches",
+  "today": "Aujourd’hui",
+  "overdue": "En retard",
+  "all_done": "Tout est fait",
+  "refresh": "Actualiser",
+  "label": {
+    "token": "Jeton d’API, dans les réglages de Todoist sous Intégrations, Développeur",
+    "filter": "Filtre de Todoist, par exemple today | overdue, ou #Work pour un projet"
+  }
+}

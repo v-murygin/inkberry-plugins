@@ -1,0 +1,17 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "comic": "newest"
+  },
+  "data": {
+    "xkcd": {
+      "number": 404,
+      "title": "Good Weather",
+      "alt": "It has seven days to reply. Until then we are getting wet against the rules.",
+      "width": 331,
+      "height": 287,
+      "picture": "picture:day.png"
+    }
+  }
+}

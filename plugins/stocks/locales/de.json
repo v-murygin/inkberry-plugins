@@ -1,0 +1,11 @@
+{
+  "name": "Aktien",
+  "about": "Kurse von Aktien und Fonds, mit der Änderung eines Tages und dem Verlauf der letzten Wochen.",
+  "another": "Andere Aktien",
+  "refresh": "Neu laden",
+  "unknown": "nicht gefunden",
+  "label": {
+    "symbols": "Symbole, bis zu 8 mit Komma, etwa AAPL, SPY",
+    "key": "Kostenloser Schlüssel von twelvedata.com"
+  }
+}

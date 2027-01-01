@@ -1,0 +1,28 @@
+{
+  "now": "2026-12-29T08:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "data": {
+    "words": {
+      "days": [
+        {
+          "date": "2026-12-29",
+          "word": "firecracker",
+          "kind": "n",
+          "meanings": [
+            "A small explosive device, typically containing a small amount of gunpowder in a tightly-wound roll of paper which is ignited to produce a loud bang, primarily for celebration or entertainment.",
+            "A person who is energetic and exciting; a dynamo, a live wire; also, an attractive and exciting person, especially a woman; a bombshell.",
+            "A person who is hot-tempered; a hothead."
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "word": "Macca's",
+          "kind": "proper n",
+          "meanings": [
+            "(Australia, Fiji, New Zealand, slang) The McDonald's chain of fast food restaurants; also, one of these restaurants."
+          ]
+        }
+      ]
+    }
+  }
+}

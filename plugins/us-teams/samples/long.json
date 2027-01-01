@@ -1,0 +1,29 @@
+{
+  "now": "2025-10-23T12:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "team": "nba-trail-blazers"
+  },
+  "data": {
+    "games": {
+      "league": "NBA",
+      "team": "Portland Trail Blazers",
+      "last": {
+        "opponent": "Minnesota Timberwolves",
+        "home": true,
+        "time": "2025-10-23T02:00:00.000Z",
+        "timed": true,
+        "own": 114,
+        "other": 118
+      },
+      "next": {
+        "opponent": "Golden State Warriors",
+        "home": true,
+        "time": "2025-10-25T02:00:00.000Z",
+        "timed": true,
+        "own": null,
+        "other": null
+      }
+    }
+  }
+}

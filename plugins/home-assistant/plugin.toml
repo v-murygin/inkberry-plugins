@@ -1,0 +1,39 @@
+id = "home-assistant"
+api = 1
+inkberry = "0.2.0"
+version = "1.1.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "home"
+looks = ["calendar", "colour", "board"]
+update = "5m"
+
+[[settings]]
+key = "address"
+type = "address"
+label = "t:address"
+
+[[settings]]
+key = "token"
+type = "secret"
+label = "t:token"
+
+[[settings]]
+key = "entities"
+type = "text"
+default = ""
+label = "t:entities"
+
+[[sources]]
+name = "home"
+load = "load.js"
+every = "5m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

@@ -1,0 +1,49 @@
+id = "electricity-price"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "finance"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["api.energy-charts.info"]
+
+[credit]
+name = "Energy-Charts.info, SMARD.de"
+url = "https://www.energy-charts.info/"
+licence = "CC BY 4.0"
+licence_url = "https://creativecommons.org/licenses/by/4.0/"
+
+[[settings]]
+key = "zone"
+type = "choice"
+label = "t:label.zone"
+options = ["at", "be", "ch", "cz", "de-lu", "dk1", "dk2", "fr", "hu", "it-north", "nl", "no2", "pl", "se4", "si"]
+default = "de-lu"
+
+[[settings]]
+key = "surcharge"
+type = "text"
+label = "t:label.surcharge"
+default = "0"
+
+[[settings]]
+key = "tax"
+type = "text"
+label = "t:label.tax"
+default = "0"
+
+[[sources]]
+name = "prices"
+load = "load.js"
+every = "2h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

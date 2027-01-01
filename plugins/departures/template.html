@@ -1,0 +1,31 @@
+{#- What has left since the last answer is passed over. The large one is the next that runs. -#}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set coming = data.board.departures|default([], true)|selectattr("time", "ge", now)|list -%}
+{%- set top = coming|rejectattr("cancelled")|first -%}
+{%- if top -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.number { text-fit: shrink; }
+.headline { flex: none; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 2 if is_portrait else 1 }}; overflow: hidden; overflow-wrap: anywhere; }
+.row { flex: 1; max-height: 9rem; }
+</style>
+</head>
+<body>
+<header class="header"><b>{{ data.board.stop }}</b><span>{% if top.platform %}{{ t("platform", name=top.platform) }}{% endif %}</span></header>
+<div class="number">{{ top.time|time }}</div>
+<div class="headline">{{ top.line or "" }} {{ top.to }}</div>
+<section class="sheet">
+  {%- for its in (coming|reject("eq", top)|list)[:7 if is_portrait else 3 if theme == "board" else 4] %}
+  <div class="row"><b>{{ its.time|time }}</b><span>{{ its.line or "" }} {{ its.to }}</span>
+    {%- if its.cancelled %}<em>{{ t("cancelled") }}</em>
+    {%- elif its.platform and not is_portrait %}<em>{{ t("platform", name=its.platform) }}</em>{% endif -%}
+  </div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

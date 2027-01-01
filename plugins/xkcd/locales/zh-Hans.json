@@ -1,0 +1,9 @@
+{
+  "name": "xkcd漫画",
+  "about": "关于爱情、讽刺、数学和语言的网络漫画：看最新一期，或每天看一期旧作。",
+  "another": "往期xkcd",
+  "label": { "comic": "看哪一期" },
+  "comic": { "newest": "最新一期", "daily": "每天一期旧作" },
+  "closer": "放大",
+  "refresh": "刷新"
+}

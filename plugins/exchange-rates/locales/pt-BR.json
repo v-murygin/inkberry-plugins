@@ -1,0 +1,31 @@
+{
+  "name": "Câmbio",
+  "about": "Quanto o seu dinheiro vale em outras moedas.",
+  "another": "Outras cotações",
+  "refresh": "Atualizar",
+  "label": {
+    "base": "Seu dinheiro",
+    "quotes": "Outras moedas, até 8 códigos como USD, GBP"
+  },
+  "base": {
+    "eur": "Euro",
+    "usd": "Dólar americano",
+    "gbp": "Libra esterlina",
+    "chf": "Franco suíço",
+    "jpy": "Iene japonês",
+    "cny": "Yuan chinês",
+    "inr": "Rupia indiana",
+    "cad": "Dólar canadense",
+    "aud": "Dólar australiano",
+    "brl": "Real brasileiro",
+    "mxn": "Peso mexicano",
+    "pln": "Zloti polonês",
+    "czk": "Coroa tcheca",
+    "sek": "Coroa sueca",
+    "nok": "Coroa norueguesa",
+    "dkk": "Coroa dinamarquesa",
+    "try": "Lira turca",
+    "rub": "Rublo russo",
+    "uah": "Grívnia ucraniana"
+  }
+}

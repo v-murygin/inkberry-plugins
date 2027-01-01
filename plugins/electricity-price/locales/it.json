@@ -1,0 +1,32 @@
+{
+  "name": "Prezzo dell’elettricità",
+  "about": "Il prezzo dell’elettricità in borsa ora per ora, oggi e domani, con le ore più economiche.",
+  "another": "Un’altra zona di prezzo",
+  "refresh": "Aggiorna",
+  "unit": "ct/kWh",
+  "today": "Oggi",
+  "tomorrow": "Domani",
+  "cheapest": "Tre ore più economiche",
+  "label": {
+    "zone": "Zona di prezzo",
+    "surcharge": "Sovrapprezzo in ct/kWh, imposte escluse",
+    "tax": "Imposta in %"
+  },
+  "zone": {
+    "at": "Austria",
+    "be": "Belgio",
+    "ch": "Svizzera",
+    "cz": "Cechia",
+    "de-lu": "Germania e Lussemburgo",
+    "dk1": "Danimarca, ovest (DK1)",
+    "dk2": "Danimarca, est (DK2)",
+    "fr": "Francia",
+    "hu": "Ungheria",
+    "it-north": "Italia, nord",
+    "nl": "Paesi Bassi",
+    "no2": "Norvegia, sud-ovest (NO2)",
+    "pl": "Polonia",
+    "se4": "Svezia, sud (SE4)",
+    "si": "Slovenia"
+  }
+}

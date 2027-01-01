@@ -1,0 +1,11 @@
+{
+  "name": "Acciones",
+  "about": "Precios de acciones y fondos, con el cambio en un día y la línea de las últimas semanas.",
+  "another": "Otras acciones",
+  "refresh": "Actualizar",
+  "unknown": "no encontrado",
+  "label": {
+    "symbols": "Símbolos, hasta 8 separados por comas, como AAPL, SPY",
+    "key": "Clave gratuita de twelvedata.com"
+  }
+}

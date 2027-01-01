@@ -1,0 +1,9 @@
+{
+  "name": "Vertrektijden in Noorwegen",
+  "about": "De volgende treinen, bussen, trams en boten vanaf een halte in Noorwegen.",
+  "another": "Nog een halte",
+  "stop": "Naam van de halte",
+  "refresh": "Vernieuwen",
+  "cancelled": "vervalt",
+  "platform": "Spoor {{name}}"
+}

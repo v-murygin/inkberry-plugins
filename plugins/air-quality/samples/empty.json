@@ -1,0 +1,15 @@
+{
+ "now": "2027-01-01T11:30:00Z",
+ "time_zone": "Europe/Berlin",
+ "settings": {
+  "town": "Berlin"
+ },
+ "data": {
+  "air": {
+   "town": "Berlin",
+   "steps": 6,
+   "hours": [],
+   "days": []
+  }
+ }
+}

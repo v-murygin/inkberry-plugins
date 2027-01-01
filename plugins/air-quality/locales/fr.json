@@ -1,0 +1,34 @@
+{
+  "name": "Air, soleil et pollens",
+  "about": "La qualité de l’air, l’indice UV et les pollens du jour dans votre ville, chacun avec un mot qui l’explique.",
+  "another": "Autre ville",
+  "town": "Ville, par exemple : Portland, Oregon",
+  "refresh": "Actualiser",
+  "air": "Air en ce moment",
+  "most": "Air, maximum",
+  "uv": "Indice UV",
+  "pollen": "Pollens",
+  "none": "aucun",
+  "quality": {
+    "good": "Bon",
+    "fair": "Moyen",
+    "moderate": "Dégradé",
+    "poor": "Mauvais",
+    "very_poor": "Très mauvais",
+    "extremely_poor": "Extrêmement mauvais",
+    "sensitive": "Mauvais pour les sensibles",
+    "unhealthy": "Malsain",
+    "very_unhealthy": "Très malsain",
+    "hazardous": "Dangereux"
+  },
+  "sun": { "low": "faible", "moderate": "modéré", "high": "élevé", "very_high": "très élevé", "extreme": "extrême" },
+  "amount": { "low": "faible", "moderate": "moyen", "high": "élevé" },
+  "kind": {
+    "alder": "Aulne",
+    "birch": "Bouleau",
+    "grass": "Graminées",
+    "mugwort": "Armoise",
+    "olive": "Olivier",
+    "ragweed": "Ambroisie"
+  }
+}

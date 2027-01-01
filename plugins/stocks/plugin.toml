@@ -1,0 +1,40 @@
+id = "stocks"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "finance"
+looks = ["calendar", "colour", "board"]
+update = "6h"
+sites = ["api.twelvedata.com"]
+
+[credit]
+name = "Data provided by Twelve Data"
+url = "https://twelvedata.com/"
+
+[[settings]]
+key = "api-key"
+label = "t:label.key"
+type = "secret"
+
+[[settings]]
+key = "symbols"
+label = "t:label.symbols"
+type = "text"
+default = "SPY, AAPL, MSFT, NVDA"
+
+# One question costs one credit for each symbol. Free are 8 a minute and 800 a day.
+[[sources]]
+name = "stocks"
+load = "load.js"
+every = "6h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

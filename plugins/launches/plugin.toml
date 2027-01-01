@@ -1,0 +1,34 @@
+id = "launches"
+api = 1
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "news"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+views = ["next", "list"]
+
+[credit]
+name = "The Space Devs, Launch Library 2"
+url = "https://thespacedevs.com/"
+
+[[sources]]
+name = "launches"
+url = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=12&mode=normal"
+format = "json"
+every = "3h"
+
+[[action]]
+id = "switch"
+label = "t:views"
+does = "switch-view"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

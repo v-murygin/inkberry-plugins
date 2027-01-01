@@ -1,0 +1,15 @@
+{
+  "name": "Yılın ilerleyişi",
+  "about": "Yılın, ayın, haftanın ve okul yılı gibi size ait bir dönemin ne kadarının geçtiği.",
+  "label": {
+    "title": "Size ait bir dönem, örneğin: Okul yılı",
+    "start": "İlk günü",
+    "end": "Son günü"
+  },
+  "percent": "%{{n}}",
+  "left_one": "{{count}} gün kaldı",
+  "left_other": "{{count}} gün kaldı",
+  "month": "Ay",
+  "week": "Hafta",
+  "own": "Dönemim"
+}

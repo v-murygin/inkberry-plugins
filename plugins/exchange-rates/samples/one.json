@@ -1,0 +1,10 @@
+{
+  "now": "2026-12-31T16:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {"base": "usd", "quotes": "IDR"},
+  "data": {
+    "rates": [
+      {"date": "2026-12-31", "base": "USD", "quote": "IDR", "rate": 18476}
+    ]
+  }
+}

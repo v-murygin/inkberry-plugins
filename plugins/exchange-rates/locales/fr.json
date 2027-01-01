@@ -1,0 +1,31 @@
+{
+  "name": "Taux de change",
+  "about": "Ce que vaut votre argent dans d’autres devises.",
+  "another": "Autres taux",
+  "refresh": "Actualiser",
+  "label": {
+    "base": "Votre monnaie",
+    "quotes": "Autres devises, jusqu’à 8 codes comme USD, GBP"
+  },
+  "base": {
+    "eur": "Euro",
+    "usd": "Dollar américain",
+    "gbp": "Livre sterling",
+    "chf": "Franc suisse",
+    "jpy": "Yen japonais",
+    "cny": "Yuan chinois",
+    "inr": "Roupie indienne",
+    "cad": "Dollar canadien",
+    "aud": "Dollar australien",
+    "brl": "Réal brésilien",
+    "mxn": "Peso mexicain",
+    "pln": "Zloty polonais",
+    "czk": "Couronne tchèque",
+    "sek": "Couronne suédoise",
+    "nok": "Couronne norvégienne",
+    "dkk": "Couronne danoise",
+    "try": "Livre turque",
+    "rub": "Rouble russe",
+    "uah": "Hryvnia ukrainienne"
+  }
+}

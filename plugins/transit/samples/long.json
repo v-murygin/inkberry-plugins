@@ -1,0 +1,116 @@
+{
+ "now": "2026-12-30T16:58:00Z",
+ "time_zone": "Europe/Berlin",
+ "settings": {
+  "stop": "Waterloo, London",
+  "only": ""
+ },
+ "data": {
+  "board": {
+   "stop": "Königs Wusterhausen Bahnhof, Nebeneingang Storkower Straße",
+   "town": "London Borough of Lambeth",
+   "lines": [
+    {
+     "line": "ICE 1601",
+     "to": "München Hauptbahnhof über Lutherstadt Wittenberg und Halle",
+     "times": [
+      {
+       "time": "2026-12-30T16:59:00Z",
+       "cancelled": true,
+       "platform": "12A"
+      },
+      {
+       "time": "2026-12-30T17:05:00Z",
+       "cancelled": false,
+       "platform": "12A"
+      },
+      {
+       "time": "2026-12-30T17:35:00Z",
+       "cancelled": true,
+       "platform": "12A"
+      },
+      {
+       "time": "2026-12-30T18:05:00Z",
+       "cancelled": false,
+       "platform": "12A"
+      }
+     ]
+    },
+    {
+     "line": "Metropolitan",
+     "to": "Donaudampfschifffahrtsgesellschaftshafen",
+     "times": [
+      {
+       "time": "2026-12-30T17:08:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2026-12-30T18:08:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2026-12-30T19:08:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2026-12-30T20:08:00Z",
+       "cancelled": false,
+       "platform": null
+      }
+     ]
+    },
+    {
+     "line": "",
+     "to": "Ersatzverkehr",
+     "times": [
+      {
+       "time": "2026-12-30T17:10:00Z",
+       "cancelled": false,
+       "platform": null
+      }
+     ]
+    },
+    {
+     "line": "X10",
+     "to": "S+U Zoologischer Garten über Kurfürstendamm",
+     "times": [
+      {
+       "time": "2026-12-30T17:11:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2026-12-30T17:21:00Z",
+       "cancelled": true,
+       "platform": null
+      },
+      {
+       "time": "2026-12-30T17:31:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2026-12-30T17:41:00Z",
+       "cancelled": false,
+       "platform": null
+      }
+     ]
+    },
+    {
+     "line": "114",
+     "to": "East - 114 Queens Quay East towards Carlaw via Ookwemin Minising",
+     "times": [
+      {
+       "time": "2026-12-30T23:55:00Z",
+       "cancelled": false,
+       "platform": null
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

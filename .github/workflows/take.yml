@@ -1,0 +1,84 @@
+name: take
+
+# When a keeper gives an issue the label `take`, the files behind its link are copied to a branch, and
+# a comment has the link that opens the pull request. There they are read before they are merged.
+on:
+  issues:
+    types: [labeled]
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.issue.number }}
+
+jobs:
+  # Touches what a stranger wrote, so it may write nothing here.
+  fetch:
+    if: github.event.label.name == 'take'
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    outputs:
+      id: ${{ steps.take.outputs.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/inkberry
+        with:
+          ref: ${{ vars.INKBERRY_REF }}
+      - id: take
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          link=$(tools/link)
+          mkdir -p taken
+          inkberry catalog take "$link" taken
+          id=$(ls taken)
+          printf '%s' "$id" | grep -Eqx '[a-z0-9_-]{1,32}'
+          [ -f "taken/$id/picture.png" ] || inkberry catalog picture "taken/$id"
+          echo "id=$id" >>"$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: taken
+          path: taken
+          if-no-files-found: error
+          retention-days: 7
+
+  # May write here, so it only copies the files and runs nothing of them.
+  branch:
+    needs: fetch
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+      ID: ${{ needs.fetch.outputs.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: taken
+          path: ${{ runner.temp }}/taken
+      - run: |
+          what="a new plugin"
+          [ ! -d "plugins/$ID" ] || what="a change of a plugin that is here already. Is it from the same author?"
+          rm -rf "plugins/$ID"
+          cp -R "$RUNNER_TEMP/taken/$ID" "plugins/$ID"
+          tools/gallery
+          branch="plugin/$ID"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --quiet -B "$branch"
+          git add "plugins/$ID" README.md
+          git commit --quiet --message "feat: $ID, from issue $ISSUE"
+          git push --quiet --force origin "$branch"
+          page="$GITHUB_SERVER_URL/$GH_REPO/compare/main...$branch?expand=1"
+          printf 'The files are on the branch `%s`: %s\n\n[Open the pull request](%s) and read them there.\n' "$branch" "$what" "$page" >answer.md
+          gh issue comment "$ISSUE" --body-file answer.md
+          gh issue edit "$ISSUE" --remove-label take

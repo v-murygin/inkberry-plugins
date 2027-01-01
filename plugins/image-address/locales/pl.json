@@ -1,0 +1,12 @@
+{
+  "name": "Obrazek z adresu",
+  "about": "Obrazek z twojego linku: kamera, wykres, komiks albo strona, którą rysuje inny program.",
+  "another": "Inny obrazek",
+  "label": {
+    "address": "Adres pliku JPEG lub PNG, np. http://192.168.1.20/camera.jpg",
+    "fit": "Jak go pokazać",
+    "title": "Tytuł nad nim, jeśli chcesz"
+  },
+  "fit": { "whole": "Cały obrazek", "fill": "Na cały panel, brzegi obcięte" },
+  "refresh": "Odśwież"
+}

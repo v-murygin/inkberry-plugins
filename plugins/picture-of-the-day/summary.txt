@@ -1,0 +1,4 @@
+{%- if data.day -%}
+{{ data.day.date|date("day_month") }}
+{{ data.day.text }}
+{%- endif -%}

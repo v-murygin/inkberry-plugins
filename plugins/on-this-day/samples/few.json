@@ -1,0 +1,31 @@
+{
+  "now": "2027-03-14T09:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "data": {
+    "history": {
+      "language": "pt",
+      "days": [
+        {
+          "date": "2027-03-14",
+          "events": [
+            {
+              "year": 1937,
+              "age": 90,
+              "text": "O Papa Pio XI condena o nazismo por meio de sua encíclica Mit brennender Sorge."
+            },
+            {
+              "year": 2019,
+              "age": 8,
+              "text": "O Ciclone Idai atinge o solo perto da Beira, em Moçambique, causando inundações devastadoras e mais de mil mortes."
+            },
+            {
+              "year": 2018,
+              "age": 9,
+              "text": "A vereadora do Rio de Janeiro Marielle Franco é assassinada junto de seu motorista."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{%- if data.image -%}{{ settings.title or title }}{%- endif -%}

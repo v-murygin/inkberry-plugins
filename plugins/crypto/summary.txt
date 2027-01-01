@@ -1,0 +1,11 @@
+{%- if data.crypto -%}
+{%- for coin in (data.crypto.coins|selectattr("price")|list)[:3] -%}
+{%- set x = coin.price -%}
+{%- set text = x|number(0 if x >= 1000 else 2 if x >= 10 else 3 if x >= 0.1 else 5 if x >= 0.01 else 7 if x >= 0.0001 else 9) -%}
+{%- if loop.index == 2 %}
+{% elif loop.index > 2 %} · {% endif -%}
+{{ coin.symbol }} {{ text[:-6] ~ " " ~ text[-6:-3] ~ " " ~ text[-3:] if x >= 1000000 else text[:-3] ~ " " ~ text[-3:] if x >= 10000 else text }}
+{%- if loop.first %} {{ data.crypto.currency }}{% endif -%}
+{%- if coin.change is number %} {{ "+" if coin.change >= 0.05 }}{{ coin.change|number(1) }}%{% endif -%}
+{%- endfor -%}
+{%- endif -%}

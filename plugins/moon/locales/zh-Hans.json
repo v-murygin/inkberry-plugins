@@ -1,0 +1,16 @@
+{
+  "name": "月相",
+  "about": "今天月亮的样子、月相名称，以及下一次满月和新月的时间。",
+  "phase": {
+    "new": "新月",
+    "waxing_crescent": "蛾眉月",
+    "first_quarter": "上弦月",
+    "waxing_gibbous": "盈凸月",
+    "full": "满月",
+    "waning_gibbous": "亏凸月",
+    "last_quarter": "下弦月",
+    "waning_crescent": "残月"
+  },
+  "lit": "照亮{{n}}%",
+  "in_other": "{{count}}天后"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Aire, sol y polen",
+  "about": "La calidad del aire, el índice UV y el polen de hoy en tu ciudad, cada uno con una palabra que lo explica.",
+  "another": "Otra ciudad",
+  "town": "Ciudad, como: Portland, Oregon",
+  "refresh": "Actualizar",
+  "air": "Calidad del aire",
+  "most": "Aire, máximo",
+  "uv": "Índice UV",
+  "pollen": "Polen",
+  "none": "nada",
+  "quality": {
+    "good": "Buena",
+    "fair": "Razonablemente buena",
+    "moderate": "Regular",
+    "poor": "Desfavorable",
+    "very_poor": "Muy desfavorable",
+    "extremely_poor": "Extremadamente desfavorable",
+    "sensitive": "Dañina para sensibles",
+    "unhealthy": "Dañina",
+    "very_unhealthy": "Muy dañina",
+    "hazardous": "Peligrosa"
+  },
+  "sun": { "low": "bajo", "moderate": "moderado", "high": "alto", "very_high": "muy alto", "extreme": "extremo" },
+  "amount": { "low": "bajo", "moderate": "moderado", "high": "alto" },
+  "kind": {
+    "alder": "Aliso",
+    "birch": "Abedul",
+    "grass": "Gramíneas",
+    "mugwort": "Artemisa",
+    "olive": "Olivo",
+    "ragweed": "Ambrosía"
+  }
+}

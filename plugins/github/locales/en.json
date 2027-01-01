@@ -1,0 +1,17 @@
+{
+  "name": "GitHub contributions",
+  "about": "A year of contributions on GitHub as a grid, with their number and the streak.",
+  "another": "Another person on GitHub",
+  "label": {
+    "token": "Token of GitHub, without any extra permission",
+    "user": "Name on GitHub, empty for your own"
+  },
+  "refresh": "Refresh",
+  "total_one": "contribution in a year",
+  "total_other": "contributions in a year",
+  "streak": "Streak",
+  "longest": "Longest",
+  "today": "Today",
+  "days_one": "{{count}} day",
+  "days_other": "{{count}} days"
+}

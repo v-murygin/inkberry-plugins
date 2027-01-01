@@ -1,0 +1,27 @@
+{
+  "now": "2026-12-25T08:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "data": {
+    "words": {
+      "days": [
+        {
+          "date": "2026-12-25",
+          "word": "Christmas beetle",
+          "kind": "n",
+          "meanings": [
+            "(Australia, South Africa) Any of the scarab beetles of the genus Anoplognathus, which are abundant in December and January around Christmas time.",
+            "(South Africa, regional) Any of various cicadas (superfamily Cicadoidea) which make a loud buzzing noise and are abundant around Christmas time."
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "word": "Christmahanukwanzakah",
+          "kind": "n",
+          "meanings": [
+            "(US, humorous) A fictional holiday in December combining aspects of Christmas, Hanukkah, and Kwanzaa into one festival."
+          ]
+        }
+      ]
+    }
+  }
+}

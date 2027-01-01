@@ -1,0 +1,12 @@
+{
+  "name": "Picture from an address",
+  "about": "A picture from a link of your own: a camera, a chart, a comic, or a page that another program draws.",
+  "another": "Another picture",
+  "label": {
+    "address": "Address of a JPEG or PNG, like http://192.168.1.20/camera.jpg",
+    "fit": "How it is shown",
+    "title": "Title above it, if you want one"
+  },
+  "fit": { "whole": "The whole picture", "fill": "Filling the panel, edges cut off" },
+  "refresh": "Refresh"
+}

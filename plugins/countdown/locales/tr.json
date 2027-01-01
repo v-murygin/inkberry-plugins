@@ -1,0 +1,22 @@
+{
+  "name": "Geri sayım",
+  "about": "Seçtiğiniz güne kaç gün ve kaç hafta kaldığı, bir kez ya da her yıl.",
+  "another": "Başka bir geri sayım",
+  "label": { "title": "Neyi bekliyorsunuz", "date": "Gün", "repeat": "Ne sıklıkta" },
+  "repeat": { "once": "Bir kez", "yearly": "Her yıl", "birthday": "Doğum günü, yaşla birlikte" },
+  "today": "Bugün",
+  "choose": "Bu eklentinin sayfasında bir gün seçin",
+  "until_one": "gün kaldı: {{title}}",
+  "until_other": "gün kaldı: {{title}}",
+  "left_one": "gün kaldı",
+  "left_other": "gün kaldı",
+  "that_is": "Yani",
+  "and": "ve",
+  "weeks_one": "hafta",
+  "weeks_other": "hafta",
+  "days_one": "gün",
+  "days_other": "gün",
+  "age": "Yaş günü",
+  "years_one": "yaş",
+  "years_other": "yaş"
+}

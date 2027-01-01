@@ -1,0 +1,33 @@
+{
+  "name": "Crypto prices",
+  "about": "What Bitcoin and other coins cost, with the change in a day and a line of the week.",
+  "another": "Other coins",
+  "refresh": "Refresh",
+  "day": "in 24 hours",
+  "unknown": "not found",
+  "label": {
+    "coins": "Coins, up to 6 names with commas",
+    "currency": "Currency"
+  },
+  "currency": {
+    "eur": "Euro",
+    "usd": "US dollar",
+    "gbp": "Pound sterling",
+    "chf": "Swiss franc",
+    "jpy": "Japanese yen",
+    "cny": "Chinese yuan",
+    "inr": "Indian rupee",
+    "cad": "Canadian dollar",
+    "aud": "Australian dollar",
+    "brl": "Brazilian real",
+    "mxn": "Mexican peso",
+    "pln": "Polish zloty",
+    "czk": "Czech koruna",
+    "sek": "Swedish krona",
+    "nok": "Norwegian krone",
+    "dkk": "Danish krone",
+    "try": "Turkish lira",
+    "rub": "Russian rouble",
+    "uah": "Ukrainian hryvnia"
+  }
+}

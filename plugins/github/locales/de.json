@@ -1,0 +1,17 @@
+{
+  "name": "GitHub-Beiträge",
+  "about": "Ein Jahr deiner Beiträge auf GitHub als Raster, mit ihrer Zahl und der Serie.",
+  "another": "Noch jemand auf GitHub",
+  "label": {
+    "token": "Token von GitHub, ohne zusätzliche Rechte",
+    "user": "Name auf GitHub, leer für deinen eigenen"
+  },
+  "refresh": "Neu laden",
+  "total_one": "Beitrag in einem Jahr",
+  "total_other": "Beiträge in einem Jahr",
+  "streak": "Serie",
+  "longest": "Längste",
+  "today": "Heute",
+  "days_one": "{{count}} Tag",
+  "days_other": "{{count}} Tage"
+}

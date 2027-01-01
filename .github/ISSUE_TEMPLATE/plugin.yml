@@ -1,0 +1,37 @@
+name: Add a plugin by its link
+description: Your plugin is in a repository of your own. Give the link, and it gets into the store.
+labels: [plugin]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A few minutes after you have sent this, a comment says whether something is missing. Then we read the files, and that takes a while. You can also open a pull request instead: [CONTRIBUTING.md](https://github.com/v-murygin/inkberry-plugins/blob/main/CONTRIBUTING.md) says how.
+  - type: dropdown
+    id: what
+    attributes:
+      label: What is it?
+      options:
+        - A new plugin
+        - A new version of a plugin that is in the store
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The page of the folder that has `plugin.toml`, on GitHub, GitLab or Codeberg.
+      placeholder: https://github.com/mila-example/inkberry-rates
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: What else should we know?
+      description: What is new, whom the data are from and what their licence allows, and what you could not try.
+  - type: checkboxes
+    id: yes
+    attributes:
+      label: Your consent
+      options:
+        - label: I have written it or may pass it on, and its files may be copied into this repository under the licence that is in them
+          required: true

@@ -1,0 +1,33 @@
+{
+  "name": "Futbol",
+  "about": "Bir ligin puan durumu veya bir kupanın turları, son sonuçlar ve sıradaki maçlarla.",
+  "another": "Başka bir lig",
+  "label": { "league": "Lig", "team": "Takımınız, örneğin Dortmund" },
+  "league": {
+    "bl1": "Bundesliga",
+    "bl2": "2. Bundesliga",
+    "bl3": "3. Liga",
+    "ffb1": "Kadınlar Bundesliga",
+    "dfb": "Almanya Kupası",
+    "pl": "Premier Lig",
+    "ere": "Eredivisie",
+    "ucl": "Şampiyonlar Ligi"
+  },
+  "views": { "table": "Genel", "games": "Maçlar" },
+  "refresh": "Yenile",
+  "points_one": "{{count}} puan",
+  "points_other": "{{count}} puan",
+  "next": "Sıradaki maç",
+  "score": "{{home}}–{{away}}",
+  "extra": "uzatmalar",
+  "pens": "penaltılar",
+  "round": {
+    "matchday": "{{number}}. hafta",
+    "round": "{{number}}. tur",
+    "playoffs": "Play-off",
+    "last16": "Son 16 turu",
+    "quarter": "Çeyrek final",
+    "semi": "Yarı final",
+    "final": "Final"
+  }
+}

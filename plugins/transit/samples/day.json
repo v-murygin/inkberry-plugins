@@ -1,0 +1,398 @@
+{
+ "now": "2027-01-04T07:01:00Z",
+ "time_zone": "Europe/Berlin",
+ "settings": {
+  "stop": "Alexanderplatz, Berlin",
+  "only": ""
+ },
+ "data": {
+  "board": {
+   "stop": "S+U Alexanderplatz Bhf",
+   "town": "Berlin",
+   "lines": [
+    {
+     "line": "S9",
+     "to": "Flughafen BER",
+     "times": [
+      {
+       "time": "2027-01-04T07:02:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2027-01-04T07:22:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2027-01-04T07:42:00Z",
+       "cancelled": false,
+       "platform": null
+      }
+     ]
+    },
+    {
+     "line": "U2",
+     "to": "U Theodor-Heuss-Platz",
+     "times": [
+      {
+       "time": "2027-01-04T07:02:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:10:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:18:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:26:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:34:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:42:00Z",
+       "cancelled": false,
+       "platform": "1"
+      }
+     ]
+    },
+    {
+     "line": "U2",
+     "to": "S+U Pankow",
+     "times": [
+      {
+       "time": "2027-01-04T07:02:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:06:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:10:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:14:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:18:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:22:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:26:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:30:00Z",
+       "cancelled": false,
+       "platform": "2"
+      }
+     ]
+    },
+    {
+     "line": "U5",
+     "to": "S+U Berlin Hauptbahnhof",
+     "times": [
+      {
+       "time": "2027-01-04T07:02:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:06:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:11:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:16:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:20:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:25:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:30:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:34:00Z",
+       "cancelled": false,
+       "platform": "1"
+      }
+     ]
+    },
+    {
+     "line": "U5",
+     "to": "U Kaulsdorf-Nord",
+     "times": [
+      {
+       "time": "2027-01-04T07:02:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:12:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:22:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:32:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:42:00Z",
+       "cancelled": false,
+       "platform": "2"
+      }
+     ]
+    },
+    {
+     "line": "S9",
+     "to": "S Spandau Bhf",
+     "times": [
+      {
+       "time": "2027-01-04T07:03:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2027-01-04T07:23:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2027-01-04T07:43:00Z",
+       "cancelled": false,
+       "platform": null
+      }
+     ]
+    },
+    {
+     "line": "U8",
+     "to": "S+U Wittenau",
+     "times": [
+      {
+       "time": "2027-01-04T07:03:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:08:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:13:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:18:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:23:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:28:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:33:00Z",
+       "cancelled": false,
+       "platform": "2"
+      },
+      {
+       "time": "2027-01-04T07:38:00Z",
+       "cancelled": false,
+       "platform": "2"
+      }
+     ]
+    },
+    {
+     "line": "U8",
+     "to": "S+U Hermannstr.",
+     "times": [
+      {
+       "time": "2027-01-04T07:03:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:08:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:13:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:18:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:23:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:28:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:33:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:38:00Z",
+       "cancelled": false,
+       "platform": "1"
+      }
+     ]
+    },
+    {
+     "line": "S3",
+     "to": "S Charlottenburg Bhf",
+     "times": [
+      {
+       "time": "2027-01-04T07:05:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2027-01-04T07:25:00Z",
+       "cancelled": false,
+       "platform": null
+      }
+     ]
+    },
+    {
+     "line": "S7",
+     "to": "S Ahrensfelde Bhf",
+     "times": [
+      {
+       "time": "2027-01-04T07:05:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2027-01-04T07:15:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2027-01-04T07:25:00Z",
+       "cancelled": false,
+       "platform": null
+      },
+      {
+       "time": "2027-01-04T07:35:00Z",
+       "cancelled": false,
+       "platform": null
+      }
+     ]
+    },
+    {
+     "line": "RE1",
+     "to": "Frankfurt (Oder)",
+     "times": [
+      {
+       "time": "2027-01-04T07:06:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:22:00Z",
+       "cancelled": false,
+       "platform": "1"
+      }
+     ]
+    },
+    {
+     "line": "U2",
+     "to": "U Ruhleben",
+     "times": [
+      {
+       "time": "2027-01-04T07:06:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:14:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:22:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:30:00Z",
+       "cancelled": false,
+       "platform": "1"
+      },
+      {
+       "time": "2027-01-04T07:38:00Z",
+       "cancelled": false,
+       "platform": "1"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,23 @@
+name: Wish for a plugin
+description: Something that you would like to see on your panel.
+labels: [wish]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should the panel show?
+      description: What do you want to see first, from two metres away?
+    validations:
+      required: true
+  - type: textarea
+    id: from
+    attributes:
+      label: Where are the data?
+      description: The web service with its documentation, or the device at home. Leave it empty if you do not know.
+  - type: checkboxes
+    id: part
+    attributes:
+      label: Would you take part?
+      options:
+        - label: I can try it out on a real panel
+        - label: I would like to write it

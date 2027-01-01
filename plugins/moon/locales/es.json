@@ -1,0 +1,18 @@
+{
+  "name": "Luna",
+  "about": "La Luna como se ve hoy, el nombre de su fase y cuándo vuelve a haber luna llena y luna nueva.",
+  "phase": {
+    "new": "Luna nueva",
+    "waxing_crescent": "Luna creciente",
+    "first_quarter": "Cuarto creciente",
+    "waxing_gibbous": "Gibosa creciente",
+    "full": "Luna llena",
+    "waning_gibbous": "Gibosa menguante",
+    "last_quarter": "Cuarto menguante",
+    "waning_crescent": "Luna menguante"
+  },
+  "lit": "{{n}}% iluminada",
+  "in_one": "mañana",
+  "in_many": "en {{count}} de días",
+  "in_other": "en {{count}} días"
+}

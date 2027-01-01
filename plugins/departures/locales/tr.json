@@ -1,0 +1,9 @@
+{
+  "name": "Norveç’te kalkışlar",
+  "about": "Norveç’teki bir duraktan kalkacak sonraki trenler, otobüsler, tramvaylar ve tekneler.",
+  "another": "Başka bir durak",
+  "stop": "Durağın adı",
+  "refresh": "Yenile",
+  "cancelled": "iptal",
+  "platform": "Peron {{name}}"
+}

@@ -1,0 +1,17 @@
+#!/bin/sh
+# Makes plugins ready for a pull request: draws the picture, checks everything, and brings the
+# gallery up to date. `INKBERRY` is the program, if it is not called `inkberry`.
+set -eu
+cd "$(dirname "$0")/.."
+inkberry=${INKBERRY:-inkberry}
+
+if [ $# = 0 ]; then
+  echo "usage: tools/ready ID..." >&2
+  exit 2
+fi
+for id in "$@"; do
+  "$inkberry" catalog picture "plugins/$id"
+  "$inkberry" check "plugins/$id" --publish
+done
+tools/gallery
+echo "ready: look at plugins/*/picture.png, then commit the plugin and README.md"

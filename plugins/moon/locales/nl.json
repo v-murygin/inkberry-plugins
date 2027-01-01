@@ -1,0 +1,17 @@
+{
+  "name": "Maan",
+  "about": "De maan zoals ze er vandaag uitziet, de naam van haar fase en wanneer het weer volle en nieuwe maan is.",
+  "phase": {
+    "new": "Nieuwe maan",
+    "waxing_crescent": "Wassende sikkel",
+    "first_quarter": "Eerste kwartier",
+    "waxing_gibbous": "Wassende maan",
+    "full": "Volle maan",
+    "waning_gibbous": "Afnemende maan",
+    "last_quarter": "Laatste kwartier",
+    "waning_crescent": "Afnemende sikkel"
+  },
+  "lit": "{{n}}% verlicht",
+  "in_one": "morgen",
+  "in_other": "over {{count}} dagen"
+}

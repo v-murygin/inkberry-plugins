@@ -1,0 +1,7 @@
+{
+  "name": "Actualités d’un flux",
+  "about": "Les derniers titres d’un site qui a un flux RSS ou Atom.",
+  "another": "Autre flux",
+  "address": "Adresse du flux",
+  "refresh": "Actualiser"
+}

@@ -1,0 +1,78 @@
+{#- A window into the night with the moon as the eye sees it, and beside it, or upright below it, the phase in words. -#}
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set moon = result -%}
+{%- set night = "#00f" if theme == "colour" and panel.color else "#000" -%}
+{%- set light = "#ff0" if panel.color else "#fff" -%}
+{#- The seas that the eye sees, on a circle of radius 100. North is up. -#}
+{%- set seas = [
+  "M1.5-55Q0-62-2.5-69Q-5-76-13.5-80Q-22-84-32-81.5Q-42-79-48.5-74.5Q-55-70-62.5-63Q-70-56-76.5-48Q-83-40-87-30Q-91-20-91-10Q-91 0-87 7.5Q-83 15-77.5 18.5Q-72 22-70.5 27.5Q-69 33-69.5 38.5Q-70 44-65.5 49Q-61 54-55.5 51.5Q-50 49-48.5 43Q-47 37-44.5 34.5Q-42 32-41.5 38.5Q-41 45-36.5 49.5Q-32 54-25 53.5Q-18 53-14 47.5Q-10 42-11 36Q-12 30-14 25Q-16 20-19 15Q-22 10-26 6Q-30 2-28-3Q-26-8-21-11Q-16-14-15-19Q-14-24-9-29Q-4-34-0.5-41Q3-48 1.5-55z",
+  "M9-45Q9-50 13-56.5Q17-63 24.5-64Q32-65 37.5-60Q43-55 45.5-48.5Q48-42 54-38.5Q60-35 65.5-28.5Q71-22 72.5-15Q74-8 79-4.5Q84-1 87.5 6Q91 13 88.5 22.5Q86 32 80.5 35.5Q75 39 70.5 34.5Q66 30 64 25Q62 20 62.5 26Q63 32 59 34.5Q55 37 51 34Q47 31 47 24.5Q47 18 42.5 14Q38 10 32.5 6Q27 2 25-5Q23-12 25-18Q27-24 22-27.5Q17-31 13-35.5Q9-40 9-45z",
+  "M-28-84.5Q-38-83-29-86.5Q-20-90-5-91Q10-92 23-87Q36-82 32-81.5Q28-81 18-83.5Q8-86-5-86Q-18-86-28-84.5z",
+  "M74-29a8 13 0 1 0 16 0a8 13 0 1 0-16 0z",
+  "M1-20a6 6 0 1 0 12 0a6 6 0 1 0-12 0z",
+  "M-96 8a3 6 0 1 0 6 0a3 6 0 1 0-6 0z"] -%}
+{#- Craters in them that stand out bright. -#}
+{%- set craters = [[-34, -17, 5], [-62, -14, 3.5], [-68, -41, 3.5]] -%}
+{#- Beside the moon the longest word of the phase has to fit, or it would be broken. -#}
+{%- set longest = t("phase." ~ moon.phase)|split(" ")|map("length")|max -%}
+{%- set events = [["full", moon.full], ["new", moon.new]] if moon.full < moon.new else [["new", moon.new], ["full", moon.full]] -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+body { flex-direction: row; {% if theme == "colour" and panel.color %}--field: #00f; {% endif %}}
+.night { flex: none; width: 41rem; height: 100%; display: flex; align-items: center; justify-content: center; background: {{ night }}; }
+.night svg { width: 37rem; height: 37rem; }
+.words { flex: 1; min-width: 0; display: flex; flex-direction: column; background: var(--paper); color: var(--ink); --side: 2.4rem; }
+{% if theme == "colour" %}.words { --paper: #fff; --ink: #000; }{% endif %}
+.date { margin: 2rem var(--side) 0; font-size: {{ "3.2rem" if theme == "board" else "2.4rem" }}; font-weight: 700; white-space: nowrap; text-fit: shrink; }
+.phase { margin: 2.4rem var(--side) 0; font-size: {{ [6.4, 80 / longest]|min if theme == "board" else [5.6, 46 / longest]|min }}rem; font-weight: 800; line-height: 1.05; overflow-wrap: anywhere; }
+.lit { margin: 1.4rem var(--side) 0; font-size: {{ "3.6rem" if theme == "board" else "3rem" }}; font-weight: 600; }
+.next { margin-top: auto; }
+.next div { display: flex; align-items: center; justify-content: space-between; column-gap: 1.4rem; margin: 0 var(--side); padding: 1rem 0; border-top: .2rem solid var(--ink); }
+.next span { min-width: 0; white-space: nowrap; font-size: {{ "2.9rem" if theme == "board" else "2.4rem" }}; line-height: {{ "1.1" if theme == "board" else "1.25" }}; }
+.next b { flex: none; font-size: {{ {"board": "5rem", "colour": "3.4rem"}[theme] or "4rem" }}; white-space: nowrap; }
+.next em { display: block; }
+{% if is_portrait %}
+body { flex-direction: column; }
+.night { width: 100%; height: 42rem; }
+.night svg { width: 39rem; height: 39rem; }
+.date { margin-top: 1.6rem; }
+.phase { margin-top: 1.2rem; font-size: {{ "6.6rem" if theme == "board" else "5rem" }}; white-space: nowrap; text-fit: shrink; }
+.lit { margin-top: 1rem; }
+{% if theme == "board" %}.next div { padding: .7rem 0; }{% endif %}
+{% endif %}
+</style>
+</head>
+<body>
+<section class="night">
+  <svg viewBox="-103 -103 206 206">
+    <defs>
+      <pattern id="sea" width="3.2" height="3.2" patternUnits="userSpaceOnUse"><rect width="1.6" height="1.6"/><rect x="1.6" y="1.6" width="1.6" height="1.6"/></pattern>
+      <pattern id="faint" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#fff"/><rect x="5" y="5" width="1" height="1" fill="#fff"/></pattern>
+    </defs>
+    <g{% if moon.south %} transform="rotate(180)"{% endif %}>
+      <circle r="100" fill="{{ light }}"/>
+      <path d="{{ seas|join }}" fill="url(#sea)"/>
+      {%- for x, y, size in craters %}
+      <circle cx="{{ x }}" cy="{{ y }}" r="{{ size }}" fill="{{ light }}"/>
+      {%- endfor %}
+      <path d="{{ moon.shadow }}" fill="{{ night }}"/>
+      <path d="{{ moon.shadow }}" fill="url(#faint)"/>
+    </g>
+    <circle r="100" fill="none" stroke="#fff" stroke-width="1"/>
+  </svg>
+</section>
+<section class="words">
+  <div class="date">{{ now|date("short") }}</div>
+  <div class="phase">{{ t("phase." ~ moon.phase) }}</div>
+  <div class="lit">{{ t("lit", n=moon.lit) }}</div>
+  <div class="next">
+    {%- for name, time in events %}
+    <div><span>{{ t("phase." ~ name) }}<em>{{ t("in", count=time|days_until) }}</em></span><b>{{ time|date("day_month") }}</b></div>
+    {%- endfor %}
+  </div>
+</section>
+</body>
+</html>

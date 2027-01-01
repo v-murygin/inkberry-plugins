@@ -1,0 +1,47 @@
+id = "transit"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "travel"
+looks = ["calendar", "colour", "board"]
+update = "10m"
+views = ["next", "lines"]
+sites = ["api.transitous.org"]
+
+[credit]
+name = "Transitous and OpenStreetMap"
+url = "https://transitous.org/sources/"
+
+[[settings]]
+key = "stop"
+type = "text"
+label = "t:stop"
+default = "Alexanderplatz, Berlin"
+
+[[settings]]
+key = "only"
+type = "text"
+label = "t:only"
+default = ""
+
+[[sources]]
+name = "board"
+load = "load.js"
+every = "10m"
+
+[[action]]
+id = "switch"
+label = "t:views"
+does = "switch-view"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

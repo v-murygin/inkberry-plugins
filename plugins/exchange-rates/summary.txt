@@ -1,0 +1,21 @@
+{%- if data.rates -%}
+{%- set base = settings.base|upper|replace("İ", "I") -%}
+{%- set ns = namespace(lines=[]) -%}
+{%- for part in (settings.quotes|replace(";", ",")|replace(" ", ",")|upper|replace("İ", "I")|split(",")) -%}
+{%- set found = data.rates|selectattr("quote", "eq", part|trim)|first -%}
+{%- if found and found.quote != base and ns.lines|length < 4 -%}
+{%- set ns.lines = ns.lines + [found] -%}
+{%- endif -%}
+{%- endfor -%}
+{%- if ns.lines -%}
+{%- set dollar = data.rates|selectattr("quote", "eq", "USD")|first -%}
+{%- set amount = 100 if dollar and dollar.rate < 0.06 else 1 -%}
+{%- for one in ns.lines -%}
+{%- set x = one.rate * amount -%}
+{%- if loop.index == 2 %}
+{% elif loop.index > 2 %} · {% endif -%}
+{% if loop.first %}{{ amount }} {{ base }} = {% endif %}{% set text = x|number(0 if x >= 1000 else 2 if x >= 10 else 3 if x >= 0.1 else 5 if x >= 0.01 else 7) -%}
+{{ text[:-3] ~ " " ~ text[-3:] if x >= 10000 else text }} {{ one.quote }}
+{%- endfor -%}
+{%- endif -%}
+{%- endif -%}

@@ -1,0 +1,17 @@
+{
+  "name": "倒数日",
+  "about": "距离你选择的日子还有多少天、多少周，可以只算一次，也可以每年重复。",
+  "another": "另一个倒数日",
+  "label": { "title": "你在期待什么", "date": "日期", "repeat": "多久一次" },
+  "repeat": { "once": "一次", "yearly": "每年", "birthday": "生日，显示年龄" },
+  "today": "就是今天",
+  "choose": "在插件页面上选择日期",
+  "until_other": "天后：{{title}}",
+  "left_other": "天后",
+  "that_is": "也就是",
+  "and": "零",
+  "weeks_other": "周",
+  "days_other": "天",
+  "age": "年满",
+  "years_other": "岁"
+}

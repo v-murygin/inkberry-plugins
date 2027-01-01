@@ -1,0 +1,9 @@
+{
+  "name": "xkcd çizgi romanı",
+  "about": "Aşk, iğneleme, matematik ve dil üzerine bir internet çizgi romanı: en yenisi veya her gün eski bir tanesi.",
+  "another": "Eski bir xkcd",
+  "label": { "comic": "Hangi sayı" },
+  "comic": { "newest": "En yenisi", "daily": "Her gün eski bir tane" },
+  "closer": "Yakınlaştır",
+  "refresh": "Yenile"
+}

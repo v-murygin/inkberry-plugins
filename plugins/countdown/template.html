@@ -1,0 +1,65 @@
+{#- A day that is over shows nothing, so that the panel skips it. Without a day it says what to do. -#}
+{%- set next = namespace(date=settings.date) -%}
+{%- if settings.repeat != "once" and settings.date and settings.date < day(0) -%}
+  {%- set this_year = day(0)[:4]|int -%}
+  {%- for year in [this_year + 1, this_year] -%}
+    {#- 29 February is 28 February in a year without it. -#}
+    {%- set leap = year % 4 == 0 and (year % 100 != 0 or year % 400 == 0) -%}
+    {%- set date = year ~ ("-02-28" if settings.date[5:] == "02-29" and not leap else settings.date[4:]) -%}
+    {%- if date >= day(0) %}{% set next.date = date %}{% endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- set days = next.date|days_until -%}
+{%- set age = next.date[:4]|int - settings.date[:4]|int if settings.repeat == "birthday" and settings.date else 0 -%}
+{%- if days is none or days >= 0 -%}
+{%- set is_portrait = panel.height > panel.width -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+/* Chinese signs and accents stand higher than digits, and letters such as y and д hang lower: keep both away from the next line. */
+.name { flex: none; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 4 if is_portrait else 2 }}; overflow: hidden; overflow-wrap: anywhere; }
+.word { margin-top: .25em; white-space: nowrap; text-fit: shrink; }
+.word + .name { margin-top: 3rem; font-size: {{ 5.4 if is_portrait else 7 }}rem; line-height: 1.15; }
+{% if is_portrait %}
+.number { font-size: 24rem; white-space: nowrap; text-fit: shrink; }
+.word + .name { margin-top: 5rem; }
+.tile { font-size: 3.2rem; }
+.tile b { margin: 2rem 0; font-size: 9rem; }
+.row { height: 6rem; font-size: 3.6rem; }
+{% endif %}
+</style>
+</head>
+<body>
+{%- if days is none %}
+<header class="header"><b>{{ t("name") }}</b></header>
+<div class="headline">{{ t("choose") }}</div>
+{%- else %}
+{#- Upright there is no room for the name beside a long date, such as "28 de septiembre de 2028". #}
+<header class="header">{% if not is_portrait %}<b>{{ t("name") }}</b>{% endif %}<span>{{ next.date|date("long_year") }}</span></header>
+{%- if days == 0 %}
+<div class="number word">{{ t("today") }}</div>
+<div class="headline name">{{ settings.title }}</div>
+{%- else %}
+<div class="number">{{ days|number(0) }}</div>
+<div class="headline name">{{ t("until", count=days, title=settings.title) if settings.title else t("left", count=days) }}</div>
+{%- endif %}
+{%- if days >= 7 or age %}
+<section class="sheet">
+  {%- if days >= 7 %}
+  <div class="tiles">
+    <div class="tile on">{{ t("that_is") }}<b>{{ (days // 7)|number(0) }}</b>{{ t("weeks", count=days // 7) }}</div>
+    {% if days % 7 %}<div class="tile">{{ t("and") }}<b>{{ days % 7 }}</b>{{ t("days", count=days % 7) }}</div>{% endif %}
+    {% if age and not is_portrait %}<div class="tile">{{ t("age") }}<b>{{ age }}</b>{{ t("years", count=age) }}</div>{% endif %}
+  </div>
+  {%- endif %}
+  {%- if age and (is_portrait or days < 7) %}
+  <div class="row"><span>{{ t("age") }}</span><b>{{ age }} {{ t("years", count=age) }}</b></div>
+  {%- endif %}
+</section>
+{%- endif %}
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

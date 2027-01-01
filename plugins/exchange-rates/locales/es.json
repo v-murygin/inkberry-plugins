@@ -1,0 +1,31 @@
+{
+  "name": "Tipos de cambio",
+  "about": "Cuánto vale tu dinero en otras monedas.",
+  "another": "Otros tipos de cambio",
+  "refresh": "Actualizar",
+  "label": {
+    "base": "Tu moneda",
+    "quotes": "Otras monedas, hasta 8 códigos como USD, GBP"
+  },
+  "base": {
+    "eur": "Euro",
+    "usd": "Dólar estadounidense",
+    "gbp": "Libra esterlina",
+    "chf": "Franco suizo",
+    "jpy": "Yen japonés",
+    "cny": "Yuan chino",
+    "inr": "Rupia india",
+    "cad": "Dólar canadiense",
+    "aud": "Dólar australiano",
+    "brl": "Real brasileño",
+    "mxn": "Peso mexicano",
+    "pln": "Zloty polaco",
+    "czk": "Corona checa",
+    "sek": "Corona sueca",
+    "nok": "Corona noruega",
+    "dkk": "Corona danesa",
+    "try": "Lira turca",
+    "rub": "Rublo ruso",
+    "uah": "Grivna ucraniana"
+  }
+}

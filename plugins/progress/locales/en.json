@@ -1,0 +1,15 @@
+{
+  "name": "Progress of the year",
+  "about": "How much of the year, the month and the week has passed, and of a time of your own such as a school year.",
+  "label": {
+    "title": "A time of your own, such as: School year",
+    "start": "Its first day",
+    "end": "Its last day"
+  },
+  "percent": "{{n}}%",
+  "left_one": "{{count}} day left",
+  "left_other": "{{count}} days left",
+  "month": "Month",
+  "week": "Week",
+  "own": "My time"
+}

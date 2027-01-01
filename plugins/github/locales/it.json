@@ -1,0 +1,19 @@
+{
+  "name": "Contributi su GitHub",
+  "about": "Un anno di contributi su GitHub in una griglia, con il loro numero e la serie di giorni.",
+  "another": "Un’altra persona su GitHub",
+  "label": {
+    "token": "Token di GitHub, senza permessi aggiuntivi",
+    "user": "Nome su GitHub, vuoto per il tuo"
+  },
+  "refresh": "Aggiorna",
+  "total_one": "contributo in un anno",
+  "total_many": "di contributi in un anno",
+  "total_other": "contributi in un anno",
+  "streak": "Serie",
+  "longest": "Record",
+  "today": "Oggi",
+  "days_one": "{{count}} giorno",
+  "days_many": "{{count}} di giorni",
+  "days_other": "{{count}} giorni"
+}

@@ -1,0 +1,45 @@
+{%- set is_portrait = panel.height > panel.width -%}
+{%- set today = data.words.days|selectattr("date", "le", day(0))|list|last -%}
+{%- if today -%}
+{%- set kinds = ["adj", "adv", "conj", "interj", "n", "phrase", "prep", "pron", "proper n", "proverb", "v"] -%}
+{%- set is_long = today.word|length > (14 if is_portrait else 22) -%}
+{#- The meaning as large as it fits, then as many others as there is room for. All sizes are in rem. -#}
+{%- set wide = 48 if is_portrait else [80, panel.width * 45 / panel.height]|max -%}
+{%- set high = panel.height * 48 / panel.width if is_portrait else [45, panel.height * 80 / panel.width]|max -%}
+{%- set letter = 0.39 if theme == "board" else 0.54 -%}
+{%- set word_lines = (today.word|length * 6.2 * letter / (wide - 9))|int + 1 if is_long else 2 -%}
+{%- set room = high - 15 - 7.2 * word_lines -%}
+{%- set first = today.meanings|first|default("") -%}
+{%- set ns = namespace(size=2.8, used=0, shown=[]) -%}
+{%- for size in ([3.4, 4.2, 5] if theme == "board" else [3.4, 4] if is_portrait else [3.4, 4, 4.6]) -%}
+  {%- if ((first|length * size * letter / (wide - 7))|int + 1) * size * 1.3 <= room -%}{%- set ns.size = size -%}{%- endif -%}
+{%- endfor -%}
+{%- for meaning in today.meanings -%}
+  {%- set ns.used = ns.used + ((meaning|length * ns.size * letter / (wide - 7))|int + 1) * ns.size * 1.3 + (0 if loop.first else 1.4) -%}
+  {%- if loop.first or ns.used <= room -%}{%- set ns.shown = ns.shown + [meaning] -%}{%- endif -%}
+{%- endfor -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.word { flex: none; margin: 2rem var(--side) 0; font-weight: 700; }
+{% if is_long %}.word { font-size: {{ 6.4 if is_portrait else 6 }}rem; line-height: 1.15; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 5 if is_portrait else 2 }}; overflow: hidden; overflow-wrap: anywhere; }
+{% else %}.word { font-size: {{ 14 if theme == "board" else 12 }}rem; line-height: 1.1; white-space: nowrap; text-fit: shrink; }{% endif %}
+.kind { flex: none; margin: .4rem var(--side) 1.6rem; font-size: {{ 3.4 if theme == "board" else 2.8 }}rem; line-height: 1.3; }
+.sheet { margin-top: 0; padding: 1.8rem var(--side) 0; row-gap: 1.4rem; }
+.meaning { flex: none; font-size: {{ ns.size }}rem; line-height: 1.3; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ [(room / ns.size / 1.3)|int, 2]|max }}; overflow: hidden; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<header class="header"><b>{{ t("title") }}</b><span>{{ today.date|date("day_month" if is_portrait else "short") }}</span></header>
+<div class="word">{{ today.word }}</div>
+<div class="kind">{{ t("kind." ~ today.kind|replace(" ", "_")) if today.kind in kinds else today.kind }}</div>
+<section class="sheet">
+  {%- for meaning in ns.shown %}
+  <div class="meaning">{{ meaning }}</div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

@@ -1,0 +1,32 @@
+{
+  "name": "Stroomprijs",
+  "about": "De prijs van stroom op de beurs per uur, vandaag en morgen, met de goedkoopste uren.",
+  "another": "Andere prijszone",
+  "refresh": "Vernieuwen",
+  "unit": "ct/kWh",
+  "today": "Vandaag",
+  "tomorrow": "Morgen",
+  "cheapest": "Goedkoopste drie uur",
+  "label": {
+    "zone": "Prijszone",
+    "surcharge": "Opslag in ct/kWh, vóór belasting",
+    "tax": "Belasting in %"
+  },
+  "zone": {
+    "at": "Oostenrijk",
+    "be": "België",
+    "ch": "Zwitserland",
+    "cz": "Tsjechië",
+    "de-lu": "Duitsland en Luxemburg",
+    "dk1": "Denemarken, west (DK1)",
+    "dk2": "Denemarken, oost (DK2)",
+    "fr": "Frankrijk",
+    "hu": "Hongarije",
+    "it-north": "Italië, noord",
+    "nl": "Nederland",
+    "no2": "Noorwegen, zuidwest (NO2)",
+    "pl": "Polen",
+    "se4": "Zweden, zuid (SE4)",
+    "si": "Slovenië"
+  }
+}

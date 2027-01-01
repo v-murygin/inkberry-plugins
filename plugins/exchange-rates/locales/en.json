@@ -1,0 +1,31 @@
+{
+  "name": "Exchange rates",
+  "about": "What your money is worth in other currencies.",
+  "another": "Other rates",
+  "refresh": "Refresh",
+  "label": {
+    "base": "Your money",
+    "quotes": "Other currencies, up to 8 codes like USD, GBP"
+  },
+  "base": {
+    "eur": "Euro",
+    "usd": "US dollar",
+    "gbp": "Pound sterling",
+    "chf": "Swiss franc",
+    "jpy": "Japanese yen",
+    "cny": "Chinese yuan",
+    "inr": "Indian rupee",
+    "cad": "Canadian dollar",
+    "aud": "Australian dollar",
+    "brl": "Brazilian real",
+    "mxn": "Mexican peso",
+    "pln": "Polish zloty",
+    "czk": "Czech koruna",
+    "sek": "Swedish krona",
+    "nok": "Norwegian krone",
+    "dkk": "Danish krone",
+    "try": "Turkish lira",
+    "rub": "Russian rouble",
+    "uah": "Ukrainian hryvnia"
+  }
+}

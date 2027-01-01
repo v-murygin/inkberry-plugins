@@ -1,0 +1,10 @@
+{
+  "name": "Public transport",
+  "about": "The next trains, buses and trams from a stop, in many countries.",
+  "another": "Another stop",
+  "stop": "Stop and town",
+  "only": "Only these lines or directions, such as: U5, Pankow",
+  "refresh": "Refresh",
+  "platform": "Platform {{name}}",
+  "views": { "next": "Next departure", "lines": "Lines" }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Football",
+  "about": "The table of a league or the rounds of a cup, with the last results and the next games.",
+  "another": "Another league",
+  "label": { "league": "League", "team": "Your team, such as Dortmund" },
+  "league": {
+    "bl1": "Bundesliga",
+    "bl2": "2. Bundesliga",
+    "bl3": "3. Liga",
+    "ffb1": "Frauen-Bundesliga",
+    "dfb": "DFB-Pokal",
+    "pl": "Premier League",
+    "ere": "Eredivisie",
+    "ucl": "Champions League"
+  },
+  "views": { "table": "Overview", "games": "Games" },
+  "refresh": "Refresh",
+  "points_one": "{{count}} point",
+  "points_other": "{{count}} points",
+  "next": "Next game",
+  "score": "{{home}}–{{away}}",
+  "extra": "extra time",
+  "pens": "penalties",
+  "round": {
+    "matchday": "Matchday {{number}}",
+    "round": "Round {{number}}",
+    "playoffs": "Play-offs",
+    "last16": "Round of 16",
+    "quarter": "Quarter-finals",
+    "semi": "Semi-finals",
+    "final": "Final"
+  }
+}

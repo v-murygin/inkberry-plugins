@@ -1,0 +1,151 @@
+{
+ "data": {
+  "league": {
+   "game": null,
+   "last": {
+    "games": [
+     {
+      "away": "Dresden",
+      "home": "Stuttgart",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 2
+      },
+      "time": "2026-12-01T17:00:00.000Z"
+     },
+     {
+      "away": "Köln",
+      "home": "Kiel",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 5
+      },
+      "time": "2026-12-01T17:00:00.000Z"
+     },
+     {
+      "away": "Hertha",
+      "home": "Bayern",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 6
+      },
+      "time": "2026-12-01T19:45:00.000Z"
+     },
+     {
+      "away": "Darmstadt",
+      "home": "Gladbach",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 1
+      },
+      "time": "2026-12-01T19:45:00.000Z"
+     },
+     {
+      "away": "Leipzig",
+      "home": "Leverkusen",
+      "how": "extra",
+      "own": false,
+      "score": {
+       "away": 5,
+       "home": 4
+      },
+      "time": "2026-12-02T17:00:00.000Z"
+     },
+     {
+      "away": "Freiburg",
+      "home": "Kaiserslautern",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 1
+      },
+      "time": "2026-12-02T17:00:00.000Z"
+     },
+     {
+      "away": "Dortmund",
+      "home": "Frankfurt",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 5
+      },
+      "time": "2026-12-02T19:45:00.000Z"
+     },
+     {
+      "away": "Augsburg",
+      "home": "Bochum",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 1
+      },
+      "time": "2026-12-02T19:45:00.000Z"
+     }
+    ],
+    "kind": "last16",
+    "long": false,
+    "name": "Achtelfinale",
+    "number": null
+   },
+   "next": {
+    "games": [
+     {
+      "away": "Freiburg",
+      "home": "Frankfurt",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-02-02T19:45:00.000Z"
+     },
+     {
+      "away": "Bayern",
+      "home": "Augsburg",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-02-03T19:45:00.000Z"
+     },
+     {
+      "away": "Stuttgart",
+      "home": "Kiel",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-02-09T19:45:00.000Z"
+     },
+     {
+      "away": "Leipzig",
+      "home": "Darmstadt",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-02-10T19:45:00.000Z"
+     }
+    ],
+    "kind": "quarter",
+    "long": true,
+    "name": "Viertelfinale",
+    "number": null
+   },
+   "season": null,
+   "table": []
+  }
+ },
+ "now": "2027-01-01T02:05:59.748479Z",
+ "settings": {
+  "league": "dfb",
+  "team": ""
+ },
+ "time_zone": "Europe/Berlin"
+}

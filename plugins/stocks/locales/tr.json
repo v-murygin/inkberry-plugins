@@ -1,0 +1,11 @@
+{
+  "name": "Hisse senetleri",
+  "about": "Hisse ve fon fiyatları, günlük değişim ve son haftaların çizgisiyle.",
+  "another": "Diğer hisseler",
+  "refresh": "Yenile",
+  "unknown": "bulunamadı",
+  "label": {
+    "symbols": "Semboller, virgülle ayrılmış en fazla 8, örneğin AAPL, SPY",
+    "key": "twelvedata.com’dan ücretsiz anahtar"
+  }
+}

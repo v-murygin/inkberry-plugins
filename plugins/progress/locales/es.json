@@ -1,0 +1,16 @@
+{
+  "name": "Progreso del año",
+  "about": "Cuánto ha pasado del año, del mes y de la semana, y de un periodo tuyo, como el curso escolar.",
+  "label": {
+    "title": "Un periodo tuyo, como: Curso escolar",
+    "start": "Su primer día",
+    "end": "Su último día"
+  },
+  "percent": "{{n}}%",
+  "left_one": "Queda {{count}} día",
+  "left_many": "Quedan {{count}} de días",
+  "left_other": "Quedan {{count}} días",
+  "month": "Mes",
+  "week": "Semana",
+  "own": "Mi periodo"
+}

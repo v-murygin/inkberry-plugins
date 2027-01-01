@@ -1,0 +1,336 @@
+{
+ "data": {
+  "league": {
+   "game": {
+    "away": "Mainz",
+    "home": "Dortmund",
+    "how": null,
+    "own": true,
+    "score": null,
+    "time": "2027-01-08T19:30:00.000Z"
+   },
+   "last": {
+    "games": [
+     {
+      "away": "Bremen",
+      "home": "Bayern",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 0,
+       "home": 2
+      },
+      "time": "2026-12-18T19:30:00.000Z"
+     },
+     {
+      "away": "Frankfurt",
+      "home": "Leverkusen",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 4
+      },
+      "time": "2026-12-19T14:30:00.000Z"
+     },
+     {
+      "away": "Paderborn",
+      "home": "Augsburg",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 3
+      },
+      "time": "2026-12-19T14:30:00.000Z"
+     },
+     {
+      "away": "Köln",
+      "home": "Mainz",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 2,
+       "home": 2
+      },
+      "time": "2026-12-19T14:30:00.000Z"
+     },
+     {
+      "away": "HSV",
+      "home": "Elversberg",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 1
+      },
+      "time": "2026-12-19T14:30:00.000Z"
+     },
+     {
+      "away": "Dortmund",
+      "home": "Leipzig",
+      "how": null,
+      "own": true,
+      "score": {
+       "away": 0,
+       "home": 2
+      },
+      "time": "2026-12-19T17:30:00.000Z"
+     },
+     {
+      "away": "Stuttgart",
+      "home": "Freiburg",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 2
+      },
+      "time": "2026-12-20T14:30:00.000Z"
+     },
+     {
+      "away": "Hoffenheim",
+      "home": "Union Berlin",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 5,
+       "home": 1
+      },
+      "time": "2026-12-20T16:30:00.000Z"
+     },
+     {
+      "away": "Gladbach",
+      "home": "Schalke",
+      "how": null,
+      "own": false,
+      "score": {
+       "away": 1,
+       "home": 2
+      },
+      "time": "2026-12-20T18:30:00.000Z"
+     }
+    ],
+    "kind": "matchday",
+    "long": false,
+    "name": "14. Spieltag",
+    "number": 14
+   },
+   "next": {
+    "games": [
+     {
+      "away": "Mainz",
+      "home": "Dortmund",
+      "how": null,
+      "own": true,
+      "score": null,
+      "time": "2027-01-08T19:30:00.000Z"
+     },
+     {
+      "away": "Augsburg",
+      "home": "Stuttgart",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-09T14:30:00.000Z"
+     },
+     {
+      "away": "Elversberg",
+      "home": "Hoffenheim",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-09T14:30:00.000Z"
+     },
+     {
+      "away": "Schalke",
+      "home": "Frankfurt",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-09T14:30:00.000Z"
+     },
+     {
+      "away": "Freiburg",
+      "home": "Köln",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-09T14:30:00.000Z"
+     },
+     {
+      "away": "Leipzig",
+      "home": "Paderborn",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-09T14:30:00.000Z"
+     },
+     {
+      "away": "Bayern",
+      "home": "Gladbach",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-09T17:30:00.000Z"
+     },
+     {
+      "away": "Union Berlin",
+      "home": "Bremen",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-10T14:30:00.000Z"
+     },
+     {
+      "away": "Leverkusen",
+      "home": "HSV",
+      "how": null,
+      "own": false,
+      "score": null,
+      "time": "2027-01-10T16:30:00.000Z"
+     }
+    ],
+    "kind": "matchday",
+    "long": false,
+    "name": "15. Spieltag",
+    "number": 15
+   },
+   "season": null,
+   "table": [
+    {
+     "full": "Bayer 04 Leverkusen",
+     "name": "Leverkusen",
+     "own": false,
+     "place": 1,
+     "points": 31
+    },
+    {
+     "full": "SC Freiburg",
+     "name": "Freiburg",
+     "own": false,
+     "place": 2,
+     "points": 30
+    },
+    {
+     "full": "Borussia Dortmund",
+     "name": "Dortmund",
+     "own": true,
+     "place": 3,
+     "points": 30
+    },
+    {
+     "full": "FC Bayern München",
+     "name": "Bayern",
+     "own": false,
+     "place": 4,
+     "points": 29
+    },
+    {
+     "full": "RB Leipzig",
+     "name": "Leipzig",
+     "own": false,
+     "place": 5,
+     "points": 25
+    },
+    {
+     "full": "FC Augsburg",
+     "name": "Augsburg",
+     "own": false,
+     "place": 6,
+     "points": 21
+    },
+    {
+     "full": "SV 07 Elversberg",
+     "name": "Elversberg",
+     "own": false,
+     "place": 7,
+     "points": 20
+    },
+    {
+     "full": "Eintracht Frankfurt",
+     "name": "Frankfurt",
+     "own": false,
+     "place": 8,
+     "points": 20
+    },
+    {
+     "full": "SV Werder Bremen",
+     "name": "Bremen",
+     "own": false,
+     "place": 9,
+     "points": 19
+    },
+    {
+     "full": "TSG Hoffenheim",
+     "name": "Hoffenheim",
+     "own": false,
+     "place": 10,
+     "points": 19
+    },
+    {
+     "full": "1. FC Köln",
+     "name": "Köln",
+     "own": false,
+     "place": 11,
+     "points": 17
+    },
+    {
+     "full": "1. FSV Mainz 05",
+     "name": "Mainz",
+     "own": false,
+     "place": 12,
+     "points": 17
+    },
+    {
+     "full": "VfB Stuttgart",
+     "name": "Stuttgart",
+     "own": false,
+     "place": 13,
+     "points": 17
+    },
+    {
+     "full": "Hamburger SV",
+     "name": "HSV",
+     "own": false,
+     "place": 14,
+     "points": 17
+    },
+    {
+     "full": "SC Paderborn 07",
+     "name": "Paderborn",
+     "own": false,
+     "place": 15,
+     "points": 13
+    },
+    {
+     "full": "FC Schalke 04",
+     "name": "Schalke",
+     "own": false,
+     "place": 16,
+     "points": 13
+    },
+    {
+     "full": "1. FC Union Berlin",
+     "name": "Union Berlin",
+     "own": false,
+     "place": 17,
+     "points": 7
+    },
+    {
+     "full": "Borussia Mönchengladbach",
+     "name": "Gladbach",
+     "own": false,
+     "place": 18,
+     "points": 6
+    }
+   ]
+  }
+ },
+ "now": "2027-01-01T02:05:58.413311Z",
+ "settings": {
+  "league": "bl1",
+  "team": "Dortmund"
+ },
+ "time_zone": "Europe/Berlin"
+}

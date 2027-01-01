@@ -1,0 +1,17 @@
+{
+  "name": "Moon",
+  "about": "The moon as it looks today, the name of its phase, and when it is full and new again.",
+  "phase": {
+    "new": "New moon",
+    "waxing_crescent": "Waxing crescent",
+    "first_quarter": "First quarter",
+    "waxing_gibbous": "Waxing gibbous",
+    "full": "Full moon",
+    "waning_gibbous": "Waning gibbous",
+    "last_quarter": "Last quarter",
+    "waning_crescent": "Waning crescent"
+  },
+  "lit": "{{n}}% lit",
+  "in_one": "tomorrow",
+  "in_other": "in {{count}} days"
+}

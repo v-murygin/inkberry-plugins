@@ -1,0 +1,34 @@
+{
+  "name": "Luft, Sonne und Pollen",
+  "about": "Luftqualität, UV-Index und Pollen von heute in deinem Ort, jeweils mit einem Wort, das den Wert einordnet.",
+  "another": "Anderer Ort",
+  "town": "Ort, etwa: Portland, Oregon",
+  "refresh": "Neu laden",
+  "air": "Luft jetzt",
+  "most": "Luft, max.",
+  "uv": "UV-Index",
+  "pollen": "Pollen",
+  "none": "keine",
+  "quality": {
+    "good": "Gut",
+    "fair": "Akzeptabel",
+    "moderate": "Mäßig",
+    "poor": "Schlecht",
+    "very_poor": "Sehr schlecht",
+    "extremely_poor": "Extrem schlecht",
+    "sensitive": "Ungesund für Empfindliche",
+    "unhealthy": "Ungesund",
+    "very_unhealthy": "Sehr ungesund",
+    "hazardous": "Gefährlich"
+  },
+  "sun": { "low": "niedrig", "moderate": "mäßig", "high": "hoch", "very_high": "sehr hoch", "extreme": "extrem" },
+  "amount": { "low": "gering", "moderate": "mittel", "high": "hoch" },
+  "kind": {
+    "alder": "Erle",
+    "birch": "Birke",
+    "grass": "Gräser",
+    "mugwort": "Beifuß",
+    "olive": "Olive",
+    "ragweed": "Ambrosia"
+  }
+}

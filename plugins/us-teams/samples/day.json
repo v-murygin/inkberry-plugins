@@ -1,0 +1,29 @@
+{
+  "now": "2024-10-30T12:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "team": "mlb-yankees"
+  },
+  "data": {
+    "games": {
+      "league": "MLB",
+      "team": "New York Yankees",
+      "last": {
+        "opponent": "Los Angeles Dodgers",
+        "home": true,
+        "time": "2024-10-30T00:08:00.000Z",
+        "timed": true,
+        "own": 11,
+        "other": 4
+      },
+      "next": {
+        "opponent": "Los Angeles Dodgers",
+        "home": true,
+        "time": "2024-10-31T00:08:00.000Z",
+        "timed": true,
+        "own": null,
+        "other": null
+      }
+    }
+  }
+}

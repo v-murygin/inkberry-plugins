@@ -1,0 +1,19 @@
+{
+  "name": "Günün İngilizce sözcüğü",
+  "about": "Her gün bir İngilizce sözcük ve İngilizce açıklaması.",
+  "title": "Günün sözcüğü",
+  "refresh": "Yenile",
+  "kind": {
+    "adj": "sıfat",
+    "adv": "zarf",
+    "conj": "bağlaç",
+    "interj": "ünlem",
+    "n": "isim",
+    "phrase": "deyim",
+    "prep": "edat",
+    "pron": "zamir",
+    "proper_n": "özel isim",
+    "proverb": "atasözü",
+    "v": "fiil"
+  }
+}

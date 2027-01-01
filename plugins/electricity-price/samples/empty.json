@@ -1,0 +1,14 @@
+{
+ "now": "2027-01-01T08:20:00Z",
+ "time_zone": "Europe/Berlin",
+ "settings": {
+  "zone": "de-lu",
+  "surcharge": "0",
+  "tax": "0"
+ },
+ "data": {
+  "prices": {
+   "hours": []
+  }
+ }
+}

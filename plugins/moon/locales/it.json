@@ -1,0 +1,18 @@
+{
+  "name": "Luna",
+  "about": "La Luna come appare oggi, il nome della sua fase e quando torna piena e nuova.",
+  "phase": {
+    "new": "Luna nuova",
+    "waxing_crescent": "Luna crescente",
+    "first_quarter": "Primo quarto",
+    "waxing_gibbous": "Gibbosa crescente",
+    "full": "Luna piena",
+    "waning_gibbous": "Gibbosa calante",
+    "last_quarter": "Ultimo quarto",
+    "waning_crescent": "Luna calante"
+  },
+  "lit": "Illuminata: {{n}}%",
+  "in_one": "domani",
+  "in_many": "tra {{count}} di giorni",
+  "in_other": "tra {{count}} giorni"
+}

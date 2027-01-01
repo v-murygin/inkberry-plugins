@@ -1,0 +1,17 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "comic": "daily"
+  },
+  "data": {
+    "xkcd": {
+      "number": 404,
+      "title": "Names",
+      "alt": "There was a plan to write down what each device is really called. The list is on a computer whose name nobody remembers, right behind the printer, which is the coffee machine, except on Tuesdays, when the vacuum cleaner borrows its address.",
+      "width": 602,
+      "height": 606,
+      "picture": "picture:long.png"
+    }
+  }
+}

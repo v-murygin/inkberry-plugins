@@ -1,0 +1,34 @@
+{
+  "name": "Calcio",
+  "about": "La classifica di un campionato o i turni di una coppa, con gli ultimi risultati e le prossime partite.",
+  "another": "Un altro campionato",
+  "label": { "league": "Campionato", "team": "La tua squadra, per esempio Dortmund" },
+  "league": {
+    "bl1": "Bundesliga",
+    "bl2": "2. Bundesliga",
+    "bl3": "3. Liga",
+    "ffb1": "Bundesliga femminile",
+    "dfb": "Coppa di Germania",
+    "pl": "Premier League",
+    "ere": "Eredivisie",
+    "ucl": "Champions League"
+  },
+  "views": { "table": "Panoramica", "games": "Partite" },
+  "refresh": "Aggiorna",
+  "points_one": "{{count}} punto",
+  "points_many": "{{count}} di punti",
+  "points_other": "{{count}} punti",
+  "next": "Prossima partita",
+  "score": "{{home}}–{{away}}",
+  "extra": "supplementari",
+  "pens": "rigori",
+  "round": {
+    "matchday": "{{number}}ª giornata",
+    "round": "Turno {{number}}",
+    "playoffs": "Play-off",
+    "last16": "Ottavi di finale",
+    "quarter": "Quarti di finale",
+    "semi": "Semifinali",
+    "final": "Finale"
+  }
+}

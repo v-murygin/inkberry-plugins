@@ -1,0 +1,21 @@
+{
+  "name": "Вклад на GitHub",
+  "about": "Год вашей активности на GitHub в виде сетки, её объём и дни подряд.",
+  "another": "Ещё один человек на GitHub",
+  "label": {
+    "token": "Токен GitHub, без дополнительных прав",
+    "user": "Имя на GitHub, пусто для своего"
+  },
+  "refresh": "Обновить",
+  "total_one": "действие за год",
+  "total_few": "действия за год",
+  "total_many": "действий за год",
+  "total_other": "действия за год",
+  "streak": "Подряд",
+  "longest": "Рекорд",
+  "today": "Сегодня",
+  "days_one": "{{count}} день",
+  "days_few": "{{count}} дня",
+  "days_many": "{{count}} дней",
+  "days_other": "{{count}} дня"
+}

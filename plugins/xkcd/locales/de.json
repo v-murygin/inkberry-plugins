@@ -1,0 +1,9 @@
+{
+  "name": "Comic von xkcd",
+  "about": "Ein Webcomic über Romantik, Sarkasmus, Mathe und Sprache: der neueste oder jeden Tag ein älterer.",
+  "another": "Ein älterer xkcd",
+  "label": { "comic": "Welcher Comic" },
+  "comic": { "newest": "Der neueste", "daily": "Jeden Tag ein älterer" },
+  "closer": "Näher",
+  "refresh": "Neu laden"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Parola inglese del giorno",
+  "about": "Una parola inglese per ogni giorno, con il suo significato in inglese.",
+  "title": "Parola del giorno",
+  "refresh": "Aggiorna",
+  "kind": {
+    "adj": "aggettivo",
+    "adv": "avverbio",
+    "conj": "congiunzione",
+    "interj": "interiezione",
+    "n": "sostantivo",
+    "phrase": "locuzione",
+    "prep": "preposizione",
+    "pron": "pronome",
+    "proper_n": "nome proprio",
+    "proverb": "proverbio",
+    "v": "verbo"
+  }
+}

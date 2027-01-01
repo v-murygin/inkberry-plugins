@@ -1,0 +1,54 @@
+{
+  "now": "2026-12-31T16:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "coins": "btc; Jupiter Perpetuals, pepe, Bitcon, toncoin, Ripple",
+    "currency": "jpy"
+  },
+  "data": {
+    "crypto": {
+      "coins": [
+        {
+          "change": -3.04,
+          "name": "Bitcoin",
+          "price": 8019249.0,
+          "symbol": "BTC",
+          "week": [49669.36, 49322.17, 49636.86, 48484.97, 48458.04, 48590.93, 50370.46, 49250.35]
+        },
+        {
+          "change": null,
+          "name": "Jupiter Perpetuals Liquidity Provider Token",
+          "price": 543.0194,
+          "symbol": "JLP",
+          "week": [3.38, 3.34, 3.35, 3.3, 3.32, 3.33, 3.38, 3.34]
+        },
+        {
+          "change": -6.92,
+          "name": "Pepe",
+          "price": 0.0006065015,
+          "symbol": "PEPE",
+          "week": [3.93e-06, 3.89e-06, 3.8e-06, 3.73e-06, 3.75e-06, 3.83e-06, 3.87e-06, 3.73e-06]
+        },
+        {
+          "name": "bitcon",
+          "price": null
+        },
+        {
+          "change": -1.64,
+          "name": "Gram",
+          "price": 111.9889,
+          "symbol": "GRAM",
+          "week": []
+        },
+        {
+          "change": -3.63,
+          "name": "XRP",
+          "price": 120.4406,
+          "symbol": "XRP",
+          "week": [0.816608, 0.806052, 0.803079, 0.7701, 0.757471, 0.751329, 0.754469, 0.739578]
+        }
+      ],
+      "currency": "JPY"
+    }
+  }
+}

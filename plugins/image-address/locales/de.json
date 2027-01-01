@@ -1,0 +1,12 @@
+{
+  "name": "Bild von einer Adresse",
+  "about": "Ein Bild von deinem eigenen Link: eine Kamera, ein Diagramm, ein Comic oder eine Seite, die ein anderes Programm zeichnet.",
+  "another": "Noch ein Bild",
+  "label": {
+    "address": "Adresse eines JPEG oder PNG, etwa http://192.168.1.20/camera.jpg",
+    "fit": "Wie es gezeigt wird",
+    "title": "Titel darüber, wenn du einen willst"
+  },
+  "fit": { "whole": "Das ganze Bild", "fill": "Das Panel füllen, Ränder abgeschnitten" },
+  "refresh": "Neu laden"
+}
