@@ -73,7 +73,7 @@ All values are calculated for an area of some kilometres and not measured in you
 
 ## Not tried yet
 
-There was no key for Atmospore, so its answers were never seen: that part is written from its [documentation](https://atmospore.com/api-docs) and tried with made-up answers in the same shape. With a wrong key it says `Atmospore answered 403: Invalid API key`.
+Atmospore was asked for Sydney, Buenos Aires, Miami and Oslo with a real key. It was 1 January, and there flew only grasses, plantain and mould, so a number for a tree was never seen. With a wrong key the plugin says `Atmospore answered 403: Invalid API key`.
 
 Google was asked for 13 cities with a real key, and for two of them, Nairobi and Reykjavik, it has no data. It was written in winter, when little flies, so Open-Meteo has answered only with zeros so far, and Google with an index up to 2.
 
