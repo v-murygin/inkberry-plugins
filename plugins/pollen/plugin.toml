@@ -1,7 +1,7 @@
 id = "pollen"
 api = 1
 inkberry = "0.2.1"
-version = "1.0.0"
+version = "1.0.1"
 name = "t:name"
 about = "t:about"
 another = "t:another"
