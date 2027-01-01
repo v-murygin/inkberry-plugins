@@ -1,0 +1,4226 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "id": "ai-image",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/ai-image",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "be1a10ef7efdfcba16bb85a45f89d8f94aa8a8ad842052d5b9f078d61d945e9a",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "photos",
+      "name": {
+        "de": "KI-Bild",
+        "en": "AI picture",
+        "es": "Imagen de IA",
+        "fr": "Image par IA",
+        "it": "Immagine IA",
+        "nl": "AI-afbeelding",
+        "pl": "Obraz od AI",
+        "pt-BR": "Imagem de IA",
+        "ru": "Картинка от ИИ",
+        "tr": "Yapay zekâ resmi",
+        "zh-Hans": "AI绘画"
+      },
+      "about": {
+        "de": "Einmal am Tag oder auf Knopfdruck zeichnet ein KI-Dienst, was du geschrieben hast. Braucht einen eigenen Schlüssel; meist kostet jedes Bild Geld.",
+        "en": "Once a day, or at a press, an AI service draws what you have written. Needs a key of your own; most cost money for each picture.",
+        "es": "Una vez al día, o con un botón, una IA dibuja lo que has escrito. Necesita tu propia clave; casi todas cobran por imagen.",
+        "fr": "Une fois par jour, ou d’un bouton, une IA dessine ce que vous avez écrit. Il faut votre clé ; la plupart font payer chaque image.",
+        "it": "Una volta al giorno, o con un pulsante, un’IA disegna ciò che hai scritto. Serve una tua chiave; quasi tutte fanno pagare ogni immagine.",
+        "nl": "Eens per dag, of op een druk, tekent een AI-dienst wat je hebt geschreven. Vraagt een eigen sleutel; meestal kost elke afbeelding geld.",
+        "pl": "Raz dziennie lub po naciśnięciu usługa AI rysuje to, co napisano. Potrzebny własny klucz; zwykle każdy obraz kosztuje.",
+        "pt-BR": "Uma vez por dia, ou a um toque, uma IA desenha o que você escreveu. Precisa de chave própria; a maioria cobra por imagem.",
+        "ru": "Раз в день или по кнопке нейросеть рисует то, что вы написали. Нужен свой ключ; почти везде каждая картинка стоит денег.",
+        "tr": "Günde bir veya düğmeyle bir yapay zekâ yazdığınızı çizer. Kendi anahtarınız gerekir; çoğu her resim için ücret alır.",
+        "zh-Hans": "每天一次或按下按钮时，由AI画出你写的内容。需要自己的密钥；多数服务按张收费。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.openai.com",
+            "settings": [
+              "service",
+              "key",
+              "account",
+              "words",
+              "style",
+              "most",
+              "model"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          },
+          {
+            "whom": "generativelanguage.googleapis.com",
+            "settings": [
+              "service",
+              "key",
+              "account",
+              "words",
+              "style",
+              "most",
+              "model"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          },
+          {
+            "whom": "gen.pollinations.ai",
+            "settings": [
+              "service",
+              "key",
+              "account",
+              "words",
+              "style",
+              "most",
+              "model"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          },
+          {
+            "whom": "api.cloudflare.com",
+            "settings": [
+              "service",
+              "key",
+              "account",
+              "words",
+              "style",
+              "most",
+              "model"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "ai-image-7eaac512.png"
+    },
+    {
+      "id": "ai-text",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/ai-text",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "e51f8bcd16c5e3e24999c7d8f4b1862b5f1e1025a85ddf9488dc24ead1f61416",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "entertainment",
+      "name": {
+        "de": "KI-Text",
+        "en": "AI text",
+        "es": "Texto de IA",
+        "fr": "Texte par IA",
+        "it": "Testo IA",
+        "nl": "AI-tekst",
+        "pl": "Tekst od AI",
+        "pt-BR": "Texto de IA",
+        "ru": "Текст от ИИ",
+        "tr": "Yapay zekâ metni",
+        "zh-Hans": "AI文字"
+      },
+      "about": {
+        "de": "Eine Frage für die Familie, ein Gedanke, ein Gedicht oder was du willst, jeden Tag neu von einer KI. Braucht einen Schlüssel oder ein Modell zu Hause.",
+        "en": "A question for the family, a thought, a poem or what you ask for, written anew each day by an AI service. Needs a key, or a model at home.",
+        "es": "Una pregunta para la familia, una reflexión, un poema o lo que pidas, escrito cada día por una IA. Necesita una clave o un modelo en casa.",
+        "fr": "Une question pour la famille, une pensée, un poème ou ce que vous voulez, écrit chaque jour par une IA. Il faut une clé ou un modèle chez soi.",
+        "it": "Una domanda per la famiglia, un pensiero, una poesia o ciò che chiedi, scritto ogni giorno da un’IA. Serve una chiave o un modello in casa.",
+        "nl": "Een vraag voor het gezin, een gedachte, een gedicht of wat je vraagt, elke dag nieuw van een AI-dienst. Vraagt een sleutel of een model thuis.",
+        "pl": "Pytanie dla rodziny, myśl, wiersz lub to, o co poprosisz, co dzień na nowo od usługi AI. Potrzebny klucz albo model w domu.",
+        "pt-BR": "Uma pergunta para a família, um pensamento, um poema ou o que você pedir, escrito todo dia por uma IA. Precisa de chave ou de um modelo em casa.",
+        "ru": "Вопрос для семьи, мысль, стихи или то, что вы попросите: нейросеть каждый день пишет новое. Нужен ключ или модель дома.",
+        "tr": "Aileye bir soru, bir düşünce, bir şiir veya ne isterseniz: yapay zekâ her gün yenisini yazar. Anahtar ya da evde bir model gerekir.",
+        "zh-Hans": "给家人的问题、一句感悟、一首诗或你想要的内容，AI每天重新撰写。需要密钥，或家中运行的模型。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.openai.com",
+            "settings": [
+              "what",
+              "words",
+              "service",
+              "key",
+              "model",
+              "address"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          },
+          {
+            "whom": "api.anthropic.com",
+            "settings": [
+              "what",
+              "words",
+              "service",
+              "key",
+              "model",
+              "address"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          },
+          {
+            "whom": "generativelanguage.googleapis.com",
+            "settings": [
+              "what",
+              "words",
+              "service",
+              "key",
+              "model",
+              "address"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          }
+        ],
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "what",
+              "words",
+              "service",
+              "key",
+              "model",
+              "address"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "ai-text-15a0ba92.png"
+    },
+    {
+      "id": "ai-usage",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/ai-usage",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "8cc6e6d06e8ca9b823e6db36266cdc6c55808f1bd99cd4f9c133f3d883fc87fa",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "work",
+      "name": {
+        "de": "KI-Verbrauch",
+        "en": "AI usage",
+        "es": "Gasto en IA",
+        "fr": "Dépenses en IA",
+        "it": "Spesa per l’IA",
+        "nl": "AI-verbruik",
+        "pl": "Zużycie AI",
+        "pt-BR": "Uso de IA",
+        "ru": "Расход на ИИ",
+        "tr": "Yapay zekâ kullanımı",
+        "zh-Hans": "AI用量"
+      },
+      "about": {
+        "de": "Was du diesen Monat für KI-Dienste ausgegeben hast oder wie viel eines Claude- oder Codex-Abos verbraucht ist. Braucht Admin-Schlüssel oder Datei.",
+        "en": "What you have spent on AI services this month, or how much of a Claude or Codex subscription is used. Needs an admin key, or a small file at home.",
+        "es": "Lo gastado este mes en servicios de IA, o cuánto se ha usado de una suscripción de Claude o Codex. Necesita clave admin o un archivo en casa.",
+        "fr": "Ce que vous avez dépensé ce mois en IA, ou la part utilisée d’un abonnement Claude ou Codex. Il faut une clé admin ou un petit fichier chez soi.",
+        "it": "Quanto hai speso questo mese in servizi di IA, o quanto è usato di un abbonamento Claude o Codex. Serve una chiave admin o un file in casa.",
+        "nl": "Wat je deze maand aan AI-diensten uitgaf, of hoeveel van een Claude- of Codex-abonnement op is. Vraagt een admin-sleutel of een bestandje thuis.",
+        "pl": "Ile w tym miesiącu wydano na usługi AI albo ile zużyto z abonamentu Claude lub Codex. Potrzebny klucz administratora lub plik w domu.",
+        "pt-BR": "Quanto você gastou com serviços de IA no mês, ou quanto usou de uma assinatura Claude ou Codex. Precisa de chave de administrador ou arquivo em casa.",
+        "ru": "Сколько потрачено на нейросети за месяц или сколько израсходовано из подписки Claude или Codex. Нужен ключ администратора или файл дома.",
+        "tr": "Bu ay yapay zekâya ne harcadığınız veya Claude ya da Codex aboneliğinizin ne kadarının kullanıldığı. Yönetici anahtarı ya da evde bir dosya gerekir.",
+        "zh-Hans": "本月在AI服务上花了多少，或Claude、Codex订阅用了多少。需要管理员密钥，或家中的一个小文件。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.anthropic.com",
+            "settings": [
+              "service",
+              "key",
+              "address"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          },
+          {
+            "whom": "api.openai.com",
+            "settings": [
+              "service",
+              "key",
+              "address"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          },
+          {
+            "whom": "openrouter.ai",
+            "settings": [
+              "service",
+              "key",
+              "address"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "service",
+              "key",
+              "address"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "ai-usage-3aaf1c8e.png"
+    },
+    {
+      "id": "air-quality",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/air-quality",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "0262e38778d1a2f85766ea06400949e8d82d6d97f3726870588b70c57edff9da",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "weather",
+      "name": {
+        "de": "Luft, Sonne und Pollen",
+        "en": "Air, sun and pollen",
+        "es": "Aire, sol y polen",
+        "fr": "Air, soleil et pollens",
+        "it": "Aria, sole e pollini",
+        "nl": "Lucht, zon en pollen",
+        "pl": "Powietrze, słońce, pyłki",
+        "pt-BR": "Ar, sol e pólen",
+        "ru": "Воздух, солнце и пыльца",
+        "tr": "Hava, güneş ve polen",
+        "zh-Hans": "空气、阳光与花粉"
+      },
+      "about": {
+        "de": "Luftqualität, UV-Index und Pollen von heute in deinem Ort, jeweils mit einem Wort, das den Wert einordnet.",
+        "en": "Air quality, UV index and pollen of today in your town, each with a word for what it means.",
+        "es": "La calidad del aire, el índice UV y el polen de hoy en tu ciudad, cada uno con una palabra que lo explica.",
+        "fr": "La qualité de l’air, l’indice UV et les pollens du jour dans votre ville, chacun avec un mot qui l’explique.",
+        "it": "Qualità dell’aria, indice UV e pollini di oggi nella tua città, ciascuno con una parola che ne dice il livello.",
+        "nl": "Luchtkwaliteit, UV-index en pollen van vandaag in je plaats, elk met een woord dat zegt wat het betekent.",
+        "pl": "Jakość powietrza, indeks UV i pyłki dzisiaj w twoim mieście, każde ze słowem, które mówi, co to znaczy.",
+        "pt-BR": "A qualidade do ar, o índice UV e o pólen de hoje na sua cidade, cada um explicado em poucas palavras.",
+        "ru": "Качество воздуха, УФ-индекс и пыльца сегодня в вашем городе, и что означают эти числа.",
+        "tr": "Şehrinizde bugünkü hava kalitesi, UV indeksi ve polen, her biri ne demek olduğunu söyleyen bir sözle.",
+        "zh-Hans": "你所在城市今天的空气质量、紫外线指数和花粉，每项都用一个词说明高低。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "geocoding-api.open-meteo.com",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          },
+          {
+            "whom": "air-quality-api.open-meteo.com",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          }
+        ],
+        "script": true
+      },
+      "picture": "air-quality-ad76b416.png"
+    },
+    {
+      "id": "aircraft",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/aircraft",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "58a155e6dfe719e4e3c85443f66229a28f539e98bdb3c0fb45d51d0dea15da3f",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "travel",
+      "name": {
+        "de": "Flugzeuge über dir",
+        "en": "Aircraft overhead",
+        "es": "Aviones en el cielo",
+        "fr": "Avions dans le ciel",
+        "it": "Aerei in cielo",
+        "nl": "Vliegtuigen boven je",
+        "pl": "Samoloty nad głową",
+        "pt-BR": "Aviões no céu",
+        "ru": "Самолёты над головой",
+        "tr": "Tepemizdeki uçaklar",
+        "zh-Hans": "头顶的飞机"
+      },
+      "about": {
+        "de": "Das Flugzeug, das gerade deinem Ort am nächsten ist: Typ, Höhe, woher und wohin, und eine Karte mit allen ringsum.",
+        "en": "The aircraft nearest to your town now: type, height, from where and to where, and a map of all around it.",
+        "es": "El avión más cercano a tu ciudad ahora: tipo, altura, de dónde viene y adónde va, y un mapa de todo lo que hay alrededor.",
+        "fr": "L’avion le plus proche de votre ville : type, altitude, d’où il vient et où il va, et une carte de tous ceux des environs.",
+        "it": "L’aereo ora più vicino alla tua città: tipo, quota, da dove viene e dove va, e una mappa di tutto quello che ha intorno.",
+        "nl": "Het vliegtuig dat nu het dichtst bij je plaats is: type, hoogte, waarvandaan en waarheen, en een kaart van alles eromheen.",
+        "pl": "Samolot, który jest teraz najbliżej twojego miasta: typ, wysokość, skąd i dokąd leci, oraz mapa wszystkich wokół.",
+        "pt-BR": "O avião mais perto da sua cidade agora: tipo, altitude, de onde e para onde vai, e um mapa de todos em volta.",
+        "ru": "Ближайший к вашему городу самолёт: тип, высота, откуда и куда летит, и карта всех вокруг.",
+        "tr": "Şu an şehrinize en yakın uçak: tipi, yüksekliği, nereden nereye uçtuğu ve çevredekilerin haritası.",
+        "zh-Hans": "此刻离你所在城市最近的飞机：机型、高度、从哪里飞往哪里，以及周围飞机的地图。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "geocoding-api.open-meteo.com",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          },
+          {
+            "whom": "api.adsb.lol",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          },
+          {
+            "whom": "vrs-standing-data.adsb.lol",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          }
+        ],
+        "script": true
+      },
+      "picture": "aircraft-1023a17b.png"
+    },
+    {
+      "id": "airport",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/airport",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "b12a6e7cc5381a3587454da938f7025c350fd36bea9c408019a751e3e18a85c0",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "travel",
+      "name": {
+        "de": "Flughafentafel",
+        "en": "Airport board",
+        "es": "Panel del aeropuerto",
+        "fr": "Tableau de l’aéroport",
+        "it": "Tabellone aeroporto",
+        "nl": "Vluchtenbord",
+        "pl": "Tablica lotniska",
+        "pt-BR": "Painel de voos",
+        "ru": "Табло аэропорта",
+        "tr": "Havalimanı panosu",
+        "zh-Hans": "机场航班"
+      },
+      "about": {
+        "de": "Abflüge oder Ankünfte: Zeit, Stadt, Gate, was verspätet ist oder ausfällt. Norwegen ohne Schlüssel, sonst mit eigenem kostenlosen.",
+        "en": "Departures or arrivals of an airport: time, city, gate, what is late or cancelled. Norway without a key, elsewhere with a free one of your own.",
+        "es": "Salidas o llegadas de un aeropuerto: hora, ciudad, puerta, retrasos y cancelaciones. Noruega sin clave; el resto, con una gratuita tuya.",
+        "fr": "Départs ou arrivées d’un aéroport : heure, ville, porte, retards et annulations. Norvège sans clé, ailleurs avec une clé gratuite à vous.",
+        "it": "Partenze o arrivi di un aeroporto: ora, città, gate, ritardi e cancellazioni. In Norvegia senza chiave, altrove con una tua gratuita.",
+        "nl": "Vertrek of aankomst: tijd, stad, gate, wat vertraagd of geannuleerd is. Noorwegen zonder sleutel, elders met een eigen gratis sleutel.",
+        "pl": "Odloty lub przyloty: godzina, miasto, wyjście, opóźnienia i odwołania. Norwegia bez klucza, gdzie indziej z własnym darmowym.",
+        "pt-BR": "Partidas ou chegadas de um aeroporto: hora, cidade, portão, atrasos e cancelamentos. Noruega sem chave; o resto com uma chave grátis sua.",
+        "ru": "Вылеты или прилёты: время, город, выход, задержки и отмены. Норвегия без ключа, другие страны со своим бесплатным ключом.",
+        "tr": "Bir havalimanının kalkış veya varışları: saat, şehir, kapı, rötar ve iptaller. Norveç anahtarsız, başka yerler kendi ücretsiz anahtarınızla.",
+        "zh-Hans": "机场的出发或到达航班：时间、城市、登机口、延误和取消。挪威无需密钥，其他地区需用自己的免费密钥。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "asrv.avinor.no",
+            "settings": [
+              "airport",
+              "direction",
+              "service",
+              "key"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "aerodatabox.p.rapidapi.com",
+            "settings": [
+              "airport",
+              "direction",
+              "service",
+              "key"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "aeroapi.flightaware.com",
+            "settings": [
+              "airport",
+              "direction",
+              "service",
+              "key"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "airport-f22ccc9c.png"
+    },
+    {
+      "id": "art",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/art",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "bd300da2ade8db2003d1b05c2677680552343df63481b3a2971cb3904ca3a3af",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "photos",
+      "name": {
+        "de": "Kunst",
+        "en": "Art",
+        "es": "Arte",
+        "fr": "Art",
+        "it": "Arte",
+        "nl": "Kunst",
+        "pl": "Sztuka",
+        "pt-BR": "Arte",
+        "ru": "Искусство",
+        "tr": "Sanat",
+        "zh-Hans": "艺术品"
+      },
+      "about": {
+        "de": "Jeden Tag ein Werk aus einem großen Museum, mit Titel, Künstler und Jahr.",
+        "en": "A work from a great museum each day, with its title, artist and year.",
+        "es": "Cada día una obra de un gran museo, con su título, artista y año.",
+        "fr": "Chaque jour une œuvre d’un grand musée, avec son titre, son artiste et son année.",
+        "it": "Ogni giorno un’opera di un grande museo, con titolo, artista e anno.",
+        "nl": "Elke dag een werk uit een groot museum, met titel, kunstenaar en jaar.",
+        "pl": "Co dzień dzieło z wielkiego muzeum, z tytułem, autorem i rokiem.",
+        "pt-BR": "Uma obra de um grande museu por dia, com título, artista e ano.",
+        "ru": "Каждый день новая работа из большого музея: название, автор и год.",
+        "tr": "Her gün büyük bir müzeden bir eser; adı, sanatçısı ve yılıyla.",
+        "zh-Hans": "每天一件大博物馆的藏品，附标题、作者和年代。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.artic.edu",
+            "settings": [
+              "museum",
+              "kind"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "www.artic.edu",
+            "settings": [
+              "museum",
+              "kind"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "openaccess-api.clevelandart.org",
+            "settings": [
+              "museum",
+              "kind"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "openaccess-cdn.clevelandart.org",
+            "settings": [
+              "museum",
+              "kind"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "collectionapi.metmuseum.org",
+            "settings": [
+              "museum",
+              "kind"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "images.metmuseum.org",
+            "settings": [
+              "museum",
+              "kind"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "images2.metmuseum.org",
+            "settings": [
+              "museum",
+              "kind"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "data.rijksmuseum.nl",
+            "settings": [
+              "museum",
+              "kind"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "iiif.micr.io",
+            "settings": [
+              "museum",
+              "kind"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          }
+        ],
+        "script": true
+      },
+      "picture": "art-1a4d41e9.png"
+    },
+    {
+      "id": "bible-verse",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/bible-verse",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "d6503555ca14a6033213e66499ce71cff35adb6e00d09c509f8448f99ba8bd02",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "entertainment",
+      "name": {
+        "de": "Bibelvers",
+        "en": "Bible verse",
+        "es": "Versículo de la Biblia",
+        "fr": "Verset de la Bible",
+        "it": "Versetto della Bibbia",
+        "nl": "Bijbelvers",
+        "pl": "Werset z Biblii",
+        "pt-BR": "Versículo da Bíblia",
+        "ru": "Стих из Библии",
+        "tr": "İncil’den ayet",
+        "zh-Hans": "每日经文"
+      },
+      "about": {
+        "de": "Für jeden Tag ein Vers aus der Bibel, in der Sprache des Panels.",
+        "en": "A verse from the Bible for each day, in the language of the panel.",
+        "es": "Un versículo de la Biblia para cada día, en el idioma del panel.",
+        "fr": "Un verset de la Bible pour chaque jour, dans la langue du panneau.",
+        "it": "Un versetto della Bibbia per ogni giorno, nella lingua del pannello.",
+        "nl": "Voor elke dag een vers uit de Bijbel, in de taal van het paneel.",
+        "pl": "Na każdy dzień werset z Biblii, w języku panelu.",
+        "pt-BR": "Um versículo da Bíblia para cada dia, no idioma do painel.",
+        "ru": "Стих из Библии на каждый день, на языке панели.",
+        "tr": "Her güne İncil’den İngilizce bir ayet.",
+        "zh-Hans": "每天一节圣经经文，使用看板的语言。"
+      },
+      "may": {},
+      "picture": "bible-verse-3d376eb5.png"
+    },
+    {
+      "id": "caldav",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/caldav",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "787fafcbf5b9ea9eeb4e457bf656ba4f4486d975cc0efe55beb9e2f636709eb7",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "calendar",
+      "name": {
+        "de": "Kalender mit Passwort",
+        "en": "Calendar with a password",
+        "es": "Calendario con contraseña",
+        "fr": "Calendrier protégé",
+        "it": "Calendario con password",
+        "nl": "Agenda met wachtwoord",
+        "pl": "Kalendarz z hasłem",
+        "pt-BR": "Calendário com senha",
+        "ru": "Календарь с паролем",
+        "tr": "Parolalı takvim",
+        "zh-Hans": "带密码的日历"
+      },
+      "about": {
+        "de": "Die nächsten Termine aus Nextcloud, iCloud, Fastmail, Synology oder einem anderen Kalenderserver (CalDAV).",
+        "en": "The next events from Nextcloud, iCloud, Fastmail, Synology or another calendar server (CalDAV).",
+        "es": "Los próximos eventos de Nextcloud, iCloud, Fastmail, Synology u otro servidor de calendarios (CalDAV).",
+        "fr": "Les prochains événements de Nextcloud, iCloud, Fastmail, Synology ou d’un autre serveur d’agendas (CalDAV).",
+        "it": "I prossimi eventi da Nextcloud, iCloud, Fastmail, Synology o da un altro server di calendari (CalDAV).",
+        "nl": "De volgende afspraken uit Nextcloud, iCloud, Fastmail, Synology of een andere agendaserver (CalDAV).",
+        "pl": "Najbliższe wydarzenia z Nextcloud, iCloud, Fastmail, Synology lub innego serwera kalendarzy (CalDAV).",
+        "pt-BR": "Os próximos eventos do Nextcloud, iCloud, Fastmail, Synology ou outro servidor de calendário (CalDAV).",
+        "ru": "Ближайшие события из Nextcloud, iCloud, Fastmail, Synology или другого сервера календарей (CalDAV).",
+        "tr": "Nextcloud, iCloud, Fastmail, Synology veya başka bir takvim sunucusundan (CalDAV) sıradaki etkinlikler.",
+        "zh-Hans": "来自Nextcloud、iCloud、Fastmail、Synology或其他日历服务器（CalDAV）的近期日程。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "*.icloud.com",
+            "settings": [
+              "address",
+              "user",
+              "password",
+              "calendars"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 30
+          }
+        ],
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "user",
+              "password",
+              "calendars"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 30
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "caldav-b2cdd0e3.png"
+    },
+    {
+      "id": "computer",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/computer",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "9be079a9c7faa24d70bad00598a21b15d9028f9423b2e0b666f02de36327a711",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "work",
+      "name": {
+        "de": "Computer",
+        "en": "Computer",
+        "es": "Computadora",
+        "fr": "Ordinateur",
+        "it": "Computer",
+        "nl": "Computer",
+        "pl": "Komputer",
+        "pt-BR": "Computador",
+        "ru": "Компьютер",
+        "tr": "Bilgisayar",
+        "zh-Hans": "电脑"
+      },
+      "about": {
+        "de": "Wie voll und ausgelastet ein Computer oder Server von dir ist, über Glances, mit großem Zeichen, wenn etwas knapp wird.",
+        "en": "How full and busy a computer or server of yours is, by Glances, with a large sign if something runs out.",
+        "es": "Qué tan llena y ocupada está tu computadora o tu servidor, según Glances, con un gran aviso si algo se agota.",
+        "fr": "Le remplissage et la charge de votre ordinateur ou serveur, d’après Glances, avec un grand signe si quelque chose s’épuise.",
+        "it": "Quanto è pieno e occupato un tuo computer o server, secondo Glances, con un grande avviso se qualcosa sta per finire.",
+        "nl": "Hoe vol en druk een computer of server van jou is, via Glances, met een groot teken als iets op raakt.",
+        "pl": "Jak zapełniony i obciążony jest twój komputer lub serwer, przez Glances, z dużym znakiem, gdy czegoś brakuje.",
+        "pt-BR": "Quão cheio e ocupado está um computador ou servidor seu, pelo Glances, com um aviso grande se algo estiver acabando.",
+        "ru": "Насколько заполнен и загружен ваш компьютер или сервер, через Glances. Крупный знак, если что-то кончается.",
+        "tr": "Bilgisayarınızın veya sunucunuzun ne kadar dolu ve meşgul olduğu, Glances ile; bir şey tükeniyorsa büyük bir uyarıyla.",
+        "zh-Hans": "通过Glances查看你的电脑或服务器有多满、多忙；某项快用尽时显示醒目提示。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "password"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "computer-22d7d450.png"
+    },
+    {
+      "id": "countdown",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/countdown",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "1db8d8093037b933c9463849b2d6168a63517414e2c2bed749d05bba00c9d1e5",
+      "version": "1.1.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "calendar",
+      "name": {
+        "de": "Countdown",
+        "en": "Countdown",
+        "es": "Cuenta regresiva",
+        "fr": "Compte à rebours",
+        "it": "Conto alla rovescia",
+        "nl": "Aftellen",
+        "pl": "Odliczanie",
+        "pt-BR": "Quanto falta",
+        "ru": "Обратный отсчёт",
+        "tr": "Geri sayım",
+        "zh-Hans": "倒数日"
+      },
+      "about": {
+        "de": "Wie viele Tage und Wochen es noch bis zu einem Tag sind, den du wählst, einmal oder jedes Jahr.",
+        "en": "The days and weeks that are left until a day that you choose, once or every year.",
+        "es": "Los días y las semanas que faltan para un día que tú eliges, una vez o cada año.",
+        "fr": "Les jours et les semaines qui restent jusqu’au jour que vous choisissez, une fois ou chaque année.",
+        "it": "I giorni e le settimane che mancano a un giorno scelto da te, una volta o ogni anno.",
+        "nl": "Hoeveel dagen en weken het nog duurt tot een dag die je kiest, één keer of elk jaar.",
+        "pl": "Ile dni i tygodni zostało do wybranego dnia, raz albo co roku.",
+        "pt-BR": "Os dias e as semanas que faltam para um dia que você escolhe, uma vez ou todo ano.",
+        "ru": "Сколько дней и недель осталось до выбранного дня, один раз или каждый год.",
+        "tr": "Seçtiğiniz güne kaç gün ve kaç hafta kaldığı, bir kez ya da her yıl.",
+        "zh-Hans": "距离你选择的日子还有多少天、多少周，可以只算一次，也可以每年重复。"
+      },
+      "may": {},
+      "picture": "countdown-260591c0.png"
+    },
+    {
+      "id": "crypto",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/crypto",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "1c7f992c7b57b090eeedad75c9b6ee1da4809cca6792a7a7d4c79f159b956e02",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "finance",
+      "name": {
+        "de": "Kryptokurse",
+        "en": "Crypto prices",
+        "es": "Precios de criptomonedas",
+        "fr": "Cours des cryptomonnaies",
+        "it": "Prezzi delle criptovalute",
+        "nl": "Cryptokoersen",
+        "pl": "Kursy kryptowalut",
+        "pt-BR": "Preços de cripto",
+        "ru": "Криптовалюты",
+        "tr": "Kripto fiyatları",
+        "zh-Hans": "加密货币价格"
+      },
+      "about": {
+        "de": "Was Bitcoin und andere Coins kosten, mit der Änderung eines Tages und dem Verlauf der Woche.",
+        "en": "What Bitcoin and other coins cost, with the change in a day and a line of the week.",
+        "es": "Cuánto cuestan Bitcoin y otras monedas, con el cambio en un día y la línea de la semana.",
+        "fr": "Ce que valent le Bitcoin et d’autres cryptomonnaies, avec la variation sur un jour et la courbe de la semaine.",
+        "it": "Quanto costano Bitcoin e altre monete, con la variazione in un giorno e la linea della settimana.",
+        "nl": "Wat bitcoin en andere munten kosten, met de verandering in een dag en de lijn van de week.",
+        "pl": "Ile kosztują bitcoin i inne monety, ze zmianą w ciągu doby i wykresem z tygodnia.",
+        "pt-BR": "Quanto custam o bitcoin e outras moedas, com a variação do dia e a linha da semana.",
+        "ru": "Сколько стоят биткоин и другие монеты, как цена изменилась за день и за неделю.",
+        "tr": "Bitcoin ve diğer coinlerin fiyatı, bir günlük değişim ve haftalık çizgiyle.",
+        "zh-Hans": "比特币和其他币种现在的价格，附一天涨跌和一周走势线。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.coinpaprika.com",
+            "settings": [
+              "coins",
+              "currency"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "script": true
+      },
+      "picture": "crypto-cd491575.png"
+    },
+    {
+      "id": "days-without",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/days-without",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "c1c3b562b0f44fa97817c03cb9702040b85380f403729233ad66ef4593b02b83",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "calendar",
+      "name": {
+        "de": "Tage ohne",
+        "en": "Days without",
+        "es": "Días sin",
+        "fr": "Jours sans",
+        "it": "Giorni senza",
+        "nl": "Dagen zonder",
+        "pl": "Dni bez",
+        "pt-BR": "Dias sem",
+        "ru": "Дней без",
+        "tr": "Gün sayacı",
+        "zh-Hans": "天数计数"
+      },
+      "about": {
+        "de": "Wie viele Tage ohne etwas oder seit etwas vergangen sind, mit Rekord und einem Knopf, der von vorn beginnt.",
+        "en": "How many days have passed without something or since something, with a record and a button that starts again.",
+        "es": "Cuántos días han pasado sin algo o desde algo, con un récord y un botón que empieza de nuevo.",
+        "fr": "Le nombre de jours passés sans quelque chose ou depuis un événement, avec un record et un bouton pour repartir à zéro.",
+        "it": "Quanti giorni sono passati senza qualcosa o da qualcosa, con un record e un pulsante che ricomincia.",
+        "nl": "Hoeveel dagen voorbij zijn zonder iets of sinds iets, met een record en een knop die opnieuw begint.",
+        "pl": "Ile dni minęło bez czegoś lub od czegoś, z rekordem i przyciskiem, który zaczyna od nowa.",
+        "pt-BR": "Quantos dias se passaram sem algo ou desde algo, com um recorde e um botão para recomeçar.",
+        "ru": "Сколько дней прошло без чего-то или с какого-то события, с рекордом и кнопкой, которая начинает заново.",
+        "tr": "Bir şey olmadan veya bir olaydan beri kaç gün geçtiği; rekoru ve baştan başlatan düğmesiyle.",
+        "zh-Hans": "没有做某事或自某事以来过了多少天，附最高纪录和重新开始的按钮。"
+      },
+      "may": {
+        "script": true
+      },
+      "picture": "days-without-d3f53797.png"
+    },
+    {
+      "id": "departures",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/departures",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "e586b2ea32c63aebc83a2c44f1c737b96907f3322ede9e3babd8f627daf5905a",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "travel",
+      "name": {
+        "de": "Abfahrten in Norwegen",
+        "en": "Departures in Norway",
+        "es": "Salidas en Noruega",
+        "fr": "Départs en Norvège",
+        "it": "Partenze in Norvegia",
+        "nl": "Vertrektijden in Noorwegen",
+        "pl": "Odjazdy w Norwegii",
+        "pt-BR": "Partidas na Noruega",
+        "ru": "Отправления в Норвегии",
+        "tr": "Norveç’te kalkışlar",
+        "zh-Hans": "挪威发车时刻"
+      },
+      "about": {
+        "de": "Die nächsten Züge, Busse, Bahnen und Schiffe von einer Haltestelle in Norwegen.",
+        "en": "The next trains, buses, trams and boats from a stop in Norway.",
+        "es": "Los próximos trenes, autobuses, tranvías y barcos de una parada en Noruega.",
+        "fr": "Les prochains trains, bus, trams et bateaux d’un arrêt en Norvège.",
+        "it": "I prossimi treni, autobus, tram e battelli da una fermata in Norvegia.",
+        "nl": "De volgende treinen, bussen, trams en boten vanaf een halte in Noorwegen.",
+        "pl": "Najbliższe pociągi, autobusy, tramwaje i statki z przystanku w Norwegii.",
+        "pt-BR": "Os próximos trens, ônibus, bondes e barcos de uma parada na Noruega.",
+        "ru": "Ближайшие поезда, автобусы, трамваи и катера от остановки в Норвегии.",
+        "tr": "Norveç’teki bir duraktan kalkacak sonraki trenler, otobüsler, tramvaylar ve tekneler.",
+        "zh-Hans": "挪威某一车站接下来的火车、公交、电车和渡轮。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.entur.io",
+            "settings": [
+              "stop"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          }
+        ],
+        "script": true
+      },
+      "picture": "departures-b0673754.png"
+    },
+    {
+      "id": "dns-blocker",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/dns-blocker",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "bc18d709f70d4668e42bd2d5628505b605db6b0cfe3b465c69257f0d4b1e9a1d",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "home",
+      "name": {
+        "de": "DNS-Blocker",
+        "en": "DNS blocker",
+        "es": "Bloqueador DNS",
+        "fr": "Bloqueur DNS",
+        "it": "Blocco DNS",
+        "nl": "DNS-blokkeerder",
+        "pl": "Blokada DNS",
+        "pt-BR": "Bloqueador de DNS",
+        "ru": "Блокировщик DNS",
+        "tr": "DNS engelleyici",
+        "zh-Hans": "DNS拦截器"
+      },
+      "about": {
+        "de": "Wie viel dein Pi-hole oder AdGuard Home in den letzten 24 Stunden blockiert hat, mit Diagramm.",
+        "en": "How much your Pi-hole or AdGuard Home has blocked in the last 24 hours, with a chart.",
+        "es": "Cuánto ha bloqueado tu Pi-hole o AdGuard Home en las últimas 24 horas, con un gráfico.",
+        "fr": "Ce que votre Pi-hole ou AdGuard Home a bloqué ces 24 dernières heures, avec un graphique.",
+        "it": "Quanto ha bloccato il tuo Pi-hole o AdGuard Home nelle ultime 24 ore, con un grafico.",
+        "nl": "Hoeveel je Pi-hole of AdGuard Home in de laatste 24 uur heeft geblokkeerd, met een grafiek.",
+        "pl": "Ile zablokował twój Pi-hole lub AdGuard Home w ciągu ostatnich 24 godzin, z wykresem.",
+        "pt-BR": "Quanto o seu Pi-hole ou AdGuard Home bloqueou nas últimas 24 horas, com um gráfico.",
+        "ru": "Сколько заблокировал ваш Pi-hole или AdGuard Home за последние 24 часа, с графиком.",
+        "tr": "Pi-hole veya AdGuard Home’unuzun son 24 saatte ne kadarını engellediği, bir grafikle.",
+        "zh-Hans": "你的Pi-hole或AdGuard Home在过去24小时里拦截了多少，附图表。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "service",
+              "address",
+              "user",
+              "password"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "dns-blocker-d6af392d.png"
+    },
+    {
+      "id": "electricity-price",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/electricity-price",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "67772bb80fe6919751ad02ad348ca15c68cbfd8e745d75646fd4dc8a65d50ddf",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "finance",
+      "name": {
+        "de": "Strompreis",
+        "en": "Electricity price",
+        "es": "Precio de la electricidad",
+        "fr": "Prix de l’électricité",
+        "it": "Prezzo dell’elettricità",
+        "nl": "Stroomprijs",
+        "pl": "Cena prądu",
+        "pt-BR": "Preço da energia",
+        "ru": "Цена электричества",
+        "tr": "Elektrik fiyatı",
+        "zh-Hans": "电价"
+      },
+      "about": {
+        "de": "Der Börsenstrompreis Stunde für Stunde, heute und morgen, mit den günstigsten Stunden.",
+        "en": "The price of electricity on the exchange by the hour, today and tomorrow, with the cheapest hours.",
+        "es": "El precio de la electricidad en el mercado mayorista hora a hora, hoy y mañana, con las horas más baratas.",
+        "fr": "Le prix de l’électricité en bourse heure par heure, aujourd’hui et demain, avec les heures les moins chères.",
+        "it": "Il prezzo dell’elettricità in borsa ora per ora, oggi e domani, con le ore più economiche.",
+        "nl": "De prijs van stroom op de beurs per uur, vandaag en morgen, met de goedkoopste uren.",
+        "pl": "Giełdowa cena prądu godzina po godzinie, dziś i jutro, z najtańszymi godzinami.",
+        "pt-BR": "O preço da energia elétrica na bolsa, hora a hora, hoje e amanhã, com as horas mais baratas.",
+        "ru": "Биржевая цена электричества по часам на сегодня и завтра, с самыми дешёвыми часами.",
+        "tr": "Borsadaki saatlik elektrik fiyatı, bugün ve yarın, en ucuz saatleriyle.",
+        "zh-Hans": "今天和明天电力交易所的逐小时电价，并标出最便宜的时段。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.energy-charts.info",
+            "settings": [
+              "zone",
+              "surcharge",
+              "tax"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 120
+          }
+        ],
+        "script": true
+      },
+      "picture": "electricity-price-89c284b8.png"
+    },
+    {
+      "id": "exchange-rates",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/exchange-rates",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "3ad42af3855e791575edc33589ec375e183575ce1cec320309abd868a53ee1ed",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "finance",
+      "name": {
+        "de": "Wechselkurse",
+        "en": "Exchange rates",
+        "es": "Tipos de cambio",
+        "fr": "Taux de change",
+        "it": "Tassi di cambio",
+        "nl": "Wisselkoersen",
+        "pl": "Kursy walut",
+        "pt-BR": "Câmbio",
+        "ru": "Курсы валют",
+        "tr": "Döviz kurları",
+        "zh-Hans": "汇率"
+      },
+      "about": {
+        "de": "Was dein Geld in anderen Währungen wert ist.",
+        "en": "What your money is worth in other currencies.",
+        "es": "Cuánto vale tu dinero en otras monedas.",
+        "fr": "Ce que vaut votre argent dans d’autres devises.",
+        "it": "Quanto valgono i tuoi soldi in altre valute.",
+        "nl": "Wat je geld waard is in andere valuta’s.",
+        "pl": "Ile twoje pieniądze są warte w innych walutach.",
+        "pt-BR": "Quanto o seu dinheiro vale em outras moedas.",
+        "ru": "Сколько стоят ваши деньги в других валютах.",
+        "tr": "Paranızın diğer para birimlerinde ne kadar ettiği.",
+        "zh-Hans": "你的钱换成其他货币值多少。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.frankfurter.dev",
+            "settings": [
+              "base"
+            ],
+            "every_minutes": 360
+          }
+        ]
+      },
+      "picture": "exchange-rates-41cd4b14.png"
+    },
+    {
+      "id": "fact",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/fact",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "c493fdea8cf5b5bab6cac3316f70022c552a0db54554aa54d0d756948b3aebdc",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "entertainment",
+      "name": {
+        "de": "Fakt des Tages",
+        "en": "Fact",
+        "es": "Dato curioso",
+        "fr": "Le fait du jour",
+        "it": "Curiosità",
+        "nl": "Weetje van de dag",
+        "pl": "Ciekawostka dnia",
+        "pt-BR": "Curiosidade",
+        "ru": "Факт",
+        "tr": "Günün bilgisi",
+        "zh-Hans": "趣味知识"
+      },
+      "about": {
+        "de": "Für jeden Tag ein Fakt, an der Wikipedia geprüft, auf Englisch. Funktioniert ohne Internet.",
+        "en": "A fact for each day, checked against Wikipedia, in English and in Russian. Works without the internet.",
+        "es": "Un dato curioso para cada día, en inglés, comprobado en Wikipedia. Funciona sin internet.",
+        "fr": "Un fait pour chaque jour, en anglais, vérifié dans Wikipédia. Fonctionne sans internet.",
+        "it": "Una curiosità per ogni giorno, in inglese, controllata su Wikipedia. Funziona senza internet.",
+        "nl": "Voor elke dag een weetje, nagekeken in Wikipedia, in het Engels. Werkt zonder internet.",
+        "pl": "Na każdy dzień ciekawostka sprawdzona w Wikipedii, po angielsku. Działa bez internetu.",
+        "pt-BR": "Uma curiosidade em inglês para cada dia, conferida na Wikipédia. Funciona sem internet.",
+        "ru": "Факт на каждый день, сверенный с Википедией, на русском и английском. Работает без интернета.",
+        "tr": "Her güne Vikipedi’den kontrol edilmiş İngilizce bir bilgi. İnternetsiz çalışır.",
+        "zh-Hans": "每天一条英文趣味知识，经维基百科核对。无需联网。"
+      },
+      "may": {},
+      "picture": "fact-2c999155.png"
+    },
+    {
+      "id": "feed",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/feed",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "f6001c934d8e13b961c93ad52ad6803717a31f477df11369440e94f0205ebb82",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "news",
+      "name": {
+        "de": "Nachrichten aus einem Feed",
+        "en": "News from a feed",
+        "es": "Noticias de un feed",
+        "fr": "Actualités d’un flux",
+        "it": "Notizie da un feed",
+        "nl": "Nieuws uit een feed",
+        "pl": "Wiadomości z kanału",
+        "pt-BR": "Notícias de um feed",
+        "ru": "Новости из ленты",
+        "tr": "Akıştan haberler",
+        "zh-Hans": "订阅源新闻"
+      },
+      "about": {
+        "de": "Die neuesten Überschriften einer Website mit RSS- oder Atom-Feed.",
+        "en": "The latest titles of a site that has an RSS or Atom feed.",
+        "es": "Los últimos titulares de un sitio que tiene un feed RSS o Atom.",
+        "fr": "Les derniers titres d’un site qui a un flux RSS ou Atom.",
+        "it": "Gli ultimi titoli di un sito che ha un feed RSS o Atom.",
+        "nl": "De nieuwste koppen van een website met een RSS- of Atom-feed.",
+        "pl": "Najnowsze nagłówki strony, która ma kanał RSS lub Atom.",
+        "pt-BR": "As manchetes mais recentes de um site com feed RSS ou Atom.",
+        "ru": "Свежие заголовки сайта, у которого есть лента RSS или Atom.",
+        "tr": "RSS veya Atom akışı olan bir sitenin en yeni başlıkları.",
+        "zh-Hans": "有RSS或Atom订阅源的网站的最新标题。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 30
+          }
+        ],
+        "script": true
+      },
+      "picture": "feed-2376dda1.png"
+    },
+    {
+      "id": "football",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/football",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "c5cc9c7a15b693cc296fe8cbe2afe0da03790295b3b12bdccf5b1d6f5c6fc03e",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "sport",
+      "name": {
+        "de": "Fußball",
+        "en": "Football",
+        "es": "Fútbol",
+        "fr": "Football",
+        "it": "Calcio",
+        "nl": "Voetbal",
+        "pl": "Piłka nożna",
+        "pt-BR": "Futebol",
+        "ru": "Футбол",
+        "tr": "Futbol",
+        "zh-Hans": "足球"
+      },
+      "about": {
+        "de": "Die Tabelle einer Liga oder die Runden eines Pokals, mit den letzten Ergebnissen und den nächsten Spielen.",
+        "en": "The table of a league or the rounds of a cup, with the last results and the next games.",
+        "es": "La clasificación de una liga o las rondas de una copa, con los últimos resultados y los próximos partidos.",
+        "fr": "Le classement d’un championnat ou les tours d’une coupe, avec les derniers résultats et les prochains matchs.",
+        "it": "La classifica di un campionato o i turni di una coppa, con gli ultimi risultati e le prossime partite.",
+        "nl": "De stand van een competitie of de rondes van een beker, met de laatste uitslagen en de volgende wedstrijden.",
+        "pl": "Tabela ligi lub rundy pucharu, z ostatnimi wynikami i następnymi meczami.",
+        "pt-BR": "A tabela de uma liga ou as fases de uma copa, com os últimos resultados e os próximos jogos.",
+        "ru": "Таблица лиги или раунды кубка, последние результаты и следующие матчи.",
+        "tr": "Bir ligin puan durumu veya bir kupanın turları, son sonuçlar ve sıradaki maçlarla.",
+        "zh-Hans": "联赛积分榜或杯赛各轮对阵，附最近赛果和接下来的比赛。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.openligadb.de",
+            "settings": [
+              "league",
+              "team"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          }
+        ],
+        "script": true
+      },
+      "picture": "football-89fab594.png"
+    },
+    {
+      "id": "formula-1",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/formula-1",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "fc126dfecf109f6da97a30695d97a66e32a8a4ff32dc532710211925f19a0524",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "sport",
+      "name": {
+        "de": "Formel 1",
+        "en": "Formula 1",
+        "es": "Fórmula 1",
+        "fr": "Formule 1",
+        "it": "Formula 1",
+        "nl": "Formule 1",
+        "pl": "Formuła 1",
+        "pt-BR": "Fórmula 1",
+        "ru": "Формула-1",
+        "tr": "Formula 1",
+        "zh-Hans": "一级方程式"
+      },
+      "about": {
+        "de": "Das nächste Rennen mit Datum und Uhrzeit bei dir zu Hause, die Sessions des Wochenendes und die Fahrerwertung.",
+        "en": "The next race with its date and time at your home, the sessions of the weekend and the table of the drivers.",
+        "es": "La próxima carrera con su fecha y hora en tu casa, las sesiones del fin de semana y la clasificación de pilotos.",
+        "fr": "La prochaine course avec sa date et son heure chez vous, les séances du week-end et le classement des pilotes.",
+        "it": "La prossima gara con data e ora di casa tua, le sessioni del fine settimana e la classifica piloti.",
+        "nl": "De volgende race met datum en tijd bij jou thuis, de sessies van het weekend en de stand van de coureurs.",
+        "pl": "Następny wyścig z datą i godziną u ciebie w domu, sesje weekendu i klasyfikacja kierowców.",
+        "pt-BR": "A próxima corrida com data e hora no seu fuso, as sessões do fim de semana e a tabela dos pilotos.",
+        "ru": "Следующая гонка с датой и временем у вас дома, заезды уик-энда и таблица пилотов.",
+        "tr": "Evinizin saatiyle sıradaki yarışın tarihi, hafta sonunun seansları ve pilotlar sıralaması.",
+        "zh-Hans": "下一场大奖赛在你所在时区的日期和时间、周末各场次和车手积分榜。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.jolpi.ca",
+            "settings": [
+              "driver"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          }
+        ],
+        "script": true
+      },
+      "picture": "formula-1-db2f5c4a.png"
+    },
+    {
+      "id": "front-page",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/front-page",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "58bc6fb35fbfd92dac7ba66561b29084c9a4d89b9d63438057214404fca060db",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "news",
+      "name": {
+        "de": "Titelseite",
+        "en": "Front page",
+        "es": "Portada",
+        "fr": "La une",
+        "it": "Prima pagina",
+        "nl": "Voorpagina",
+        "pl": "Pierwsza strona",
+        "pt-BR": "Primeira página",
+        "ru": "Первая полоса",
+        "tr": "İlk sayfa",
+        "zh-Hans": "报纸头版"
+      },
+      "about": {
+        "de": "Die heutige Titelseite einer Zeitung, ganz oder in großen Teilen, oder eine von vor hundert Jahren.",
+        "en": "Today's front page of a newspaper, whole or in large parts, or one from a hundred years ago.",
+        "es": "La portada de hoy de un periódico, entera o en partes grandes, o una de hace cien años.",
+        "fr": "La une du jour d’un journal, entière ou en grandes parties, ou une d’il y a cent ans.",
+        "it": "La prima pagina di oggi di un giornale, intera o in grandi parti, o una di cent’anni fa.",
+        "nl": "De voorpagina van een krant van vandaag, heel of in grote delen, of een van honderd jaar geleden.",
+        "pl": "Dzisiejsza pierwsza strona gazety, cała lub w dużych częściach, albo taka sprzed stu lat.",
+        "pt-BR": "A capa de hoje de um jornal, inteira ou em partes grandes, ou uma de cem anos atrás.",
+        "ru": "Сегодняшняя первая полоса газеты, целиком или крупно по частям, или полоса столетней давности.",
+        "tr": "Bir gazetenin bugünkü ilk sayfası, bütün veya büyük parçalar halinde, ya da yüz yıl öncesinden biri.",
+        "zh-Hans": "报纸今天的头版，整版或分块放大显示，也可看一百年前的头版。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "d2dr22b2lm4tvw.cloudfront.net",
+            "settings": [
+              "paper"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          },
+          {
+            "whom": "www.loc.gov",
+            "settings": [
+              "paper"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          },
+          {
+            "whom": "tile.loc.gov",
+            "settings": [
+              "paper"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          }
+        ],
+        "script": true
+      },
+      "picture": "front-page-c5c52236.png"
+    },
+    {
+      "id": "github",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/github",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "f406902891ef1ef035a1c055ee638c2d9625a5d35bd2e1e867ddaa5c27d899b9",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "work",
+      "name": {
+        "de": "GitHub-Beiträge",
+        "en": "GitHub contributions",
+        "es": "Contribuciones de GitHub",
+        "fr": "Contributions GitHub",
+        "it": "Contributi su GitHub",
+        "nl": "GitHub-bijdragen",
+        "pl": "Aktywność na GitHubie",
+        "pt-BR": "Contribuições no GitHub",
+        "ru": "Вклад на GitHub",
+        "tr": "GitHub katkıları",
+        "zh-Hans": "GitHub贡献"
+      },
+      "about": {
+        "de": "Ein Jahr deiner Beiträge auf GitHub als Raster, mit ihrer Zahl und der Serie.",
+        "en": "A year of contributions on GitHub as a grid, with their number and the streak.",
+        "es": "Un año de contribuciones en GitHub como una cuadrícula, con su número y la racha.",
+        "fr": "Une année de contributions sur GitHub en grille, avec leur nombre et la série de jours.",
+        "it": "Un anno di contributi su GitHub in una griglia, con il loro numero e la serie di giorni.",
+        "nl": "Een jaar aan bijdragen op GitHub als raster, met hun aantal en de reeks.",
+        "pl": "Rok twojej aktywności na GitHubie jako siatka, z jej liczbą i serią dni.",
+        "pt-BR": "Um ano de contribuições no GitHub em uma grade, com o total e a sequência de dias.",
+        "ru": "Год вашей активности на GitHub в виде сетки, её объём и дни подряд.",
+        "tr": "GitHub’daki bir yıllık katkılar bir ızgarada, toplam sayısı ve gün serisiyle.",
+        "zh-Hans": "过去一年的GitHub贡献格子图，附总数和连续贡献天数。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.github.com",
+            "settings": [
+              "token",
+              "user"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "github-2848bbf1.png"
+    },
+    {
+      "id": "guest-wifi",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/guest-wifi",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "93007d025c224b7a1dd5e86f667f15920c078b77b2de7b7c74c9daa31f90cc8e",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "home",
+      "name": {
+        "de": "Gäste-WLAN",
+        "en": "Guest Wi-Fi",
+        "es": "Wifi para invitados",
+        "fr": "Wi-Fi des invités",
+        "it": "Wi-Fi per gli ospiti",
+        "nl": "Wifi voor gasten",
+        "pl": "Wi-Fi dla gości",
+        "pt-BR": "Wi-Fi para visitas",
+        "ru": "Гостевой Wi-Fi",
+        "tr": "Misafir Wi-Fi",
+        "zh-Hans": "访客Wi-Fi"
+      },
+      "about": {
+        "de": "Ein QR-Code, mit dem Gäste in dein WLAN kommen, oder einer für beliebigen Text oder Link.",
+        "en": "A QR code with which guests join your Wi-Fi, or one for any text or link.",
+        "es": "Un código QR con el que tus invitados entran en tu wifi, o uno para cualquier texto o enlace.",
+        "fr": "Un code QR avec lequel vos invités rejoignent votre Wi-Fi, ou un code pour un texte ou un lien.",
+        "it": "Un codice QR con cui gli ospiti entrano nel tuo Wi-Fi, o uno per qualsiasi testo o link.",
+        "nl": "Een QR-code waarmee gasten op je wifi komen, of een voor elke tekst of link.",
+        "pl": "Kod QR, dzięki któremu goście łączą się z twoim Wi-Fi, albo kod dla dowolnego tekstu lub linku.",
+        "pt-BR": "Um código QR para as visitas entrarem no seu Wi-Fi, ou um para qualquer texto ou link.",
+        "ru": "QR-код, по которому гости подключаются к вашему Wi-Fi, или код для любого текста или ссылки.",
+        "tr": "Misafirlerin Wi-Fi’nize bağlanacağı bir QR kodu veya herhangi bir metin ya da bağlantı için bir kod.",
+        "zh-Hans": "供客人连接你家Wi-Fi的二维码，也可以是任意文字或链接的二维码。"
+      },
+      "may": {
+        "script": true
+      },
+      "key": "optional",
+      "picture": "guest-wifi-43c05cde.png"
+    },
+    {
+      "id": "hacker-news",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/hacker-news",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "35a29b6e1e91534ad44d30f0de6b510b87b55c20b05f7a1d65961210a65646df",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "news",
+      "name": {
+        "de": "Hacker News",
+        "en": "Hacker News",
+        "es": "Hacker News",
+        "fr": "Hacker News",
+        "it": "Hacker News",
+        "nl": "Hacker News",
+        "pl": "Hacker News",
+        "pt-BR": "Hacker News",
+        "ru": "Hacker News",
+        "tr": "Hacker News",
+        "zh-Hans": "Hacker News"
+      },
+      "about": {
+        "de": "Was Programmierer lesen und diskutieren: die besten Beiträge von Hacker News oder Lobsters.",
+        "en": "What programmers read and discuss: the best stories of Hacker News or Lobsters.",
+        "es": "Lo que leen y comentan los programadores: las mejores historias de Hacker News o de Lobsters.",
+        "fr": "Ce que lisent et discutent les programmeurs : les meilleurs articles de Hacker News ou de Lobsters.",
+        "it": "Quello che i programmatori leggono e discutono: le storie migliori di Hacker News o di Lobsters.",
+        "nl": "Wat programmeurs lezen en bespreken: de beste berichten van Hacker News of Lobsters.",
+        "pl": "Co czytają i omawiają programiści: najlepsze wpisy z Hacker News lub Lobsters.",
+        "pt-BR": "O que os programadores leem e discutem: as melhores notícias do Hacker News ou do Lobsters.",
+        "ru": "Что читают и обсуждают программисты: лучшее с Hacker News или Lobsters.",
+        "tr": "Yazılımcıların okuyup tartıştıkları: Hacker News veya Lobsters’ın en iyi haberleri.",
+        "zh-Hans": "程序员在读什么、聊什么：Hacker News或Lobsters上的热门内容。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "hacker-news.firebaseio.com",
+            "settings": [
+              "list"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          },
+          {
+            "whom": "lobste.rs",
+            "settings": [
+              "list"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "script": true
+      },
+      "picture": "hacker-news-dd42c871.png"
+    },
+    {
+      "id": "holidays",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/holidays",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "9a147d41d0024b09e28ce48e3d79f96d25a9c4ee7caa35a9f79f828d2ed431e6",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "calendar",
+      "name": {
+        "de": "Feiertage",
+        "en": "Holidays",
+        "es": "Festivos",
+        "fr": "Jours fériés",
+        "it": "Festività",
+        "nl": "Feestdagen",
+        "pl": "Święta",
+        "pt-BR": "Feriados e férias",
+        "ru": "Праздники",
+        "tr": "Tatiller",
+        "zh-Hans": "节假日"
+      },
+      "about": {
+        "de": "Wie viele Tage es bis zum nächsten Feiertag und zu den nächsten Schulferien in deinem Land und deiner Region sind.",
+        "en": "How many days until the next public holiday and the next school holidays of your country and region.",
+        "es": "Cuántos días faltan para el próximo festivo y las próximas vacaciones escolares de tu país y región.",
+        "fr": "Combien de jours avant le prochain jour férié et les prochaines vacances scolaires de votre pays et région.",
+        "it": "Quanti giorni mancano alla prossima festività e alle prossime vacanze scolastiche del tuo paese e regione.",
+        "nl": "Hoeveel dagen tot de volgende feestdag en de volgende schoolvakantie in je land en regio.",
+        "pl": "Ile dni zostało do najbliższego święta i ferii szkolnych w twoim kraju i regionie.",
+        "pt-BR": "Quantos dias faltam para o próximo feriado e as próximas férias escolares do seu país e região.",
+        "ru": "Сколько дней до следующего праздника и до школьных каникул в вашей стране и регионе.",
+        "tr": "Ülkenizde ve bölgenizde sıradaki resmî tatile ve okul tatiline kaç gün kaldığı.",
+        "zh-Hans": "距离你所在国家和地区的下一个公共假日和学校假期还有多少天。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "openholidaysapi.org",
+            "settings": [
+              "country",
+              "region",
+              "school"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          },
+          {
+            "whom": "nagerholidays.com",
+            "settings": [
+              "country",
+              "region",
+              "school"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          }
+        ],
+        "script": true
+      },
+      "picture": "holidays-3a3844f2.png"
+    },
+    {
+      "id": "home-assistant",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/home-assistant",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "516c8790016646339b0e4ee1748712a805e3eca181afbdeb334e1166b584fab8",
+      "version": "1.1.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "home",
+      "name": {
+        "de": "Home Assistant",
+        "en": "Home Assistant",
+        "es": "Home Assistant",
+        "fr": "Home Assistant",
+        "it": "Home Assistant",
+        "nl": "Home Assistant",
+        "pl": "Home Assistant",
+        "pt-BR": "Home Assistant",
+        "ru": "Home Assistant",
+        "tr": "Home Assistant",
+        "zh-Hans": "Home Assistant"
+      },
+      "about": {
+        "de": "Zustände deiner Geräte aus deinem eigenen Home Assistant.",
+        "en": "States of your devices from your own Home Assistant.",
+        "es": "Estados de tus dispositivos desde tu propio Home Assistant.",
+        "fr": "Les états de vos appareils, depuis votre propre Home Assistant.",
+        "it": "Gli stati dei tuoi dispositivi dal tuo Home Assistant.",
+        "nl": "De toestand van je apparaten uit je eigen Home Assistant.",
+        "pl": "Stany urządzeń z twojego Home Assistant.",
+        "pt-BR": "Os estados dos dispositivos do seu próprio Home Assistant.",
+        "ru": "Состояния ваших устройств из вашего Home Assistant.",
+        "tr": "Kendi Home Assistant’ınızdaki cihazlarınızın durumu.",
+        "zh-Hans": "来自你自己的Home Assistant的设备状态。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "token",
+              "entities"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 5
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "home-assistant-b2ba80cd.png"
+    },
+    {
+      "id": "image-address",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/image-address",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "22f7c894316ca6daf8b3048ea45b36ae67e8b300eaa8b7039695e805ee5fe814",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "photos",
+      "name": {
+        "de": "Bild von einer Adresse",
+        "en": "Picture from an address",
+        "es": "Imagen de una dirección",
+        "fr": "Image d’une adresse",
+        "it": "Immagine da un indirizzo",
+        "nl": "Afbeelding van een adres",
+        "pl": "Obrazek z adresu",
+        "pt-BR": "Imagem de um endereço",
+        "ru": "Картинка по адресу",
+        "tr": "Adresten resim",
+        "zh-Hans": "链接图片"
+      },
+      "about": {
+        "de": "Ein Bild von deinem eigenen Link: eine Kamera, ein Diagramm, ein Comic oder eine Seite, die ein anderes Programm zeichnet.",
+        "en": "A picture from a link of your own: a camera, a chart, a comic, or a page that another program draws.",
+        "es": "Una imagen de un enlace tuyo: una cámara, un gráfico, un cómic o una página que dibuja otro programa.",
+        "fr": "Une image depuis votre propre lien : caméra, graphique, BD ou page dessinée par un autre programme.",
+        "it": "Un’immagine da un tuo link: una telecamera, un grafico, un fumetto o una pagina disegnata da un altro programma.",
+        "nl": "Een afbeelding van je eigen link: een camera, een grafiek, een strip of een pagina die een ander programma tekent.",
+        "pl": "Obrazek z twojego linku: kamera, wykres, komiks albo strona, którą rysuje inny program.",
+        "pt-BR": "Uma imagem de um link seu: uma câmera, um gráfico, uma tirinha ou uma página que outro programa desenha.",
+        "ru": "Картинка по вашей ссылке: камера, график, комикс или страница, которую рисует другая программа.",
+        "tr": "Kendi bağlantınızdaki bir resim: kamera, grafik, çizgi roman veya başka bir programın çizdiği bir sayfa.",
+        "zh-Hans": "你自己链接里的图片：摄像头、图表、漫画，或由其他程序绘制的页面。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "fit",
+              "title"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          }
+        ],
+        "script": true
+      },
+      "picture": "image-address-1371ed85.png"
+    },
+    {
+      "id": "immich",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/immich",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "3dc0fe06dd0bf3449a58177f743af048b3a7a43df2508c65f8f1f33f6dd020fa",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "photos",
+      "name": {
+        "de": "Fotos aus Immich",
+        "en": "Photos from Immich",
+        "es": "Fotos de Immich",
+        "fr": "Photos d’Immich",
+        "it": "Foto da Immich",
+        "nl": "Foto’s uit Immich",
+        "pl": "Zdjęcia z Immich",
+        "pt-BR": "Fotos do Immich",
+        "ru": "Фото из Immich",
+        "tr": "Immich fotoğrafları",
+        "zh-Hans": "Immich照片"
+      },
+      "about": {
+        "de": "Fotos aus deinem eigenen Immich: ein Album, deine Favoriten oder alle, mit Datum und Ort.",
+        "en": "Photos from your own Immich: an album, your favourites or all of them, with date and place.",
+        "es": "Fotos de tu propio Immich: un álbum, tus favoritas o todas, con la fecha y el lugar.",
+        "fr": "Des photos de votre propre Immich : un album, vos favoris ou toutes, avec la date et le lieu.",
+        "it": "Foto dal tuo Immich: un album, le preferite o tutte, con data e luogo.",
+        "nl": "Foto’s uit je eigen Immich: een album, je favorieten of allemaal, met datum en plaats.",
+        "pl": "Zdjęcia z twojego Immich: z albumu, z ulubionych albo wszystkie, z datą i miejscem.",
+        "pt-BR": "Fotos do seu próprio Immich: um álbum, as favoritas ou todas elas, com data e lugar.",
+        "ru": "Фото из вашего Immich: из альбома, из избранного или любые, с датой и местом.",
+        "tr": "Kendi Immich’inizden fotoğraflar: bir albüm, favorileriniz veya tümü, tarih ve yer bilgisiyle.",
+        "zh-Hans": "来自你自己的Immich的照片：某个相册、收藏或全部照片，附日期和地点。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "key",
+              "album",
+              "photos",
+              "every",
+              "caption"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "immich-fdedaf4d.png"
+    },
+    {
+      "id": "inbox",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/inbox",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "c8e5b17336aa5d61434aa1736717f7601b9c4e0d694dd610b7f585300b1eadeb",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "home",
+      "name": {
+        "de": "Posteingang",
+        "en": "Inbox",
+        "es": "Bandeja de entrada",
+        "fr": "Boîte de réception",
+        "it": "In arrivo",
+        "nl": "Inbox",
+        "pl": "Skrzynka odbiorcza",
+        "pt-BR": "Caixa de entrada",
+        "ru": "Входящие",
+        "tr": "Gelen kutusu",
+        "zh-Hans": "收件箱"
+      },
+      "about": {
+        "de": "Nachrichten und Werte, die dein Handy, ein Skript, Node-RED oder Home Assistant über ntfy an das Panel schickt.",
+        "en": "Messages and values that your phone, a script, Node-RED or Home Assistant send to the panel, by ntfy.",
+        "es": "Mensajes y valores que tu teléfono, un script, Node-RED o Home Assistant envían al panel, mediante ntfy.",
+        "fr": "Des messages et des valeurs que votre téléphone, un script, Node-RED ou Home Assistant envoient au panneau, par ntfy.",
+        "it": "Messaggi e valori che il tuo telefono, uno script, Node-RED o Home Assistant mandano al pannello, tramite ntfy.",
+        "nl": "Berichten en waarden die je telefoon, een script, Node-RED of Home Assistant via ntfy naar het paneel stuurt.",
+        "pl": "Wiadomości i wartości wysyłane na panel przez ntfy z telefonu, skryptu, Node-RED lub Home Assistant.",
+        "pt-BR": "Mensagens e valores que seu celular, um script, o Node-RED ou o Home Assistant enviam ao painel, pelo ntfy.",
+        "ru": "Сообщения и числа, которые телефон, скрипт, Node-RED или Home Assistant присылают на экран через ntfy.",
+        "tr": "Telefonunuzun, bir betiğin, Node-RED veya Home Assistant’ın ntfy ile panele gönderdiği mesajlar ve değerler.",
+        "zh-Hans": "手机、脚本、Node-RED或Home Assistant通过ntfy发送到看板的消息和数值。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "ntfy.sh",
+            "settings": [
+              "topic",
+              "stay",
+              "server",
+              "token"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 2
+          }
+        ],
+        "home": [
+          {
+            "whom": "{{server}}",
+            "host_from": "server",
+            "settings": [
+              "topic",
+              "stay",
+              "server",
+              "token"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 2
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "inbox-290981c7.png"
+    },
+    {
+      "id": "joke",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/joke",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "41b89245ef0a52170e8e4cec9d0100b1edd1870730408247c2767b3b949bf3f9",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "entertainment",
+      "name": {
+        "de": "Witz des Tages",
+        "en": "Joke",
+        "es": "Chiste del día",
+        "fr": "Blague du jour",
+        "it": "Barzelletta del giorno",
+        "nl": "Mop van de dag",
+        "pl": "Żart dnia",
+        "pt-BR": "Piada",
+        "ru": "Шутка",
+        "tr": "Günün fıkrası",
+        "zh-Hans": "每日笑话"
+      },
+      "about": {
+        "de": "Für jeden Tag ein harmloser Witz, auf Englisch. Funktioniert ohne Internet.",
+        "en": "A clean joke for each day, in English and in Russian. Works without the internet.",
+        "es": "Un chiste para todos los públicos cada día, en inglés. Funciona sin internet.",
+        "fr": "Une blague tout public chaque jour, en anglais. Fonctionne sans internet.",
+        "it": "Una barzelletta per tutti ogni giorno, in inglese. Funziona senza internet.",
+        "nl": "Voor elke dag een nette mop, in het Engels. Werkt zonder internet.",
+        "pl": "Na każdy dzień grzeczny żart, po angielsku. Działa bez internetu.",
+        "pt-BR": "Uma piada leve em inglês para cada dia. Funciona sem internet.",
+        "ru": "Добрая шутка на каждый день, на русском и английском. Работает без интернета.",
+        "tr": "Her güne İngilizce, temiz bir fıkra. İnternetsiz çalışır.",
+        "zh-Hans": "每天一则健康的英文笑话。无需联网。"
+      },
+      "may": {},
+      "picture": "joke-3c8eab3b.png"
+    },
+    {
+      "id": "launches",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/launches",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "9b6e518fbebd9c93e85b43e06183dc247cc7ba10f2d37b0f39b01d6ea48e12bd",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "news",
+      "name": {
+        "de": "Raketenstarts",
+        "en": "Rocket launches",
+        "es": "Lanzamientos de cohetes",
+        "fr": "Lancements de fusées",
+        "it": "Lanci di razzi",
+        "nl": "Raketlanceringen",
+        "pl": "Starty rakiet",
+        "pt-BR": "Lançamentos de foguetes",
+        "ru": "Запуски ракет",
+        "tr": "Roket fırlatmaları",
+        "zh-Hans": "火箭发射"
+      },
+      "about": {
+        "de": "Der nächste Start einer Rakete ins All und die danach.",
+        "en": "The next launch of a rocket into space, and those after it.",
+        "es": "El próximo lanzamiento de un cohete al espacio y los que le siguen.",
+        "fr": "Le prochain lancement d’une fusée vers l’espace, et ceux qui suivent.",
+        "it": "Il prossimo lancio di un razzo nello spazio e quelli successivi.",
+        "nl": "De volgende lancering van een raket naar de ruimte, en die daarna.",
+        "pl": "Najbliższy start rakiety w kosmos i kolejne po nim.",
+        "pt-BR": "O próximo lançamento de um foguete ao espaço e os que vêm depois.",
+        "ru": "Следующий запуск ракеты в космос и те, что после него.",
+        "tr": "Uzaya gidecek sıradaki roketin fırlatılışı ve sonrakiler.",
+        "zh-Hans": "下一次飞向太空的火箭发射，以及之后的几次。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "ll.thespacedevs.com",
+            "every_minutes": 180
+          }
+        ]
+      },
+      "picture": "launches-8ea55ef5.png"
+    },
+    {
+      "id": "media-server",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/media-server",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "d9f5f891f9aa8cab9a37343a878da4111da2facf505c8fda918253d2e979db49",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "entertainment",
+      "name": {
+        "de": "Medienserver",
+        "en": "Media server",
+        "es": "Servidor multimedia",
+        "fr": "Serveur multimédia",
+        "it": "Server multimediale",
+        "nl": "Mediaserver",
+        "pl": "Serwer multimediów",
+        "pt-BR": "Servidor de mídia",
+        "ru": "Медиасервер",
+        "tr": "Medya sunucusu",
+        "zh-Hans": "媒体服务器"
+      },
+      "about": {
+        "de": "Was auf deinem Jellyfin, Plex oder Navidrome neu ist oder gerade läuft, mit den Covern.",
+        "en": "What is new or playing on your own Jellyfin, Plex or Navidrome, with the covers.",
+        "es": "Lo nuevo o lo que suena en tu propio Jellyfin, Plex o Navidrome, con las carátulas.",
+        "fr": "Les nouveautés ou la lecture en cours sur votre Jellyfin, Plex ou Navidrome, avec les pochettes.",
+        "it": "Le novità o ciò che è in riproduzione sul tuo Jellyfin, Plex o Navidrome, con le copertine.",
+        "nl": "Wat er nieuw is of speelt op je eigen Jellyfin, Plex of Navidrome, met de hoezen.",
+        "pl": "Co nowego lub co teraz gra na twoim Jellyfin, Plex lub Navidrome, z okładkami.",
+        "pt-BR": "O que há de novo ou está tocando no seu Jellyfin, Plex ou Navidrome, com as capas.",
+        "ru": "Что нового или что играет на вашем Jellyfin, Plex или Navidrome, с обложками.",
+        "tr": "Kendi Jellyfin, Plex veya Navidrome’unuzda yeni olan veya oynatılanlar, kapaklarıyla.",
+        "zh-Hans": "你自己的Jellyfin、Plex或Navidrome上新增或正在播放的内容，附封面。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "server",
+              "address",
+              "key",
+              "user",
+              "playing"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "media-server-605a5c5e.png"
+    },
+    {
+      "id": "moon",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/moon",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "11b0dd8e60641a15500e47a91b6a1f5e161c67407f916252935a98761f15f323",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "weather",
+      "name": {
+        "de": "Mond",
+        "en": "Moon",
+        "es": "Luna",
+        "fr": "Lune",
+        "it": "Luna",
+        "nl": "Maan",
+        "pl": "Księżyc",
+        "pt-BR": "Lua",
+        "ru": "Луна",
+        "tr": "Ay",
+        "zh-Hans": "月相"
+      },
+      "about": {
+        "de": "Der Mond, wie er heute aussieht, der Name seiner Phase und wann wieder Vollmond und Neumond ist.",
+        "en": "The moon as it looks today, the name of its phase, and when it is full and new again.",
+        "es": "La Luna como se ve hoy, el nombre de su fase y cuándo vuelve a haber luna llena y luna nueva.",
+        "fr": "La Lune telle qu’on la voit aujourd’hui, le nom de sa phase et la prochaine pleine et nouvelle lune.",
+        "it": "La Luna come appare oggi, il nome della sua fase e quando torna piena e nuova.",
+        "nl": "De maan zoals ze er vandaag uitziet, de naam van haar fase en wanneer het weer volle en nieuwe maan is.",
+        "pl": "Księżyc, jak wygląda dzisiaj, nazwa jego fazy oraz kiedy znów będzie pełnia i nów.",
+        "pt-BR": "A lua como está hoje, o nome da fase e quando ela volta a ficar cheia e nova.",
+        "ru": "Как выглядит Луна сегодня, как называется её фаза и когда будут полнолуние и новолуние.",
+        "tr": "Ay’ın bugünkü görünüşü, evresinin adı ve sonraki dolunay ile yeni ayın ne zaman olacağı.",
+        "zh-Hans": "今天月亮的样子、月相名称，以及下一次满月和新月的时间。"
+      },
+      "may": {
+        "uses": [
+          "place"
+        ],
+        "script": true
+      },
+      "picture": "moon-8a315238.png"
+    },
+    {
+      "id": "movies",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/movies",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "c1c3bb65cbff73b6905243a8a9785a35540cafa54fc4f81eb80f588ea6bad71d",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "entertainment",
+      "name": {
+        "de": "Kinofilme",
+        "en": "Films",
+        "es": "Películas",
+        "fr": "Films",
+        "it": "Film",
+        "nl": "Films",
+        "pl": "Filmy",
+        "pt-BR": "Filmes",
+        "ru": "Кино",
+        "tr": "Filmler",
+        "zh-Hans": "电影"
+      },
+      "about": {
+        "de": "Neue Filme im Kino in deiner Nähe, demnächst oder gerade beliebt, mit Plakaten. Braucht einen kostenlosen Schlüssel von TMDB.",
+        "en": "New films in cinemas near you, coming soon or popular now, with their posters. Needs a free key from TMDB.",
+        "es": "Películas nuevas en cines cerca de ti, próximos estrenos o las populares, con carteles. Necesita una clave gratuita de TMDB.",
+        "fr": "Les films nouveaux au cinéma près de chez vous, à venir ou populaires, avec leurs affiches. Il faut une clé TMDB gratuite.",
+        "it": "I film nuovi al cinema vicino a te, in arrivo o popolari ora, con le locandine. Serve una chiave gratuita di TMDB.",
+        "nl": "Nieuwe films in bioscopen bij jou in de buurt, binnenkort of nu populair, met posters. Vraagt een gratis sleutel van TMDB.",
+        "pl": "Nowe filmy w kinach w okolicy, zapowiedzi lub popularne teraz, z plakatami. Potrzebny darmowy klucz z TMDB.",
+        "pt-BR": "Filmes novos nos cinemas perto de você, em breve ou populares agora, com os cartazes. Precisa de uma chave grátis da TMDB.",
+        "ru": "Новые фильмы в кинотеатрах, скорые премьеры или популярное сейчас, с постерами. Нужен бесплатный ключ от TMDB.",
+        "tr": "Yakınınızdaki sinemalarda yeni, yakında gelecek veya şu an popüler filmler, afişleriyle. Ücretsiz bir TMDB anahtarı gerekir.",
+        "zh-Hans": "附近影院的新片、即将上映或当下热门的电影，附海报。需要TMDB的免费密钥。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.themoviedb.org",
+            "settings": [
+              "key",
+              "show"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          },
+          {
+            "whom": "image.tmdb.org",
+            "settings": [
+              "key",
+              "show"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "movies-4a0026fb.png"
+    },
+    {
+      "id": "name-day",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/name-day",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "2ce9122edafb2e2e7945d2974997db2595cf68ee69853d3a752b4178690bbdc6",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "calendar",
+      "name": {
+        "de": "Namenstag",
+        "en": "Name day",
+        "es": "Santo del día",
+        "fr": "Fête du jour",
+        "it": "Onomastico",
+        "nl": "Naamdag",
+        "pl": "Imieniny",
+        "pt-BR": "Dia do nome",
+        "ru": "Именины",
+        "tr": "İsim günü",
+        "zh-Hans": "命名日"
+      },
+      "about": {
+        "de": "Wer heute und morgen Namenstag hat, in einem von 19 Ländern.",
+        "en": "Whose name day it is today and tomorrow, in one of 19 countries.",
+        "es": "Quién celebra su santo hoy y mañana, en uno de 19 países.",
+        "fr": "À qui souhaiter bonne fête aujourd’hui et demain, dans l’un de 19 pays.",
+        "it": "Chi festeggia l’onomastico oggi e domani, in uno di 19 paesi.",
+        "nl": "Wie vandaag en morgen naamdag heeft, in een van 19 landen.",
+        "pl": "Kto dziś i jutro obchodzi imieniny, w jednym z 19 krajów.",
+        "pt-BR": "Quem festeja o dia do seu nome hoje e amanhã, em um de 19 países.",
+        "ru": "Чьи именины сегодня и завтра в одной из 19 стран.",
+        "tr": "19 ülkeden birinde bugün ve yarın kimin isim günü olduğu.",
+        "zh-Hans": "在19个国家之一，今天和明天是谁的命名日。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "nameday.abalin.net",
+            "settings": [
+              "country"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 1440
+          }
+        ],
+        "script": true
+      },
+      "picture": "name-day-6eb76e7b.png"
+    },
+    {
+      "id": "night-sky",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/night-sky",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "90ec97215b0c6b4bedb3e97b83766063feb3c957e9a64b003f2ba61aadd5937e",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "weather",
+      "name": {
+        "de": "Nachthimmel",
+        "en": "Night sky",
+        "es": "Cielo nocturno",
+        "fr": "Ciel de nuit",
+        "it": "Cielo notturno",
+        "nl": "Sterrenhemel",
+        "pl": "Nocne niebo",
+        "pt-BR": "Céu noturno",
+        "ru": "Ночное небо",
+        "tr": "Gece gökyüzü",
+        "zh-Hans": "夜空"
+      },
+      "about": {
+        "de": "Was heute Nacht mit bloßem Auge zu sehen ist: Planeten mit Zeit und Richtung, wie lange es dunkel ist, Mond und große Meteorströme.",
+        "en": "What the eye can see tonight: the planets with their time and direction, how long it is dark, the moon and large meteor showers.",
+        "es": "Lo que se ve a simple vista esta noche: planetas con su hora y dirección, cuánto dura la oscuridad, la Luna y las lluvias de meteoros.",
+        "fr": "Ce que l’œil peut voir cette nuit : les planètes avec heure et direction, la durée de la nuit noire, la Lune et les pluies de météores.",
+        "it": "Cosa si vede a occhio nudo stanotte: i pianeti con ora e direzione, quanto dura il buio, la Luna e i grandi sciami di meteore.",
+        "nl": "Wat je vannacht met het blote oog ziet: planeten met tijd en richting, hoe lang het donker is, de maan en grote meteorenzwermen.",
+        "pl": "Co widać tej nocy gołym okiem: planety z godziną i kierunkiem, jak długo jest ciemno, Księżyc i duże roje meteorów.",
+        "pt-BR": "O que se vê a olho nu esta noite: os planetas com hora e direção, quanto tempo fica escuro, a lua e as grandes chuvas de meteoros.",
+        "ru": "Что видно глазом этой ночью: планеты со временем и стороной света, сколько длится темнота, луна и большие метеорные потоки.",
+        "tr": "Bu gece çıplak gözle görülebilenler: gezegenler (saat ve yön), karanlığın süresi, Ay ve büyük meteor yağmurları.",
+        "zh-Hans": "今晚肉眼能看到什么：行星的时间和方位、天黑多久、月亮和大型流星雨。"
+      },
+      "may": {
+        "uses": [
+          "place"
+        ],
+        "script": true
+      },
+      "picture": "night-sky-9a22b4f9.png"
+    },
+    {
+      "id": "on-this-day",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/on-this-day",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "858c2e0f1c0ff54a143a2b577290796a47cd728ce9eefdb82e875535ac255c80",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "news",
+      "name": {
+        "de": "An diesem Tag",
+        "en": "On this day",
+        "es": "Tal día como hoy",
+        "fr": "Ce jour-là",
+        "it": "Accadde oggi",
+        "nl": "Op deze dag",
+        "pl": "Tego dnia",
+        "pt-BR": "Neste dia",
+        "ru": "В этот день",
+        "tr": "Tarihte bugün",
+        "zh-Hans": "历史上的今天"
+      },
+      "about": {
+        "de": "Was an diesem Tag in anderen Jahren geschah, aus der Wikipedia.",
+        "en": "What happened on this day in other years, from Wikipedia.",
+        "es": "Lo que pasó en un día como hoy en otros años, según Wikipedia.",
+        "fr": "Ce qui s’est passé ce jour-là d’autres années, d’après Wikipédia.",
+        "it": "Che cosa è successo in questo giorno in altri anni, da Wikipedia.",
+        "nl": "Wat er op deze dag in andere jaren gebeurde, uit de Engelstalige Wikipedia.",
+        "pl": "Co wydarzyło się tego dnia w innych latach, z angielskiej Wikipedii.",
+        "pt-BR": "O que aconteceu neste dia em outros anos, segundo a Wikipédia.",
+        "ru": "Что произошло в этот день в другие годы, из Википедии.",
+        "tr": "Vikipedi’den, başka yıllarda bugün neler olduğu.",
+        "zh-Hans": "来自维基百科：其他年份的今天发生过什么。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "*.wikipedia.org",
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 720
+          }
+        ],
+        "script": true
+      },
+      "picture": "on-this-day-611fc2a0.png"
+    },
+    {
+      "id": "own-json",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/own-json",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "4fa5d486c92fabec15b16f18ef4240ee9462d20a30cc1ca2ab29545e451b5f33",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "other",
+      "name": {
+        "de": "Deine eigenen Werte",
+        "en": "Your own values",
+        "es": "Tus propios valores",
+        "fr": "Vos propres valeurs",
+        "it": "I tuoi valori",
+        "nl": "Je eigen waarden",
+        "pl": "Twoje wartości",
+        "pt-BR": "Seus próprios valores",
+        "ru": "Свои значения",
+        "tr": "Kendi değerleriniz",
+        "zh-Hans": "自定义数值"
+      },
+      "about": {
+        "de": "Bis zu sechs Werte aus einem eigenen JSON, etwa von Node-RED, einem Sensor oder einem Skript.",
+        "en": "Up to six values out of any JSON of your own, such as from Node-RED, a sensor or a script.",
+        "es": "Hasta seis valores de un JSON tuyo, por ejemplo de Node-RED, de un sensor o de un script.",
+        "fr": "Jusqu’à six valeurs tirées d’un JSON à vous, par exemple de Node-RED, d’un capteur ou d’un script.",
+        "it": "Fino a sei valori da un tuo JSON, per esempio di Node-RED, di un sensore o di uno script.",
+        "nl": "Tot zes waarden uit een eigen JSON, zoals van Node-RED, een sensor of een script.",
+        "pl": "Do sześciu wartości z własnego pliku JSON, np. z Node-RED, czujnika lub skryptu.",
+        "pt-BR": "Até seis valores de qualquer JSON seu, como do Node-RED, de um sensor ou de um script.",
+        "ru": "До шести значений из любого вашего JSON, например из Node-RED, датчика или скрипта.",
+        "tr": "Node-RED, bir sensör veya bir betik gibi size ait herhangi bir JSON’dan en fazla altı değer.",
+        "zh-Hans": "从你自己的任意JSON（如来自Node-RED、传感器或脚本）中显示最多六个数值。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "line1",
+              "line2",
+              "line3",
+              "line4",
+              "line5",
+              "line6",
+              "key",
+              "header"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 5
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "own-json-a2344768.png"
+    },
+    {
+      "id": "picture-of-the-day",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/picture-of-the-day",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "2b6b67619059f559ce9359d5c2c45c0c8ec716e50ccabf005965906205dcf27f",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "photos",
+      "name": {
+        "de": "Bild des Tages",
+        "en": "Picture of the day",
+        "es": "Imagen del día",
+        "fr": "Image du jour",
+        "it": "Immagine del giorno",
+        "nl": "Afbeelding van de dag",
+        "pl": "Obraz dnia",
+        "pt-BR": "Imagem do dia",
+        "ru": "Картинка дня",
+        "tr": "Günün resmi",
+        "zh-Hans": "每日图片"
+      },
+      "about": {
+        "de": "Das Bild des Tages von Wikimedia Commons, mit dem, was es zeigt, und wer es gemacht hat.",
+        "en": "The picture of the day of Wikimedia Commons, with what it shows and who made it.",
+        "es": "La imagen del día de Wikimedia Commons, con lo que muestra y quién la hizo.",
+        "fr": "L’image du jour de Wikimedia Commons, avec ce qu’elle montre et son auteur.",
+        "it": "L’immagine del giorno di Wikimedia Commons, con ciò che mostra e chi l’ha fatta.",
+        "nl": "De afbeelding van de dag van Wikimedia Commons, met wat erop staat en wie haar heeft gemaakt.",
+        "pl": "Obraz dnia z Wikimedia Commons, z tym, co przedstawia i kto jest autorem.",
+        "pt-BR": "A imagem do dia do Wikimedia Commons, com o que ela mostra e quem a fez.",
+        "ru": "Картинка дня с Викисклада: что на ней и кто её автор.",
+        "tr": "Wikimedia Commons’ta günün resmi, ne gösterdiği ve kimin yaptığıyla birlikte.",
+        "zh-Hans": "维基共享资源的每日图片，附画面说明和作者。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "commons.wikimedia.org",
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "thumb.wikimedia.org",
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          }
+        ],
+        "script": true
+      },
+      "picture": "picture-of-the-day-93c6686f.png"
+    },
+    {
+      "id": "prayer-times",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/prayer-times",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "234775c4658aad9f6a087bef52dc479be9282d86864d691ff548d8e0cfd47292",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "calendar",
+      "name": {
+        "de": "Gebetszeiten",
+        "en": "Prayer times",
+        "es": "Horarios de oración",
+        "fr": "Horaires de prière",
+        "it": "Orari di preghiera",
+        "nl": "Gebedstijden",
+        "pl": "Czasy modlitw",
+        "pt-BR": "Horários de oração",
+        "ru": "Время намаза",
+        "tr": "Namaz vakitleri",
+        "zh-Hans": "礼拜时间"
+      },
+      "about": {
+        "de": "Das nächste Gebet und die fünf Zeiten des Tages an deinem Ort, mit dem Hidschra-Datum.",
+        "en": "The next prayer and the five times of the day at your place, with the Hijri date.",
+        "es": "La próxima oración y las cinco del día en tu lugar, con la fecha de la Hégira.",
+        "fr": "La prochaine prière et les cinq de la journée là où vous êtes, avec la date de l’hégire.",
+        "it": "La prossima preghiera e le cinque del giorno nel tuo luogo, con la data dell’Egira.",
+        "nl": "Het volgende gebed en de vijf tijden van de dag in je plaats, met de islamitische datum.",
+        "pl": "Następna modlitwa i pięć pór dnia w twoim mieście, z datą według hidżry.",
+        "pt-BR": "A próxima oração e os cinco horários do dia onde você está, com a data da Hégira.",
+        "ru": "Следующий намаз и пять времён дня там, где вы живёте, с датой по хиджре.",
+        "tr": "Bulunduğunuz yerde sıradaki namaz ve günün beş vakti, Hicri tarihle.",
+        "zh-Hans": "你所在地的下一次礼拜和一天五次礼拜时间，附伊历日期。"
+      },
+      "may": {
+        "uses": [
+          "place"
+        ],
+        "script": true
+      },
+      "picture": "prayer-times-721375dd.png"
+    },
+    {
+      "id": "printer",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/printer",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "61ba0c67d405b0fbfde9ed8d44e74c98cd35ed89e358aba7a870f05542f43de4",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "home",
+      "name": {
+        "de": "3D-Drucker",
+        "en": "3D printer",
+        "es": "Impresora 3D",
+        "fr": "Imprimante 3D",
+        "it": "Stampante 3D",
+        "nl": "3D-printer",
+        "pl": "Drukarka 3D",
+        "pt-BR": "Impressora 3D",
+        "ru": "3D-принтер",
+        "tr": "3B yazıcı",
+        "zh-Hans": "3D打印机"
+      },
+      "about": {
+        "de": "Wie weit dein 3D-Drucker mit Klipper ist und wann der Druck fertig ist, von Moonraker.",
+        "en": "How far your 3D printer with Klipper is and when the print is ready, from Moonraker.",
+        "es": "Cuánto lleva tu impresora 3D con Klipper y cuándo estará lista la pieza, según Moonraker.",
+        "fr": "Où en est votre imprimante 3D sous Klipper et quand l’impression sera prête, d’après Moonraker.",
+        "it": "A che punto è la tua stampante 3D con Klipper e quando la stampa sarà pronta, da Moonraker.",
+        "nl": "Hoe ver je 3D-printer met Klipper is en wanneer de print klaar is, van Moonraker.",
+        "pl": "Jak daleko jest twoja drukarka 3D z Klipperem i kiedy wydruk będzie gotowy, z Moonraker.",
+        "pt-BR": "Quanto sua impressora 3D com Klipper já avançou e quando a peça fica pronta, pelo Moonraker.",
+        "ru": "Сколько уже напечатал ваш 3D-принтер с Klipper и когда он закончит, по данным Moonraker.",
+        "tr": "Klipper’lı 3B yazıcınızda baskının ne kadar ilerlediği ve ne zaman biteceği, Moonraker’dan.",
+        "zh-Hans": "通过Moonraker查看Klipper 3D打印机的进度和完成时间。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "key"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 5
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "printer-d573f3c1.png"
+    },
+    {
+      "id": "progress",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/progress",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "609f8b7947a0602746cbf84afc8f3e6c6c3d9038e57efb29e6e5f899cd85df2f",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "calendar",
+      "name": {
+        "de": "Jahresfortschritt",
+        "en": "Progress of the year",
+        "es": "Progreso del año",
+        "fr": "Avancement de l’année",
+        "it": "Avanzamento dell’anno",
+        "nl": "Voortgang van het jaar",
+        "pl": "Postęp roku",
+        "pt-BR": "Progresso do ano",
+        "ru": "Сколько прошло",
+        "tr": "Yılın ilerleyişi",
+        "zh-Hans": "今年进度"
+      },
+      "about": {
+        "de": "Wie viel vom Jahr, vom Monat und von der Woche vorbei ist, und von einem eigenen Zeitraum wie einem Schuljahr.",
+        "en": "How much of the year, the month and the week has passed, and of a time of your own such as a school year.",
+        "es": "Cuánto ha pasado del año, del mes y de la semana, y de un periodo tuyo, como el curso escolar.",
+        "fr": "La part écoulée de l’année, du mois, de la semaine et d’une période à vous, comme l’année scolaire.",
+        "it": "Quanto è passato dell’anno, del mese, della settimana e di un periodo tuo, come l’anno scolastico.",
+        "nl": "Hoeveel van het jaar, de maand en de week voorbij is, en van een eigen periode, zoals een schooljaar.",
+        "pl": "Ile minęło z roku, miesiąca i tygodnia, a także z własnego okresu, np. roku szkolnego.",
+        "pt-BR": "Quanto do ano, do mês e da semana já passou, e de um período seu, como o ano letivo.",
+        "ru": "Какая часть года, месяца и недели уже прошла, а также вашего срока, например учебного года.",
+        "tr": "Yılın, ayın, haftanın ve okul yılı gibi size ait bir dönemin ne kadarının geçtiği.",
+        "zh-Hans": "今年、本月、本周，以及学年之类的自定义时段，已经过去了多少。"
+      },
+      "may": {},
+      "picture": "progress-45c9da60.png"
+    },
+    {
+      "id": "proxmox",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/proxmox",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "874acd6dcd68679b26803f1ed16458daf9c5b6ef27ccfb13b6e00de6a689dee1",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "home",
+      "name": {
+        "de": "Proxmox",
+        "en": "Proxmox",
+        "es": "Proxmox",
+        "fr": "Proxmox",
+        "it": "Proxmox",
+        "nl": "Proxmox",
+        "pl": "Proxmox",
+        "pt-BR": "Proxmox",
+        "ru": "Proxmox",
+        "tr": "Proxmox",
+        "zh-Hans": "Proxmox"
+      },
+      "about": {
+        "de": "Wie viele Maschinen auf deinem Proxmox VE laufen, welche gestoppt sind und wie voll RAM und Speicher sind. Braucht ein API-Token.",
+        "en": "How many machines run on your Proxmox VE, which have stopped, and how full memory and storage are. Needs an API token.",
+        "es": "Cuántas máquinas funcionan en tu Proxmox VE, cuáles están paradas y cuánta memoria y disco están ocupados. Necesita un token de API.",
+        "fr": "Combien de machines tournent sur votre Proxmox VE, lesquelles sont arrêtées, et l’occupation de la mémoire et du stockage. Il faut un jeton d’API.",
+        "it": "Quante macchine sono accese sul tuo Proxmox VE, quali sono ferme e quanto sono pieni memoria e disco. Serve un token API.",
+        "nl": "Hoeveel machines op je Proxmox VE draaien, welke gestopt zijn en hoe vol geheugen en opslag zijn. Vraagt een API-token.",
+        "pl": "Ile maszyn działa na twoim Proxmox VE, które stoją i jak zapełnione są pamięć i dyski. Potrzebny token API.",
+        "pt-BR": "Quantas máquinas rodam no seu Proxmox VE, quais pararam e o uso de memória e armazenamento. Precisa de um token de API.",
+        "ru": "Сколько машин работает на вашем Proxmox VE, какие остановлены, сколько занято памяти и места. Нужен токен API.",
+        "tr": "Proxmox VE’nizde kaç makine çalışıyor, hangileri durdu, bellek ve depolama ne kadar dolu. Bir API anahtarı gerekir.",
+        "zh-Hans": "你的Proxmox VE上有多少虚拟机在运行、哪些已停止、内存和存储用了多少。需要API令牌。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "token",
+              "secret"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "proxmox-57a67147.png"
+    },
+    {
+      "id": "quotes",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/quotes",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "b32ace401f560a7b87147cc6d11c46471e387c43fdf1f8835e4396b8a297bc69",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "entertainment",
+      "name": {
+        "de": "Zitat des Tages",
+        "en": "Quote of the day",
+        "es": "Cita del día",
+        "fr": "Citation du jour",
+        "it": "Citazione del giorno",
+        "nl": "Citaat van de dag",
+        "pl": "Cytat dnia",
+        "pt-BR": "Frase do dia",
+        "ru": "Цитата дня",
+        "tr": "Günün sözü",
+        "zh-Hans": "每日名言"
+      },
+      "about": {
+        "de": "Für jeden Tag eine Zeile aus einem großen Buch, Stück oder Gedicht, auf Englisch.",
+        "en": "A line for each day from a great book, play or poem.",
+        "es": "Una frase en inglés para cada día, de un gran libro, obra de teatro o poema.",
+        "fr": "Chaque jour une ligne en anglais tirée d’un grand livre, d’une pièce ou d’un poème.",
+        "it": "Ogni giorno una frase in inglese da un grande libro, dramma o poema.",
+        "nl": "Voor elke dag een regel uit een groot boek, toneelstuk of gedicht, in het Engels.",
+        "pl": "Na każdy dzień zdanie z wielkiej książki, sztuki lub wiersza, po angielsku.",
+        "pt-BR": "Uma frase em inglês para cada dia, de um grande livro, peça ou poema.",
+        "ru": "Строка на каждый день из великой книги, пьесы или стихотворения.",
+        "tr": "Büyük bir kitaptan, oyundan veya şiirden her güne İngilizce bir söz.",
+        "zh-Hans": "每天一句英文名言，出自经典的书籍、戏剧或诗歌。"
+      },
+      "may": {},
+      "picture": "quotes-279347bf.png"
+    },
+    {
+      "id": "river",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/river",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "1a85a65deb6d5973e251c54f42981480ac3b777f3fd04580dd2e3d0c318239b8",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "weather",
+      "name": {
+        "de": "Pegelstand",
+        "en": "River level",
+        "es": "Nivel del río",
+        "fr": "Niveau de rivière",
+        "it": "Livello del fiume",
+        "nl": "Waterstand",
+        "pl": "Poziom rzeki",
+        "pt-BR": "Nível do rio",
+        "ru": "Уровень реки",
+        "tr": "Nehir seviyesi",
+        "zh-Hans": "河流水位"
+      },
+      "about": {
+        "de": "Wie hoch ein Fluss an einem Pegel in Deutschland, England oder den USA steht, mit dem Verlauf einer Woche.",
+        "en": "How high a river stands at a gauge in Germany, England or the United States, with the line of a week.",
+        "es": "A qué altura está un río en una estación de Alemania, Inglaterra o Estados Unidos, con la línea de una semana.",
+        "fr": "La hauteur d’une rivière à une station en Allemagne, en Angleterre ou aux États-Unis, avec la courbe d’une semaine.",
+        "it": "Quanto è alto un fiume a un idrometro in Germania, Inghilterra o negli Stati Uniti, con la linea di una settimana.",
+        "nl": "Hoe hoog een rivier staat bij een meetpunt in Duitsland, Engeland of de VS, met de lijn van een week.",
+        "pl": "Jak wysoko stoi rzeka na wodowskazie w Niemczech, Anglii lub USA, z wykresem z tygodnia.",
+        "pt-BR": "A que altura está um rio em um posto na Alemanha, Inglaterra ou Estados Unidos, com a linha de uma semana.",
+        "ru": "Как высоко стоит река у водомерного поста в Германии, Англии или США, с линией за неделю.",
+        "tr": "Almanya, İngiltere veya ABD’deki bir ölçüm istasyonunda nehrin seviyesi, bir haftalık çizgiyle.",
+        "zh-Hans": "德国、英格兰或美国某水文站的河流水位，附一周变化曲线。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "www.pegelonline.wsv.de",
+            "settings": [
+              "country",
+              "gauge"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          },
+          {
+            "whom": "environment.data.gov.uk",
+            "settings": [
+              "country",
+              "gauge"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          },
+          {
+            "whom": "api.water.noaa.gov",
+            "settings": [
+              "country",
+              "gauge"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          },
+          {
+            "whom": "api.waterdata.usgs.gov",
+            "settings": [
+              "country",
+              "gauge"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "script": true
+      },
+      "picture": "river-48bc2de9.png"
+    },
+    {
+      "id": "school-menu",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/school-menu",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "6338ec24350c0fc30662bb3143687c0f0081c61b8a2057eaab0d50a0f8fce962",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "calendar",
+      "name": {
+        "de": "Schulessen",
+        "en": "School menu",
+        "es": "Menú escolar",
+        "fr": "Menu scolaire",
+        "it": "Menù della scuola",
+        "nl": "Schoollunch",
+        "pl": "Menu szkolne",
+        "pt-BR": "Cardápio da escola",
+        "ru": "Школьное меню",
+        "tr": "Okul yemek listesi",
+        "zh-Hans": "学校午餐"
+      },
+      "about": {
+        "de": "Was es heute und morgen in der Schule zu Mittag gibt. Findet den Plan vieler Schulen in den USA oder zeigt deine eigene Woche.",
+        "en": "What there is for lunch at school today and tomorrow. Finds it for many schools in the USA, or shows your own week.",
+        "es": "Qué hay de comer en el colegio hoy y mañana. Lo busca en muchos colegios de EE. UU. o muestra tu propia semana.",
+        "fr": "Ce qu’il y a à la cantine aujourd’hui et demain. Trouvé pour beaucoup d’écoles des États-Unis, ou bien votre propre semaine.",
+        "it": "Cosa c’è a pranzo a scuola oggi e domani. Lo trova per molte scuole degli Stati Uniti o mostra la tua settimana.",
+        "nl": "Wat er vandaag en morgen als lunch op school is. Vindt het menu van veel scholen in de VS, of toont je eigen week.",
+        "pl": "Co dziś i jutro na obiad w szkole. Znajduje menu wielu szkół w USA albo pokazuje twój własny tydzień.",
+        "pt-BR": "O que há de almoço na escola hoje e amanhã. Encontra para muitas escolas dos EUA, ou mostra a sua própria semana.",
+        "ru": "Что сегодня и завтра на обед в школе. Находит меню многих школ США или показывает вашу неделю.",
+        "tr": "Okulda bugün ve yarın öğle yemeğinde ne var. ABD’de birçok okul için bulur veya kendi haftalık listenizi gösterir.",
+        "zh-Hans": "学校今天和明天的午餐。可查询美国许多学校的菜单，或显示你自己填写的一周菜单。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "*.api.nutrislice.com",
+            "settings": [
+              "from",
+              "page",
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 720
+          },
+          {
+            "whom": "menus.healthepro.com",
+            "settings": [
+              "from",
+              "page",
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 720
+          }
+        ],
+        "script": true
+      },
+      "picture": "school-menu-8038d0b8.png"
+    },
+    {
+      "id": "sensors",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/sensors",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "ff87ca969b3a9fd0483c9036c669d8885344f3e413c55ed86ea0360e0fef9b7d",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "home",
+      "name": {
+        "de": "Raumluft",
+        "en": "Indoor air",
+        "es": "Aire interior",
+        "fr": "Air intérieur",
+        "it": "Aria in casa",
+        "nl": "Binnenlucht",
+        "pl": "Powietrze w domu",
+        "pt-BR": "Ar de casa",
+        "ru": "Воздух в доме",
+        "tr": "İç hava",
+        "zh-Hans": "室内空气"
+      },
+      "about": {
+        "de": "Temperatur, Feuchte und CO2 von deinen Sensoren mit Shelly, ESPHome oder Tasmota, und wann du lüften solltest.",
+        "en": "Temperature, humidity and CO2 from your Shelly, ESPHome or Tasmota sensors, and when to open the window.",
+        "es": "Temperatura, humedad y CO2 de tus sensores Shelly, ESPHome o Tasmota, y cuándo abrir la ventana.",
+        "fr": "Température, humidité et CO2 de vos capteurs Shelly, ESPHome ou Tasmota, et quand ouvrir la fenêtre.",
+        "it": "Temperatura, umidità e CO2 dai tuoi sensori Shelly, ESPHome o Tasmota, e quando aprire la finestra.",
+        "nl": "Temperatuur, vochtigheid en CO2 van je Shelly-, ESPHome- of Tasmota-sensoren, en wanneer het raam open moet.",
+        "pl": "Temperatura, wilgotność i CO2 z czujników Shelly, ESPHome lub Tasmota oraz kiedy otworzyć okno.",
+        "pt-BR": "Temperatura, umidade e CO2 dos seus sensores Shelly, ESPHome ou Tasmota, e quando abrir a janela.",
+        "ru": "Температура, влажность и CO2 с датчиков Shelly, ESPHome или Tasmota и когда пора открыть окно.",
+        "tr": "Shelly, ESPHome veya Tasmota sensörlerinizden sıcaklık, nem ve CO2; pencerenin ne zaman açılacağı.",
+        "zh-Hans": "来自Shelly、ESPHome或Tasmota传感器的温度、湿度和CO2，以及何时该开窗。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address-1}}",
+            "host_from": "address-1",
+            "settings": [
+              "kind",
+              "address-1",
+              "name-1",
+              "address-2",
+              "name-2",
+              "address-3",
+              "name-3",
+              "sensors",
+              "user",
+              "password"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "{{address-2}}",
+            "host_from": "address-2",
+            "settings": [
+              "kind",
+              "address-1",
+              "name-1",
+              "address-2",
+              "name-2",
+              "address-3",
+              "name-3",
+              "sensors",
+              "user",
+              "password"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          },
+          {
+            "whom": "{{address-3}}",
+            "host_from": "address-3",
+            "settings": [
+              "kind",
+              "address-1",
+              "name-1",
+              "address-2",
+              "name-2",
+              "address-3",
+              "name-3",
+              "sensors",
+              "user",
+              "password"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "sensors-684ba621.png"
+    },
+    {
+      "id": "sheet",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/sheet",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "ef5954d95eb6b9d84a3d4c49500d47651858a13a2d8ea8063c3ad0080d1e7d95",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "work",
+      "name": {
+        "de": "Tabelle",
+        "en": "Table",
+        "es": "Tabla",
+        "fr": "Tableau",
+        "it": "Tabella",
+        "nl": "Tabel",
+        "pl": "Tabela",
+        "pt-BR": "Tabela",
+        "ru": "Таблица",
+        "tr": "Tablo",
+        "zh-Hans": "表格"
+      },
+      "about": {
+        "de": "Die ersten Zeilen einer Tabelle: eine veröffentlichte Google-Tabelle oder eine CSV-Datei per Adresse. Ein einzelner Wert erscheint groß.",
+        "en": "The first lines of a table: a published Google Sheet, or any CSV file by its address. A single value is shown large.",
+        "es": "Las primeras líneas de una tabla: una hoja de Google publicada o un CSV por su dirección. Un solo valor se muestra en grande.",
+        "fr": "Les premières lignes d’un tableau : une feuille Google publiée ou un fichier CSV à son adresse. Une valeur seule s’affiche en grand.",
+        "it": "Le prime righe di una tabella: un foglio Google pubblicato o un file CSV dal suo indirizzo. Un solo valore è mostrato in grande.",
+        "nl": "De eerste regels van een tabel: een gepubliceerde Google-spreadsheet of een CSV-bestand via zijn adres. Eén waarde wordt groot getoond.",
+        "pl": "Pierwsze wiersze tabeli: opublikowany arkusz Google lub dowolny plik CSV spod adresu. Pojedyncza wartość jest pokazana dużo.",
+        "pt-BR": "As primeiras linhas de uma tabela: uma Planilha Google publicada ou um CSV por endereço. Um valor único aparece grande.",
+        "ru": "Первые строки таблицы: опубликованной в Google Таблицах или любого файла CSV по адресу. Одно значение показано крупно.",
+        "tr": "Bir tablonun ilk satırları: yayımlanmış bir Google E-Tablo veya adresinden herhangi bir CSV. Tek değer büyük gösterilir.",
+        "zh-Hans": "表格的前几行：已发布的Google表格，或任意网址上的CSV文件。只有一个数值时以大号显示。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "docs.google.com",
+            "settings": [
+              "address",
+              "headings"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          },
+          {
+            "whom": "*.googleusercontent.com",
+            "settings": [
+              "address",
+              "headings"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "headings"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "script": true
+      },
+      "picture": "sheet-c6534fe1.png"
+    },
+    {
+      "id": "solar",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/solar",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "cce6b9d21099680be488283734e088931db285698682ccfb39dc3fe793a80948",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "home",
+      "name": {
+        "de": "Solarstrom",
+        "en": "Solar power",
+        "es": "Energía solar",
+        "fr": "Énergie solaire",
+        "it": "Energia solare",
+        "nl": "Zonnestroom",
+        "pl": "Prąd ze słońca",
+        "pt-BR": "Energia solar",
+        "ru": "Солнечная энергия",
+        "tr": "Güneş enerjisi",
+        "zh-Hans": "太阳能发电"
+      },
+      "about": {
+        "de": "Was deine Solaranlage jetzt und heute erzeugt, Batterie und Netz, von Fronius zu Hause oder SolarEdge.",
+        "en": "What your solar panels make now and today, the battery and the grid, from Fronius at home or SolarEdge.",
+        "es": "Lo que dan tus paneles solares ahora y hoy, la batería y la red, con Fronius en casa o SolarEdge.",
+        "fr": "Ce que vos panneaux solaires produisent en ce moment et aujourd’hui, la batterie et le réseau, via Fronius chez vous ou SolarEdge.",
+        "it": "Quanto producono i tuoi pannelli solari ora e oggi, la batteria e la rete, da Fronius in casa o SolarEdge.",
+        "nl": "Wat je zonnepanelen nu en vandaag opwekken, de accu en het net, van Fronius thuis of SolarEdge.",
+        "pl": "Ile prądu dają twoje panele teraz i dziś, akumulator i sieć, z Fronius w domu lub SolarEdge.",
+        "pt-BR": "O que seus painéis solares geram agora e hoje, a bateria e a rede, pelo Fronius em casa ou pela SolarEdge.",
+        "ru": "Сколько дают ваши солнечные панели сейчас и за день, батарея и сеть: Fronius дома или SolarEdge.",
+        "tr": "Güneş panellerinizin şu an ve bugün ürettiği, batarya ve şebeke; evdeki Fronius’tan veya SolarEdge’den.",
+        "zh-Hans": "太阳能板当前和今天的发电量、电池和电网情况，数据来自家中的Fronius或SolarEdge。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "monitoringapi.solaredge.com",
+            "settings": [
+              "maker",
+              "address",
+              "key",
+              "site"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          }
+        ],
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "maker",
+              "address",
+              "key",
+              "site"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "solar-00ba0f08.png"
+    },
+    {
+      "id": "space",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/space",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "4875874b681d635782859edaae9d6a3eede11d8e9c14bce4c33f2805060f16e9",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "photos",
+      "name": {
+        "de": "Bild aus dem All",
+        "en": "Picture from space",
+        "es": "Imagen del espacio",
+        "fr": "Image de l’espace",
+        "it": "Immagine dallo spazio",
+        "nl": "Beeld uit de ruimte",
+        "pl": "Obraz z kosmosu",
+        "pt-BR": "Imagem do espaço",
+        "ru": "Картинка из космоса",
+        "tr": "Uzaydan resim",
+        "zh-Hans": "太空图片"
+      },
+      "about": {
+        "de": "Das Astronomiebild des Tages von der NASA, mit seinem Titel.",
+        "en": "The astronomy picture of the day from NASA, with its title.",
+        "es": "La imagen astronómica del día de la NASA, con su título.",
+        "fr": "L’image astronomique du jour de la NASA, avec son titre.",
+        "it": "L’immagine astronomica del giorno della NASA, con il titolo.",
+        "nl": "De astronomieafbeelding van de dag van NASA, met de titel.",
+        "pl": "Astronomiczny obraz dnia od NASA, z tytułem.",
+        "pt-BR": "A imagem astronômica do dia da NASA, com o título.",
+        "ru": "Астрономическая картинка дня от NASA с названием.",
+        "tr": "NASA’dan günün gökbilim resmi, başlığıyla birlikte.",
+        "zh-Hans": "NASA的每日天文图片，附标题。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "science.nasa.gov",
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "assets.science.nasa.gov",
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          }
+        ],
+        "script": true
+      },
+      "picture": "space-7c4b2ded.png"
+    },
+    {
+      "id": "spoolman",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/spoolman",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "e81eceb5469427622c8c953eb49d7dbb38a1b03983787bc2bfcadd6ad6e1c568",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "home",
+      "name": {
+        "de": "Filamentspulen",
+        "en": "Filament spools",
+        "es": "Bobinas de filamento",
+        "fr": "Bobines de filament",
+        "it": "Bobine di filamento",
+        "nl": "Filamentspoelen",
+        "pl": "Szpule filamentu",
+        "pt-BR": "Carretéis de filamento",
+        "ru": "Катушки пластика",
+        "tr": "Filament makaraları",
+        "zh-Hans": "耗材料盘"
+      },
+      "about": {
+        "de": "Welche Spulen für deinen 3D-Drucker fast leer sind, mit Material, Farbe und Rest in Gramm, aus Spoolman.",
+        "en": "Which spools for your 3D printer are nearly empty, with material, colour and grams left, from Spoolman.",
+        "es": "Qué bobinas de tu impresora 3D están casi vacías, con material, color y gramos que quedan, según Spoolman.",
+        "fr": "Les bobines presque vides de votre imprimante 3D, avec matière, couleur et grammes restants, depuis Spoolman.",
+        "it": "Quali bobine della tua stampante 3D sono quasi finite, con materiale, colore e grammi rimasti, da Spoolman.",
+        "nl": "Welke spoelen voor je 3D-printer bijna leeg zijn, met materiaal, kleur en resterende grammen, uit Spoolman.",
+        "pl": "Które szpule do twojej drukarki 3D są prawie puste: materiał, kolor i reszta w gramach, ze Spoolman.",
+        "pt-BR": "Quais carretéis da sua impressora 3D estão quase vazios, com material, cor e gramas restantes, pelo Spoolman.",
+        "ru": "Какие катушки для 3D-принтера почти пусты: материал, цвет и остаток в граммах, из Spoolman.",
+        "tr": "3B yazıcınızın hangi makaraları bitmek üzere: malzeme, renk ve kalan gram, Spoolman’den.",
+        "zh-Hans": "通过Spoolman查看哪些3D打印耗材快用完了，附材料、颜色和剩余克数。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "show",
+              "low"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "script": true
+      },
+      "picture": "spoolman-9d82efb5.png"
+    },
+    {
+      "id": "stocks",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/stocks",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "6861d5160e84c2a1b93d827a013b1f6c675d0d8fcac8dc6fe2ab8726c464aec8",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "finance",
+      "name": {
+        "de": "Aktien",
+        "en": "Stocks",
+        "es": "Acciones",
+        "fr": "Actions en bourse",
+        "it": "Azioni",
+        "nl": "Aandelen",
+        "pl": "Akcje",
+        "pt-BR": "Ações",
+        "ru": "Акции",
+        "tr": "Hisse senetleri",
+        "zh-Hans": "股票"
+      },
+      "about": {
+        "de": "Kurse von Aktien und Fonds, mit der Änderung eines Tages und dem Verlauf der letzten Wochen.",
+        "en": "Prices of shares and funds, with the change in a day and a line of the last weeks.",
+        "es": "Precios de acciones y fondos, con el cambio en un día y la línea de las últimas semanas.",
+        "fr": "Les cours d’actions et de fonds, avec la variation sur un jour et la courbe des dernières semaines.",
+        "it": "Prezzi di azioni e fondi, con la variazione in un giorno e la linea delle ultime settimane.",
+        "nl": "Koersen van aandelen en fondsen, met de verandering in een dag en de lijn van de laatste weken.",
+        "pl": "Kursy akcji i funduszy, ze zmianą w ciągu dnia i wykresem z ostatnich tygodni.",
+        "pt-BR": "Preços de ações e fundos, com a variação do dia e a linha das últimas semanas.",
+        "ru": "Цены акций и фондов, изменение за день и график последних недель.",
+        "tr": "Hisse ve fon fiyatları, günlük değişim ve son haftaların çizgisiyle.",
+        "zh-Hans": "股票和基金的价格，附当日涨跌和近几周走势线。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.twelvedata.com",
+            "settings": [
+              "api-key",
+              "symbols"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "stocks-b969d819.png"
+    },
+    {
+      "id": "surf",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/surf",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "7eef8cff12d2af5ad240f5b391e76a52b4e0c276dd4a14d64fd99c967daea171",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "weather",
+      "name": {
+        "de": "Surfen",
+        "en": "Surf",
+        "es": "Surf",
+        "fr": "Surf",
+        "it": "Surf",
+        "nl": "Surfen",
+        "pl": "Surfing",
+        "pt-BR": "Surfe",
+        "ru": "Сёрфинг",
+        "tr": "Sörf",
+        "zh-Hans": "冲浪"
+      },
+      "about": {
+        "de": "Wellen, ihre Periode, Wind und Wasser an einem Strandort, und die besten drei Stunden des Tages.",
+        "en": "Waves, their period, wind and water at a beach town, and the best three hours of the day.",
+        "es": "Olas, periodo, viento y agua en un pueblo de playa, y las mejores tres horas del día.",
+        "fr": "Vagues, période, vent et eau dans une station balnéaire, et les trois meilleures heures de la journée.",
+        "it": "Onde, periodo, vento e acqua in una località di mare, e le tre ore migliori della giornata.",
+        "nl": "Golven, hun periode, wind en water bij een badplaats, en de beste drie uur van de dag.",
+        "pl": "Fale, ich okres, wiatr i woda w nadmorskiej miejscowości oraz najlepsze trzy godziny dnia.",
+        "pt-BR": "Ondas, período, vento e água em uma cidade de praia, e as três melhores horas do dia.",
+        "ru": "Волны, их период, ветер и вода в городе у пляжа, и лучшие три часа дня.",
+        "tr": "Bir sahil kasabasında dalgalar, periyotları, rüzgâr ve su; günün en iyi üç saati.",
+        "zh-Hans": "海滨城镇的海浪、周期、风和水温，以及当天最佳的三个小时。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "geocoding-api.open-meteo.com",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          },
+          {
+            "whom": "marine-api.open-meteo.com",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          },
+          {
+            "whom": "api.open-meteo.com",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          }
+        ],
+        "script": true
+      },
+      "picture": "surf-04bfe800.png"
+    },
+    {
+      "id": "tennis",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/tennis",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "867bae214ef3c8dc924df3a71d6a4946090fb3573921a2f7aeab9cda53991952",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "sport",
+      "name": {
+        "de": "Tennis",
+        "en": "Tennis",
+        "es": "Tenis",
+        "fr": "Tennis",
+        "it": "Tennis",
+        "nl": "Tennis",
+        "pl": "Tenis",
+        "pt-BR": "Tênis",
+        "ru": "Теннис",
+        "tr": "Tenis",
+        "zh-Hans": "网球"
+      },
+      "about": {
+        "de": "Die Spiele von heute und die Ergebnisse großer Turniere, deine Spieler markiert. Braucht einen kostenlosen Schlüssel der Live Tennis API.",
+        "en": "Matches of today and results of the large tournaments, with your own players marked. Needs a free key of Live Tennis API.",
+        "es": "Los partidos de hoy y los resultados de los grandes torneos, con tus jugadores marcados. Necesita una clave gratuita de Live Tennis API.",
+        "fr": "Les matchs du jour et les résultats des grands tournois, avec vos joueurs mis en avant. Il faut une clé gratuite de Live Tennis API.",
+        "it": "Le partite di oggi e i risultati dei grandi tornei, con i tuoi giocatori in evidenza. Serve una chiave gratuita di Live Tennis API.",
+        "nl": "De partijen van vandaag en uitslagen van grote toernooien, met je eigen spelers gemarkeerd. Vraagt een gratis sleutel van Live Tennis API.",
+        "pl": "Dzisiejsze mecze i wyniki dużych turniejów, z wyróżnionymi twoimi graczami. Potrzebny darmowy klucz Live Tennis API.",
+        "pt-BR": "Jogos de hoje e resultados dos grandes torneios, com seus tenistas marcados. Precisa de chave grátis da Live Tennis API.",
+        "ru": "Матчи сегодня и результаты больших турниров, ваши игроки выделены. Нужен бесплатный ключ Live Tennis API.",
+        "tr": "Büyük turnuvalarda bugünün maçları ve sonuçları, kendi oyuncularınız işaretli. Ücretsiz bir Live Tennis API anahtarı gerekir.",
+        "zh-Hans": "大赛今日对阵和赛果，标出你关注的球员。需要Live Tennis API的免费密钥。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.livetennisapi.com",
+            "settings": [
+              "key",
+              "plan",
+              "tour",
+              "level",
+              "player-1",
+              "player-2"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "tennis-8f1d2987.png"
+    },
+    {
+      "id": "tides",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/tides",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "fdd073235ad579504257f256027b762ea22c839d066808a3ada012dc19130b33",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "weather",
+      "name": {
+        "de": "Gezeiten",
+        "en": "Tides",
+        "es": "Mareas",
+        "fr": "Marées",
+        "it": "Maree",
+        "nl": "Getijden",
+        "pl": "Pływy",
+        "pt-BR": "Marés",
+        "ru": "Приливы",
+        "tr": "Gelgit",
+        "zh-Hans": "潮汐"
+      },
+      "about": {
+        "de": "Hoch- und Niedrigwasser von heute in einem Ort am Meer, mit der Kurve dazwischen.",
+        "en": "High and low water of today in a town by the sea, with the curve between them.",
+        "es": "La pleamar y la bajamar de hoy en una ciudad costera, con la curva entre ellas.",
+        "fr": "Les pleines et basses mers du jour dans une ville côtière, avec la courbe entre elles.",
+        "it": "L’alta e la bassa marea di oggi in una città sul mare, con la curva tra l’una e l’altra.",
+        "nl": "Hoog- en laagwater van vandaag in een plaats aan zee, met de lijn ertussen.",
+        "pl": "Dzisiejsza wysoka i niska woda w miejscowości nad morzem, z krzywą między nimi.",
+        "pt-BR": "Preamar e baixa-mar de hoje em uma cidade litorânea, com a curva entre elas.",
+        "ru": "Прилив и отлив сегодня в городе у моря и кривая между ними.",
+        "tr": "Deniz kıyısındaki bir şehirde bugünkü yüksek ve alçak su, aradaki eğriyle.",
+        "zh-Hans": "海滨城市今天的高潮和低潮，附潮位曲线。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "geocoding-api.open-meteo.com",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "marine-api.open-meteo.com",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "api.tidesandcurrents.noaa.gov",
+            "settings": [
+              "town"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          }
+        ],
+        "script": true
+      },
+      "picture": "tides-d9d7db7c.png"
+    },
+    {
+      "id": "timetable",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/timetable",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "a9b02f2c604a626a8e59bf07e030ff2723f958cfbc46cf4c8a537ccb6dd30c2c",
+      "version": "1.0.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "calendar",
+      "name": {
+        "de": "Stundenplan",
+        "en": "Timetable",
+        "es": "Horario escolar",
+        "fr": "Emploi du temps",
+        "it": "Orario scolastico",
+        "nl": "Lesrooster",
+        "pl": "Plan lekcji",
+        "pt-BR": "Horário escolar",
+        "ru": "Расписание",
+        "tr": "Ders programı",
+        "zh-Hans": "课程表"
+      },
+      "about": {
+        "de": "Die Stunden von heute, und nach der letzten die des nächsten Schultags.",
+        "en": "The lessons of today, and after the last one those of the next school day.",
+        "es": "Las clases de hoy y, después de la última, las del siguiente día de clase.",
+        "fr": "Les cours du jour et, après le dernier, ceux du prochain jour de classe.",
+        "it": "Le lezioni di oggi e, dopo l’ultima, quelle del successivo giorno di scuola.",
+        "nl": "De lessen van vandaag, en na de laatste die van de volgende schooldag.",
+        "pl": "Dzisiejsze lekcje, a po ostatniej te z następnego dnia szkoły.",
+        "pt-BR": "As aulas de hoje e, depois da última, as do próximo dia de escola.",
+        "ru": "Уроки на сегодня, а после последнего из них на следующий учебный день.",
+        "tr": "Bugünün dersleri; son dersten sonra sıradaki okul gününün dersleri.",
+        "zh-Hans": "今天的课程；最后一节结束后显示下一个上学日的课程。"
+      },
+      "may": {
+        "script": true
+      },
+      "picture": "timetable-bfa6d525.png"
+    },
+    {
+      "id": "todoist",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/todoist",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "8b10eb3022800c35fc03bfaedf110ef01942cd171f328164083fd9a0901133da",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "work",
+      "name": {
+        "de": "Aufgaben für Todoist",
+        "en": "Tasks for Todoist",
+        "es": "Tareas para Todoist",
+        "fr": "Tâches pour Todoist",
+        "it": "Attività per Todoist",
+        "nl": "Taken voor Todoist",
+        "pl": "Zadania dla Todoist",
+        "pt-BR": "Tarefas para Todoist",
+        "ru": "Задачи для Todoist",
+        "tr": "Todoist için görevler",
+        "zh-Hans": "Todoist待办"
+      },
+      "about": {
+        "de": "Deine heutigen Aufgaben aus Todoist. Nicht von Todoist erstellt, nicht mit Todoist verbunden und nicht von Todoist unterstützt.",
+        "en": "Your tasks for today from Todoist. Not created by, affiliated with, or supported by Todoist.",
+        "es": "Tus tareas de hoy de Todoist. No está creado, afiliado ni respaldado por Todoist.",
+        "fr": "Vos tâches du jour dans Todoist. Ni créé ni soutenu par Todoist, et sans lien avec lui.",
+        "it": "Le tue attività di oggi da Todoist. Non è creato, affiliato né supportato da Todoist.",
+        "nl": "Je taken voor vandaag uit Todoist. Niet gemaakt door Todoist, niet verbonden met Todoist en niet door Todoist ondersteund.",
+        "pl": "Twoje zadania na dziś z Todoist. Wtyczka nie została stworzona przez Todoist, nie jest z nim powiązana ani przez niego wspierana.",
+        "pt-BR": "Suas tarefas de hoje no Todoist. Não criado pelo Todoist, sem vínculo com ele e sem o apoio dele.",
+        "ru": "Ваши задачи на сегодня из Todoist. Плагин не создан Todoist, не связан с ним и не поддерживается им.",
+        "tr": "Todoist’teki bugünkü görevleriniz. Todoist tarafından yapılmamıştır, onunla bağlantılı değildir ve desteklenmez.",
+        "zh-Hans": "来自Todoist的今日任务。本插件并非由Todoist开发，与其没有关联，也未获其支持。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.todoist.com",
+            "settings": [
+              "token",
+              "filter"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "todoist-733f6296.png"
+    },
+    {
+      "id": "transit",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/transit",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "34ffe84e14d4701dac5faf9442bf4b0515612ebed272394f06c5efa0677da6dc",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "travel",
+      "name": {
+        "de": "Nahverkehr",
+        "en": "Public transport",
+        "es": "Transporte público",
+        "fr": "Transports en commun",
+        "it": "Trasporto pubblico",
+        "nl": "Openbaar vervoer",
+        "pl": "Transport publiczny",
+        "pt-BR": "Transporte público",
+        "ru": "Общественный транспорт",
+        "tr": "Toplu taşıma",
+        "zh-Hans": "公共交通"
+      },
+      "about": {
+        "de": "Die nächsten Züge, Busse und Bahnen von einer Haltestelle, in vielen Ländern.",
+        "en": "The next trains, buses and trams from a stop, in many countries.",
+        "es": "Los próximos trenes, autobuses y tranvías de una parada, en muchos países.",
+        "fr": "Les prochains trains, bus et trams d’un arrêt, dans de nombreux pays.",
+        "it": "I prossimi treni, autobus e tram da una fermata, in molti paesi.",
+        "nl": "De volgende treinen, bussen en trams vanaf een halte, in veel landen.",
+        "pl": "Najbliższe pociągi, autobusy i tramwaje z przystanku, w wielu krajach.",
+        "pt-BR": "Os próximos trens, ônibus e bondes de uma parada, em muitos países.",
+        "ru": "Ближайшие поезда, автобусы и трамваи от остановки, во многих странах.",
+        "tr": "Birçok ülkede, bir duraktan kalkacak sonraki trenler, otobüsler ve tramvaylar.",
+        "zh-Hans": "某一车站接下来的火车、公交和电车，支持许多国家。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.transitous.org",
+            "settings": [
+              "stop",
+              "only"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 10
+          }
+        ],
+        "script": true
+      },
+      "picture": "transit-f68d3dcc.png"
+    },
+    {
+      "id": "ups",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/ups",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "eec3ba98dbb76e8f03bf50651e8687a10f9c7bdab3bf30acd585259417d02504",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "home",
+      "name": {
+        "de": "USV",
+        "en": "UPS",
+        "es": "SAI",
+        "fr": "Onduleur",
+        "it": "UPS",
+        "nl": "UPS",
+        "pl": "Zasilacz UPS",
+        "pt-BR": "Nobreak",
+        "ru": "ИБП",
+        "tr": "UPS",
+        "zh-Hans": "UPS"
+      },
+      "about": {
+        "de": "Batterie, Last und Restzeit deiner USV, mit großer Warnung, wenn der Strom ausfällt, von PeaNUT.",
+        "en": "Battery, load and time left of your UPS, with a large warning when the power is out, from PeaNUT.",
+        "es": "Batería, carga y autonomía de tu SAI, con un gran aviso cuando se va la luz, según PeaNUT.",
+        "fr": "Batterie, charge et autonomie de votre onduleur, avec une grande alerte en cas de coupure, depuis PeaNUT.",
+        "it": "Batteria, carico e autonomia del tuo UPS, con un grande avviso quando manca la corrente, da PeaNUT.",
+        "nl": "Accu, belasting en resterende tijd van je UPS, met een grote waarschuwing bij stroomuitval, van PeaNUT.",
+        "pl": "Akumulator, obciążenie i pozostały czas twojego UPS, z dużym ostrzeżeniem przy braku prądu, z PeaNUT.",
+        "pt-BR": "Bateria, carga e tempo restante do seu nobreak, com um aviso grande quando falta energia, pelo PeaNUT.",
+        "ru": "Заряд, нагрузка и запас времени вашего ИБП, по данным PeaNUT. Крупно предупреждает, когда нет электричества.",
+        "tr": "UPS’inizin aküsü, yükü ve kalan süresi; elektrik kesilince büyük uyarıyla, PeaNUT’tan.",
+        "zh-Hans": "通过PeaNUT查看UPS的电量、负载和剩余时间，停电时显示醒目警告。"
+      },
+      "may": {
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "address",
+              "ups",
+              "user",
+              "password"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 5
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "ups-4bbdb2b2.png"
+    },
+    {
+      "id": "us-teams",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/us-teams",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "05a811e4dcfb18fa9577c14addafa4d45ce4e9c1d014c8b784c6209aebfa829a",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "sport",
+      "name": {
+        "de": "US-Sportteams",
+        "en": "US sports teams",
+        "es": "Equipos de EE. UU.",
+        "fr": "Équipes des États-Unis",
+        "it": "Squadre sportive USA",
+        "nl": "Amerikaanse sportteams",
+        "pl": "Drużyny sportowe z USA",
+        "pt-BR": "Times dos EUA",
+        "ru": "Спортивные команды США",
+        "tr": "ABD spor takımları",
+        "zh-Hans": "美国球队"
+      },
+      "about": {
+        "de": "Das nächste und das letzte Spiel eines Teams aus MLB, NBA, NFL oder NHL. Für die NHL kostet der Schlüssel Geld.",
+        "en": "The next and the last game of a team of the MLB, NBA, NFL or NHL. The NHL needs a paid key.",
+        "es": "El próximo y el último partido de un equipo de la MLB, la NBA, la NFL o la NHL. Para la NHL la clave es de pago.",
+        "fr": "Le prochain et le dernier match d’une équipe de MLB, NBA, NFL ou NHL. Pour la NHL, la clé est payante.",
+        "it": "La prossima e l’ultima partita di una squadra di MLB, NBA, NFL o NHL. Per la NHL la chiave è a pagamento.",
+        "nl": "De volgende en de laatste wedstrijd van een team uit de MLB, NBA, NFL of NHL. Voor de NHL kost de sleutel geld.",
+        "pl": "Następny i ostatni mecz drużyny z MLB, NBA, NFL lub NHL. Dla NHL klucz jest płatny.",
+        "pt-BR": "O próximo e o último jogo de um time da MLB, NBA, NFL ou NHL. Para a NHL, a chave é paga.",
+        "ru": "Следующая и последняя игра команды MLB, NBA, NFL или NHL. Для NHL ключ платный.",
+        "tr": "Bir MLB, NBA, NFL veya NHL takımının sıradaki ve son maçı. NHL için anahtar ücretlidir.",
+        "zh-Hans": "MLB、NBA、NFL或NHL球队的下一场和上一场比赛。NHL需要付费密钥。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "api.balldontlie.io",
+            "settings": [
+              "team",
+              "nhl",
+              "api-key"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "us-teams-4f866aae.png"
+    },
+    {
+      "id": "wallpaper",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/wallpaper",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "6725ab33c952649ba24ba8ba4d9fb88bea15767aea5535dabd3d008d3987badd",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "photos",
+      "name": {
+        "de": "Hintergrundbild",
+        "en": "Wallpaper",
+        "es": "Fondo de pantalla",
+        "fr": "Fond d’écran",
+        "it": "Sfondo",
+        "nl": "Achtergrondfoto",
+        "pl": "Tapeta",
+        "pt-BR": "Papel de parede",
+        "ru": "Обои",
+        "tr": "Duvar kâğıdı",
+        "zh-Hans": "壁纸"
+      },
+      "about": {
+        "de": "Jeden Tag ein schönes Foto zu dem Thema, das du wählst: Berge, Blumen, Vögel, Weltraum.",
+        "en": "A beautiful photo each day, by the theme that you choose: mountains, flowers, birds, space.",
+        "es": "Una foto bonita cada día, del tema que elijas: montañas, flores, aves, espacio.",
+        "fr": "Une belle photo chaque jour, sur le thème que vous choisissez : montagnes, fleurs, oiseaux, espace.",
+        "it": "Una bella foto ogni giorno, del tema che scegli: montagne, fiori, uccelli, spazio.",
+        "nl": "Elke dag een mooie foto bij het thema dat je kiest: bergen, bloemen, vogels, ruimte.",
+        "pl": "Co dzień piękne zdjęcie na wybrany temat: góry, kwiaty, ptaki, kosmos.",
+        "pt-BR": "Uma bela foto por dia, no tema que você escolher: montanhas, flores, pássaros, espaço.",
+        "ru": "Каждый день красивая фотография на выбранную тему: горы, цветы, птицы, космос.",
+        "tr": "Her gün seçtiğiniz temada güzel bir fotoğraf: dağlar, çiçekler, kuşlar, uzay.",
+        "zh-Hans": "每天一张你所选主题的美图：山川、花卉、鸟类、太空。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "commons.wikimedia.org",
+            "settings": [
+              "theme",
+              "every"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          },
+          {
+            "whom": "thumb.wikimedia.org",
+            "settings": [
+              "theme",
+              "every"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          },
+          {
+            "whom": "upload.wikimedia.org",
+            "settings": [
+              "theme",
+              "every"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 60
+          }
+        ],
+        "script": true
+      },
+      "picture": "wallpaper-9d89ba8f.png"
+    },
+    {
+      "id": "weather-alerts",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/weather-alerts",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "bcadd7fd130efc53404c8ef8750ac2c2bac2913ee211e492d9fab4a1c3a3d7eb",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "weather",
+      "name": {
+        "de": "Wetterwarnungen",
+        "en": "Weather warnings",
+        "es": "Avisos meteorológicos",
+        "fr": "Vigilance météo",
+        "it": "Allerte meteo",
+        "nl": "Weerwaarschuwingen",
+        "pl": "Ostrzeżenia pogodowe",
+        "pt-BR": "Avisos meteorológicos",
+        "ru": "Погодные предупреждения",
+        "tr": "Meteorolojik uyarılar",
+        "zh-Hans": "天气预警"
+      },
+      "about": {
+        "de": "Amtliche Wetterwarnungen für deinen Ort in den USA und fast ganz Europa. Kann spät kommen oder ausfallen: kein Ersatz für amtliche Alarme.",
+        "en": "Official weather warnings for your town in the USA and most of Europe. It can be late or fail: it is no replacement for official alarms.",
+        "es": "Avisos meteorológicos oficiales para tu ciudad en EE. UU. y casi toda Europa. Pueden llegar tarde o fallar: no sustituyen las alarmas oficiales.",
+        "fr": "Alertes météo officielles pour votre ville aux États-Unis et en Europe. Retard ou panne possibles : elles ne remplacent pas les alarmes officielles.",
+        "it": "Allerte meteo ufficiali per la tua città negli USA e in quasi tutta Europa. Possono tardare o mancare: non sostituiscono gli allarmi ufficiali.",
+        "nl": "Officiële weerwaarschuwingen voor je plaats in de VS en het grootste deel van Europa. Kan te laat komen of uitvallen: geen vervanging van alarmen.",
+        "pl": "Oficjalne ostrzeżenia pogodowe dla twojego miasta w USA i większości Europy. Mogą się spóźnić lub nie dotrzeć: nie zastępują alarmów.",
+        "pt-BR": "Avisos oficiais do tempo para sua cidade nos EUA e em quase toda a Europa. Pode atrasar ou falhar: não substitui os alarmes oficiais.",
+        "ru": "Официальные предупреждения о погоде для вашего города в США и почти всей Европе. Могут опоздать или не прийти: официальное оповещение они не заменяют.",
+        "tr": "ABD ve Avrupa’nın çoğunda şehriniz için resmî hava uyarıları. Gecikebilir veya aksayabilir: resmî alarmların yerini tutmaz.",
+        "zh-Hans": "美国和欧洲大部分地区你所在城市的官方天气预警。可能延迟或失败，不能替代官方警报。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "geocoding-api.open-meteo.com",
+            "settings": [
+              "town",
+              "calm"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          },
+          {
+            "whom": "api.weather.gov",
+            "settings": [
+              "town",
+              "calm"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          },
+          {
+            "whom": "api.brightsky.dev",
+            "settings": [
+              "town",
+              "calm"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          },
+          {
+            "whom": "feeds.meteoalarm.org",
+            "settings": [
+              "town",
+              "calm"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 15
+          }
+        ],
+        "script": true
+      },
+      "picture": "weather-alerts-58799fb2.png"
+    },
+    {
+      "id": "weather-station",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/weather-station",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "e8551f6229a15ae58f1b1fb3233d722aab82091e4f2bf0217638e3b614189d6a",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "weather",
+      "name": {
+        "de": "Meine Wetterstation",
+        "en": "My weather station",
+        "es": "Mi estación meteo",
+        "fr": "Ma station météo",
+        "it": "La mia stazione meteo",
+        "nl": "Mijn weerstation",
+        "pl": "Moja stacja pogodowa",
+        "pt-BR": "Minha estação do tempo",
+        "ru": "Моя метеостанция",
+        "tr": "Hava istasyonum",
+        "zh-Hans": "我的气象站"
+      },
+      "about": {
+        "de": "Temperatur, Wind, Regen und Luftdruck deiner eigenen Wetterstation von Ecowitt, Tempest oder jeder, die an Weather Underground sendet.",
+        "en": "Temperature, wind, rain and pressure of your own weather station from Ecowitt, Tempest or any that sends to Weather Underground.",
+        "es": "Temperatura, viento, lluvia y presión de tu propia estación meteorológica: Ecowitt, Tempest o cualquiera que envíe a Weather Underground.",
+        "fr": "Température, vent, pluie et pression de votre station météo : Ecowitt, Tempest ou toute station qui envoie à Weather Underground.",
+        "it": "Temperatura, vento, pioggia e pressione della tua stazione meteo: Ecowitt, Tempest o qualsiasi altra che invia a Weather Underground.",
+        "nl": "Temperatuur, wind, regen en luchtdruk van je eigen weerstation van Ecowitt, Tempest of elk dat naar Weather Underground stuurt.",
+        "pl": "Temperatura, wiatr, deszcz i ciśnienie z twojej stacji Ecowitt, Tempest lub innej, która wysyła dane do Weather Underground.",
+        "pt-BR": "Temperatura, vento, chuva e pressão da sua própria estação Ecowitt, Tempest ou de qualquer uma que envie ao Weather Underground.",
+        "ru": "Температура, ветер, дождь и давление с вашей метеостанции: Ecowitt, Tempest или любой, что шлёт данные в Weather Underground.",
+        "tr": "Kendi Ecowitt, Tempest veya Weather Underground’a veri gönderen istasyonunuzdan sıcaklık, rüzgâr, yağmur ve basınç.",
+        "zh-Hans": "来自你自己的气象站（Ecowitt、Tempest或任何上传到Weather Underground的设备）的气温、风、降雨和气压。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "swd.weatherflow.com",
+            "settings": [
+              "service",
+              "address",
+              "station",
+              "key",
+              "wind",
+              "pressure"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 30
+          },
+          {
+            "whom": "api.weather.com",
+            "settings": [
+              "service",
+              "address",
+              "station",
+              "key",
+              "wind",
+              "pressure"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 30
+          }
+        ],
+        "home": [
+          {
+            "whom": "{{address}}",
+            "host_from": "address",
+            "settings": [
+              "service",
+              "address",
+              "station",
+              "key",
+              "wind",
+              "pressure"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 30
+          }
+        ],
+        "script": true
+      },
+      "key": "optional",
+      "picture": "weather-station-7c33b215.png"
+    },
+    {
+      "id": "word-of-the-day",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/word-of-the-day",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "b436b5b35e08d4298671212f19881b6c7e93e3bb9419cb4855f340fb822c78ab",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "entertainment",
+      "name": {
+        "de": "Englisches Wort des Tages",
+        "en": "English word of the day",
+        "es": "Palabra en inglés del día",
+        "fr": "Mot anglais du jour",
+        "it": "Parola inglese del giorno",
+        "nl": "Engels woord van de dag",
+        "pl": "Angielskie słowo dnia",
+        "pt-BR": "Palavra inglesa do dia",
+        "ru": "Английское слово дня",
+        "tr": "Günün İngilizce sözcüğü",
+        "zh-Hans": "每日英语单词"
+      },
+      "about": {
+        "de": "Für jeden Tag ein englisches Wort, mit seiner Bedeutung auf Englisch.",
+        "en": "An English word for each day, with its meaning in English.",
+        "es": "Una palabra en inglés para cada día, con su significado en inglés.",
+        "fr": "Un mot anglais pour chaque jour, avec son sens expliqué en anglais.",
+        "it": "Una parola inglese per ogni giorno, con il suo significato in inglese.",
+        "nl": "Voor elke dag een Engels woord, met de betekenis in het Engels.",
+        "pl": "Na każdy dzień angielskie słowo i jego znaczenie po angielsku.",
+        "pt-BR": "Uma palavra em inglês para cada dia, com o significado em inglês.",
+        "ru": "Английское слово на каждый день и его значение по-английски.",
+        "tr": "Her gün bir İngilizce sözcük ve İngilizce açıklaması.",
+        "zh-Hans": "每天一个英语单词，附英文释义。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "en.wiktionary.org",
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 720
+          }
+        ],
+        "script": true
+      },
+      "picture": "word-of-the-day-a8bc5e07.png"
+    },
+    {
+      "id": "world-clock",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/world-clock",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "8bf63e10a8f975a08e3121658b60fc7bb9310622cfc35059d95d30a35284058e",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "travel",
+      "name": {
+        "de": "Weltzeit",
+        "en": "World clock",
+        "es": "Reloj mundial",
+        "fr": "Horloge mondiale",
+        "it": "Ora nel mondo",
+        "nl": "Wereldklok",
+        "pl": "Zegar świata",
+        "pt-BR": "Relógio mundial",
+        "ru": "Мировое время",
+        "tr": "Dünya saati",
+        "zh-Hans": "世界时钟"
+      },
+      "about": {
+        "de": "Wie viele Stunden bis zu sechs Städte vor oder zurück sind, ob die Menschen dort wach sind, und ihr Wetter.",
+        "en": "How many hours ahead or behind up to six cities are, whether people there are awake, and their weather.",
+        "es": "Cuántas horas por delante o por detrás van hasta seis ciudades, si allí están despiertos y qué tiempo hace.",
+        "fr": "Combien d’heures d’avance ou de retard ont jusqu’à six villes, si l’on y est éveillé, et leur météo.",
+        "it": "Di quante ore sono avanti o indietro fino a sei città, se lì sono svegli e che tempo fa.",
+        "nl": "Hoeveel uur tot zes steden voor- of achterlopen, of de mensen daar wakker zijn, en hun weer.",
+        "pl": "O ile godzin do przodu lub do tyłu jest w sześciu miastach, czy ludzie tam nie śpią i jaka jest pogoda.",
+        "pt-BR": "Quantas horas à frente ou atrás estão até seis cidades, se as pessoas lá estão acordadas e o tempo que faz.",
+        "ru": "На сколько часов впереди или позади до шести городов, спят ли там сейчас и какая там погода.",
+        "tr": "En fazla altı şehrin kaç saat ileride veya geride olduğu, oradakilerin uyanık olup olmadığı ve havası.",
+        "zh-Hans": "最多六个城市比你早几小时或晚几小时、那里的人是否醒着，以及当地天气。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "geocoding-api.open-meteo.com",
+            "settings": [
+              "cities"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          },
+          {
+            "whom": "api.open-meteo.com",
+            "settings": [
+              "cities"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          }
+        ],
+        "script": true
+      },
+      "picture": "world-clock-d3e9eaf1.png"
+    },
+    {
+      "id": "xkcd",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/xkcd",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "026d60b51ecdf20c74a0f8c034426a9d227f4d729b10588754395b0ecdafec18",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "entertainment",
+      "name": {
+        "de": "Comic von xkcd",
+        "en": "Comic from xkcd",
+        "es": "Cómic de xkcd",
+        "fr": "BD de xkcd",
+        "it": "Fumetto di xkcd",
+        "nl": "Strip van xkcd",
+        "pl": "Komiks z xkcd",
+        "pt-BR": "Tirinha do xkcd",
+        "ru": "Комикс xkcd",
+        "tr": "xkcd çizgi romanı",
+        "zh-Hans": "xkcd漫画"
+      },
+      "about": {
+        "de": "Ein Webcomic über Romantik, Sarkasmus, Mathe und Sprache: der neueste oder jeden Tag ein älterer.",
+        "en": "A webcomic of romance, sarcasm, math and language: the newest one, or an older one each day.",
+        "es": "Un webcómic de romance, sarcasmo, matemáticas y lenguaje: el más nuevo o uno antiguo cada día.",
+        "fr": "Une BD en ligne sur l’amour, le sarcasme, les maths et le langage : la dernière, ou une ancienne chaque jour.",
+        "it": "Un fumetto online su amore, sarcasmo, matematica e linguaggio: l’ultimo, o uno vecchio ogni giorno.",
+        "nl": "Een webstrip over romantiek, sarcasme, wiskunde en taal: de nieuwste, of elke dag een oudere.",
+        "pl": "Komiks internetowy o romansie, sarkazmie, matematyce i języku: najnowszy albo codziennie jeden ze starszych.",
+        "pt-BR": "Uma webcomic sobre romance, sarcasmo, matemática e linguagem: a mais nova ou uma antiga a cada dia.",
+        "ru": "Веб-комикс о романтике, сарказме, математике и языке: новый выпуск или каждый день один из старых.",
+        "tr": "Aşk, iğneleme, matematik ve dil üzerine bir internet çizgi romanı: en yenisi veya her gün eski bir tanesi.",
+        "zh-Hans": "关于爱情、讽刺、数学和语言的网络漫画：看最新一期，或每天看一期旧作。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "xkcd.com",
+            "settings": [
+              "comic"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          },
+          {
+            "whom": "imgs.xkcd.com",
+            "settings": [
+              "comic"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 360
+          }
+        ],
+        "script": true
+      },
+      "picture": "xkcd-a2e55267.png"
+    },
+    {
+      "id": "youtube",
+      "link": "https://github.com/v-murygin/inkberry-plugins/tree/main/plugins/youtube",
+      "commit": "ae5bfaf157af2a6e20aa7485309f96adbbf8cde1",
+      "sha256": "64c7f5ea98003632eb0e4f682aac65a187ee79bf515ca4ce5f4771e80af05da8",
+      "version": "1.0.0",
+      "inkberry": "0.2.0",
+      "author": "Inkberry contributors",
+      "licence": "MIT",
+      "category": "work",
+      "name": {
+        "de": "YouTube-Kanal",
+        "en": "YouTube channel",
+        "es": "Canal de YouTube",
+        "fr": "Chaîne YouTube",
+        "it": "Canale YouTube",
+        "nl": "YouTube-kanaal",
+        "pl": "Kanał YouTube",
+        "pt-BR": "Canal do YouTube",
+        "ru": "Канал на YouTube",
+        "tr": "YouTube kanalı",
+        "zh-Hans": "YouTube频道"
+      },
+      "about": {
+        "de": "Abonnenten, Aufrufe und das neueste Video eines YouTube-Kanals. Braucht einen kostenlosen Schlüssel von Google.",
+        "en": "Subscribers, views and the newest video of a YouTube channel. Needs a free key from Google.",
+        "es": "Suscriptores, visualizaciones y el vídeo más nuevo de un canal de YouTube. Necesita una clave gratuita de Google.",
+        "fr": "Abonnés, vues et dernière vidéo d’une chaîne YouTube. Il faut une clé gratuite de Google.",
+        "it": "Iscritti, visualizzazioni e ultimo video di un canale YouTube. Serve una chiave gratuita di Google.",
+        "nl": "Abonnees, weergaven en de nieuwste video van een YouTube-kanaal. Vraagt een gratis sleutel van Google.",
+        "pl": "Subskrybenci, wyświetlenia i najnowszy film z kanału YouTube. Potrzebny darmowy klucz od Google.",
+        "pt-BR": "Inscritos, visualizações e o vídeo mais novo de um canal do YouTube. Precisa de uma chave grátis do Google.",
+        "ru": "Подписчики, просмотры и новое видео канала на YouTube. Нужен бесплатный ключ от Google.",
+        "tr": "Bir YouTube kanalının abone ve görüntülenme sayısı ile en yeni videosu. Google’dan ücretsiz bir anahtar gerekir.",
+        "zh-Hans": "YouTube频道的订阅数、观看次数和最新视频。需要Google的免费密钥。"
+      },
+      "may": {
+        "sites": [
+          {
+            "whom": "www.googleapis.com",
+            "settings": [
+              "key",
+              "channel"
+            ],
+            "language": true,
+            "units": true,
+            "by_script": true,
+            "every_minutes": 180
+          }
+        ],
+        "script": true
+      },
+      "key": "needed",
+      "picture": "youtube-72913f5d.png"
+    }
+  ],
+  "withdrawn": []
+}
