@@ -1,0 +1,23 @@
+{
+  "name": "Моя метеостанция",
+  "about": "Температура, ветер, дождь и давление с вашей метеостанции: Ecowitt, Tempest или любой, что шлёт данные в Weather Underground.",
+  "another": "Другая станция",
+  "refresh": "Обновить",
+  "feels": "Ощущается как {{degrees}}",
+  "gusts": "порывы {{speed}}",
+  "silent": "Нет новых данных с {{time}}, {{day}}",
+  "source": "Данные: Weather Underground",
+  "value": { "wind": "Ветер", "rain": "Дождь за день", "raining": "Идёт дождь", "pressure": "Давление", "humidity": "Влажность" },
+  "unit": { "mm": "мм", "in": "″", "hpa": "гПа", "mmhg": "мм рт. ст.", "inhg": "″" },
+  "service": { "ecowitt": "Ecowitt, дома", "tempest": "Tempest", "underground": "Weather Underground" },
+  "wind": { "units": "Как у панели", "kmh": "км/ч", "mph": "ми/ч", "ms": "м/с" },
+  "pressure": { "units": "Как у панели", "hpa": "гПа", "mmhg": "мм рт. ст.", "inhg": "дюймы рт. ст." },
+  "label": {
+    "service": "Откуда данные",
+    "address": "Адрес, только для Ecowitt, например http://192.168.1.30",
+    "station": "Станция, не для Ecowitt: её номер или ID",
+    "key": "Ключ, не для Ecowitt: токен или API key",
+    "wind": "Единица ветра",
+    "pressure": "Единица давления"
+  }
+}

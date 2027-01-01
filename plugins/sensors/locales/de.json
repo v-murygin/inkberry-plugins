@@ -1,0 +1,24 @@
+{
+  "name": "Raumluft",
+  "about": "Temperatur, Feuchte und CO2 von deinen Sensoren mit Shelly, ESPHome oder Tasmota, und wann du lüften solltest.",
+  "another": "Weitere Räume",
+  "refresh": "Neu laden",
+  "open": "Fenster öffnen",
+  "humidity": "Feuchte",
+  "co2": "CO2",
+  "pm25": "Feinstaub",
+  "silent": "keine Antwort",
+  "kind": { "shelly": "Shelly", "esphome": "ESPHome", "tasmota": "Tasmota" },
+  "label": {
+    "kind": "Welche Geräte es sind",
+    "address-1": "Adresse, etwa http://192.168.1.40",
+    "name-1": "Sein Raum",
+    "address-2": "Adresse eines zweiten Geräts",
+    "name-2": "Sein Raum",
+    "address-3": "Adresse eines dritten Geräts",
+    "name-3": "Sein Raum",
+    "sensors": "Nur für ESPHome: Namen der Sensoren, mit Komma",
+    "user": "Benutzername, falls die Geräte ein Passwort haben",
+    "password": "Passwort, falls die Geräte eines haben"
+  }
+}

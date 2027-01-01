@@ -1,0 +1,20 @@
+{
+  "name": "Schoollunch",
+  "about": "Wat er vandaag en morgen als lunch op school is. Vindt het menu van veel scholen in de VS, of toont je eigen week.",
+  "another": "Nog een school",
+  "refresh": "Vernieuwen",
+  "today": "Vandaag",
+  "tomorrow": "Morgen",
+  "with": "met",
+  "label": {
+    "from": "Waar het menu vandaan komt",
+    "page": "Adres van de menupagina, zoals https://….nutrislice.com/menu/… of https://menus.healthepro.com/…",
+    "mon": "Eigen menu: maandag, zoals Pasta, salade",
+    "tue": "Dinsdag",
+    "wed": "Woensdag",
+    "thu": "Donderdag",
+    "fri": "Vrijdag",
+    "sat": "Zaterdag"
+  },
+  "from": { "page": "De menupagina van de school", "own": "Wat ik per weekdag opschrijf" }
+}

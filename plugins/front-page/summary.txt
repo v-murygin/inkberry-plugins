@@ -1,0 +1,4 @@
+{%- if data.page -%}
+{{ data.page.date|date("long") if settings.paper != "past" else data.page.date|date("long_year") }}
+{{ t("paper." ~ settings.paper) }}
+{%- endif -%}

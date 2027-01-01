@@ -1,0 +1,21 @@
+{
+  "name": "Proxmox",
+  "about": "Combien de machines tournent sur votre Proxmox VE, lesquelles sont arrêtées, et l’occupation de la mémoire et du stockage. Il faut un jeton d’API.",
+  "another": "Autre Proxmox",
+  "refresh": "Actualiser",
+  "nodes_one": "{{count}} nœud",
+  "nodes_many": "{{count}} de nœuds",
+  "nodes_other": "{{count}} nœuds",
+  "running_one": "sur {{count}} machine en marche",
+  "running_many": "sur {{count}} de machines en marche",
+  "running_other": "sur {{count}} machines en marche",
+  "offline": "{{name}} hors ligne",
+  "stopped": "À l’arrêt : {{names}}",
+  "memory": "Mémoire",
+  "storage": "Stockage",
+  "label": {
+    "address": "Adresse de Proxmox VE : commence par https:// et finit par :8006, par exemple https://192.168.1.20:8006",
+    "token": "Identifiant du jeton, par exemple inkberry@pve!panel",
+    "secret": "Secret du jeton"
+  }
+}

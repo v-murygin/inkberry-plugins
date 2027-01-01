@@ -1,0 +1,39 @@
+{
+  "name": "Vluchtenbord",
+  "about": "Vertrek of aankomst: tijd, stad, gate, wat vertraagd of geannuleerd is. Noorwegen zonder sleutel, elders met een eigen gratis sleutel.",
+  "another": "Nog een luchthaven",
+  "label": {
+    "airport": "Code van de luchthaven, zoals OSL of FRA",
+    "direction": "Wat het toont",
+    "service": "Dienst",
+    "key": "Sleutel van AeroDataBox (RapidAPI) of FlightAware"
+  },
+  "direction": {
+    "departures": "Vertrek",
+    "arrivals": "Aankomst"
+  },
+  "service": {
+    "avinor": "Avinor: Noorwegen, gratis, zonder sleutel",
+    "aerodatabox": "AeroDataBox: wereldwijd, gratis sleutel, elke 4 uur",
+    "aerodatabox-pro": "AeroDataBox met abonnement Pro: elke 20 minuten",
+    "flightaware": "FlightAware: wereldwijd, elke 45 minuten"
+  },
+  "title": {
+    "departures": "Vertrek {{name}}",
+    "arrivals": "Aankomst {{name}}"
+  },
+  "source": {
+    "avinor": "Flydata fra Avinor",
+    "aerodatabox": "AeroDataBox",
+    "aerodatabox-pro": "AeroDataBox",
+    "flightaware": "FlightAware"
+  },
+  "gate": "Gate {{name}}",
+  "belt": "Band {{name}}",
+  "late": "vertraagd",
+  "early": "eerder",
+  "now": "nu {{time}}",
+  "cancelled": "Geannuleerd",
+  "later": "Later",
+  "earlier": "Eerder"
+}

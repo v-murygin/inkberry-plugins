@@ -1,0 +1,28 @@
+{
+  "name": "太阳能发电",
+  "about": "太阳能板当前和今天的发电量、电池和电网情况，数据来自家中的Fronius或SolarEdge。",
+  "another": "另一个屋顶",
+  "now": "当前发电",
+  "made": "今日发电",
+  "charge": "电池电量",
+  "today": "今日发电",
+  "own": "自给率",
+  "home": "家中用电",
+  "battery": "电池",
+  "charging": "充电中",
+  "giving": "放电中",
+  "rest": "静置",
+  "full": "已充满",
+  "to_grid": "馈入电网",
+  "from_grid": "电网取电",
+  "kw": "kW",
+  "kwh": "kWh",
+  "refresh": "刷新",
+  "maker": { "fronius": "Fronius，在家中直接读取", "solaredge": "SolarEdge，通过其网站" },
+  "label": {
+    "maker": "你的逆变器",
+    "address": "Fronius：逆变器地址，例如http://192.168.1.30",
+    "key": "SolarEdge：API密钥",
+    "site": "SolarEdge：站点编号（如有多个）"
+  }
+}

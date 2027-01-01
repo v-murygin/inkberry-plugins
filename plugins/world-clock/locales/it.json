@@ -1,0 +1,17 @@
+{
+  "name": "Ora nel mondo",
+  "about": "Di quante ore sono avanti o indietro fino a sei città, se lì sono svegli e che tempo fa.",
+  "another": "Altre città",
+  "refresh": "Aggiorna",
+  "here": "La nostra giornata",
+  "same": "uguale",
+  "unknown": "non trovata",
+  "night": "Notte",
+  "morning": "Mattina",
+  "day": "Giorno",
+  "evening": "Sera",
+  "hours": "{{n}} h",
+  "label": {
+    "cities": "Città, fino a 6 con virgole, per esempio Tokyo, Portland (Oregon)"
+  }
+}

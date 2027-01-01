@@ -1,0 +1,52 @@
+id = "media-server"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "entertainment"
+looks = ["calendar", "colour", "board"]
+update = "15m"
+
+[[settings]]
+key = "server"
+type = "choice"
+options = ["jellyfin", "plex", "navidrome"]
+default = "jellyfin"
+label = "t:label.server"
+
+[[settings]]
+key = "address"
+type = "address"
+label = "t:label.address"
+
+[[settings]]
+key = "key"
+type = "secret"
+label = "t:label.key"
+
+[[settings]]
+key = "user"
+type = "text"
+default = ""
+label = "t:label.user"
+
+[[settings]]
+key = "playing"
+type = "bool"
+default = true
+label = "t:label.playing"
+
+[[sources]]
+name = "media"
+load = "load.js"
+every = "15m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

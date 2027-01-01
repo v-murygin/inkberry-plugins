@@ -1,0 +1,33 @@
+{
+  "name": "Imieniny",
+  "about": "Kto dziś i jutro obchodzi imieniny, w jednym z 19 krajów.",
+  "another": "Imieniny gdzie indziej",
+  "refresh": "Odśwież",
+  "label": {
+    "country": "Kraj"
+  },
+  "country": {
+    "panel": "Jak w panelu",
+    "at": "Austria",
+    "bg": "Bułgaria",
+    "hr": "Chorwacja",
+    "cz": "Czechy",
+    "dk": "Dania",
+    "ee": "Estonia",
+    "fi": "Finlandia",
+    "fr": "Francja",
+    "de": "Niemcy",
+    "gr": "Grecja",
+    "hu": "Węgry",
+    "it": "Włochy",
+    "lv": "Łotwa",
+    "lt": "Litwa",
+    "pl": "Polska",
+    "sk": "Słowacja",
+    "es": "Hiszpania",
+    "se": "Szwecja",
+    "us": "Stany Zjednoczone"
+  },
+  "tomorrow": "Jutro",
+  "none": "Dziś nie ma imienin"
+}

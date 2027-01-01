@@ -1,0 +1,39 @@
+id = "youtube"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "work"
+looks = ["calendar", "colour", "board"]
+update = "3h"
+sites = ["www.googleapis.com"]
+
+[credit]
+name = "YouTube"
+url = "https://www.youtube.com/"
+
+[[settings]]
+key = "key"
+label = "t:label.key"
+type = "secret"
+
+[[settings]]
+key = "channel"
+label = "t:label.channel"
+type = "text"
+default = "@YouTube"
+
+[[sources]]
+name = "channel"
+load = "load.js"
+every = "3h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

@@ -1,0 +1,27 @@
+{
+  "name": "河流水位",
+  "about": "德国、英格兰或美国某水文站的河流水位，附一周变化曲线。",
+  "another": "另一个水文站",
+  "refresh": "刷新",
+  "rising": "上涨",
+  "falling": "下降",
+  "steady": "平稳",
+  "day": "24小时内",
+  "highest": "7天最高",
+  "lowest": "7天最低",
+  "mark": {
+    "flood": "洪水位",
+    "usual": "常水位上限",
+    "mean_high": "平均高潮位"
+  },
+  "unit": { "cm": "cm", "m": "m", "ft": "ft" },
+  "label": {
+    "country": "国家",
+    "gauge": "水文站：名称，美国填编号"
+  },
+  "country": {
+    "de": "德国航道",
+    "england": "英格兰",
+    "us": "美国"
+  }
+}

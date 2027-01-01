@@ -1,0 +1,56 @@
+{
+  "name": "Tennis",
+  "about": "De partijen van vandaag en uitslagen van grote toernooien, met je eigen spelers gemarkeerd. Vraagt een gratis sleutel van Live Tennis API.",
+  "another": "Nog een keer tennis",
+  "label": {
+    "key": "Sleutel van Live Tennis API",
+    "plan": "Abonnement van de sleutel",
+    "tour": "Wie speelt",
+    "level": "Toernooien",
+    "player-1": "Je speler, zoals Swiatek",
+    "player-2": "Een tweede speler"
+  },
+  "plan": {
+    "free": "Gratis: standen elke 20 minuten",
+    "basic": "Basic: elke 10 minuten"
+  },
+  "tour": {
+    "both": "Vrouwen en mannen",
+    "men": "Mannen",
+    "women": "Vrouwen"
+  },
+  "level": {
+    "slams": "Alleen grand slams",
+    "large": "Grand slams, 1000, finals en cups",
+    "all": "Alles van ATP en WTA"
+  },
+  "round": {
+    "F": "Finale",
+    "SF": "Halve finale",
+    "QF": "Kwartfinale",
+    "R16": "Achtste finale",
+    "R32": "Laatste 32",
+    "R64": "Laatste 64",
+    "R128": "Laatste 128",
+    "RR": "Groepsfase",
+    "BR": "Om de derde plaats",
+    "ER": "Vroege ronde",
+    "Q": "Kwalificatie",
+    "Q1": "Kwalificatie",
+    "Q2": "Kwalificatie",
+    "Q3": "Kwalificatie",
+    "Q4": "Kwalificatie"
+  },
+  "now": "Nu bezig",
+  "live": "Live",
+  "ended": {
+    "completed": "Uitslag",
+    "retired": "Opgegeven",
+    "walkover": "Niet gespeeld",
+    "default": "Gediskwalificeerd",
+    "abandoned": "Gestaakt",
+    "unresolved": "Geen uitslag"
+  },
+  "more": "Meer partijen",
+  "back": "Terug"
+}

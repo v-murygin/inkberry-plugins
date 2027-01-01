@@ -1,0 +1,10 @@
+{%- set its = data.printer -%}
+{%- if its -%}
+{%- if its.state in ["printing", "paused"] -%}
+{{ its.percent }}%{% if its.state == "paused" %}, {{ t("paused") }}{% elif its.ready %}, {{ t("ready", time=its.ready|time) if its.ready|date("iso") == now|date("iso") else t("ready_day", day=its.ready|date("weekday"), time=its.ready|time) }}{% endif %}
+{{ its.name }}
+{%- else -%}
+{{ t("state." ~ its.state) }}
+{{ t("say." ~ its.state) }}
+{%- endif -%}
+{%- endif -%}

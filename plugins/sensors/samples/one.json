@@ -1,0 +1,27 @@
+{
+  "now": "2026-12-30T07:10:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "kind": "tasmota",
+    "address-1": "http://192.168.1.40",
+    "name-1": "Bedroom",
+    "address-2": "",
+    "name-2": "",
+    "address-3": "",
+    "name-3": "",
+    "sensors": "Temperature, Humidity, CO2",
+    "user": "admin"
+  },
+  "data": {
+    "air": {
+      "rooms": [
+        {"name": "Living room", "temperature": 21.4, "humidity": 46.2, "co2": 712, "pm25": 6.3}
+      ]
+    }
+  },
+  "words": {
+    "ru": {
+      "Living room": "Гостиная"
+    }
+  }
+}

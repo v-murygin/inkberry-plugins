@@ -1,0 +1,27 @@
+{
+  "name": "Lesrooster",
+  "about": "De lessen van vandaag, en na de laatste die van de volgende schooldag.",
+  "another": "Nog een lesrooster",
+  "label": {
+    "title": "Van wie, zoals: Anna, 5b",
+    "times": "Wanneer de lessen beginnen: 8:00, 8:50, 9:55, of 8:00-8:45, 8:50-9:35",
+    "monday": "Maandag, met komma’s: Wiskunde (204), Engels, Gym",
+    "tuesday": "Dinsdag",
+    "wednesday": "Woensdag",
+    "thursday": "Donderdag",
+    "friday": "Vrijdag",
+    "saturday": "Zaterdag",
+    "sunday": "Zondag",
+    "week-a": "Als weken A en B wisselen: een dag in een week A"
+  },
+  "today": "Vandaag",
+  "tomorrow": "Morgen",
+  "until": "tot {{time}}",
+  "week": {
+    "a": "Week A",
+    "b": "Week B"
+  },
+  "lessons_one": "{{count}} les",
+  "lessons_other": "{{count}} lessen",
+  "choose": "Vul de lessen in op de pagina van deze plug-in, met komma’s: Wiskunde (204), Engels, Gym"
+}

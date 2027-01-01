@@ -1,0 +1,17 @@
+{
+  "now": "2027-06-18T11:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "maker": "solaredge",
+    "site": ""
+  },
+  "data": {
+    "solar": {
+      "power": 5120,
+      "today": 21480,
+      "home": null,
+      "grid": null,
+      "battery": null
+    }
+  }
+}

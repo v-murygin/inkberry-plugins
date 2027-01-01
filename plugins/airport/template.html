@@ -1,0 +1,54 @@
+{#- What has left or landed since the last answer is passed over. The large one is the next that goes. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set arrivals = settings.direction == "arrivals" -%}
+{%- set coming = data[settings.service]|default([], true)|rejectattr("gone")|selectattr("time", "ge", now)|list -%}
+{%- set top = coming|rejectattr("cancelled")|first -%}
+{%- macro place(its) %}{{ data.places[its.to] or its.to if data.places else its.to }}{% endmacro -%}
+{%- macro door(its) %}{{ t("belt" if arrivals else "gate", name=its.door) }}{% endmacro -%}
+{%- if coming -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header i { font-style: normal; font-size: 1.8rem; }
+.first { flex: none; display: flex; align-items: center; gap: 2.4rem; padding: 1.2rem 2.4rem; {% if is_portrait %}flex-direction: column; align-items: stretch; gap: 0.6rem; {% endif %}{% if theme == "colour" %}background: var(--field); color: #fff; {% endif %}}
+.first .number { flex: none; padding: 0; margin: 0; font-size: {{ "15rem" if is_portrait else "11.5rem" }}; line-height: 1; {% if theme == "colour" %}color: #fff; {% endif %}}
+.first div { min-width: 0; }
+.first b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 2 if is_portrait and not is_square else 1 }}; overflow: hidden; font-size: 4.4rem; line-height: 1.25; overflow-wrap: anywhere; }
+.first p { margin: 0; font-size: 2.6rem; line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sheet .row { flex: 1; max-height: 7rem; gap: 1.6rem; }
+.row .flight { flex: none; width: 11.5rem; overflow: hidden; }
+.row .place { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row em { flex: none; font-weight: 700; }
+.row .out { background: var(--mark); color: var(--on-mark); padding: 0.1rem 0.9rem; }
+.row .door { flex: none; font-weight: 400; }
+</style>
+</head>
+<body>
+<header class="header"><b>{{ t("title." ~ settings.direction, name=settings.airport|trim|upper|replace("İ", "I")) }}</b><i>{{ t("source." ~ settings.service) }}</i></header>
+{%- if top %}
+<section class="first">
+  <div class="number">{{ top.time|time }}</div>
+  <div><b>{{ place(top) }}</b>
+    <p>{{ top.number }}{% if top.door %} · {{ door(top) }}{% endif %}{% if top.time != top.planned %} · {{ t("late" if top.time > top.planned else "early") }}{% endif %}</p></div>
+</section>
+{%- endif %}
+<section class="sheet">
+  {%- for its in paged(coming|reject("eq", top)|list, 3 if is_square else 7 if is_portrait else 4).rows %}
+  <div class="row"><b>{{ its.planned|time }}</b>
+    {%- if not is_portrait %}<span class="flight">{{ its.number }}</span>{% endif -%}
+    <span class="place">{{ place(its) }}</span>
+    {%- if its.cancelled %}<em class="out">{{ t("cancelled") }}</em>
+    {%- else -%}
+      {%- if its.door and not (is_portrait and its.time != its.planned) %}<span class="door">{{ its.door if is_portrait and not arrivals else door(its) }}</span>{% endif -%}
+      {%- if its.time != its.planned %}<em>{{ t("now", time=its.time|time) }}</em>{% endif -%}
+    {%- endif -%}
+  </div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

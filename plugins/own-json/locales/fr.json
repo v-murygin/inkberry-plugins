@@ -1,0 +1,21 @@
+{
+  "name": "Vos propres valeurs",
+  "about": "Jusqu’à six valeurs tirées d’un JSON à vous, par exemple de Node-RED, d’un capteur ou d’un script.",
+  "another": "Autres valeurs",
+  "missing": "introuvable",
+  "found": "premières valeurs",
+  "yes": "oui",
+  "no": "non",
+  "refresh": "Actualiser",
+  "label": {
+    "address": "Adresse du JSON avec http:// ou https://, par exemple http://192.168.1.10:1880/panel",
+    "line1": "Grande valeur : nom = chemin unité, par exemple Puissance = solar.power W",
+    "line2": "Deuxième ligne, par exemple Cuisine = rooms.0.temperature °C",
+    "line3": "Troisième ligne",
+    "line4": "Quatrième ligne",
+    "line5": "Cinquième ligne",
+    "line6": "Sixième ligne",
+    "key": "Clé, s’il en faut une, entière : Bearer abc123",
+    "header": "En-tête pour la clé"
+  }
+}

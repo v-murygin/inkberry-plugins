@@ -1,0 +1,16 @@
+{
+  "name": "Hacker News",
+  "about": "Ce que lisent et discutent les programmeurs : les meilleurs articles de Hacker News ou de Lobsters.",
+  "another": "D’autres articles",
+  "next": "Suite",
+  "refresh": "Actualiser",
+  "points_one": "{{count}} point",
+  "points_many": "{{count}} de points",
+  "points_other": "{{count}} points",
+  "label": { "list": "Articles" },
+  "list": {
+    "best": "Hacker News, le meilleur des derniers jours",
+    "top": "Hacker News, page d’accueil",
+    "lobsters": "Lobsters, page d’accueil"
+  }
+}

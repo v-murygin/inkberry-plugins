@@ -1,0 +1,89 @@
+{#- While it prints: the share, the time when it is ready and a bar. Otherwise one word and what was printed last. -#}
+{%- set its = data.printer -%}
+{%- macro span(minutes) -%}
+{{ t("hours", h=minutes // 60, m=minutes % 60) if minutes >= 60 else t("minutes", m=minutes) }}
+{%- endmacro -%}
+{%- macro heat(name, heater) -%}
+{%- if heater %}<div>{{ name }}<b>{{ heater.now }}°{% if heater.target > heater.now + 4 %} → {{ heater.target }}°{% endif %}</b></div>{% endif -%}
+{%- endmacro -%}
+{%- if its -%}
+{%- set is_busy = its.state in ["printing", "paused"] -%}
+{#- As wide as high, such as 200x200: room for the main fact and little else. -#}
+{%- set is_square = panel.height >= panel.width and panel.height < panel.width * 1.3 -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+{% if theme == "colour" and its.state not in ["halted", "error", "paused"] %}{% if panel.color %}html { --field: #00f; --mark: #00f; }{% endif %}{% endif %}
+.top { flex: none; display: flex; align-items: flex-end; column-gap: 4rem; margin: 2.4rem var(--side); }
+.top .number { flex: none; margin: 0; }
+.words { --side: 0; flex: 1; min-width: 0; }
+.words .headline { margin: 0; font-size: {{ "7rem" if theme == "board" else "5rem" }}; white-space: nowrap; text-fit: shrink; }
+.facts { font-size: {{ "3rem" if theme == "board" else "2.2rem" }}; }
+.facts b { font-size: {{ "4.4rem" if theme == "board" else "3.4rem" }}; }
+.top + .sheet { margin-top: 0; }
+.bar { flex: 1; min-height: 0; max-height: 9rem; box-sizing: border-box; margin: {{ "2.4rem" if theme == "colour" else "0" }} var(--side) 2.4rem; border: .3rem solid var(--ink); }
+.bar i { display: block; height: 100%; background: var(--mark); }
+.row { height: auto; min-height: 6.4rem; font-size: {{ "4.2rem" if theme == "board" else "3.2rem" }}; }
+.row span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 2 if is_busy else 1 }}; white-space: normal; overflow-wrap: anywhere; line-height: 1.2; padding: 1rem 0; }
+/* One word for a printer that does not print; without rows below it stands in the middle. */
+.state { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; row-gap: 1rem; }
+.state .number { margin-top: 0; font-size: {{ "15rem" if theme == "board" else "12rem" }}; line-height: 1.1; text-fit: shrink; }
+.state .headline { margin-top: 0; }
+.state + .sheet { flex: none; margin-top: 0; }
+@media (max-aspect-ratio: 1/1) {
+  .top { display: block; }
+  .words { margin-top: 3.4rem; }
+  .facts { margin-top: 2.4rem; }
+  .bar { max-height: 22rem; }
+  .row { min-height: 9rem; font-size: {{ "5rem" if theme == "board" else "3.6rem" }}; }
+  .row span { -webkit-line-clamp: 4; }
+}
+{% if is_square %}
+.words { margin-top: 2.4rem; }
+.state .number { font-size: 10rem; }
+.state .headline { font-size: 3.6rem; }
+.row { min-height: 6.4rem; }
+.row span { -webkit-line-clamp: {{ 2 if its.hot and not is_busy else 1 }}; }
+{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ title }}</b><span>
+  {%- if is_busy and its.layer and its.layers %}{{ t("layer", n=its.layer, all=its.layers) }}{% endif -%}
+</span></header>
+{%- if is_busy %}
+<section class="top">
+  <div class="number">{{ its.percent }}%</div>
+  <div class="words">
+    <div class="headline">
+      {%- if its.state == "paused" %}{{ t("paused") }}
+      {%- elif its.ready %}{{ t("ready", time=its.ready|time) if its.ready|date("iso") == now|date("iso") else t("ready_day", day=its.ready|date("weekday"), time=its.ready|time) }}
+      {%- else %}{{ t("printing") }}{% endif -%}
+    </div>
+    {%- if not is_square %}
+    <div class="facts">{{ heat(t("nozzle"), its.nozzle) }}{{ heat(t("bed"), its.bed) }}</div>
+    {%- endif %}
+  </div>
+</section>
+<section class="sheet">
+  <div class="bar"><i style="width: {{ its.percent }}%"></i></div>
+  <div class="row{{ " on" if its.state == "paused" }}"><span>{{ its.name }}</span></div>
+</section>
+{%- else %}
+<section class="state">
+  <div class="number">{{ t("state." ~ its.state) }}</div>
+  <div class="headline">{{ t("say." ~ its.state) }}</div>
+</section>
+{%- if its.message or its.name or its.hot %}
+<section class="sheet">
+  {%- if its.message %}<div class="row"><span>{{ its.message }}</span></div>{% endif %}
+  {%- if its.name and not (is_square and its.hot) %}<div class="row"><span>{{ its.name }}</span>{% if its.minutes %}<em>{{ span(its.minutes) }}</em>{% endif %}</div>{% endif %}
+  {%- if its.hot %}<div class="row on"><span>{{ t("hot") }}</span></div>{% endif %}
+</section>
+{%- endif %}
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

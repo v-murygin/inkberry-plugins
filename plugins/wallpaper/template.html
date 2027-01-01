@@ -1,0 +1,18 @@
+{#- The photo fills the panel. Its licence wants the author to be named, so a narrow line stands below it. -#}
+{%- set photo = data[settings.every] -%}
+{%- if photo and photo.picture -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+img { flex: 1; min-height: 0; width: 100%; object-fit: cover; }
+.by { flex: none; padding: .5rem 1.6rem; font-size: {{ 2.1 if theme == "board" else 1.7 }}rem; line-height: 1.3; white-space: nowrap; text-align: right; text-fit: shrink; }
+</style>
+</head>
+<body>
+<img src="{{ photo.picture }}">
+<div class="by">{{ [photo.author, photo.licence, "Wikimedia Commons"]|select|join(" · ") }}</div>
+</body>
+</html>
+{%- endif -%}

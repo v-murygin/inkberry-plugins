@@ -1,0 +1,60 @@
+{
+  "now": "2027-08-18T07:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "country": "us"
+  },
+  "data": {
+    "names": {
+      "country": "us",
+      "days": [
+        {
+          "date": "2027-08-18",
+          "names": [
+            "Aileen",
+            "Eileen",
+            "Elaina",
+            "Elaine",
+            "Eleanor",
+            "Elena",
+            "Eliana",
+            "Ella",
+            "Elle",
+            "Ellen",
+            "Ellie",
+            "Helen",
+            "Helena",
+            "Iliana",
+            "Lena",
+            "Leonora",
+            "Nell",
+            "Nellie",
+            "Nelly"
+          ]
+        },
+        {
+          "date": "2027-08-19",
+          "names": [
+            "Hans",
+            "Giovanna",
+            "Giovanni",
+            "Ian",
+            "Ivan",
+            "Jan",
+            "Jana",
+            "Jean",
+            "Jeanette",
+            "Jeannette",
+            "Johan",
+            "John",
+            "Johnnie",
+            "Johnny",
+            "Juan",
+            "Juana",
+            "Juanita"
+          ]
+        }
+      ]
+    }
+  }
+}

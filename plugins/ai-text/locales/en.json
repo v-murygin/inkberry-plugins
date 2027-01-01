@@ -1,0 +1,37 @@
+{
+  "name": "AI text",
+  "about": "A question for the family, a thought, a poem or what you ask for, written anew each day by an AI service. Needs a key, or a model at home.",
+  "another": "Another AI text",
+  "next": "New text",
+  "by": "written by AI",
+  "title": {
+    "question": "Question for today",
+    "thought": "Thought for today",
+    "poem": "Poem",
+    "joke": "Joke",
+    "fact": "Did you know?",
+    "own": "For today"
+  },
+  "what": {
+    "question": "A question for the family",
+    "thought": "A thought for the day",
+    "poem": "A poem",
+    "joke": "A joke",
+    "fact": "A fact",
+    "own": "What I ask for below"
+  },
+  "service": {
+    "gemini": "Google Gemini, also free",
+    "openai": "OpenAI",
+    "anthropic": "Anthropic",
+    "other": "Another one, or Ollama at home"
+  },
+  "label": {
+    "what": "What to write",
+    "words": "Your own request, if chosen above",
+    "service": "Who writes",
+    "key": "API key. Ollama at home needs none",
+    "model": "Model. Needed only for another service",
+    "address": "Address, only for another service"
+  }
+}

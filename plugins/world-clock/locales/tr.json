@@ -1,0 +1,17 @@
+{
+  "name": "Dünya saati",
+  "about": "En fazla altı şehrin kaç saat ileride veya geride olduğu, oradakilerin uyanık olup olmadığı ve havası.",
+  "another": "Başka şehirler",
+  "refresh": "Yenile",
+  "here": "Bizim gün",
+  "same": "aynı",
+  "unknown": "bulunamadı",
+  "night": "Gece",
+  "morning": "Sabah",
+  "day": "Gündüz",
+  "evening": "Akşam",
+  "hours": "{{n}} sa",
+  "label": {
+    "cities": "Virgülle en fazla 6 şehir, örneğin Tokyo, Portland (Oregon)"
+  }
+}

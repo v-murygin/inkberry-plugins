@@ -1,0 +1,36 @@
+{
+  "name": "3D-printer",
+  "about": "Hoe ver je 3D-printer met Klipper is en wanneer de print klaar is, van Moonraker.",
+  "another": "Nog een 3D-printer",
+  "refresh": "Vernieuwen",
+  "layer": "Laag {{n}} van {{all}}",
+  "ready": "Klaar om {{time}}",
+  "ready_day": "Klaar {{day}} {{time}}",
+  "printing": "Print",
+  "paused": "Gepauzeerd",
+  "nozzle": "Nozzle",
+  "bed": "Bed",
+  "hours": "{{h}} u {{m}} min",
+  "minutes": "{{m}} min",
+  "hot": "Nozzle of bed is nog heet",
+  "state": {
+    "standby": "Inactief",
+    "complete": "Klaar",
+    "cancelled": "Afgebroken",
+    "error": "Mislukt",
+    "halted": "Gestopt",
+    "off": "Uit"
+  },
+  "say": {
+    "standby": "Er wordt niets geprint",
+    "complete": "De laatste print is klaar",
+    "cancelled": "De laatste print is met de hand gestopt",
+    "error": "De laatste print eindigde met een fout",
+    "halted": "Klipper draait niet",
+    "off": "De printer antwoordt niet"
+  },
+  "label": {
+    "address": "Adres van Mainsail, Fluidd of Moonraker, zoals http://192.168.1.20",
+    "key": "API-sleutel, alleen als Moonraker die vraagt"
+  }
+}

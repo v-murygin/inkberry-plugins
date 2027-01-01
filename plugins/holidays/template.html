@@ -1,0 +1,105 @@
+{#- The next public holiday and the next school holidays with the days until then, and below them what follows. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_low = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set found = data.holidays -%}
+{%- if found -%}
+{%- set days_off = found.public|selectattr("end", "ge", day(0))|list -%}
+{%- set school = found.school|selectattr("end", "ge", day(0))|list if settings.school else [] -%}
+{%- set both = days_off and school -%}
+{%- set later = (days_off[1:] + school[1:])|sort(attribute="start") -%}
+{%- macro until(one, now) -%}
+  {%- set left = one.start|days_until -%}
+  {{ now if left <= 0 else t("tomorrow") if left == 1 else t("in", count=left) }}
+{%- endmacro -%}
+{%- macro dates(one, form) -%}
+  {%- if one.about %}{{ t("around", date=one.start|date("day_month")) }}
+  {%- elif one.end == one.start %}{{ one.start|date("short") }}
+  {%- elif one.start <= day(0) %}{{ t("until", date=one.end|date(form)) }}
+  {%- else %}{{ one.start|date("day_month") }} – {{ one.end|date("day_month") }}{% endif -%}
+{%- endmacro -%}
+{%- macro part(one, title, now) -%}
+  {%- set left = one.start|days_until -%}
+  <div class="part">
+    {%- if not (is_low and both) %}
+    <p>{{ title }}</p>
+    {%- endif %}
+    {%- if left <= 1 %}
+    <div class="count in-words"><span class="number word">{{ now if left <= 0 else t("tomorrow") }}</span></div>
+    {%- else %}
+    <div class="count"><span class="number">{{ left }}</span><b>{{ t("days", count=left) }}</b></div>
+    {%- endif %}
+    <div class="headline">{{ one.name }}</div>
+    <p>{{ dates(one, "short") }}</p>
+  </div>
+{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.none { margin: auto var(--side); line-height: 1.3; }
+.both { flex: 1; min-height: 0; display: flex; }
+.part { flex: 1; min-width: 0; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; justify-content: {{ "flex-start" if both else "center" }}; row-gap: 1rem; padding: 1.6rem var(--side) 1rem; }
+.part + .part { border-left: .2rem solid currentColor; }
+.part p { flex: none; margin: 0; font-size: 3rem; line-height: 1.2; white-space: nowrap; text-fit: shrink; }
+.part .number { flex: none; margin: 0; font-size: 12rem; line-height: .95; }
+.part .word { flex: 1; min-width: 0; white-space: nowrap; text-fit: shrink; font-size: {{ 9 if both else 11 }}rem; line-height: 1.2; }
+.count { flex: none; display: flex; align-items: baseline; column-gap: 1.4rem; height: {{ 11.5 if both else 12 }}rem; line-height: .95; }
+.in-words { align-items: center; }
+.count b { font-size: 4.4rem; }
+.part .headline { flex: none; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin: 0; font-size: {{ 3.6 if both else 4.6 }}rem; line-height: 1.2; overflow-wrap: anywhere; }
+.sheet { flex: none; margin-top: 0; }
+.row { height: 5.6rem; font-size: 3rem; }
+.row b:first-child { flex: none; width: 21rem; font-size: 1em; white-space: nowrap; text-fit: shrink; }
+.row em { flex: none; }
+{% if theme == "board" %}
+.part { row-gap: .6rem; }
+.part p { font-size: 3.6rem; }
+.part .number { font-size: 13rem; }
+.part .word { font-size: {{ 11 if both else 12 }}rem; line-height: 1.2; }
+.count b { font-size: 5.4rem; }
+.part .headline { font-size: {{ 4.2 if both else 5.4 }}rem; line-height: 1.1; }
+.row { font-size: 4rem; }
+{% endif %}
+{% if is_portrait %}
+.both { flex-direction: column; }
+.part { justify-content: center; row-gap: {{ 1 if both else 2.4 }}rem; }
+.part + .part { border-left: none; border-top: .2rem solid currentColor; }
+.count { height: {{ 11.5 if both else 17.5 }}rem; }
+.part .number { font-size: {{ 12 if both else 18 }}rem; }
+.part .word { font-size: {{ 10 if both else 15 }}rem; }
+.part .headline { -webkit-line-clamp: {{ 2 if both else 4 }}; font-size: {{ 3.8 if both else 5 }}rem; }
+.row { height: 6.6rem; font-size: 2.8rem; }
+.row b:first-child { width: 19rem; }
+{% if theme == "board" %}.row { font-size: 3.8rem; }{% endif %}
+{% endif %}
+{% if is_low %}
+.part { row-gap: {{ 0.4 if both else 1 }}rem; padding-top: .6rem; padding-bottom: .6rem; }
+.count { height: {{ 9 if both else 11.5 }}rem; }
+.part .number { font-size: {{ 10 if both else 13 }}rem; }
+.part .word { font-size: {{ 8 if both else 11 }}rem; }
+.part .headline { -webkit-line-clamp: {{ 1 if both else 3 }}; }
+{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{% if not found.place %}{{ t("name") }}{% elif is_portrait %}{{ found.place }}{% else %}{{ t("name") }} · {{ found.place }}{% endif %}</b><span>{{ now|date("short") }}</span></header>
+{%- if not days_off and not school %}
+<div class="headline none">{{ t("none") }}</div>
+{%- else %}
+<section class="both">
+  {%- if days_off %}{{ part(days_off[0], t("public"), t("today")) }}{% endif %}
+  {%- if school %}{{ part(school[0], t("school"), t("now")) }}{% endif %}
+</section>
+{%- if later and not is_low %}
+<section class="sheet">
+  {%- for one in later[:(2 if is_portrait and not both else 1)] %}
+  <div class="row"><b>{{ dates(one, "day_month") }}</b><span>{{ one.name }}</span>{% if not is_portrait %}<em>{{ until(one, t("now")) }}</em>{% endif %}</div>
+  {%- endfor %}
+</section>
+{%- endif %}
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

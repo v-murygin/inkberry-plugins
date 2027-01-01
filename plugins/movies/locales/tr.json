@@ -1,0 +1,20 @@
+{
+  "name": "Filmler",
+  "about": "Yakınınızdaki sinemalarda yeni, yakında gelecek veya şu an popüler filmler, afişleriyle. Ücretsiz bir TMDB anahtarı gerekir.",
+  "label": {
+    "key": "themoviedb.org API anahtarı",
+    "show": "Hangi filmler"
+  },
+  "show": {
+    "cinema": "Vizyonda",
+    "soon": "Yakında",
+    "popular": "Şu an popüler"
+  },
+  "views": {
+    "posters": "Afişler",
+    "film": "Tek film"
+  },
+  "refresh": "Yenile",
+  "rating": "10 üzerinden {{rating}}",
+  "none": "Şu an film yok"
+}

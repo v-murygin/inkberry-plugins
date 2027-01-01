@@ -1,0 +1,18 @@
+{
+  "now": "2027-02-20T20:30:00Z",
+  "time_zone": "Europe/London",
+  "settings": {
+    "method": "makkah",
+    "asr": "standard",
+    "night": "angle",
+    "hijri": "same"
+  },
+  "data": {
+    "place": {
+      "name": "Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch",
+      "latitude": 53.22,
+      "longitude": -4.2,
+      "time_zone": "Europe/London"
+    }
+  }
+}

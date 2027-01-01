@@ -1,0 +1,27 @@
+{
+  "name": "Timetable",
+  "about": "The lessons of today, and after the last one those of the next school day.",
+  "another": "Another timetable",
+  "label": {
+    "title": "Whose, such as: Anna, 5b",
+    "times": "When the lessons begin: 8:00, 8:50, 9:55, or 8:00-8:45, 8:50-9:35",
+    "monday": "Monday, with commas: Maths (204), English, PE",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "week-a": "If weeks A and B alternate: any day in a week A"
+  },
+  "today": "Today",
+  "tomorrow": "Tomorrow",
+  "until": "until {{time}}",
+  "week": {
+    "a": "Week A",
+    "b": "Week B"
+  },
+  "lessons_one": "{{count}} lesson",
+  "lessons_other": "{{count}} lessons",
+  "choose": "Enter the lessons on the page of this plugin, with commas: Maths (204), English, PE"
+}

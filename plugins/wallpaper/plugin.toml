@@ -1,0 +1,49 @@
+id = "wallpaper"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "photos"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+labels = false
+sites = ["commons.wikimedia.org", "thumb.wikimedia.org", "upload.wikimedia.org"]
+
+[credit]
+name = "Wikimedia Commons, Featured pictures"
+url = "https://commons.wikimedia.org/wiki/Commons:Featured_pictures"
+
+[[settings]]
+key = "theme"
+label = "t:label.theme"
+type = "choice"
+options = ["mountains", "water", "forests", "flowers", "birds", "castles", "winter", "sunsets", "space"]
+default = "mountains"
+
+[[settings]]
+key = "every"
+label = "t:label.every"
+type = "choice"
+options = ["hour", "day"]
+default = "day"
+
+# Only the one that the setting `every` names asks Wikimedia.
+[[sources]]
+name = "hour"
+load = "load.js"
+every = "1h"
+
+[[sources]]
+name = "day"
+load = "load.js"
+every = "1d"
+
+[[action]]
+id = "next"
+label = "t:next"
+does = "refresh"
+repeat = true

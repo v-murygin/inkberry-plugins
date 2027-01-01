@@ -1,0 +1,22 @@
+{
+  "now": "2026-12-29T07:10:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "https://cloud.example.com",
+    "user": "",
+    "calendars": ""
+  },
+  "data": {
+    "caldav": {
+      "events": [
+        {"calendar": "Family", "title": "Donaudampfschifffahrtsgesellschaftskapitänsmütze abholen und bei der Reinigung am Rathaus abgeben", "location": "Große Hamburger Straße 117, Hinterhof, zweiter Aufgang, 10115 Berlin", "first": "2026-12-29", "last": "2026-12-29", "start": "2026-12-29T08:30:00Z", "end": "2026-12-29T09:15:00Z", "until": "2026-12-29T09:15:00Z"},
+        {"calendar": "Family", "title": "", "location": null, "first": "2026-12-31", "last": "2027-01-02", "start": null, "end": null, "until": "2027-01-02T23:00:00Z"},
+        {"calendar": "Family", "title": "Parents’ evening", "location": "School, room 12", "first": "2027-01-04", "last": "2027-01-04", "start": "2027-01-04T17:00:00Z", "end": "2027-01-04T18:30:00Z", "until": "2027-01-04T18:30:00Z"}
+      ],
+      "missing": [
+        "Work and everything that belongs to it"
+      ]
+    }
+  },
+  "words": {"ru": {"Parents’ evening": "Родительское собрание", "School, room 12": "Школа, кабинет 12", "Work and everything that belongs to it": "Работа и всё, что к ней относится"}}
+}

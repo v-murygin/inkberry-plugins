@@ -1,0 +1,33 @@
+{
+  "now": "2027-01-01T03:30:00Z",
+  "time_zone": "Europe/Rome",
+  "settings": {
+    "calm": true,
+    "town": "Genoa"
+  },
+  "data": {
+    "alerts": {
+      "alerts": [
+        {
+          "event": {},
+          "from": "2027-01-01T15:00:00Z",
+          "kind": "wind",
+          "step": 3,
+          "text": {},
+          "until": "2027-01-02T18:00:00Z"
+        },
+        {
+          "event": {},
+          "from": "2027-01-01T18:00:00Z",
+          "kind": "rain",
+          "step": 2,
+          "text": {},
+          "until": "2027-01-02T18:00:00Z"
+        }
+      ],
+      "holds": "2027-01-01T06:30:53Z",
+      "service": "meteoalarm",
+      "town": "Genoa"
+    }
+  }
+}

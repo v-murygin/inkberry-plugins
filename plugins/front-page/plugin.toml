@@ -1,0 +1,55 @@
+id = "front-page"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "news"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+views = ["page", "one", "two", "three", "four"]
+sites = ["d2dr22b2lm4tvw.cloudfront.net", "www.loc.gov", "tile.loc.gov"]
+
+[credit]
+name = "Freedom Forum, Library of Congress"
+url = "https://frontpages.freedomforum.org/"
+
+# The names are those of the service, by country.
+[[settings]]
+key = "paper"
+label = "t:label.paper"
+type = "choice"
+options = [
+  "past",
+  "ny_nyt", "wsj", "dc_wp", "usat", "ca_lat", "ca_sfc", "ca_mn", "ca_sdut",
+  "ma_bg", "il_ct", "il_cst", "tx_dmnhn", "tx_hc", "fl_mh", "fl_times", "ga_ajc",
+  "pa_pi", "mi_dfp", "mn_st", "wa_st", "or_to", "az_ar", "mo_slpd", "oh_cpd",
+  "ny_dn", "ny_nd", "la_tpnoa", "ak_adn", "can_tgam", "can_ts", "can_np", "can_vs",
+  "can_mg", "can_jm", "aut_ds", "aut_kur", "aut_sn", "ger_rz", "ger_nw", "ger_mm",
+  "ger_pnp", "net_dv", "net_trouw", "net_ad2", "net_hp", "bel_dm", "den_pol", "swe_dn",
+  "swe_ex", "est_slo", "irl_it", "irl_ie", "spa_lv", "spa_ara", "ita_ls", "cro_vl",
+  "slk_den", "gree_tax", "cyp_phil", "geor_tm", "bra_fdsp", "bra_oe", "arg_cla", "chil_em",
+  "mex_ref", "mex_eu", "pan_lep", "isr_ha", "isr_ya", "uae_tn", "ind_nie", "pak_dawn",
+  "chi_cd", "chi_pd", "sing_lz", "skor_ci", "phi_mb", "aus_wa", "newz_dp", "newz_tp",
+]
+default = "ny_nyt"
+
+[[sources]]
+name = "page"
+load = "load.js"
+every = "3h"
+
+[[action]]
+id = "switch"
+label = "t:views"
+does = "switch-view"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

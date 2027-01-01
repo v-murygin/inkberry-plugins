@@ -1,0 +1,60 @@
+{
+  "now": "2026-12-31T16:20:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.10:1880/panel",
+    "header": "Authorization",
+    "line1": "What the workshop at the end of the garden says today = says",
+    "line2": "Queue = queue[0].jobs",
+    "line3": "A name that is much longer than any row of a panel can be = temp °C",
+    "line4": "Machine = state",
+    "line5": "Energy = kwh kWh",
+    "line6": "Open = list"
+  },
+  "data": {
+    "json": {
+      "is_guess": false,
+      "values": [
+        {
+          "name": "What the workshop at the end of the garden says today",
+          "unit": "",
+          "path": "says",
+          "value": "The glue is dry, and the second coat of paint can go on after lunch"
+        },
+        {
+          "name": "Queue",
+          "unit": "",
+          "path": "queue[0].jobs",
+          "missing": true
+        },
+        {
+          "name": "A name that is much longer than any row of a panel can be",
+          "unit": "°C",
+          "path": "temp",
+          "value": -12.5,
+          "places": 1
+        },
+        {
+          "name": "Machine",
+          "unit": "",
+          "path": "state",
+          "value": "Donaudampfschifffahrtsgesellschaftskapitän"
+        },
+        {
+          "name": "Energy",
+          "unit": "kWh",
+          "path": "kwh",
+          "value": 123456.789,
+          "places": 1
+        },
+        {
+          "name": "Open",
+          "unit": "",
+          "path": "list",
+          "value": 3,
+          "places": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "3D-Drucker",
+  "about": "Wie weit dein 3D-Drucker mit Klipper ist und wann der Druck fertig ist, von Moonraker.",
+  "another": "Anderer 3D-Drucker",
+  "refresh": "Neu laden",
+  "layer": "Schicht {{n}} von {{all}}",
+  "ready": "Fertig um {{time}}",
+  "ready_day": "Fertig {{day}} {{time}}",
+  "printing": "Druckt",
+  "paused": "Pause",
+  "nozzle": "Düse",
+  "bed": "Bett",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "hot": "Düse oder Bett sind noch heiß",
+  "state": {
+    "standby": "Bereit",
+    "complete": "Fertig",
+    "cancelled": "Abgebrochen",
+    "error": "Fehler",
+    "halted": "Angehalten",
+    "off": "Aus"
+  },
+  "say": {
+    "standby": "Es wird nichts gedruckt",
+    "complete": "Der letzte Druck ist fertig",
+    "cancelled": "Der letzte Druck wurde von Hand abgebrochen",
+    "error": "Der letzte Druck endete mit einem Fehler",
+    "halted": "Klipper läuft nicht",
+    "off": "Der Drucker antwortet nicht"
+  },
+  "label": {
+    "address": "Adresse von Mainsail, Fluidd oder Moonraker, etwa http://192.168.1.20",
+    "key": "API-Schlüssel, nur wenn Moonraker einen will"
+  }
+}

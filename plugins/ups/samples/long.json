@@ -1,0 +1,23 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.5:8080",
+    "ups": "",
+    "user": ""
+  },
+  "data": {
+    "ups": {
+      "state": "battery",
+      "charge": 6,
+      "load": 103,
+      "minutes": 1,
+      "charging": false,
+      "notes": [
+        "low",
+        "replace"
+      ],
+      "model": "Professional Online Double Conversion 10000"
+    }
+  }
+}

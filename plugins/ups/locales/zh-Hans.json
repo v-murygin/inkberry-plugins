@@ -1,0 +1,33 @@
+{
+  "name": "UPS",
+  "about": "通过PeaNUT查看UPS的电量、负载和剩余时间，停电时显示醒目警告。",
+  "another": "另一台UPS",
+  "refresh": "刷新",
+  "mains": "市电供电",
+  "charging": "市电供电，充电中",
+  "lasts": "可续航",
+  "load": "负载",
+  "charge": "电量",
+  "left": "剩余{{time}}",
+  "hours": "{{h}}小时{{m}}分钟",
+  "minutes": "{{m}}分钟",
+  "state": { "battery": "电池供电", "off": "已关闭", "lost": "无响应" },
+  "say": {
+    "mains": "UPS供电正常",
+    "battery": "市电已中断",
+    "off": "UPS未输出电力",
+    "lost": "PeaNUT无法连接UPS"
+  },
+  "note": {
+    "low": "电池电量即将耗尽",
+    "replace": "电池需要更换",
+    "over": "接入的设备过多",
+    "bypass": "当前没有电池保护"
+  },
+  "label": {
+    "address": "PeaNUT地址，例如http://192.168.1.5:8080",
+    "ups": "NUT中的UPS名称，仅有多台时填写",
+    "user": "用户名（如PeaNUT要求）",
+    "password": "密码（如PeaNUT要求）"
+  }
+}

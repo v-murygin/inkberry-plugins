@@ -1,0 +1,191 @@
+{
+ "data": {
+  "tides": {
+   "days": [
+    {
+     "at": 0,
+     "from": "2026-12-31T08:00:00Z",
+     "length": 1440,
+     "to": "2027-01-01T08:00:00Z"
+    },
+    {
+     "at": 1440,
+     "from": "2027-01-01T08:00:00Z",
+     "length": 1440,
+     "to": "2027-01-02T08:00:00Z"
+    },
+    {
+     "at": 2880,
+     "from": "2027-01-02T08:00:00Z",
+     "length": 1440,
+     "to": "2027-01-03T08:00:00Z"
+    }
+   ],
+   "station": "Rincon Point, Pier 22 1/2",
+   "tides": [
+    {
+     "at": -1556,
+     "height": 0.17,
+     "high": false,
+     "time": "2026-12-30T06:04:00Z"
+    },
+    {
+     "at": -1128,
+     "height": 1.91,
+     "high": true,
+     "time": "2026-12-30T13:12:00Z"
+    },
+    {
+     "at": -750,
+     "height": 0.48,
+     "high": false,
+     "time": "2026-12-30T19:30:00Z"
+    },
+    {
+     "at": -404,
+     "height": 1.36,
+     "high": true,
+     "time": "2026-12-31T01:16:00Z"
+    },
+    {
+     "at": -63,
+     "height": 0.41,
+     "high": false,
+     "time": "2026-12-31T06:57:00Z"
+    },
+    {
+     "at": 357,
+     "height": 1.95,
+     "high": true,
+     "time": "2026-12-31T13:57:00Z"
+    },
+    {
+     "at": 761,
+     "height": 0.32,
+     "high": false,
+     "time": "2026-12-31T20:41:00Z"
+    },
+    {
+     "at": 1128,
+     "height": 1.26,
+     "high": true,
+     "time": "2027-01-01T02:48:00Z"
+    },
+    {
+     "at": 1430,
+     "height": 0.62,
+     "high": false,
+     "time": "2027-01-01T07:50:00Z"
+    },
+    {
+     "at": 1838,
+     "height": 2,
+     "high": true,
+     "time": "2027-01-01T14:38:00Z"
+    },
+    {
+     "at": 2262,
+     "height": 0.14,
+     "high": false,
+     "time": "2027-01-01T21:42:00Z"
+    },
+    {
+     "at": 2656,
+     "height": 1.28,
+     "high": true,
+     "time": "2027-01-02T04:16:00Z"
+    },
+    {
+     "at": 2931,
+     "height": 0.78,
+     "high": false,
+     "time": "2027-01-02T08:51:00Z"
+    },
+    {
+     "at": 3323,
+     "height": 2,
+     "high": true,
+     "time": "2027-01-02T15:23:00Z"
+    },
+    {
+     "at": 3757,
+     "height": 0.01,
+     "high": false,
+     "time": "2027-01-02T22:37:00Z"
+    },
+    {
+     "at": 4167,
+     "height": 1.36,
+     "high": true,
+     "time": "2027-01-03T05:27:00Z"
+    },
+    {
+     "at": 4431,
+     "height": 0.89,
+     "high": false,
+     "time": "2027-01-03T09:51:00Z"
+    },
+    {
+     "at": 4807,
+     "height": 2,
+     "high": true,
+     "time": "2027-01-03T16:07:00Z"
+    },
+    {
+     "at": 5244,
+     "height": -0.09,
+     "high": false,
+     "time": "2027-01-03T23:24:00Z"
+    },
+    {
+     "at": 5664,
+     "height": 1.44,
+     "high": true,
+     "time": "2027-01-04T06:24:00Z"
+    },
+    {
+     "at": 5927,
+     "height": 0.95,
+     "high": false,
+     "time": "2027-01-04T10:47:00Z"
+    },
+    {
+     "at": 6289,
+     "height": 2,
+     "high": true,
+     "time": "2027-01-04T16:49:00Z"
+    },
+    {
+     "at": 6725,
+     "height": -0.14,
+     "high": false,
+     "time": "2027-01-05T00:05:00Z"
+    },
+    {
+     "at": 7151,
+     "height": 1.5,
+     "high": true,
+     "time": "2027-01-05T07:11:00Z"
+    },
+    {
+     "at": 7416,
+     "height": 0.98,
+     "high": false,
+     "time": "2027-01-05T11:36:00Z"
+    },
+    {
+     "at": 7769,
+     "height": 1.99,
+     "high": true,
+     "time": "2027-01-05T17:29:00Z"
+    }
+   ],
+   "town": "San Francisco"
+  }
+ },
+ "now": "2027-01-01T18:20:00Z",
+ "settings": {
+  "town": "San Francisco"
+ },
+ "time_zone": "America/Los_Angeles"
+}

@@ -1,0 +1,16 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "theme": "water",
+    "every": "day"
+  },
+  "data": {
+    "hour": null,
+    "day": {
+      "author": "Jebulon",
+      "licence": "CC0",
+      "picture": "picture:tower.jpg"
+    }
+  }
+}

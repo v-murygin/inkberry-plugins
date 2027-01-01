@@ -1,0 +1,21 @@
+{
+  "name": "Dagen zonder",
+  "about": "Hoeveel dagen voorbij zijn zonder iets of sinds iets, met een record en een knop die opnieuw begint.",
+  "another": "Nog een teller",
+  "label": {
+    "title": "Na het aantal dagen, zoals: zonder roken",
+    "date": "De eerste dag"
+  },
+  "again": "Opnieuw",
+  "undo": "Ongedaan maken",
+  "days_one": "dag {{title}}",
+  "days_other": "dagen {{title}}",
+  "count_one": "{{count}} dag",
+  "count_other": "{{count}} dagen",
+  "since": "Sinds",
+  "record": "Record",
+  "new_record": "Een nieuw record",
+  "ask": "Opnieuw beginnen?",
+  "once_more": "Druk nog eens op dezelfde knop, en de telling begint bij 0. Anders verandert er niets.",
+  "choose": "Kies de eerste dag op de pagina van deze plug-in"
+}

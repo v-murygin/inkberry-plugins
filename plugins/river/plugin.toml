@@ -1,0 +1,41 @@
+id = "river"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "weather"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["www.pegelonline.wsv.de", "environment.data.gov.uk", "api.water.noaa.gov", "api.waterdata.usgs.gov"]
+
+[credit]
+name = "WSV, Environment Agency, USGS, NOAA"
+url = "https://www.pegelonline.wsv.de/"
+
+[[settings]]
+key = "country"
+type = "choice"
+label = "t:label.country"
+options = ["de", "england", "us"]
+default = "de"
+
+[[settings]]
+key = "gauge"
+type = "text"
+label = "t:label.gauge"
+default = "Köln"
+
+[[sources]]
+name = "river"
+load = "load.js"
+every = "1h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

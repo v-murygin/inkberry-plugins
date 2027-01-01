@@ -1,0 +1,17 @@
+{
+  "name": "带密码的日历",
+  "about": "来自Nextcloud、iCloud、Fastmail、Synology或其他日历服务器（CalDAV）的近期日程。",
+  "another": "工作日历",
+  "later": "往后",
+  "earlier": "往前",
+  "refresh": "刷新",
+  "busy": "忙碌",
+  "nothing": "没有安排",
+  "missing": "没有最新数据：{{names}}",
+  "label": {
+    "address": "地址，例如https://caldav.icloud.com或https://cloud.example.com",
+    "user": "用户名；iCloud请填你的邮箱地址",
+    "password": "密码，最好是此应用专用的密码",
+    "calendars": "仅这些日历，用逗号分隔：家庭, 工作"
+  }
+}

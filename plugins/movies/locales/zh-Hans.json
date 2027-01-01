@@ -1,0 +1,20 @@
+{
+  "name": "电影",
+  "about": "附近影院的新片、即将上映或当下热门的电影，附海报。需要TMDB的免费密钥。",
+  "label": {
+    "key": "themoviedb.org的API密钥",
+    "show": "显示哪些电影"
+  },
+  "show": {
+    "cinema": "正在热映",
+    "soon": "即将上映",
+    "popular": "当下热门"
+  },
+  "views": {
+    "posters": "海报",
+    "film": "单部电影"
+  },
+  "refresh": "刷新",
+  "rating": "{{rating}}/10",
+  "none": "目前没有电影"
+}

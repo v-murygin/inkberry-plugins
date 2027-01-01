@@ -1,0 +1,93 @@
+id = "tennis"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "sport"
+looks = ["calendar", "colour", "board"]
+update = "10m"
+sites = ["api.livetennisapi.com"]
+
+[credit]
+name = "Live Tennis API"
+url = "https://livetennisapi.com/"
+
+[[settings]]
+key = "key"
+type = "secret"
+label = "t:label.key"
+
+[[settings]]
+key = "plan"
+type = "choice"
+label = "t:label.plan"
+options = ["free", "basic"]
+default = "free"
+
+[[settings]]
+key = "tour"
+type = "choice"
+label = "t:label.tour"
+options = ["both", "men", "women"]
+default = "both"
+
+[[settings]]
+key = "level"
+type = "choice"
+label = "t:label.level"
+options = ["slams", "large", "all"]
+default = "large"
+
+[[settings]]
+key = "player-1"
+type = "text"
+label = "t:label.player-1"
+default = ""
+
+[[settings]]
+key = "player-2"
+type = "text"
+label = "t:label.player-2"
+default = ""
+
+# The free key has 100 questions a day, and 20 a month for results: 72 + 8 a day, and a result every 38 hours.
+[[sources]]
+name = "live"
+load = "load.js"
+every = "20m"
+
+[[sources]]
+name = "upcoming"
+load = "load.js"
+every = "3h"
+
+[[sources]]
+name = "results"
+load = "load.js"
+every = "38h"
+
+[[sources]]
+name = "live-basic"
+load = "load.js"
+every = "10m"
+
+[[sources]]
+name = "results-basic"
+load = "load.js"
+every = "30m"
+
+[[action]]
+id = "next"
+label = "t:more"
+does = "next-page"
+repeat = true
+
+[[action]]
+id = "previous"
+label = "t:back"
+does = "previous-page"
+repeat = true

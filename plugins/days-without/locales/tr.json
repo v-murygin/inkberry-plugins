@@ -1,0 +1,21 @@
+{
+  "name": "Gün sayacı",
+  "about": "Bir şey olmadan veya bir olaydan beri kaç gün geçtiği; rekoru ve baştan başlatan düğmesiyle.",
+  "another": "Başka bir sayaç",
+  "label": {
+    "title": "Gün sayısından sonra, örneğin: sigarasız",
+    "date": "İlk gün"
+  },
+  "again": "Baştan başlat",
+  "undo": "Geri al",
+  "days_one": "gün {{title}}",
+  "days_other": "gün {{title}}",
+  "count_one": "{{count}} gün",
+  "count_other": "{{count}} gün",
+  "since": "Başlangıç",
+  "record": "Rekor",
+  "new_record": "Yeni rekor",
+  "ask": "Baştan mı?",
+  "once_more": "Aynı düğmeye bir kez daha basın, sayaç 0’dan başlar. Yoksa hiçbir şey değişmez.",
+  "choose": "Bu eklentinin sayfasında ilk günü seçin"
+}

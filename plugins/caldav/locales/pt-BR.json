@@ -1,0 +1,17 @@
+{
+  "name": "Calendário com senha",
+  "about": "Os próximos eventos do Nextcloud, iCloud, Fastmail, Synology ou outro servidor de calendário (CalDAV).",
+  "another": "Calendário do trabalho",
+  "later": "Depois",
+  "earlier": "Antes",
+  "refresh": "Atualizar",
+  "busy": "Ocupado",
+  "nothing": "Nada marcado",
+  "missing": "Sem dados recentes: {{names}}",
+  "label": {
+    "address": "Endereço, como https://caldav.icloud.com ou https://cloud.example.com",
+    "user": "Nome de usuário; no iCloud, seu e-mail",
+    "password": "Senha, de preferência só para este app",
+    "calendars": "Só estes calendários, com vírgulas: Família, Trabalho"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "driver": ""
+  },
+  "data": {
+    "season": {
+      "race": null,
+      "table": {
+        "season": "2026",
+        "drivers": [
+          {
+            "place": 1,
+            "name": "Antonelli",
+            "full": "Andrea Kimi Antonelli",
+            "team": "Mercedes",
+            "points": 448,
+            "own": false
+          },
+          {
+            "place": 2,
+            "name": "Russell",
+            "full": "George Russell",
+            "team": "Mercedes",
+            "points": 392,
+            "own": false
+          },
+          {
+            "place": 3,
+            "name": "Leclerc",
+            "full": "Charles Leclerc",
+            "team": "Ferrari",
+            "points": 336,
+            "own": false
+          },
+          {
+            "place": 4,
+            "name": "Norris",
+            "full": "Lando Norris",
+            "team": "McLaren",
+            "points": 316,
+            "own": false
+          },
+          {
+            "place": 5,
+            "name": "Verstappen",
+            "full": "Max Verstappen",
+            "team": "Red Bull",
+            "points": 292,
+            "own": false
+          },
+          {
+            "place": 6,
+            "name": "Hamilton",
+            "full": "Lewis Hamilton",
+            "team": "Ferrari",
+            "points": 264,
+            "own": false
+          },
+          {
+            "place": 7,
+            "name": "Piastri",
+            "full": "Oscar Piastri",
+            "team": "McLaren",
+            "points": 244,
+            "own": false
+          },
+          {
+            "place": 8,
+            "name": "Hadjar",
+            "full": "Isack Hadjar",
+            "team": "Red Bull",
+            "points": 120,
+            "own": false
+          },
+          {
+            "place": 9,
+            "name": "Gasly",
+            "full": "Pierre Gasly",
+            "team": "Alpine",
+            "points": 88,
+            "own": false
+          },
+          {
+            "place": 10,
+            "name": "Lawson",
+            "full": "Liam Lawson",
+            "team": "Racing Bulls",
+            "points": 68,
+            "own": false
+          },
+          {
+            "place": 11,
+            "name": "Bearman",
+            "full": "Oliver Bearman",
+            "team": "Haas",
+            "points": 60,
+            "own": false
+          },
+          {
+            "place": 12,
+            "name": "Sainz",
+            "full": "Carlos Sainz",
+            "team": "Williams",
+            "points": 48,
+            "own": false
+          },
+          {
+            "place": 13,
+            "name": "Hülkenberg",
+            "full": "Nico Hülkenberg",
+            "team": "Audi",
+            "points": 36,
+            "own": false
+          },
+          {
+            "place": 14,
+            "name": "Lindblad",
+            "full": "Arvid Lindblad",
+            "team": "Racing Bulls",
+            "points": 32,
+            "own": false
+          },
+          {
+            "place": 15,
+            "name": "Ocon",
+            "full": "Esteban Ocon",
+            "team": "Haas",
+            "points": 24,
+            "own": false
+          },
+          {
+            "place": 16,
+            "name": "Albon",
+            "full": "Alexander Albon",
+            "team": "Williams",
+            "points": 20,
+            "own": false
+          },
+          {
+            "place": 17,
+            "name": "Bortoleto",
+            "full": "Gabriel Bortoleto",
+            "team": "Audi",
+            "points": 12,
+            "own": false
+          },
+          {
+            "place": 18,
+            "name": "Colapinto",
+            "full": "Franco Colapinto",
+            "team": "Alpine",
+            "points": 8,
+            "own": false
+          },
+          {
+            "place": 19,
+            "name": "Alonso",
+            "full": "Fernando Alonso",
+            "team": "Aston Martin",
+            "points": 4,
+            "own": false
+          },
+          {
+            "place": 20,
+            "name": "Stroll",
+            "full": "Lance Stroll",
+            "team": "Aston Martin",
+            "points": 0,
+            "own": false
+          },
+          {
+            "place": 21,
+            "name": "Pérez",
+            "full": "Sergio Pérez",
+            "team": "Cadillac",
+            "points": 0,
+            "own": false
+          },
+          {
+            "place": 22,
+            "name": "Bottas",
+            "full": "Valtteri Bottas",
+            "team": "Cadillac",
+            "points": 0,
+            "own": false
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+id = "inbox"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "home"
+looks = ["calendar", "colour", "board"]
+update = "2m"
+sites = ["ntfy.sh"]
+
+[credit]
+name = "ntfy"
+url = "https://ntfy.sh/"
+
+[[settings]]
+key = "topic"
+type = "text"
+default = ""
+label = "t:label.topic"
+
+[[settings]]
+key = "stay"
+type = "choice"
+options = ["1h", "3h", "12h", "72h"]
+default = "12h"
+label = "t:label.stay"
+
+[[settings]]
+key = "server"
+type = "address"
+optional = true
+label = "t:label.server"
+
+[[settings]]
+key = "token"
+type = "secret"
+optional = true
+label = "t:label.token"
+
+[[sources]]
+name = "inbox"
+load = "load.js"
+every = "2m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

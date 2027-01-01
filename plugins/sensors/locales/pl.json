@@ -1,0 +1,24 @@
+{
+  "name": "Powietrze w domu",
+  "about": "Temperatura, wilgotność i CO2 z czujników Shelly, ESPHome lub Tasmota oraz kiedy otworzyć okno.",
+  "another": "Inne pokoje",
+  "refresh": "Odśwież",
+  "open": "Otwórz okno",
+  "humidity": "Wilgotność",
+  "co2": "CO2",
+  "pm25": "Pył PM2,5",
+  "silent": "brak odpowiedzi",
+  "kind": { "shelly": "Shelly", "esphome": "ESPHome", "tasmota": "Tasmota" },
+  "label": {
+    "kind": "Jakie to urządzenia",
+    "address-1": "Adres, np. http://192.168.1.40",
+    "name-1": "Jego pokój",
+    "address-2": "Adres drugiego urządzenia",
+    "name-2": "Jego pokój",
+    "address-3": "Adres trzeciego urządzenia",
+    "name-3": "Jego pokój",
+    "sensors": "Tylko dla ESPHome: nazwy czujników po przecinku",
+    "user": "Nazwa użytkownika, jeśli urządzenia mają hasło",
+    "password": "Hasło, jeśli urządzenia je mają"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Tabellone aeroporto",
+  "about": "Partenze o arrivi di un aeroporto: ora, città, gate, ritardi e cancellazioni. In Norvegia senza chiave, altrove con una tua gratuita.",
+  "another": "Un altro aeroporto",
+  "label": {
+    "airport": "Codice dell’aeroporto, per esempio OSL o FRA",
+    "direction": "Che cosa mostra",
+    "service": "Servizio",
+    "key": "Chiave di AeroDataBox (RapidAPI) o FlightAware"
+  },
+  "direction": {
+    "departures": "Partenze",
+    "arrivals": "Arrivi"
+  },
+  "service": {
+    "avinor": "Avinor: Norvegia, gratis, senza chiave",
+    "aerodatabox": "AeroDataBox: tutto il mondo, chiave gratuita, ogni 4 ore",
+    "aerodatabox-pro": "AeroDataBox con il piano Pro: ogni 20 minuti",
+    "flightaware": "FlightAware: tutto il mondo, ogni 45 minuti"
+  },
+  "title": {
+    "departures": "Partenze {{name}}",
+    "arrivals": "Arrivi {{name}}"
+  },
+  "source": {
+    "avinor": "Flydata fra Avinor",
+    "aerodatabox": "AeroDataBox",
+    "aerodatabox-pro": "AeroDataBox",
+    "flightaware": "FlightAware"
+  },
+  "gate": "Gate {{name}}",
+  "belt": "Nastro {{name}}",
+  "late": "in ritardo",
+  "early": "in anticipo",
+  "now": "ora {{time}}",
+  "cancelled": "Cancellato",
+  "later": "Dopo",
+  "earlier": "Prima"
+}

@@ -1,0 +1,63 @@
+id = "caldav"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "calendar"
+looks = ["calendar", "colour", "board"]
+update = "30m"
+# iCloud gives the calendars of each person from a host with a number, such as p42-caldav.icloud.com.
+sites = ["*.icloud.com"]
+
+[credit]
+name = "CalDAV"
+url = "https://www.rfc-editor.org/rfc/rfc4791"
+
+[[settings]]
+key = "address"
+type = "address"
+label = "t:label.address"
+
+[[settings]]
+key = "user"
+type = "text"
+default = ""
+label = "t:label.user"
+
+[[settings]]
+key = "password"
+type = "secret"
+label = "t:label.password"
+
+[[settings]]
+key = "calendars"
+type = "text"
+default = ""
+label = "t:label.calendars"
+
+[[sources]]
+name = "caldav"
+load = "load.js"
+every = "30m"
+
+[[action]]
+id = "next"
+label = "t:later"
+does = "next-page"
+repeat = true
+
+[[action]]
+id = "previous"
+label = "t:earlier"
+does = "previous-page"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

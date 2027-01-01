@@ -1,0 +1,24 @@
+{
+  "name": "Binnenlucht",
+  "about": "Temperatuur, vochtigheid en CO2 van je Shelly-, ESPHome- of Tasmota-sensoren, en wanneer het raam open moet.",
+  "another": "Meer kamers",
+  "refresh": "Vernieuwen",
+  "open": "Raam openzetten",
+  "humidity": "Vochtigheid",
+  "co2": "CO2",
+  "pm25": "Fijnstof",
+  "silent": "geen antwoord",
+  "kind": { "shelly": "Shelly", "esphome": "ESPHome", "tasmota": "Tasmota" },
+  "label": {
+    "kind": "Welke apparaten het zijn",
+    "address-1": "Adres, zoals http://192.168.1.40",
+    "name-1": "De kamer ervan",
+    "address-2": "Adres van een tweede apparaat",
+    "name-2": "De kamer ervan",
+    "address-3": "Adres van een derde apparaat",
+    "name-3": "De kamer ervan",
+    "sensors": "Alleen voor ESPHome: namen van de sensoren, met komma’s",
+    "user": "Gebruikersnaam, als de apparaten een wachtwoord hebben",
+    "password": "Wachtwoord, als de apparaten er een hebben"
+  }
+}

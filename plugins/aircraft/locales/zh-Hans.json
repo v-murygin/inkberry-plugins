@@ -1,0 +1,17 @@
+{
+  "name": "头顶的飞机",
+  "about": "此刻离你所在城市最近的飞机：机型、高度、从哪里飞往哪里，以及周围飞机的地图。",
+  "another": "另一片天空",
+  "town": "城市，例如：Portland, Oregon",
+  "refresh": "刷新",
+  "unknown": "机型未知",
+  "height": "高度",
+  "distance": "距离",
+  "speed": "速度",
+  "flight": "航班",
+  "north": "北",
+  "km": "km",
+  "mi": "mi",
+  "m": "m",
+  "ft": "ft"
+}

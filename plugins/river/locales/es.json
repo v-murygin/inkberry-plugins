@@ -1,0 +1,27 @@
+{
+  "name": "Nivel del río",
+  "about": "A qué altura está un río en una estación de Alemania, Inglaterra o Estados Unidos, con la línea de una semana.",
+  "another": "Otra estación",
+  "refresh": "Actualizar",
+  "rising": "Subiendo",
+  "falling": "Bajando",
+  "steady": "Estable",
+  "day": "en 24 horas",
+  "highest": "Máximo en 7 días",
+  "lowest": "Mínimo en 7 días",
+  "mark": {
+    "flood": "Crecida desde",
+    "usual": "Habitual hasta",
+    "mean_high": "Crecida media"
+  },
+  "unit": { "cm": "cm", "m": "m", "ft": "ft" },
+  "label": {
+    "country": "País",
+    "gauge": "Estación: nombre, o número como en EE. UU."
+  },
+  "country": {
+    "de": "Alemania, vías navegables",
+    "england": "Inglaterra",
+    "us": "Estados Unidos"
+  }
+}

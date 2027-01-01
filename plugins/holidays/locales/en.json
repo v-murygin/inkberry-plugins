@@ -1,0 +1,23 @@
+{
+  "name": "Holidays",
+  "about": "How many days until the next public holiday and the next school holidays of your country and region.",
+  "another": "Holidays elsewhere",
+  "refresh": "Refresh",
+  "label": {
+    "country": "Country, as a name or two letters; empty for that of the panel",
+    "region": "Region, as a name or a code such as BE",
+    "school": "School holidays too"
+  },
+  "public": "Public holiday",
+  "school": "School holidays",
+  "today": "Today",
+  "tomorrow": "Tomorrow",
+  "now": "Now",
+  "days_one": "day",
+  "days_other": "days",
+  "in_one": "{{count}} day",
+  "in_other": "{{count}} days",
+  "until": "until {{date}}",
+  "around": "around {{date}}",
+  "none": "No holidays are known for the next twelve months"
+}

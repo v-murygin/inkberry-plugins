@@ -1,0 +1,20 @@
+{
+  "name": "Art",
+  "about": "A work from a great museum each day, with its title, artist and year.",
+  "another": "Another museum",
+  "label": { "museum": "Museum", "kind": "Kind" },
+  "museum": {
+    "chicago": "Art Institute of Chicago",
+    "cleveland": "Cleveland Museum of Art",
+    "met": "The Met, New York",
+    "rijks": "Rijksmuseum, Amsterdam"
+  },
+  "kind": {
+    "fitting": "What suits the panel",
+    "paintings": "Paintings",
+    "prints": "Prints",
+    "drawings": "Drawings",
+    "photographs": "Photographs"
+  },
+  "refresh": "Refresh"
+}

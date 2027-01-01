@@ -1,0 +1,17 @@
+{
+  "name": "Tepemizdeki uçaklar",
+  "about": "Şu an şehrinize en yakın uçak: tipi, yüksekliği, nereden nereye uçtuğu ve çevredekilerin haritası.",
+  "another": "Başka bir gökyüzü",
+  "town": "Şehir, örneğin: Portland, Oregon",
+  "refresh": "Yenile",
+  "unknown": "Tipi bilinmiyor",
+  "height": "Yükseklik",
+  "distance": "Uzaklık",
+  "speed": "Hız",
+  "flight": "Uçuş",
+  "north": "K",
+  "km": "km",
+  "mi": "mi",
+  "m": "m",
+  "ft": "ft"
+}

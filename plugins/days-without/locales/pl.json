@@ -1,0 +1,25 @@
+{
+  "name": "Dni bez",
+  "about": "Ile dni minęło bez czegoś lub od czegoś, z rekordem i przyciskiem, który zaczyna od nowa.",
+  "another": "Kolejny licznik",
+  "label": {
+    "title": "Po liczbie dni, np.: bez papierosów",
+    "date": "Pierwszy dzień"
+  },
+  "again": "Od nowa",
+  "undo": "Cofnij",
+  "days_one": "dzień {{title}}",
+  "days_few": "dni {{title}}",
+  "days_many": "dni {{title}}",
+  "days_other": "dnia {{title}}",
+  "count_one": "{{count}} dzień",
+  "count_few": "{{count}} dni",
+  "count_many": "{{count}} dni",
+  "count_other": "{{count}} dnia",
+  "since": "Od",
+  "record": "Rekord",
+  "new_record": "Nowy rekord",
+  "ask": "Zacząć od nowa?",
+  "once_more": "Naciśnij ten sam przycisk jeszcze raz, a licznik ruszy od 0. Inaczej nic się nie zmieni.",
+  "choose": "Wybierz pierwszy dzień na stronie tej wtyczki"
+}

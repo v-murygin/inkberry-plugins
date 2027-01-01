@@ -1,0 +1,26 @@
+{
+  "name": "Server multimediale",
+  "about": "Le novità o ciò che è in riproduzione sul tuo Jellyfin, Plex o Navidrome, con le copertine.",
+  "another": "Un altro server multimediale",
+  "new": "Aggiunti di recente",
+  "playing": "In riproduzione",
+  "also": "Anche nuovi",
+  "episode": "Stagione {{season}}, episodio {{episode}}",
+  "one": "Nuovo episodio",
+  "episodes_one": "{{count}} nuovo episodio",
+  "episodes_many": "{{count}} di nuovi episodi",
+  "episodes_other": "{{count}} nuovi episodi",
+  "refresh": "Aggiorna",
+  "server": {
+    "jellyfin": "Jellyfin",
+    "plex": "Plex",
+    "navidrome": "Navidrome, o un altro per Subsonic"
+  },
+  "label": {
+    "server": "Il tuo server",
+    "address": "Indirizzo con http:// o https://, per esempio http://192.168.1.10:8096",
+    "key": "Jellyfin: chiave API. Plex: token. Navidrome: password",
+    "user": "Nome utente, solo per Navidrome",
+    "playing": "Mostra ciò che è in riproduzione"
+  }
+}

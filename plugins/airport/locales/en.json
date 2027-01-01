@@ -1,0 +1,39 @@
+{
+  "name": "Airport board",
+  "about": "Departures or arrivals of an airport: time, city, gate, what is late or cancelled. Norway without a key, elsewhere with a free one of your own.",
+  "another": "Another airport",
+  "label": {
+    "airport": "Code of the airport, such as OSL or FRA",
+    "direction": "What it shows",
+    "service": "Service",
+    "key": "Key of AeroDataBox (RapidAPI) or FlightAware"
+  },
+  "direction": {
+    "departures": "Departures",
+    "arrivals": "Arrivals"
+  },
+  "service": {
+    "avinor": "Avinor: Norway, free, no key",
+    "aerodatabox": "AeroDataBox: worldwide, free key, every 4 hours",
+    "aerodatabox-pro": "AeroDataBox with the plan Pro: every 20 minutes",
+    "flightaware": "FlightAware: worldwide, every 45 minutes"
+  },
+  "title": {
+    "departures": "Departures {{name}}",
+    "arrivals": "Arrivals {{name}}"
+  },
+  "source": {
+    "avinor": "Flydata fra Avinor",
+    "aerodatabox": "AeroDataBox",
+    "aerodatabox-pro": "AeroDataBox",
+    "flightaware": "FlightAware"
+  },
+  "gate": "Gate {{name}}",
+  "belt": "Belt {{name}}",
+  "late": "delayed",
+  "early": "early",
+  "now": "now {{time}}",
+  "cancelled": "Cancelled",
+  "later": "Later",
+  "earlier": "Earlier"
+}

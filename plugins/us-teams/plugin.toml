@@ -41,6 +41,20 @@ options = [
 ]
 default = "mlb-yankees"
 
+# A choice has at most 100 options, so the teams of the NHL have one of their own.
+[[settings]]
+key = "nhl"
+label = "t:label.nhl"
+type = "choice"
+options = [
+  "none", "ducks", "bruins", "sabres", "flames", "hurricanes", "blackhawks", "avalanche",
+  "blue-jackets", "stars", "red-wings", "oilers", "panthers", "kings", "wild", "canadiens",
+  "predators", "devils", "islanders", "rangers", "senators", "flyers", "penguins", "sharks",
+  "kraken", "blues", "lightning", "maple-leafs", "mammoth", "canucks", "golden-knights", "capitals",
+  "jets",
+]
+default = "none"
+
 [[settings]]
 key = "api-key"
 label = "t:label.key"

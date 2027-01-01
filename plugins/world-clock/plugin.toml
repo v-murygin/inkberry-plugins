@@ -1,0 +1,37 @@
+id = "world-clock"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "travel"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+script = "main.js"
+sites = ["geocoding-api.open-meteo.com", "api.open-meteo.com"]
+
+[credit]
+name = "Open-Meteo.com, GeoNames"
+url = "https://open-meteo.com/"
+licence = "CC BY 4.0"
+licence_url = "https://creativecommons.org/licenses/by/4.0/"
+
+[[settings]]
+key = "cities"
+label = "t:label.cities"
+type = "text"
+default = "London, New York, Tokyo"
+
+[[sources]]
+name = "world"
+load = "load.js"
+every = "3h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

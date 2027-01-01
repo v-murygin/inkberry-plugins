@@ -1,0 +1,21 @@
+{
+  "name": "Tage ohne",
+  "about": "Wie viele Tage ohne etwas oder seit etwas vergangen sind, mit Rekord und einem Knopf, der von vorn beginnt.",
+  "another": "Noch ein Zähler",
+  "label": {
+    "title": "Nach der Zahl der Tage, etwa: ohne Rauchen",
+    "date": "Der erste Tag"
+  },
+  "again": "Neu beginnen",
+  "undo": "Rückgängig",
+  "days_one": "Tag {{title}}",
+  "days_other": "Tage {{title}}",
+  "count_one": "{{count}} Tag",
+  "count_other": "{{count}} Tage",
+  "since": "Seit",
+  "record": "Rekord",
+  "new_record": "Ein neuer Rekord",
+  "ask": "Neu beginnen?",
+  "once_more": "Drücke dieselbe Taste noch einmal, und die Zählung beginnt bei 0. Sonst ändert sich nichts.",
+  "choose": "Wähle den ersten Tag auf der Seite dieses Plugins"
+}

@@ -1,0 +1,13 @@
+{
+  "now": "2027-05-06T05:00:00Z",
+  "time_zone": "Australia/Sydney",
+  "settings": {},
+  "data": {
+    "place": {
+      "name": "Sydney",
+      "latitude": -33.87,
+      "longitude": 151.21,
+      "time_zone": "Australia/Sydney"
+    }
+  }
+}

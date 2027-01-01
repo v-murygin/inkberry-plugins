@@ -4,7 +4,7 @@
 {%- if comic -%}
 {%- set W = panel.width -%}
 {%- set H = panel.height -%}
-{%- set is_portrait = H > W -%}
+{%- set is_portrait = H >= W -%}
 {%- set rem = W / 48 if is_portrait else [W / 80, H / 45]|min -%}
 {%- set w = comic.width or 740 -%}
 {%- set h = comic.height or 500 -%}

@@ -1,0 +1,33 @@
+{
+  "name": "Namenstag",
+  "about": "Wer heute und morgen Namenstag hat, in einem von 19 Ländern.",
+  "another": "Namenstage anderswo",
+  "refresh": "Neu laden",
+  "label": {
+    "country": "Land"
+  },
+  "country": {
+    "panel": "Wie beim Panel",
+    "at": "Österreich",
+    "bg": "Bulgarien",
+    "hr": "Kroatien",
+    "cz": "Tschechien",
+    "dk": "Dänemark",
+    "ee": "Estland",
+    "fi": "Finnland",
+    "fr": "Frankreich",
+    "de": "Deutschland",
+    "gr": "Griechenland",
+    "hu": "Ungarn",
+    "it": "Italien",
+    "lv": "Lettland",
+    "lt": "Litauen",
+    "pl": "Polen",
+    "sk": "Slowakei",
+    "es": "Spanien",
+    "se": "Schweden",
+    "us": "USA"
+  },
+  "tomorrow": "Morgen",
+  "none": "Heute kein Namenstag"
+}

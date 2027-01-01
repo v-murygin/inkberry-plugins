@@ -1,0 +1,27 @@
+{
+  "name": "Stundenplan",
+  "about": "Die Stunden von heute, und nach der letzten die des nächsten Schultags.",
+  "another": "Noch ein Stundenplan",
+  "label": {
+    "title": "Wessen, etwa: Anna, 5b",
+    "times": "Wann die Stunden beginnen: 8:00, 8:50, 9:55 oder 8:00-8:45, 8:50-9:35",
+    "monday": "Montag, mit Komma: Mathe (204), Englisch, Sport",
+    "tuesday": "Dienstag",
+    "wednesday": "Mittwoch",
+    "thursday": "Donnerstag",
+    "friday": "Freitag",
+    "saturday": "Samstag",
+    "sunday": "Sonntag",
+    "week-a": "Bei Wochen A und B im Wechsel: ein beliebiger Tag einer A-Woche"
+  },
+  "today": "Heute",
+  "tomorrow": "Morgen",
+  "until": "bis {{time}}",
+  "week": {
+    "a": "Woche A",
+    "b": "Woche B"
+  },
+  "lessons_one": "{{count}} Stunde",
+  "lessons_other": "{{count}} Stunden",
+  "choose": "Trage die Stunden auf der Seite dieses Plugins ein, mit Komma: Mathe (204), Englisch, Sport"
+}

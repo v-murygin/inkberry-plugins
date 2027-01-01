@@ -1,0 +1,15 @@
+{
+  "name": "Wifi voor gasten",
+  "about": "Een QR-code waarmee gasten op je wifi komen, of een voor elke tekst of link.",
+  "another": "Nog een code",
+  "code": "QR-code",
+  "wifi": "Richt de camera van je telefoon op de code om te verbinden.",
+  "text": "Richt de camera van je telefoon op de code.",
+  "label": {
+    "kind": "Wat er in de code staat",
+    "network": "Naam van het wifinetwerk",
+    "password": "Wachtwoord van de wifi",
+    "text": "Tekst of link, als je dat hebt gekozen"
+  },
+  "kind": { "wifi": "Wifi", "text": "Een tekst of een link" }
+}

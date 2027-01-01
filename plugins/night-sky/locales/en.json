@@ -1,0 +1,33 @@
+{
+  "name": "Night sky",
+  "about": "What the eye can see tonight: the planets with their time and direction, how long it is dark, the moon and large meteor showers.",
+  "title": "Tonight's sky",
+  "dark": "Fully dark",
+  "sun_stays": "The sun stays close below the horizon",
+  "dim": "Not fully dark",
+  "sunless": "The sun does not rise",
+  "always": "Dark all day",
+  "sun": "The sun does not set",
+  "bright": "No night",
+  "moon": "Moon",
+  "down": "not up",
+  "none": "No planet to see",
+  "all": "all night",
+  "until": "until {{time}}",
+  "from": "from {{time}}",
+  "most_one": "up to {{count}} meteor an hour, best at {{time}}",
+  "most_other": "up to {{count}} meteors an hour, best at {{time}}",
+  "near": "many meteors, best at {{time}}",
+  "moonlit": "best at {{time}}, but the moon is bright",
+  "next": "Next meteors: {{name}}",
+  "planet": { "mercury": "Mercury", "venus": "Venus", "mars": "Mars", "jupiter": "Jupiter", "saturn": "Saturn" },
+  "shower": {
+    "quadrantids": "Quadrantids",
+    "lyrids": "Lyrids",
+    "eta_aquariids": "Eta Aquariids",
+    "delta_aquariids": "Delta Aquariids",
+    "perseids": "Perseids",
+    "orionids": "Orionids",
+    "geminids": "Geminids"
+  }
+}

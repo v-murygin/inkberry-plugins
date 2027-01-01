@@ -1,6 +1,8 @@
 {#- One symbol fills the page, several are rows with a line of the last 30 days of trade. -#}
 {%- set is_portrait = panel.height > panel.width -%}
-{%- set stocks = data.stocks.stocks if data.stocks else [] -%}
+{#- On a square panel a row has no room for its line. -#}
+{%- set is_square = not is_portrait and panel.width < panel.height * 1.3 -%}
+{%- set stocks = (data.stocks.stocks if data.stocks else [])[:5 if is_square else 99] -%}
 {%- set first = stocks|selectattr("price")|first -%}
 {%- if first -%}
 {%- set units = stocks|selectattr("currency")|map(attribute="currency")|unique|list -%}
@@ -75,14 +77,14 @@
 <div class="only">
   <div class="number">{{ price(first.price) }}</div>
   {{ change(first.change) }}
-  {{ line(first.line, 432 if is_portrait else 752, 220 if is_portrait else 130) }}
+  {{ line(first.line, 432 if is_portrait or is_square else 752, 220 if is_portrait else 130) }}
   {%- if is_portrait %}<div class="source">{{ source }}</div>{% endif %}
 </div>
 {%- else %}
 <section class="sheet">
   {%- for stock in stocks %}
   <div class="row"><div class="what"><b class="name">{{ stock.symbol }}</b>
-    {{- line(stock.line, 200 if is_portrait or not is_few else 250, 60 if is_few else 34) }}</div>
+    {{- "" if is_square else line(stock.line, 200 if is_portrait or not is_few else 250, 60 if is_few else 34) }}</div>
     {%- if stock.price %}
     <b class="price">{{ price(stock.price) }}{% if units|length > 1 and stock.currency %} <small>{{ stock.currency }}</small>{% endif %}{% if is_high %}{{ change(stock.change) }}{% endif %}</b>
     {%- if not is_high %}<div class="change">{{ change(stock.change) }}</div>{% endif %}

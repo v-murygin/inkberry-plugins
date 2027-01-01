@@ -1,0 +1,16 @@
+{
+  "name": "Surf",
+  "about": "Vagues, période, vent et eau dans une station balnéaire, et les trois meilleures heures de la journée.",
+  "another": "Autre plage",
+  "town": "Station balnéaire, par exemple : Newport, Oregon",
+  "refresh": "Actualiser",
+  "best": "Bon créneau",
+  "flat": "Presque pas de vagues",
+  "period": "Période",
+  "waves": "Vagues de",
+  "wind": "Vent",
+  "water": "Eau",
+  "s": "s",
+  "m": "m",
+  "ft": "ft"
+}

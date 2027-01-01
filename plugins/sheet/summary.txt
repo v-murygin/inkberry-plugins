@@ -1,0 +1,5 @@
+{%- set rows = data.table.rows if data.table else [] -%}
+{%- if rows -%}
+{{ rows[0]|select|join(" ") }}
+{% if rows|length > 1 %}{{ rows[1]|select|join(" ") }}{% elif data.table.headings %}{{ data.table.headings|select|join(", ") }}{% endif %}
+{%- endif -%}

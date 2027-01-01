@@ -1,0 +1,54 @@
+{
+  "now": "2026-12-17T12:30:00Z",
+  "time_zone": "America/New_York",
+  "settings": {
+    "from": "page",
+    "page": "",
+    "mon": "",
+    "tue": "",
+    "wed": "",
+    "thu": "",
+    "fri": "",
+    "sat": ""
+  },
+  "data": {
+    "menu": {
+      "days": [
+        {
+          "date": "2026-12-17",
+          "mains": [
+            "Blueberry Patch Parfait",
+            "Rainbow Chili",
+            "Turkey Hot Dog, whole grain Natures Own",
+            "French Toast Sticks"
+          ],
+          "sides": [
+            "Tortilla Chips",
+            "Orange Smiles",
+            "Fresh Apple Slices",
+            "Seasoned Green Beans",
+            "Roasted Sweet Potatoes",
+            "Applesauce"
+          ],
+          "note": null
+        },
+        {
+          "date": "2026-12-18",
+          "mains": [
+            "Glorious Macaroni & Cheese with Garlic Knot",
+            "Hummus Wrap"
+          ],
+          "sides": [
+            "Dinner Roll",
+            "Banana",
+            "Green Seedless Grapes",
+            "Tomato, Corn & Cilantro Salad",
+            "Roasted Broccoli",
+            "Spiral Fries"
+          ],
+          "note": null
+        }
+      ]
+    }
+  }
+}

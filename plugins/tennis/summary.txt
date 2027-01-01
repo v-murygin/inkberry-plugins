@@ -1,0 +1,9 @@
+{%- set basic = settings.plan == "basic" -%}
+{%- set live = data["live-basic" if basic else "live"]|default([], true) -%}
+{%- set coming = data.upcoming|default([], true)|selectattr("until")|selectattr("until", "ge", now)|list -%}
+{%- set done = data["results-basic" if basic else "results"]|default([], true) -%}
+{%- set top = live|selectattr("own")|chain(coming|selectattr("own"), done|selectattr("own"), live, coming, done)|first -%}
+{%- if top -%}
+{{ top.short[0] }} – {{ top.short[1] }}{% if top.sets %} {% for set in top.sets %}{{ set[0] }}–{{ set[1] }} {% endfor %}{% else %}, {{ top.start|time }}{% endif %}
+{{ top.tournament }}
+{%- endif -%}

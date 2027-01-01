@@ -1,0 +1,15 @@
+{
+  "name": "Misafir Wi-Fi",
+  "about": "Misafirlerin Wi-Fi’nize bağlanacağı bir QR kodu veya herhangi bir metin ya da bağlantı için bir kod.",
+  "another": "Başka bir kod",
+  "code": "QR kodu",
+  "wifi": "Bağlanmak için telefonun kamerasını koda tutun.",
+  "text": "Telefonun kamerasını koda tutun.",
+  "label": {
+    "kind": "Kodun içeriği",
+    "network": "Wi-Fi’nin adı",
+    "password": "Wi-Fi’nin parolası",
+    "text": "Bunu seçtiyseniz metin veya bağlantı"
+  },
+  "kind": { "wifi": "Wi-Fi", "text": "Metin veya bağlantı" }
+}

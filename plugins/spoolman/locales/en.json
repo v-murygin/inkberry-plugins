@@ -1,0 +1,24 @@
+{
+  "name": "Filament spools",
+  "about": "Which spools for your 3D printer are nearly empty, with material, colour and grams left, from Spoolman.",
+  "another": "More filament spools",
+  "refresh": "Refresh",
+  "more": "More",
+  "total_one": "{{count}} spool",
+  "total_other": "{{count}} spools",
+  "few_one": "spool has less than {{grams}} g left",
+  "few_other": "spools have less than {{grams}} g left",
+  "grams": "{{g}} g",
+  "colour": {
+    "black": "black", "white": "white", "grey": "grey", "brown": "brown", "beige": "beige", "red": "red",
+    "orange": "orange", "yellow": "yellow", "green": "green", "turquoise": "turquoise", "blue": "blue",
+    "purple": "purple", "pink": "pink", "clear": "clear", "several": "multicolour"
+  },
+  "show": { "low": "Only those that are nearly empty", "all": "All spools" },
+  "low": { "100": "100 g", "200": "200 g", "300": "300 g", "500": "500 g" },
+  "label": {
+    "address": "Address of Spoolman, such as http://192.168.1.5:7912",
+    "show": "Which spools",
+    "low": "Nearly empty is less than"
+  }
+}

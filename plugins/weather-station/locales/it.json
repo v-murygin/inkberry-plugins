@@ -1,0 +1,23 @@
+{
+  "name": "La mia stazione meteo",
+  "about": "Temperatura, vento, pioggia e pressione della tua stazione meteo: Ecowitt, Tempest o qualsiasi altra che invia a Weather Underground.",
+  "another": "Un’altra stazione",
+  "refresh": "Aggiorna",
+  "feels": "Percepita {{degrees}}",
+  "gusts": "raffiche {{speed}}",
+  "silent": "Nessun dato nuovo da {{day}}, {{time}}",
+  "source": "Dati forniti da Weather Underground",
+  "value": { "wind": "Vento", "rain": "Pioggia di oggi", "raining": "Piove, oggi", "pressure": "Pressione", "humidity": "Umidità" },
+  "unit": { "mm": "mm", "in": "in", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
+  "service": { "ecowitt": "Ecowitt, in casa", "tempest": "Tempest", "underground": "Weather Underground" },
+  "wind": { "units": "Come il pannello", "kmh": "km/h", "mph": "mi/h", "ms": "m/s" },
+  "pressure": { "units": "Come il pannello", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
+  "label": {
+    "service": "Da dove vengono i dati",
+    "address": "Indirizzo, solo per Ecowitt, per esempio http://192.168.1.30",
+    "station": "Stazione, non per Ecowitt: il suo numero o ID",
+    "key": "Chiave, non per Ecowitt: token o chiave API",
+    "wind": "Unità del vento",
+    "pressure": "Unità della pressione"
+  }
+}

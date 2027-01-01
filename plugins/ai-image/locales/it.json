@@ -1,0 +1,31 @@
+{
+  "name": "Immagine IA",
+  "about": "Una volta al giorno, o con un pulsante, un’IA disegna ciò che hai scritto. Serve una tua chiave; quasi tutte fanno pagare ogni immagine.",
+  "another": "Un’altra immagine IA",
+  "next": "Nuova immagine",
+  "summary": "Disegnata dalle tue parole",
+  "service": {
+    "openai": "OpenAI, circa 2 centesimi a immagine",
+    "gemini": "Google Gemini, circa 2 centesimi a immagine",
+    "pollinations": "Pollinations, meno di un centesimo",
+    "cloudflare": "Cloudflare, gratis, una al giorno"
+  },
+  "style": {
+    "poster": "Manifesto",
+    "papercut": "Carta ritagliata",
+    "woodcut": "Xilografia",
+    "watercolour": "Acquerello",
+    "photo": "Foto",
+    "words": "Solo le mie parole"
+  },
+  "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
+  "label": {
+    "service": "Chi disegna",
+    "key": "Chiave API di questo servizio",
+    "account": "ID dell’account, solo per Cloudflare",
+    "words": "Che cosa disegnare. Più idee con ; si alternano",
+    "style": "Stile",
+    "most": "Immagini al giorno, al massimo",
+    "model": "Un altro modello, se ne sai il nome"
+  }
+}

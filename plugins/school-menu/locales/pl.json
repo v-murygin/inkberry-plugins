@@ -1,0 +1,20 @@
+{
+  "name": "Menu szkolne",
+  "about": "Co dziś i jutro na obiad w szkole. Znajduje menu wielu szkół w USA albo pokazuje twój własny tydzień.",
+  "another": "Inna szkoła",
+  "refresh": "Odśwież",
+  "today": "Dziś",
+  "tomorrow": "Jutro",
+  "with": "oraz",
+  "label": {
+    "from": "Skąd jest menu",
+    "page": "Adres strony z menu, np. https://….nutrislice.com/menu/… lub https://menus.healthepro.com/…",
+    "mon": "Własne menu: poniedziałek, np. Makaron, sałatka",
+    "tue": "Wtorek",
+    "wed": "Środa",
+    "thu": "Czwartek",
+    "fri": "Piątek",
+    "sat": "Sobota"
+  },
+  "from": { "page": "Strona szkoły z menu", "own": "To, co wpiszę na każdy dzień" }
+}

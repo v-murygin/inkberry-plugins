@@ -1,0 +1,37 @@
+{
+  "name": "AI-tekst",
+  "about": "Een vraag voor het gezin, een gedachte, een gedicht of wat je vraagt, elke dag nieuw van een AI-dienst. Vraagt een sleutel of een model thuis.",
+  "another": "Nog een AI-tekst",
+  "next": "Nieuwe tekst",
+  "by": "geschreven door AI",
+  "title": {
+    "question": "Vraag van de dag",
+    "thought": "Gedachte van de dag",
+    "poem": "Gedicht",
+    "joke": "Mop",
+    "fact": "Wist je dat?",
+    "own": "Voor vandaag"
+  },
+  "what": {
+    "question": "Een vraag voor het gezin",
+    "thought": "Een gedachte voor de dag",
+    "poem": "Een gedicht",
+    "joke": "Een mop",
+    "fact": "Een weetje",
+    "own": "Wat ik hieronder vraag"
+  },
+  "service": {
+    "gemini": "Google Gemini, ook gratis",
+    "openai": "OpenAI",
+    "anthropic": "Anthropic",
+    "other": "Een andere, of Ollama thuis"
+  },
+  "label": {
+    "what": "Wat er geschreven moet worden",
+    "words": "Je eigen vraag, als die hierboven gekozen is",
+    "service": "Wie schrijft",
+    "key": "API-sleutel. Ollama thuis heeft er geen nodig",
+    "model": "Model. Alleen nodig voor een andere dienst",
+    "address": "Adres, alleen voor een andere dienst"
+  }
+}

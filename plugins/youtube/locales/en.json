@@ -1,0 +1,19 @@
+{
+  "name": "YouTube channel",
+  "about": "Subscribers, views and the newest video of a YouTube channel. Needs a free key from Google.",
+  "another": "Another channel",
+  "subscribers_one": "subscriber",
+  "subscribers_other": "subscribers",
+  "all_views_one": "view",
+  "all_views_other": "views",
+  "views": "Views",
+  "videos": "Videos",
+  "likes": "Likes",
+  "newest": "Newest video",
+  "refresh": "Refresh",
+  "unit": { "thousand": "{{n}}K", "million": "{{n}}M", "billion": "{{n}}B" },
+  "label": {
+    "key": "Key for the YouTube Data API v3",
+    "channel": "Channel, such as @YouTube"
+  }
+}

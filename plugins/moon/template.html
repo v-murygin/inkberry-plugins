@@ -1,5 +1,7 @@
 {#- A window into the night with the moon as the eye sees it, and beside it, or upright below it, the phase in words. -#}
-{%- set is_portrait = panel.height > panel.width -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has no room for the next moons. -#}
+{%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}
 {%- set moon = result -%}
 {%- set night = "#00f" if theme == "colour" and panel.color else "#000" -%}
 {%- set light = "#ff0" if panel.color else "#fff" -%}
@@ -36,11 +38,12 @@ body { flex-direction: row; {% if theme == "colour" and panel.color %}--field: #
 .next em { display: block; }
 {% if is_portrait %}
 body { flex-direction: column; }
-.night { width: 100%; height: 42rem; }
-.night svg { width: 39rem; height: 39rem; }
+.night { width: 100%; height: {{ 31 if is_square else 42 }}rem; }
+.night svg { width: {{ 29 if is_square else 39 }}rem; height: {{ 29 if is_square else 39 }}rem; }
 .date { margin-top: 1.6rem; }
 .phase { margin-top: 1.2rem; font-size: {{ "6.6rem" if theme == "board" else "5rem" }}; white-space: nowrap; text-fit: shrink; }
 .lit { margin-top: 1rem; }
+{% if is_square %}.date { display: none; } .lit { font-size: 3.2rem; }{% endif %}
 {% if theme == "board" %}.next div { padding: .7rem 0; }{% endif %}
 {% endif %}
 </style>
@@ -68,11 +71,13 @@ body { flex-direction: column; }
   <div class="date">{{ now|date("short") }}</div>
   <div class="phase">{{ t("phase." ~ moon.phase) }}</div>
   <div class="lit">{{ t("lit", n=moon.lit) }}</div>
+  {%- if not is_square %}
   <div class="next">
     {%- for name, time in events %}
     <div><span>{{ t("phase." ~ name) }}<em>{{ t("in", count=time|days_until) }}</em></span><b>{{ time|date("day_month") }}</b></div>
     {%- endfor %}
   </div>
+  {%- endif %}
 </section>
 </body>
 </html>

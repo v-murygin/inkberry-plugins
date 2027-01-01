@@ -1,0 +1,21 @@
+{
+  "now": "2026-12-30T17:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "channel": "@workshop"
+  },
+  "data": {
+    "channel": {
+      "name": "The Extraordinarily Patient Workshop of Small and Useful Things",
+      "subscribers": 123000000,
+      "views": 98765432109,
+      "videos": 10432,
+      "newest": {
+        "title": "Everything that I have learned in ten years of repairing old radios, clocks and typewriters, in one long video",
+        "time": "2024-09-30T09:30:00Z",
+        "views": 1234567,
+        "likes": null
+      }
+    }
+  }
+}

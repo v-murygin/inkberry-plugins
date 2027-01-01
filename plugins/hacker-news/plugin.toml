@@ -1,0 +1,41 @@
+id = "hacker-news"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "news"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["hacker-news.firebaseio.com", "lobste.rs"]
+
+[credit]
+name = "Hacker News, Lobsters"
+url = "https://news.ycombinator.com/"
+
+[[settings]]
+key = "list"
+label = "t:label.list"
+type = "choice"
+options = ["best", "top", "lobsters"]
+default = "best"
+
+[[sources]]
+name = "stories"
+load = "load.js"
+every = "1h"
+
+[[action]]
+id = "next"
+label = "t:next"
+does = "next-page"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

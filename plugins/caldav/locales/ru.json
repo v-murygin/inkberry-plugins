@@ -1,0 +1,17 @@
+{
+  "name": "Календарь с паролем",
+  "about": "Ближайшие события из Nextcloud, iCloud, Fastmail, Synology или другого сервера календарей (CalDAV).",
+  "another": "Рабочий календарь",
+  "later": "Позже",
+  "earlier": "Раньше",
+  "refresh": "Обновить",
+  "busy": "Занято",
+  "nothing": "Планов нет",
+  "missing": "Нет свежих данных: {{names}}",
+  "label": {
+    "address": "Адрес, например https://caldav.icloud.com или https://cloud.example.com",
+    "user": "Имя пользователя; для iCloud адрес почты",
+    "password": "Пароль, лучше отдельный для этого приложения",
+    "calendars": "Только эти календари, через запятую: Семья, Работа"
+  }
+}

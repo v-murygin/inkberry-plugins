@@ -1,0 +1,49 @@
+{#- How many machines run, in large letters. Below: nodes that are off, machines that have stopped, and how full memory and storage are. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- As wide as high, such as 200x200: room for the main fact and little else. -#}
+{%- set is_square = panel.height >= panel.width and panel.height < panel.width * 1.3 -%}
+{%- set its = data.proxmox -%}
+{%- if its and its.nodes -%}
+{%- set room = 3 if is_square and its.offline else 4 if is_square or not is_portrait else 8 -%}
+{%- set off = its.offline[:1 if is_square else 3 if is_portrait else 2] -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+{% if theme == "colour" and not its.offline and panel.color %}html { --field: #00f; --mark: #00f; }{% endif %}
+.top { flex: none; display: flex; align-items: center; column-gap: 3rem; margin: 2.4rem var(--side); }
+.top .number { flex: none; margin: 0; }
+.top .headline { flex: 1; min-width: 0; margin: 0; }
+.top + .sheet { margin-top: 0; }
+.row { flex: 1; max-height: {{ "12rem" if is_portrait else "9rem" }}; }
+.row .name { flex: none; width: {{ "23rem" if is_portrait else "34rem" }}; }
+.meter { flex: 1; min-width: 0; height: 2.4rem; box-sizing: border-box; border: .3rem solid var(--ink); }
+.meter i { display: block; height: 100%; background: var(--mark); }
+.row .share { flex: none; min-width: {{ "5.4rem" if theme == "board" else "6.4rem" }}; text-align: right; font-weight: 700; }
+@media (max-aspect-ratio: 1/1) {
+  .row.stopped { flex: none; max-height: none; padding-top: 1.6rem; padding-bottom: 1.6rem; height: auto; }
+  .row.stopped span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 1 if is_square else 3 }}; white-space: normal; overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ title }}</b><span>{{ t("nodes", count=its.nodes) }}</span></header>
+<section class="top">
+  <div class="number">{{ its.running }}</div>
+  <div class="headline">{{ t("running", count=its.total) }}</div>
+</section>
+<section class="sheet">
+  {%- for name in off %}
+  <div class="row on"><span>{{ t("offline", name=name) }}</span></div>
+  {%- endfor %}
+  {%- if its.stopped %}
+  <div class="row stopped"><span>{{ t("stopped", names=its.stopped|join(", ")) }}</span></div>
+  {%- endif %}
+  {%- for bar in its.bars[:room - off|length - (1 if its.stopped else 0)] %}
+  <div class="row"><span class="name">{{ t(bar.kind) }} {{ bar.name }}</span><div class="meter"><i style="width: {{ bar.share }}%"></i></div><em class="share">{{ bar.share }}%</em></div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

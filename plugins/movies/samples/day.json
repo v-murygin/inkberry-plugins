@@ -1,0 +1,53 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "show": "cinema"
+  },
+  "data": {
+    "films": {
+      "posters": [
+        {
+          "id": 1,
+          "title": "The Thief of Bagdad",
+          "date": "1924-03-18",
+          "rating": 7.6,
+          "overview": "A thief who takes whatever he wants falls in love with the daughter of the caliph. To win her he has to bring back the rarest treasure of the world, by flying horse and magic rope, before his rivals do.",
+          "poster": "picture:thief.jpg"
+        },
+        {
+          "id": 2,
+          "title": "Safety Last!",
+          "date": "1923-04-01",
+          "rating": 7.9,
+          "overview": "A shop assistant in the city writes home that he is rich and important. When his fiancée comes to visit, he needs a thousand dollars, and the only way to them leads up the front of a house of twelve floors.",
+          "poster": "picture:safety.jpg"
+        },
+        {
+          "id": 3,
+          "title": "The Phantom of the Opera",
+          "date": "1925-09-06",
+          "rating": 7.5,
+          "overview": "A masked man who lives in the cellars of the Paris Opera makes a young singer a star, and wants her for himself.",
+          "poster": "picture:phantom.jpg"
+        },
+        {
+          "id": 4,
+          "title": "The Kid",
+          "date": "1921-02-06",
+          "rating": 8.2,
+          "overview": "A tramp finds a baby in an alley and brings him up. Five years later the two are the best of friends, and the city wants to part them.",
+          "poster": "picture:kid.jpg"
+        }
+      ],
+      "film": {
+        "id": 3,
+        "title": "The Phantom of the Opera",
+        "date": "1925-09-06",
+        "rating": 7.5,
+        "overview": "A masked man who lives in the cellars of the Paris Opera makes a young singer a star, and wants her for himself.",
+        "poster": "picture:phantom.jpg"
+      }
+    }
+  }
+}

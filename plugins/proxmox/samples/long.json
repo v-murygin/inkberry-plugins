@@ -1,0 +1,50 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "https://192.168.1.20:8006",
+    "token": "inkberry@pve!panel"
+  },
+  "data": {
+    "proxmox": {
+      "nodes": 3,
+      "offline": [
+        "zeus"
+      ],
+      "running": 103,
+      "total": 106,
+      "stopped": [
+        "219",
+        "production-database-replica-with-a-long-name",
+        "windows-server-2025"
+      ],
+      "bars": [
+        {
+          "kind": "memory",
+          "name": "prometheus-rack-two",
+          "share": 95
+        },
+        {
+          "kind": "storage",
+          "name": "local atlas",
+          "share": 96
+        },
+        {
+          "kind": "memory",
+          "name": "atlas",
+          "share": 80
+        },
+        {
+          "kind": "storage",
+          "name": "ceph-pool-replicated",
+          "share": 71
+        },
+        {
+          "kind": "storage",
+          "name": "local prometheus-rack-two",
+          "share": 21
+        }
+      ]
+    }
+  }
+}

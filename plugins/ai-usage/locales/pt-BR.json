@@ -1,0 +1,46 @@
+{
+  "name": "Uso de IA",
+  "about": "Quanto você gastou com serviços de IA no mês, ou quanto usou de uma assinatura Claude ou Codex. Precisa de chave de administrador ou arquivo em casa.",
+  "another": "Outro uso de IA",
+  "refresh": "Atualizar",
+  "spent": "gastos neste mês",
+  "today": "Hoje",
+  "week": "Nesta semana",
+  "tokens": "Tokens",
+  "left": "Restante",
+  "left_of": "Restam {{left}} de {{limit}}",
+  "thousand": "{{n}} mil",
+  "million": "{{n}} mi",
+  "billion": "{{n}} bi",
+  "used": "usado",
+  "hours_one": "{{count}} hora",
+  "hours_many": "{{count}} de horas",
+  "hours_other": "{{count}} horas",
+  "days_one": "{{count}} dia",
+  "days_many": "{{count}} de dias",
+  "days_other": "{{count}} dias",
+  "weekly": "Semana",
+  "until": "renova {{when}}",
+  "not_begun": "não iniciado",
+  "summary": "{{today}} hoje",
+  "service": {
+    "anthropic": "Anthropic, o que foi gasto",
+    "openai": "OpenAI, o que foi gasto",
+    "openrouter": "OpenRouter, o que foi gasto",
+    "claude": "Claude, limites de uma assinatura",
+    "codex": "Codex, limites de uma assinatura"
+  },
+  "title": {
+    "anthropic": "Anthropic",
+    "openai": "OpenAI",
+    "openrouter": "OpenRouter",
+    "claude": "Claude",
+    "codex": "Codex"
+  },
+  "label": {
+    "service": "O que mostrar",
+    "key": "Chave. Anthropic e OpenAI pedem a de administrador",
+    "address": "Endereço do arquivo, só para assinatura"
+  },
+  "minutes": "{{n}} min"
+}

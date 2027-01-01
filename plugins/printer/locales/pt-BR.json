@@ -1,0 +1,36 @@
+{
+  "name": "Impressora 3D",
+  "about": "Quanto sua impressora 3D com Klipper já avançou e quando a peça fica pronta, pelo Moonraker.",
+  "another": "Outra impressora 3D",
+  "refresh": "Atualizar",
+  "layer": "Camada {{n}} de {{all}}",
+  "ready": "Pronta às {{time}}",
+  "ready_day": "Pronta {{day}} {{time}}",
+  "printing": "Imprimindo",
+  "paused": "Em pausa",
+  "nozzle": "Bico",
+  "bed": "Mesa",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "hot": "Bico ou mesa ainda quente",
+  "state": {
+    "standby": "Em espera",
+    "complete": "Concluída",
+    "cancelled": "Cancelada",
+    "error": "Falhou",
+    "halted": "Parada",
+    "off": "Desligada"
+  },
+  "say": {
+    "standby": "Nada está sendo impresso",
+    "complete": "A última impressão está pronta",
+    "cancelled": "A última impressão foi parada à mão",
+    "error": "A última impressão terminou com erro",
+    "halted": "O Klipper não está rodando",
+    "off": "A impressora não responde"
+  },
+  "label": {
+    "address": "Endereço do Mainsail, Fluidd ou Moonraker, como http://192.168.1.20",
+    "key": "Chave de API, só se o Moonraker pedir"
+  }
+}

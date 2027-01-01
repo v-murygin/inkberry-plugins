@@ -1,0 +1,88 @@
+{
+  "now": "2027-02-23T07:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "country": "TR",
+    "region": ""
+  },
+  "data": {
+    "holidays": {
+      "place": "Türkiye",
+      "public": [
+        {
+          "about": false,
+          "end": "2027-01-01",
+          "name": "New Year's Day",
+          "start": "2027-01-01"
+        },
+        {
+          "about": true,
+          "end": "2027-03-10",
+          "name": "Eid al-Fitr First Day",
+          "start": "2027-03-10"
+        },
+        {
+          "about": true,
+          "end": "2027-03-11",
+          "name": "Eid al-Fitr Second Day",
+          "start": "2027-03-11"
+        },
+        {
+          "about": true,
+          "end": "2027-03-12",
+          "name": "Eid al-Fitr Third Day",
+          "start": "2027-03-12"
+        },
+        {
+          "about": false,
+          "end": "2027-04-23",
+          "name": "National Independence & Children's Day",
+          "start": "2027-04-23"
+        },
+        {
+          "about": false,
+          "end": "2027-05-01",
+          "name": "Labour Day",
+          "start": "2027-05-01"
+        },
+        {
+          "about": true,
+          "end": "2027-05-16",
+          "name": "Eid al-Adha First Day",
+          "start": "2027-05-16"
+        },
+        {
+          "about": true,
+          "end": "2027-05-17",
+          "name": "Eid al-Adha Second Day",
+          "start": "2027-05-17"
+        },
+        {
+          "about": true,
+          "end": "2027-05-18",
+          "name": "Eid al-Adha Third Day",
+          "start": "2027-05-18"
+        },
+        {
+          "about": false,
+          "end": "2027-05-19",
+          "name": "Atatürk Commemoration & Youth Day",
+          "start": "2027-05-19"
+        },
+        {
+          "about": true,
+          "end": "2027-05-19",
+          "name": "Eid al-Adha Fourth Day",
+          "start": "2027-05-19"
+        },
+        {
+          "about": false,
+          "end": "2027-07-15",
+          "name": "Democracy and National Unity Day",
+          "start": "2027-07-15"
+        }
+      ],
+      "school": []
+    }
+  }
+}

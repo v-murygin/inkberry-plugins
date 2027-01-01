@@ -1,0 +1,21 @@
+{
+  "name": "I tuoi valori",
+  "about": "Fino a sei valori da un tuo JSON, per esempio di Node-RED, di un sensore o di uno script.",
+  "another": "Altri valori",
+  "missing": "non trovato",
+  "found": "primi valori",
+  "yes": "sì",
+  "no": "no",
+  "refresh": "Aggiorna",
+  "label": {
+    "address": "Indirizzo del JSON con http:// o https://, per esempio http://192.168.1.10:1880/panel",
+    "line1": "Valore grande: nome = percorso unità, per esempio Potenza = solar.power W",
+    "line2": "Seconda riga, per esempio Cucina = rooms.0.temperature °C",
+    "line3": "Terza riga",
+    "line4": "Quarta riga",
+    "line5": "Quinta riga",
+    "line6": "Sesta riga",
+    "key": "Chiave, se serve, intera: Bearer abc123",
+    "header": "Intestazione per la chiave"
+  }
+}

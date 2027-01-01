@@ -1,0 +1,25 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.20"
+  },
+  "data": {
+    "printer": {
+      "state": "printing",
+      "name": "Halterung Küchenregal Wandbefestigung verstärkt links und rechts ASA 0.28mm MK4S 21h40m v12-final",
+      "percent": 0,
+      "ready": "2027-01-05T16:10:00.000Z",
+      "nozzle": {
+        "now": 231,
+        "target": 265
+      },
+      "bed": {
+        "now": 88,
+        "target": 110
+      },
+      "layer": 2,
+      "layers": 1240
+    }
+  }
+}

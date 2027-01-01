@@ -1,0 +1,33 @@
+{
+  "name": "UPS",
+  "about": "Accu, belasting en resterende tijd van je UPS, met een grote waarschuwing bij stroomuitval, van PeaNUT.",
+  "another": "Nog een UPS",
+  "refresh": "Vernieuwen",
+  "mains": "Op netstroom",
+  "charging": "Op netstroom, laadt",
+  "lasts": "Zou meegaan",
+  "load": "Belasting",
+  "charge": "Accu",
+  "left": "Nog {{time}}",
+  "hours": "{{h}} u {{m}} min",
+  "minutes": "{{m}} min",
+  "state": { "battery": "Op de accu", "off": "Uit", "lost": "Geen antwoord" },
+  "say": {
+    "mains": "De UPS heeft stroom",
+    "battery": "De netstroom is uitgevallen",
+    "off": "De UPS geeft geen stroom",
+    "lost": "PeaNUT bereikt de UPS niet"
+  },
+  "note": {
+    "low": "De accu is bijna leeg",
+    "replace": "De accu moet worden vervangen",
+    "over": "Er is te veel aangesloten",
+    "bypass": "De accu beschermt nu niet"
+  },
+  "label": {
+    "address": "Adres van PeaNUT, zoals http://192.168.1.5:8080",
+    "ups": "Naam van de UPS in NUT, alleen als je er meer hebt",
+    "user": "Gebruikersnaam, als PeaNUT die vraagt",
+    "password": "Wachtwoord, als PeaNUT dat vraagt"
+  }
+}

@@ -1,0 +1,69 @@
+{#- The first value is large, the others are rows. A path that leads nowhere is named in the place of its value. -#}
+{%- macro show(its) -%}
+{%- if its.time %}{{ "" if its.time|date("iso") == now|date("iso") else its.time|date("day_month") ~ ", " }}{{ its.time|time }}
+{%- elif its.day %}{{ its.day|date("day_month") }}
+{%- elif its.yes is defined %}{{ t("yes" if its.yes else "no") }}
+{%- elif its.value is none %}–
+{%- else %}{{ its.value|number(its.places) if its.value is number else its.value }}
+{%- endif -%}
+{%- endmacro -%}
+{%- set values = data.json["values"] if data.json else [] -%}
+{%- if values -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- As wide as high, such as 200x200: room for the main fact and little else. -#}
+{%- set is_square = panel.height >= panel.width and panel.height < panel.width * 1.3 -%}
+{%- set is_guess = data.json.is_guess -%}
+{%- set first = none if is_guess else values[0] -%}
+{%- set is_text = first and (first.missing or first.value is string and first.value|length > 12) -%}
+{%- set rows = values if is_guess else values[1:4 if is_square and is_text else 5 if is_square else 6] -%}
+{#- Many rows leave less room for the large value on a wide page. -#}
+{%- set is_full = rows|length > 3 and not is_portrait -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.top { flex: none; display: flex; flex-direction: column; row-gap: 2.2rem; margin: 2.4rem var(--side) 2.2rem; }
+.top .number { margin: 0; text-fit: shrink; }
+.top .number small { margin-left: 1.4rem; font-size: .4em; }
+.top .headline { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.3; }
+.top .text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 2 if rows else 4 if not is_portrait else 5 if is_square else 7 }}; overflow: hidden; overflow-wrap: anywhere; font-size: {{ "6rem" if rows else "5.6rem" }}; font-weight: 700; line-height: 1.2; }
+{% if theme == "board" and rows and not is_portrait %}.top { row-gap: 1rem; margin-bottom: 1.4rem; }
+.top .number { font-size: 13rem; }{% endif %}
+{% if is_full %}
+.top { row-gap: 1rem; column-gap: 3rem; margin-top: 1.8rem; margin-bottom: 1.6rem; {% if not is_text %}flex-direction: row; align-items: flex-end;{% endif %} }
+.top .number { flex: 0 0 auto; max-width: 48rem; font-size: 10rem; }
+.top .headline { min-width: 0; font-size: 3.4rem; }
+.top .text { font-size: 4.2rem; }
+{% endif %}
+.alone { flex: 1; justify-content: center; }
+.alone .number { font-size: 20rem; }
+.alone .headline { margin-top: {{ "0" if is_text else "2rem" }}; font-size: {{ "4rem" if is_text else "5.6rem" }}; }
+.sheet { min-height: 0; margin-top: 0; }
+.row { flex: 1; min-height: 0; max-height: {{ "11rem" if is_portrait else "9rem" }}; font-size: {{ ("4rem" if theme == "board" else "3.2rem") if rows|length < 4 or is_portrait else ("3.2rem" if theme == "board" else "2.8rem") }}; }
+.row b { flex: 0 1 auto; min-width: 0; max-width: 60%; overflow: hidden; text-overflow: ellipsis; line-height: 1.3; }
+.row .wrong { font-weight: 400;{% if is_portrait and not is_square %} font-size: .8em; white-space: normal; overflow-wrap: anywhere; text-align: right;{% endif %} }
+</style>
+</head>
+<body>
+<header class="header"><b>{{ title }}</b><span>{{ t("found") if is_guess else now|date("day_month" if is_portrait else "short") }}</span></header>
+{%- if first %}
+<section class="top{{ " alone" if not rows }}">
+  {%- if first.missing %}<div class="text">{{ first.path }}: {{ t("missing") }}</div>
+  {%- elif is_text %}<div class="text">{{ first.value }}</div>
+  {%- else %}<div class="number">{{ show(first) }}{% if first.unit %}<small>{{ first.unit }}</small>{% endif %}</div>{% endif %}
+  <div class="headline">{{ first.name }}</div>
+</section>
+{%- endif %}
+{%- if rows %}
+<section class="sheet">
+  {%- for its in rows %}
+  <div class="row"><span>{{ its.name }}</span><b{% if its.missing %} class="wrong"{% endif %}>
+    {%- if its.missing %}{{ its.path }}: {{ t("missing") }}{% else %}{{ show(its) }}{{ " " ~ its.unit if its.unit }}{% endif -%}
+  </b></div>
+  {%- endfor %}
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

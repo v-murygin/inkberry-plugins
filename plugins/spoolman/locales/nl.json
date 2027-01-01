@@ -1,0 +1,24 @@
+{
+  "name": "Filamentspoelen",
+  "about": "Welke spoelen voor je 3D-printer bijna leeg zijn, met materiaal, kleur en resterende grammen, uit Spoolman.",
+  "another": "Meer filamentspoelen",
+  "refresh": "Vernieuwen",
+  "more": "Meer",
+  "total_one": "{{count}} spoel",
+  "total_other": "{{count}} spoelen",
+  "few_one": "spoel heeft minder dan {{grams}} g over",
+  "few_other": "spoelen hebben minder dan {{grams}} g over",
+  "grams": "{{g}} g",
+  "colour": {
+    "black": "zwart", "white": "wit", "grey": "grijs", "brown": "bruin", "beige": "beige", "red": "rood",
+    "orange": "oranje", "yellow": "geel", "green": "groen", "turquoise": "turkoois", "blue": "blauw",
+    "purple": "paars", "pink": "roze", "clear": "transparant", "several": "meerkleurig"
+  },
+  "show": { "low": "Alleen de bijna lege", "all": "Alle spoelen" },
+  "low": { "100": "100 g", "200": "200 g", "300": "300 g", "500": "500 g" },
+  "label": {
+    "address": "Adres van Spoolman, zoals http://192.168.1.5:7912",
+    "show": "Welke spoelen",
+    "low": "Bijna leeg is minder dan"
+  }
+}

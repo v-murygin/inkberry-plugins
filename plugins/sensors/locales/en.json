@@ -1,0 +1,24 @@
+{
+  "name": "Indoor air",
+  "about": "Temperature, humidity and CO2 from your Shelly, ESPHome or Tasmota sensors, and when to open the window.",
+  "another": "More rooms",
+  "refresh": "Refresh",
+  "open": "Open the window",
+  "humidity": "Humidity",
+  "co2": "CO2",
+  "pm25": "Fine dust",
+  "silent": "no answer",
+  "kind": { "shelly": "Shelly", "esphome": "ESPHome", "tasmota": "Tasmota" },
+  "label": {
+    "kind": "What the devices are",
+    "address-1": "Address, such as http://192.168.1.40",
+    "name-1": "Its room",
+    "address-2": "Address of a second device",
+    "name-2": "Its room",
+    "address-3": "Address of a third device",
+    "name-3": "Its room",
+    "sensors": "Only for ESPHome: names of the sensors, with commas",
+    "user": "User name, if the devices have a password",
+    "password": "Password, if the devices have one"
+  }
+}

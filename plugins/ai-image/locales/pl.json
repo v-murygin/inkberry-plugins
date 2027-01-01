@@ -1,0 +1,31 @@
+{
+  "name": "Obraz od AI",
+  "about": "Raz dziennie lub po naciśnięciu usługa AI rysuje to, co napisano. Potrzebny własny klucz; zwykle każdy obraz kosztuje.",
+  "another": "Kolejny obraz od AI",
+  "next": "Nowy obraz",
+  "summary": "Narysowane z twoich słów",
+  "service": {
+    "openai": "OpenAI, ok. 2 centy za obraz",
+    "gemini": "Google Gemini, ok. 2 centy za obraz",
+    "pollinations": "Pollinations, mniej niż cent",
+    "cloudflare": "Cloudflare, za darmo, jeden dziennie"
+  },
+  "style": {
+    "poster": "Plakat",
+    "papercut": "Wycinanka",
+    "woodcut": "Drzeworyt",
+    "watercolour": "Akwarela",
+    "photo": "Zdjęcie",
+    "words": "Tylko moje słowa"
+  },
+  "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
+  "label": {
+    "service": "Kto rysuje",
+    "key": "Klucz API tej usługi",
+    "account": "ID konta, tylko dla Cloudflare",
+    "words": "Co narysować. Kilka pomysłów po ; zmienia się kolejno",
+    "style": "Styl",
+    "most": "Obrazów dziennie, najwyżej",
+    "model": "Inny model, jeśli znasz jego nazwę"
+  }
+}

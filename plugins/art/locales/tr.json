@@ -1,0 +1,20 @@
+{
+  "name": "Sanat",
+  "about": "Her gün büyük bir müzeden bir eser; adı, sanatçısı ve yılıyla.",
+  "another": "Başka bir müze",
+  "label": { "museum": "Müze", "kind": "Tür" },
+  "museum": {
+    "chicago": "Art Institute of Chicago",
+    "cleveland": "Cleveland Museum of Art",
+    "met": "The Met, New York",
+    "rijks": "Rijksmuseum, Amsterdam"
+  },
+  "kind": {
+    "fitting": "Panele uyanlar",
+    "paintings": "Tablolar",
+    "prints": "Baskılar",
+    "drawings": "Çizimler",
+    "photographs": "Fotoğraflar"
+  },
+  "refresh": "Yenile"
+}

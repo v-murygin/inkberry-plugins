@@ -1,0 +1,21 @@
+{
+  "name": "Chaîne YouTube",
+  "about": "Abonnés, vues et dernière vidéo d’une chaîne YouTube. Il faut une clé gratuite de Google.",
+  "another": "Autre chaîne",
+  "subscribers_one": "abonné",
+  "subscribers_many": "d’abonnés",
+  "subscribers_other": "abonnés",
+  "all_views_one": "vue",
+  "all_views_many": "de vues",
+  "all_views_other": "vues",
+  "views": "Vues",
+  "videos": "Vidéos",
+  "likes": "J’aime",
+  "newest": "Dernière vidéo",
+  "refresh": "Actualiser",
+  "unit": { "thousand": "{{n}} k", "million": "{{n}} M", "billion": "{{n}} Md" },
+  "label": {
+    "key": "Clé de la YouTube Data API v3",
+    "channel": "Chaîne, par exemple @YouTube"
+  }
+}

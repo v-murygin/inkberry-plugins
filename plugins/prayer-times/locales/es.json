@@ -1,0 +1,66 @@
+{
+  "name": "Horarios de oración",
+  "about": "La próxima oración y las cinco del día en tu lugar, con la fecha de la Hégira.",
+  "another": "Oración en otro lugar",
+  "prayer": {
+    "fajr": "Fajr",
+    "sunrise": "Amanecer",
+    "dhuhr": "Dhuhr",
+    "asr": "Asr",
+    "maghrib": "Maghrib",
+    "isha": "Isha"
+  },
+  "hijri": {
+    "before": "Un día antes",
+    "same": "Umm al-Qura",
+    "after": "Un día después"
+  },
+  "date": "{{day}} {{month}} {{year}}",
+  "month": {
+    "1": "muharram",
+    "2": "safar",
+    "3": "rabi al-awwal",
+    "4": "rabi al-thani",
+    "5": "yumada al-ula",
+    "6": "yumada al-thani",
+    "7": "rayab",
+    "8": "shaabán",
+    "9": "ramadán",
+    "10": "shawwal",
+    "11": "du al-qada",
+    "12": "du al-hiyya"
+  },
+  "label": {
+    "method": "Método",
+    "asr": "Asr",
+    "night": "Fajr e Isha donde no llega a oscurecer",
+    "hijri": "Fecha de la Hégira"
+  },
+  "method": {
+    "mwl": "Liga del Mundo Islámico",
+    "isna": "Norteamérica (ISNA)",
+    "egypt": "Egipto, Autoridad Topográfica",
+    "makkah": "Umm al-Qura, La Meca",
+    "karachi": "Universidad de Karachi",
+    "turkey": "Turquía (Diyanet)",
+    "malaysia": "Malasia (JAKIM)",
+    "singapore": "Singapur (MUIS)",
+    "indonesia": "Indonesia (Kemenag)",
+    "dubai": "Dubái",
+    "kuwait": "Kuwait",
+    "qatar": "Catar",
+    "morocco": "Marruecos",
+    "france": "Francia, 12 grados",
+    "russia": "Rusia, 16 y 15 grados",
+    "tehran": "Teherán, Instituto de Geofísica"
+  },
+  "asr": {
+    "standard": "Shafíes, malikíes, hanbalíes",
+    "hanafi": "Hanafíes"
+  },
+  "night": {
+    "angle": "Una parte de la noche según el ángulo",
+    "seventh": "Un séptimo de la noche",
+    "middle": "Hasta la mitad de la noche"
+  }
+}

@@ -1,0 +1,4 @@
+{%- if data.films and data.films.film -%}
+{{ data.films.film.title }}
+{{ data.films.film.date|date("long_year") if data.films.film.date }}
+{%- endif -%}

@@ -1,0 +1,10 @@
+{
+  "name": "Tabela",
+  "about": "Pierwsze wiersze tabeli: opublikowany arkusz Google lub dowolny plik CSV spod adresu. Pojedyncza wartość jest pokazana dużo.",
+  "another": "Inna tabela",
+  "refresh": "Odśwież",
+  "label": {
+    "address": "Adres tabeli, np. https://docs.google.com/spreadsheets/d/e/…",
+    "headings": "Pierwszy wiersz to nagłówki"
+  }
+}

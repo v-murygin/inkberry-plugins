@@ -1,0 +1,22 @@
+{
+  "now": "2027-06-24T07:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "country": "gr"
+  },
+  "data": {
+    "names": {
+      "country": "gr",
+      "days": [
+        {
+          "date": "2027-06-24",
+          "names": []
+        },
+        {
+          "date": "2027-06-25",
+          "names": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "show": "soon"
+  },
+  "data": {
+    "films": {
+      "posters": [
+        {
+          "id": 8,
+          "title": "Safety Last!",
+          "date": "2027-01-14",
+          "rating": null,
+          "overview": null,
+          "poster": "picture:safety.jpg"
+        },
+        {
+          "id": 9,
+          "title": "The Thief of Bagdad",
+          "date": "2027-02-04",
+          "rating": null,
+          "overview": "A thief who takes whatever he wants falls in love with the daughter of the caliph. To win her he has to bring back the rarest treasure of the world, by flying horse and magic rope, before his rivals do.",
+          "poster": "picture:thief.jpg"
+        }
+      ],
+      "film": {
+        "id": 8,
+        "title": "Safety Last!",
+        "date": "2027-01-14",
+        "rating": null,
+        "overview": null,
+        "poster": "picture:safety.jpg"
+      }
+    }
+  }
+}

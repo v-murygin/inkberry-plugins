@@ -1,0 +1,16 @@
+{
+  "name": "Hacker News",
+  "about": "Lo que leen y comentan los programadores: las mejores historias de Hacker News o de Lobsters.",
+  "another": "Otras historias",
+  "next": "Más",
+  "refresh": "Actualizar",
+  "points_one": "{{count}} punto",
+  "points_many": "{{count}} de puntos",
+  "points_other": "{{count}} puntos",
+  "label": { "list": "Historias" },
+  "list": {
+    "best": "Hacker News, lo mejor de los últimos días",
+    "top": "Hacker News, portada",
+    "lobsters": "Lobsters, portada"
+  }
+}

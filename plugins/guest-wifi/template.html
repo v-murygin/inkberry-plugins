@@ -1,0 +1,63 @@
+{#- The code takes all the height, or all the width upright. Each of its squares is a whole number of
+    pixels wide, or a camera reads it badly, and the white edge of four squares belongs to it. -#}
+{%- set code = data.code -%}
+{%- if code -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{%- set is_small = [panel.width, panel.height]|min <= 200 -%}
+{%- set is_wifi = settings.kind != "text" -%}
+{%- set size = code.size + 8 -%}
+{%- set room = [panel.width, panel.height * 0.62]|min if is_portrait else [panel.height, panel.width * 0.6]|min -%}
+{%- set pixel = [room|int // size, 1]|max -%}
+{%- set name = settings.network if is_wifi else settings.text|trim|replace("https://", "")|replace("http://", "") -%}
+{#- As large as the longest word of the name allows, so that no word breaks unless it has to. -#}
+{%- set rem = panel.width / 48 if panel.height >= panel.width else [panel.width / 80, panel.height / 45]|min -%}
+{%- set width = (panel.width - (0 if is_portrait else size * pixel)) / rem - 5 -%}
+{%- set longest = name|replace("-", "- ")|split(" ")|map("length")|max -%}
+{%- set letter = 0.6 if is_small else 0.45 if theme == "board" else 0.68 if theme == "colour" else 0.6 -%}
+{%- set most = 9 if is_small else (10 if theme == "board" else 7) if name|length <= 16 else (8 if theme == "board" else 5.4) -%}
+{#- Upright, two lines of it and the sentence below have to fit under the code. -#}
+{%- set high = (panel.height - size * pixel) / rem - 14 if is_portrait and not is_small else 90 -%}
+{%- set large = [[width / (longest * letter), most, high / 2.3]|min, 4 if theme == "board" else 2.7]|max -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+{% if theme == "colour" and panel.color %}html { --field: #00f; }{% endif %}
+body { flex-direction: {{ "column" if is_portrait else "row" }}; }
+.code { flex: none; display: flex; align-items: center; justify-content: center; {{ "width: 100vw; height: " ~ size * pixel ~ "px" if is_portrait else "height: 100vh; width: " ~ size * pixel ~ "px" }}; background: #fff; }
+.code svg { flex: none; display: block; width: {{ size * pixel }}px; height: {{ size * pixel }}px; }
+.words { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+.about { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: {{ "center" if is_small else "space-evenly" }}; padding: 1rem var(--side); }
+.waves { flex: none; display: block; width: 11rem; height: 8.8rem; }
+.name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 3 if is_small or is_portrait else 4 }}; overflow: hidden; overflow-wrap: anywhere; font-weight: 800; line-height: 1.15; font-size: {{ large|round(1) }}rem; }
+.how { font-size: 2.6rem; line-height: 1.3; }
+{% if theme == "board" %}.how { font-size: 3.4rem; line-height: 1.15; }{% endif %}
+</style>
+</head>
+<body>
+{%- macro header() %}
+<header class="header"><b>{{ title if is_wifi or title != t("name") else t("code") }}</b></header>
+{%- endmacro %}
+{%- macro picture() %}
+<div class="code"><svg viewBox="-4 -4 {{ size }} {{ size }}" shape-rendering="crispEdges"><path d="
+  {%- for row in code.rows %}{% set y = loop.index0 %}{% for piece in row|batch(2) %}M{{ piece[0] }} {{ y }}h{{ piece[1] }}v1h-{{ piece[1] }}z{% endfor %}{% endfor -%}
+" fill="#000"/></svg></div>
+{%- endmacro %}
+{%- if is_portrait %}{% if not is_small %}{{ header() }}{% endif %}{{ picture() }}{% endif %}
+<div class="words">
+  {%- if not is_portrait and not is_small %}{{ header() }}{% endif %}
+  <div class="about">
+    {%- if is_wifi and not is_small and not is_portrait %}
+    <svg class="waves" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"><path d="M8 32a60 60 0 0 1 84 0M24 48a37 37 0 0 1 52 0"/><circle cx="50" cy="68" r="5" fill="currentColor"/></svg>
+    {%- endif %}
+    <div class="name">{{ name }}</div>
+    {%- if not is_small %}
+    <div class="how">{{ t("wifi" if is_wifi else "text") }}</div>
+    {%- endif %}
+  </div>
+</div>
+{%- if not is_portrait %}{{ picture() }}{% endif %}
+</body>
+</html>
+{%- endif -%}

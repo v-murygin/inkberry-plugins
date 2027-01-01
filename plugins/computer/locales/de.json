@@ -1,0 +1,23 @@
+{
+  "name": "Computer",
+  "about": "Wie voll und ausgelastet ein Computer oder Server von dir ist, über Glances, mit großem Zeichen, wenn etwas knapp wird.",
+  "another": "Anderer Computer",
+  "up_one": "läuft seit {{count}} Tag",
+  "up_other": "läuft seit {{count}} Tagen",
+  "well": "Alles in Ordnung",
+  "disk": "Platte {{name}}",
+  "memory": "RAM",
+  "processor": "Prozessor",
+  "heat": "Temperatur",
+  "say": {
+    "disk": "Platte {{name}} ist fast voll",
+    "memory": "Der Arbeitsspeicher ist fast voll",
+    "processor": "Der Prozessor ist stark ausgelastet",
+    "heat": "Es ist zu heiß"
+  },
+  "refresh": "Neu laden",
+  "label": {
+    "address": "Adresse von Glances, etwa http://192.168.1.10:61208",
+    "password": "Passwort von Glances, falls es eines hat"
+  }
+}

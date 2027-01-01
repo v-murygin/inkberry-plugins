@@ -1,0 +1,14 @@
+{
+  "name": "Hacker News",
+  "about": "程序员在读什么、聊什么：Hacker News或Lobsters上的热门内容。",
+  "another": "其他内容",
+  "next": "更多",
+  "refresh": "刷新",
+  "points_other": "{{count}}分",
+  "label": { "list": "内容" },
+  "list": {
+    "best": "Hacker News，近几日精选",
+    "top": "Hacker News首页",
+    "lobsters": "Lobsters首页"
+  }
+}

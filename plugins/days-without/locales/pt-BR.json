@@ -1,0 +1,23 @@
+{
+  "name": "Dias sem",
+  "about": "Quantos dias se passaram sem algo ou desde algo, com um recorde e um botão para recomeçar.",
+  "another": "Outra contagem",
+  "label": {
+    "title": "Depois do número de dias, como: sem fumar",
+    "date": "O primeiro dia"
+  },
+  "again": "Recomeçar",
+  "undo": "Desfazer",
+  "days_one": "dia {{title}}",
+  "days_many": "de dias {{title}}",
+  "days_other": "dias {{title}}",
+  "count_one": "{{count}} dia",
+  "count_many": "{{count}} de dias",
+  "count_other": "{{count}} dias",
+  "since": "De",
+  "record": "Recorde",
+  "new_record": "Um novo recorde",
+  "ask": "Recomeçar?",
+  "once_more": "Aperte o mesmo botão mais uma vez e a contagem começa do 0. Senão, nada muda.",
+  "choose": "Escolha o primeiro dia na página deste plugin"
+}

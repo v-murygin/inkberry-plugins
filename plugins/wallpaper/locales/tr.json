@@ -1,0 +1,19 @@
+{
+  "name": "Duvar kâğıdı",
+  "about": "Her gün seçtiğiniz temada güzel bir fotoğraf: dağlar, çiçekler, kuşlar, uzay.",
+  "another": "Başka bir tema",
+  "label": { "theme": "Tema", "every": "Yeni fotoğraf" },
+  "theme": {
+    "mountains": "Dağlar",
+    "water": "Deniz, göller ve şelaleler",
+    "forests": "Ormanlar",
+    "flowers": "Çiçekler",
+    "birds": "Kuşlar",
+    "castles": "Şatolar",
+    "winter": "Kış",
+    "sunsets": "Gün batımları",
+    "space": "Uzay"
+  },
+  "every": { "hour": "Saatte bir", "day": "Günde bir" },
+  "next": "Sonraki fotoğraf"
+}

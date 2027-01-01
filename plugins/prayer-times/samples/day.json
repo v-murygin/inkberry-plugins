@@ -1,0 +1,18 @@
+{
+  "now": "2027-03-18T10:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "method": "mwl",
+    "asr": "standard",
+    "night": "angle",
+    "hijri": "same"
+  },
+  "data": {
+    "place": {
+      "name": "Berlin",
+      "latitude": 52.52,
+      "longitude": 13.41,
+      "time_zone": "Europe/Berlin"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "KI-Bild",
+  "about": "Einmal am Tag oder auf Knopfdruck zeichnet ein KI-Dienst, was du geschrieben hast. Braucht einen eigenen Schlüssel; meist kostet jedes Bild Geld.",
+  "another": "Noch ein KI-Bild",
+  "next": "Neues Bild",
+  "summary": "Nach deinen Worten gezeichnet",
+  "service": {
+    "openai": "OpenAI, etwa 2 Cent pro Bild",
+    "gemini": "Google Gemini, etwa 2 Cent pro Bild",
+    "pollinations": "Pollinations, unter einem Cent",
+    "cloudflare": "Cloudflare, kostenlos, eins am Tag"
+  },
+  "style": {
+    "poster": "Plakat",
+    "papercut": "Scherenschnitt",
+    "woodcut": "Holzschnitt",
+    "watercolour": "Aquarell",
+    "photo": "Foto",
+    "words": "Nur meine Worte"
+  },
+  "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
+  "label": {
+    "service": "Wer zeichnet",
+    "key": "API-Schlüssel dieses Dienstes",
+    "account": "Konto-ID, nur für Cloudflare",
+    "words": "Was gezeichnet werden soll. Mehrere Ideen mit ; wechseln sich ab",
+    "style": "Stil",
+    "most": "Bilder pro Tag, höchstens",
+    "model": "Anderes Modell, falls du seinen Namen kennst"
+  }
+}

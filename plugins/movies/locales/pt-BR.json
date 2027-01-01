@@ -1,0 +1,20 @@
+{
+  "name": "Filmes",
+  "about": "Filmes novos nos cinemas perto de você, em breve ou populares agora, com os cartazes. Precisa de uma chave grátis da TMDB.",
+  "label": {
+    "key": "Chave de API de themoviedb.org",
+    "show": "Quais filmes"
+  },
+  "show": {
+    "cinema": "Nos cinemas",
+    "soon": "Em breve",
+    "popular": "Populares agora"
+  },
+  "views": {
+    "posters": "Cartazes",
+    "film": "Um filme"
+  },
+  "refresh": "Atualizar",
+  "rating": "{{rating}} de 10",
+  "none": "Nenhum filme agora"
+}

@@ -1,0 +1,101 @@
+{
+  "now": "2027-01-01T03:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "calm": true,
+    "town": "Garmisch-Partenkirchen"
+  },
+  "data": {
+    "alerts": {
+      "alerts": [
+        {
+          "event": {
+            "de": "ORKANARTIGE BÖEN",
+            "en": "Violent storm gusts"
+          },
+          "from": "2027-01-01T11:00:00Z",
+          "kind": "wind",
+          "step": 3,
+          "text": {
+            "de": "Es treten oberhalb 1500 m orkanartige Böen mit Geschwindigkeiten zwischen 90 km/h (25 m/s, 48 kn, Bft 10) und 105 km/h (29 m/s, 56 kn, Bft 11) anfangs aus südlicher, später aus südwestlicher Richtung auf. In exponierten Lagen muss mit orkanartigen Böen bis 110 km/h (31 m/s, 60 kn, Bft 11) gerechnet…",
+            "en": "There is a risk of violent storm gusts (level 3 of 4). Height range: > 1500 m; Max. gusts: 90-105 km/h; Wind direction: south then south-west; Increased gusts: in exposed locations < 110 km/h"
+          },
+          "until": "2027-01-01T14:00:00Z"
+        },
+        {
+          "event": {
+            "de": "ORKANBÖEN",
+            "en": "Hurricane-force gusts"
+          },
+          "from": "2027-01-01T13:00:00Z",
+          "kind": "wind",
+          "step": 3,
+          "text": {
+            "de": "Es treten oberhalb 1500 m Orkanböen mit Geschwindigkeiten um 120 km/h (33 m/s, 64 kn, Bft 12) anfangs aus südlicher, später aus westlicher Richtung auf. In exponierten Lagen muss mit extremen Orkanböen bis 160 km/h (45 m/s, 87 kn, Bft 12+) gerechnet werden.",
+            "en": "There is a risk of hurricane-force gusts (level 3 of 4). Height range: > 1500 m; Max. gusts: ~ 120 km/h; Wind direction: south then west; Increased gusts: in exposed locations < 160 km/h"
+          },
+          "until": "2027-01-02T01:00:00Z"
+        },
+        {
+          "event": {
+            "de": "SCHWERE STURMBÖEN",
+            "en": "Storm-force gusts"
+          },
+          "from": "2027-01-01T17:00:00Z",
+          "kind": "wind",
+          "step": 2,
+          "text": {
+            "de": "Es treten oberhalb 1000 m schwere Sturmböen mit Geschwindigkeiten zwischen 85 km/h (24 m/s, 47 kn, Bft 9) und 100 km/h (28 m/s, 55 kn, Bft 10) anfangs aus südlicher, später aus südwestlicher Richtung auf. In exponierten Lagen muss mit orkanartigen Böen bis 110 km/h (31 m/s, 60 kn, Bft 11) gerechnet…",
+            "en": "There is a risk of storm-force gusts (level 2 of 4). Height range: > 1000 m; Max. gusts: 85-100 km/h; Wind direction: south then south-west; Increased gusts: in exposed locations < 110 km/h"
+          },
+          "until": "2027-01-02T01:00:00Z"
+        },
+        {
+          "event": {
+            "de": "FROST",
+            "en": "Frost"
+          },
+          "from": "2026-12-31T17:00:00Z",
+          "kind": "cold",
+          "step": 1,
+          "text": {
+            "de": "Es tritt leichter Frost zwischen 0 °C und -3 °C auf.",
+            "en": "There is a risk of frost (level 1 of 2). Minimum temperature: 0 - -3 °C"
+          },
+          "until": "2027-01-01T11:00:00Z"
+        },
+        {
+          "event": {
+            "de": "GLÄTTE",
+            "en": "Icy surfaces"
+          },
+          "from": "2026-12-31T18:30:00Z",
+          "kind": "snow_ice",
+          "step": 1,
+          "text": {
+            "de": "Es besteht Glättegefahr.",
+            "en": "There is a risk of icy surfaces (level 1 of 4)."
+          },
+          "until": "2027-01-01T09:00:00Z"
+        },
+        {
+          "event": {
+            "de": "WINDBÖEN",
+            "en": "Wind gusts"
+          },
+          "from": "2027-01-01T11:00:00Z",
+          "kind": "wind",
+          "step": 1,
+          "text": {
+            "de": "Es treten Windböen mit Geschwindigkeiten bis 60 km/h (17 m/s, 33 kn, Bft 7) anfangs aus südlicher, später aus südwestlicher Richtung auf. In exponierten Lagen muss mit Sturmböen um 70 km/h (20 m/s, 38 kn, Bft 8) gerechnet werden.",
+            "en": "There is a risk of wind gusts (level 1 of 4). Max. gusts: < 60 km/h; Wind direction: south then south-west; Increased gusts: in exposed locations ~ 70 km/h"
+          },
+          "until": "2027-01-01T22:00:00Z"
+        }
+      ],
+      "holds": "2027-01-01T06:30:52Z",
+      "service": "dwd",
+      "town": "Garmisch-Partenkirchen"
+    }
+  }
+}

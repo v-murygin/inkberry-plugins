@@ -1,0 +1,20 @@
+{
+  "name": "Menu scolaire",
+  "about": "Ce qu’il y a à la cantine aujourd’hui et demain. Trouvé pour beaucoup d’écoles des États-Unis, ou bien votre propre semaine.",
+  "another": "Autre école",
+  "refresh": "Actualiser",
+  "today": "Aujourd’hui",
+  "tomorrow": "Demain",
+  "with": "avec",
+  "label": {
+    "from": "D’où vient le menu",
+    "page": "Adresse de sa page de menu, par exemple https://….nutrislice.com/menu/… ou https://menus.healthepro.com/…",
+    "mon": "Votre menu : lundi, par exemple Pâtes, salade",
+    "tue": "Mardi",
+    "wed": "Mercredi",
+    "thu": "Jeudi",
+    "fri": "Vendredi",
+    "sat": "Samedi"
+  },
+  "from": { "page": "La page de menu de l’école", "own": "Ce que j’écris pour chaque jour" }
+}

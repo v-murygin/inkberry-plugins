@@ -1,0 +1,4 @@
+{%- if data.work -%}
+{{ data.work.title }}
+{{ [data.work.artist, data.work.date]|select|join(", ") }}
+{%- endif -%}

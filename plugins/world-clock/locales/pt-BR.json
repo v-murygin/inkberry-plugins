@@ -1,0 +1,17 @@
+{
+  "name": "Relógio mundial",
+  "about": "Quantas horas à frente ou atrás estão até seis cidades, se as pessoas lá estão acordadas e o tempo que faz.",
+  "another": "Outras cidades",
+  "refresh": "Atualizar",
+  "here": "Nosso dia",
+  "same": "igual",
+  "unknown": "não encontrada",
+  "night": "Madrugada",
+  "morning": "Manhã",
+  "day": "Dia",
+  "evening": "Noite",
+  "hours": "{{n}} h",
+  "label": {
+    "cities": "Cidades, até 6 com vírgulas, como Tóquio, Portland (Oregon)"
+  }
+}

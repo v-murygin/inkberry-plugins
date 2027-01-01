@@ -1,0 +1,18 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "museum": "chicago",
+    "kind": "paintings"
+  },
+  "data": {
+    "work": {
+      "title": "Stacks of Wheat (End of Summer)",
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "width": 6884,
+      "height": 4068,
+      "picture": "picture:wheat.jpg"
+    }
+  }
+}

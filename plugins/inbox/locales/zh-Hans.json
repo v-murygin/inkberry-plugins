@@ -1,0 +1,17 @@
+{
+  "name": "收件箱",
+  "about": "手机、脚本、Node-RED或Home Assistant通过ntfy发送到看板的消息和数值。",
+  "another": "另一个收件箱",
+  "refresh": "刷新",
+  "urgent": "紧急",
+  "values": "数值",
+  "yes": "是",
+  "no": "否",
+  "stay": { "1h": "1小时", "3h": "3小时", "12h": "12小时", "72h": "3天，仅限自建服务器" },
+  "label": {
+    "topic": "主题：一个别人猜不到的长名称",
+    "stay": "消息保留时长",
+    "server": "自建的ntfy服务器（如有），例如https://ntfy.example.com",
+    "token": "访问令牌，仅受保护的主题需要"
+  }
+}

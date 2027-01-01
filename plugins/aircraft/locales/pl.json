@@ -1,0 +1,17 @@
+{
+  "name": "Samoloty nad głową",
+  "about": "Samolot, który jest teraz najbliżej twojego miasta: typ, wysokość, skąd i dokąd leci, oraz mapa wszystkich wokół.",
+  "another": "Inne niebo",
+  "town": "Miasto, np.: Portland, Oregon",
+  "refresh": "Odśwież",
+  "unknown": "Typ nieznany",
+  "height": "Wysokość",
+  "distance": "Odległość",
+  "speed": "Prędkość",
+  "flight": "Lot",
+  "north": "N",
+  "km": "km",
+  "mi": "mi",
+  "m": "m",
+  "ft": "ft"
+}

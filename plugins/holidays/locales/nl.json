@@ -1,0 +1,23 @@
+{
+  "name": "Feestdagen",
+  "about": "Hoeveel dagen tot de volgende feestdag en de volgende schoolvakantie in je land en regio.",
+  "another": "Feestdagen elders",
+  "refresh": "Vernieuwen",
+  "label": {
+    "country": "Land, als naam of twee letters; leeg voor dat van het paneel",
+    "region": "Regio, als naam of code zoals BE",
+    "school": "Ook schoolvakanties"
+  },
+  "public": "Feestdag",
+  "school": "Schoolvakantie",
+  "today": "Vandaag",
+  "tomorrow": "Morgen",
+  "now": "Nu",
+  "days_one": "dag",
+  "days_other": "dagen",
+  "in_one": "{{count}} dag",
+  "in_other": "{{count}} dagen",
+  "until": "t/m {{date}}",
+  "around": "rond {{date}}",
+  "none": "Voor de komende twaalf maanden zijn geen vrije dagen bekend"
+}

@@ -1,0 +1,12 @@
+{%- macro show(its) -%}
+{%- if its.missing %}{{ t("missing") }}
+{%- elif its.time %}{{ "" if its.time|date("iso") == now|date("iso") else its.time|date("day_month") ~ ", " }}{{ its.time|time }}
+{%- elif its.day %}{{ its.day|date("day_month") }}
+{%- elif its.yes is defined %}{{ t("yes" if its.yes else "no") }}
+{%- elif its.value is none %}–
+{%- else %}{{ its.value|number(its.places) if its.value is number else its.value }}{{ " " ~ its.unit if its.unit }}
+{%- endif -%}
+{%- endmacro -%}
+{%- for its in data.json["values"][:2] if data.json -%}
+{{ its.name }} {{ show(its) }}
+{% endfor -%}

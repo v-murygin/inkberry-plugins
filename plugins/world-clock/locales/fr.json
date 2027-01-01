@@ -1,0 +1,17 @@
+{
+  "name": "Horloge mondiale",
+  "about": "Combien d’heures d’avance ou de retard ont jusqu’à six villes, si l’on y est éveillé, et leur météo.",
+  "another": "Autres villes",
+  "refresh": "Actualiser",
+  "here": "Notre journée",
+  "same": "pareil",
+  "unknown": "introuvable",
+  "night": "Nuit",
+  "morning": "Matin",
+  "day": "Journée",
+  "evening": "Soir",
+  "hours": "{{n}} h",
+  "label": {
+    "cities": "Villes, jusqu’à 6 avec des virgules, par exemple Tokyo, Portland (Oregon)"
+  }
+}

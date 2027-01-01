@@ -1,0 +1,21 @@
+{
+  "name": "Your own values",
+  "about": "Up to six values out of any JSON of your own, such as from Node-RED, a sensor or a script.",
+  "another": "Other values",
+  "missing": "not found",
+  "found": "first values",
+  "yes": "yes",
+  "no": "no",
+  "refresh": "Refresh",
+  "label": {
+    "address": "Address of the JSON with http:// or https://, such as http://192.168.1.10:1880/panel",
+    "line1": "Large value: name = path unit, such as Power = solar.power W",
+    "line2": "Second line, such as Kitchen = rooms.0.temperature °C",
+    "line3": "Third line",
+    "line4": "Fourth line",
+    "line5": "Fifth line",
+    "line6": "Sixth line",
+    "key": "Key, if it needs one, whole: Bearer abc123",
+    "header": "Header for the key"
+  }
+}

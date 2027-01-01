@@ -1,0 +1,33 @@
+{
+  "name": "USV",
+  "about": "Batterie, Last und Restzeit deiner USV, mit großer Warnung, wenn der Strom ausfällt, von PeaNUT.",
+  "another": "Andere USV",
+  "refresh": "Neu laden",
+  "mains": "Am Stromnetz",
+  "charging": "Am Netz, lädt",
+  "lasts": "Würde halten",
+  "load": "Last",
+  "charge": "Batterie",
+  "left": "Noch {{time}}",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "state": { "battery": "Auf Batterie", "off": "Aus", "lost": "Keine Antwort" },
+  "say": {
+    "mains": "Die USV hat Strom",
+    "battery": "Der Strom ist ausgefallen",
+    "off": "Die USV gibt keinen Strom",
+    "lost": "PeaNUT erreicht die USV nicht"
+  },
+  "note": {
+    "low": "Die Batterie ist fast leer",
+    "replace": "Die Batterie muss ersetzt werden",
+    "over": "Zu viel ist angeschlossen",
+    "bypass": "Die Batterie schützt gerade nicht"
+  },
+  "label": {
+    "address": "Adresse von PeaNUT, etwa http://192.168.1.5:8080",
+    "ups": "Name der USV in NUT, nur wenn du mehrere hast",
+    "user": "Benutzername, falls PeaNUT einen verlangt",
+    "password": "Passwort, falls PeaNUT eines verlangt"
+  }
+}

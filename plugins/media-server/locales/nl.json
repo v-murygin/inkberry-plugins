@@ -1,0 +1,25 @@
+{
+  "name": "Mediaserver",
+  "about": "Wat er nieuw is of speelt op je eigen Jellyfin, Plex of Navidrome, met de hoezen.",
+  "another": "Nog een mediaserver",
+  "new": "Onlangs toegevoegd",
+  "playing": "Speelt nu",
+  "also": "Ook nieuw",
+  "episode": "Seizoen {{season}}, aflevering {{episode}}",
+  "one": "Nieuwe aflevering",
+  "episodes_one": "{{count}} nieuwe aflevering",
+  "episodes_other": "{{count}} nieuwe afleveringen",
+  "refresh": "Vernieuwen",
+  "server": {
+    "jellyfin": "Jellyfin",
+    "plex": "Plex",
+    "navidrome": "Navidrome, of een andere voor Subsonic"
+  },
+  "label": {
+    "server": "Je server",
+    "address": "Adres met http:// of https://, zoals http://192.168.1.10:8096",
+    "key": "Jellyfin: API-sleutel. Plex: token. Navidrome: wachtwoord",
+    "user": "Gebruikersnaam, alleen voor Navidrome",
+    "playing": "Tonen wat er nu speelt"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "自定义数值",
+  "about": "从你自己的任意JSON（如来自Node-RED、传感器或脚本）中显示最多六个数值。",
+  "another": "其他数值",
+  "missing": "未找到",
+  "found": "前几个值",
+  "yes": "是",
+  "no": "否",
+  "refresh": "刷新",
+  "label": {
+    "address": "带http://或https://的JSON地址，例如http://192.168.1.10:1880/panel",
+    "line1": "大号数值：名称 = 路径 单位，例如 功率 = solar.power W",
+    "line2": "第二行，例如 厨房 = rooms.0.temperature °C",
+    "line3": "第三行",
+    "line4": "第四行",
+    "line5": "第五行",
+    "line6": "第六行",
+    "key": "密钥（如需要），完整填写：Bearer abc123",
+    "header": "发送密钥的请求头"
+  }
+}

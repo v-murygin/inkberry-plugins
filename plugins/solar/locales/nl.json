@@ -1,0 +1,28 @@
+{
+  "name": "Zonnestroom",
+  "about": "Wat je zonnepanelen nu en vandaag opwekken, de accu en het net, van Fronius thuis of SolarEdge.",
+  "another": "Ander dak",
+  "now": "nu van de zon",
+  "made": "vandaag opgewekt",
+  "charge": "in de accu",
+  "today": "Vandaag opgewekt",
+  "own": "Eigen stroom",
+  "home": "Huis",
+  "battery": "Accu",
+  "charging": "laadt",
+  "giving": "levert",
+  "rest": "in rust",
+  "full": "vol",
+  "to_grid": "Naar het net",
+  "from_grid": "Van het net",
+  "kw": "kW",
+  "kwh": "kWh",
+  "refresh": "Vernieuwen",
+  "maker": { "fronius": "Fronius, thuis uitgelezen", "solaredge": "SolarEdge, via hun website" },
+  "label": {
+    "maker": "Je omvormer",
+    "address": "Fronius: adres van de omvormer, zoals http://192.168.1.30",
+    "key": "SolarEdge: API-sleutel",
+    "site": "SolarEdge: nummer van de locatie, als je er meer hebt"
+  }
+}

@@ -1,0 +1,109 @@
+{%- macro money(value) -%}
+{%- set text = value|number(2 if value < 1000 else 0) -%}
+{{ "$" ~ text if data.usage.currency == "USD" else text ~ " " ~ data.usage.currency }}
+{%- endmacro -%}
+{%- macro short(value) -%}
+{%- if value >= 1000000000 %}{{ t("billion", n=(value / 1000000000)|number(1)) }}
+{%- elif value >= 1000000 %}{{ t("million", n=(value / 1000000)|number(1)) }}
+{%- elif value >= 1000 %}{{ t("thousand", n=(value / 1000)|number(0)) }}
+{%- else %}{{ value }}{% endif -%}
+{%- endmacro -%}
+{%- macro window(minutes) -%}
+{%- if minutes < 60 %}{{ t("minutes", n=minutes) }}{% elif minutes == 10080 %}{{ t("weekly") }}{% elif minutes >= 2880 %}{{ t("days", count=(minutes / 1440)|int) }}{% else %}{{ t("hours", count=(minutes / 60)|int) }}{% endif -%}
+{%- endmacro -%}
+{%- set usage = data.usage -%}
+{%- if usage -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{%- set spent = money(usage.spent) if usage.spent is number -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.top { flex: none; display: flex; align-items: flex-end; column-gap: 3rem; margin: 2.4rem var(--side) 0; }
+.top .number { margin: 0; white-space: nowrap; font-size: {{ (12.4 if is_portrait else 14) if spent|length < 7 else (10.6 if is_portrait else 11.5) if spent|length < 8 else 8 }}rem; }
+.top .headline { margin: 0 0 1rem; }
+.facts { margin-top: 1.6rem; }
+.facts b { font-size: 4.4rem; white-space: nowrap; }
+.sheet { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.bars { flex: 1; min-height: 0; display: flex; align-items: flex-end; column-gap: .5rem; margin: 2rem var(--side) 0; border-bottom: .3rem solid var(--ink); }
+.bars div { flex: 1; background: var(--ink); }
+.bars .on { background: var(--mark); }
+.dates { flex: none; display: flex; column-gap: .5rem; margin: .5rem var(--side) .8rem; font-size: 2.4rem; }
+.dates span { flex: 1; width: 0; white-space: nowrap; }
+.window { flex: 1; display: flex; flex-direction: column; justify-content: center; margin: 0 var(--side); }
+.window + .window { border-top: .3rem solid var(--ink); }
+.window .part { display: flex; column-gap: 1.6rem; align-items: flex-end; justify-content: space-between; font-size: 3.2rem; }
+.window .part b { font-size: 4.4rem; display: block; }
+.window .part strong { flex: none; font-size: 10rem; line-height: .9; }
+.gauge { height: 3.4rem; margin-top: 1.4rem; border: .3rem solid var(--ink); }
+.gauge div { height: 100%; background: var(--mark); }
+.left { font-size: 4.4rem; font-weight: 700; }
+@media (max-aspect-ratio: 1/1) {
+  .top { display: block; }
+  .top .headline { margin: 2.4rem 0 1rem; }
+  .facts { margin-top: 2.4rem; }
+  .window .part strong { font-size: 8rem; }
+  .left { font-size: 3.8rem; }
+}
+@media (max-aspect-ratio: 4/5) {
+  .window .part { flex-direction: column; align-items: flex-start; }
+  .window .part strong { font-size: 13rem; margin-top: 2rem; }
+  .window .part .long { font-size: 10rem; }
+  .gauge { height: 5rem; margin-top: 2.4rem; }
+}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ t("title." ~ settings.service) }}</b><span>{{ t("used") if usage.windows else usage.month|date("month_year") }}</span></header>
+{%- if usage.windows %}
+<section class="sheet">
+  {%- for part in usage.windows %}
+  <div class="window">
+    <div class="part">
+      <span><b>{{ window(part.minutes) }}</b>{% if part.ends %}{{ t("until", when=part.ends|time if part.ends|date("iso") == day(0) else part.ends|date("weekday") ~ " " ~ part.ends|time) }}{% else %}{{ t("not_begun") }}{% endif %}</span>
+      <strong>{{ part.used|number(0) }}%</strong>
+    </div>
+    <div class="gauge"><div style="width: {{ [part.used, 100]|min }}%"></div></div>
+  </div>
+  {%- endfor %}
+</section>
+{%- else %}
+<section class="top">
+  <div class="number">{{ spent }}</div>
+  <div class="headline">{{ t("spent") }}</div>
+</section>
+<div class="facts">
+  <div>{{ t("today") }}<b>{{ money(usage.today) }}</b></div>
+  {%- if usage.week is number %}<div>{{ t("week") }}<b>{{ money(usage.week) }}</b></div>{% endif %}
+  {%- if usage.tokens is number %}<div>{{ t("tokens") }}<b>{{ short(usage.tokens) }}</b></div>{% endif %}
+</div>
+{%- if usage.days %}
+{%- set most = usage.days|max or 1 %}
+<section class="sheet">
+  <div class="bars">
+    {%- for number in range(usage.length) %}
+    {%- set value = usage.days[number] if number < usage.days|length else 0 %}
+    <div{{ ' class="on"'|safe if number == usage.days|length - 1 }} style="height: {{ value * 100 / most }}%"></div>
+    {%- endfor %}
+  </div>
+  <div class="dates">
+    {%- for number in range(usage.length) %}<span>{% if number % 7 == 0 %}{{ number + 1 }}{% endif %}</span>{% endfor -%}
+  </div>
+</section>
+{%- elif usage.limit %}
+<section class="sheet">
+  <div class="window">
+    <div class="left">{{ t("left_of", left=money(usage.left), limit=money(usage.limit)) }}</div>
+    <div class="gauge"><div style="width: {{ [usage.left * 100 / usage.limit, 100]|min }}%"></div></div>
+  </div>
+</section>
+{%- elif usage.left is number %}
+<section class="sheet">
+  <div class="window"><div class="part"><b>{{ t("left") }}</b><strong{{ ' class="long"'|safe if money(usage.left)|length > 6 }}>{{ money(usage.left) }}</strong></div></div>
+</section>
+{%- endif %}
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

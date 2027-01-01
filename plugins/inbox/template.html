@@ -1,0 +1,96 @@
+{#- The newest message in large letters with the earlier ones below it, and beside them the values that were sent as a table. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- As wide as high, such as 200x200: room for the main fact and little else. -#}
+{%- set is_square = panel.height >= panel.width and panel.height < panel.width * 1.3 -%}
+{%- set messages, tables = data.inbox.messages, data.inbox.tables -%}
+{%- set both = messages and tables -%}
+{%- macro when(time) %}{{ time|date("day_month") ~ ", " if time|date("iso") != day(0) }}{{ time|time }}{% endmacro -%}
+{%- macro shown(value) %}{{ t("yes") if value is true else t("no") if value is false else value }}{% endmacro -%}
+{%- if messages or tables -%}
+{#- As many lines as there is room for, and a title takes one too. -#}
+{%- set ns = namespace(left=(4 if is_square else 7 if is_portrait else 8) if both else (12 if is_portrait else 8), lines=0, parts=[]) -%}
+{%- for its in tables -%}
+{%- if ns.left >= 2 -%}
+{%- set rows = its.rows[:ns.left - 1] -%}
+{%- set ns.parts = ns.parts + [{"title": its.title, "time": its.time, "rows": rows}] -%}
+{%- set ns.left = ns.left - 1 - rows|length -%}
+{%- set ns.lines = ns.lines + 1 + rows|length -%}
+{%- endif -%}
+{%- endfor -%}
+{#- A single value has the whole page. -#}
+{%- set single = ns.parts[0] if not messages and ns.lines == 2 else none -%}
+{%- set large = ns.lines <= (4 if both else 5) -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.main { flex: 1; min-height: 0; display: flex; {{ "flex-direction: column;" if is_portrait }} }
+.letters { flex: 1 1 0; min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+.first { flex: {{ "none" if messages|length > 1 else "1" }}; display: flex; flex-direction: column; {{ "justify-content: center;" if messages|length == 1 }} margin: 1.8rem var(--side) 1.4rem; }
+.first em { margin-bottom: 1rem; font-size: 2.8rem; font-weight: 700; }
+.first i { padding: .2rem 1rem; margin-right: 1rem; font-style: normal; background: var(--mark); color: var(--on-mark); }
+.first div { flex: none; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; line-height: 1.2; }
+.first .title { -webkit-line-clamp: 2; font-size: {{ "5.6rem" if not both else "4rem" if theme == "colour" else "4.6rem" }}; font-weight: 700; }
+.first .text { -webkit-line-clamp: {{ 4 if messages|length == 1 else 3 if is_portrait or both else 2 }}; margin-top: 1rem; font-size: {{ "3rem" if both else "3.4rem" }}; line-height: 1.3; }
+.first .title.only { -webkit-line-clamp: {{ 5 if messages|length == 1 else 2 if both and is_square else 3 }}; margin: 0; }
+{% if is_portrait and not both %}.letters .row span { white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-height: 1.25; overflow-wrap: anywhere; }{% endif %}
+.sheet { min-width: 0; margin-top: 0; }
+.letters .row { flex: 1; max-height: {{ "10rem" if is_portrait and not both else "7rem" }}; }
+.row b:first-child { min-width: 7rem; }
+.values { flex: 1 1 0; {{ "border-left: .3rem solid var(--ink);" if both and not is_portrait }} {{ "border-top: .3rem solid var(--ink);" if both and is_portrait }} }
+.values .row { flex: 1; height: auto; max-height: {{ "11rem" if large else "8rem" if is_portrait and not both else "6.4rem" }}; font-size: {{ ("3.4rem" if both else "4.4rem") if large else "3.4rem" if theme == "board" else "2.8rem" }}; }
+.values .row .short { text-fit: shrink; }
+.values .row b { min-width: 0; max-width: 62%; overflow: hidden; text-overflow: ellipsis; line-height: 1.3; }
+.values .head { max-height: {{ "7rem" if large else "5rem" }}; font-size: {{ "3.2rem" if large or theme == "board" else "2.6rem" }}; font-weight: 700; }
+.values .head em { font-size: 2.4rem; font-weight: 400; }
+.bar { flex: none; box-sizing: border-box; width: {{ "5rem" if both else "9rem" if is_portrait else "20rem" }}; height: 1.8rem; border: .2rem solid var(--ink); }
+.bar u { display: block; height: 100%; background: var(--mark); }
+.single { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.single .number { flex: none; text-fit: shrink; font-size: 18rem; }
+.single .headline { flex: none; margin-top: 4.6rem; overflow-wrap: anywhere; }
+{% if theme == "board" %}.first .title { font-size: 6.4rem; line-height: 1.05; color: var(--mark); } .first em { font-size: 3.4rem; }{% endif %}
+{% if theme == "colour" %}.first i { background: #fff; color: #000; }{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ title }}</b></header>
+{%- if single %}
+<section class="single">
+  <div class="number">{{ shown(single.rows[0].value) }}</div>
+  <div class="headline">{{ single.title }}{{ ": " if single.title }}{{ single.rows[0].name }}</div>
+</section>
+{%- else %}
+<div class="main">
+  {%- if messages %}
+  {%- set top = messages[0] %}
+  <div class="letters">
+    <section class="first">
+      <em>{% if top.urgent %}<i>{{ t("urgent") }}</i>{% endif %}{{ when(top.time) }}</em>
+      {%- if top.title %}<div class="title">{{ top.title }}</div>{% endif %}
+      {%- if top.text %}<div class="{{ "text" if top.title else "title only" }}">{{ top.text }}</div>{% endif %}
+    </section>
+    {%- if messages|length > 1 and not (both and is_square) %}
+    <section class="sheet">
+      {%- for its in messages[1:(0 if both and is_square else 3 if both or is_square else 6 if is_portrait else 4)] %}
+      <div class="row{{ " on" if its.urgent }}"><b>{{ when(its.time) }}</b><span>{{ its.title }}{{ ": " if its.title and its.text }}{{ its.text }}</span></div>
+      {%- endfor %}
+    </section>
+    {%- endif %}
+  </div>
+  {%- endif %}
+  {%- if tables %}
+  <section class="sheet values">
+    {%- for part in ns.parts %}
+    <div class="row head"><span>{{ part.title or t("values") }}</span><em>{{ when(part.time) }}</em></div>
+    {%- for row in part.rows %}
+    <div class="row"><span{% if row.name|length <= 20 %} class="short"{% endif %}>{{ row.name }}</span>{% if row.share is number and (not both or is_portrait or (row.name ~ row.value)|length <= 17) %}<div class="bar"><u style="width: {{ row.share }}%"></u></div>{% endif %}<b>{{ shown(row.value) }}</b></div>
+    {%- endfor %}
+    {%- endfor %}
+  </section>
+  {%- endif %}
+</div>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

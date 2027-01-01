@@ -1,0 +1,10 @@
+{
+  "name": "Tabela",
+  "about": "As primeiras linhas de uma tabela: uma Planilha Google publicada ou um CSV por endereço. Um valor único aparece grande.",
+  "another": "Outra tabela",
+  "refresh": "Atualizar",
+  "label": {
+    "address": "Endereço da tabela, como https://docs.google.com/spreadsheets/d/e/…",
+    "headings": "A primeira linha tem os títulos"
+  }
+}

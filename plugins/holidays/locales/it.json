@@ -1,0 +1,25 @@
+{
+  "name": "Festività",
+  "about": "Quanti giorni mancano alla prossima festività e alle prossime vacanze scolastiche del tuo paese e regione.",
+  "another": "Festività altrove",
+  "refresh": "Aggiorna",
+  "label": {
+    "country": "Paese, nome in inglese o due lettere; vuoto: quello del pannello",
+    "region": "Regione, nome o codice come BE",
+    "school": "Anche le vacanze scolastiche"
+  },
+  "public": "Festività",
+  "school": "Vacanze scolastiche",
+  "today": "Oggi",
+  "tomorrow": "Domani",
+  "now": "In corso",
+  "days_one": "giorno",
+  "days_many": "di giorni",
+  "days_other": "giorni",
+  "in_one": "{{count}} giorno",
+  "in_many": "{{count}} di giorni",
+  "in_other": "{{count}} giorni",
+  "until": "fino al {{date}}",
+  "around": "intorno al {{date}}",
+  "none": "Nessuna festività nota nei prossimi dodici mesi"
+}

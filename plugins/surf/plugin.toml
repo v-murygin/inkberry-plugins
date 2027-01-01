@@ -1,0 +1,36 @@
+id = "surf"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "weather"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["geocoding-api.open-meteo.com", "marine-api.open-meteo.com", "api.open-meteo.com"]
+
+[credit]
+name = "Open-Meteo.com, Copernicus, GeoNames"
+url = "https://open-meteo.com/en/docs/marine-weather-api"
+licence = "CC BY 4.0"
+licence_url = "https://creativecommons.org/licenses/by/4.0/"
+
+[[settings]]
+key = "town"
+type = "text"
+label = "t:town"
+default = "Biarritz"
+
+[[sources]]
+name = "sea"
+load = "load.js"
+every = "3h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

@@ -1,0 +1,119 @@
+{#- One room in large letters: the first, or the one that needs fresh air most. The others stand below it in rows. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- As wide as high, such as 200x200: room for the main fact and little else. -#}
+{%- set is_square = panel.height >= panel.width and panel.height < panel.width * 1.3 -%}
+{#- In steps of 50, or the picture would change all day. -#}
+{%- macro co2(room) %}{{ ((room.co2 / 50)|round * 50)|number(0) }} ppm{% endmacro -%}
+{%- macro dust(room) %}{{ room.pm25|number(0) }} µg/m³{% endmacro -%}
+{%- set heard = data.air.rooms|rejectattr("silent")|list -%}
+{%- set ns = namespace(top=heard|first, worst=0, stuffy=[]) -%}
+{%- for room in heard -%}
+{%- set need = (2 if room.co2 is number and room.co2 >= 975 else 0) + (1 if room.humidity is number and room.humidity >= 65 else 0) -%}
+{%- if need %}{% set ns.stuffy = ns.stuffy + [room] %}{% endif -%}
+{%- if need > ns.worst %}{% set ns.top = room %}{% set ns.worst = need %}{% endif -%}
+{%- endfor -%}
+{%- set top = ns.top -%}
+{%- if top -%}
+{%- set others = data.air.rooms|reject("eq", top)|list -%}
+{%- set facts = ([{"key": "humidity", "text": top.humidity|number(0) ~ "%", "high": ns.worst in [1, 3]}] if top.humidity is number else [])
+  + ([{"key": "co2", "text": co2(top), "high": ns.worst >= 2}] if top.co2 is number else [])
+  + ([{"key": "pm25", "text": dust(top), "high": false}] if top.pm25 is number else []) -%}
+{#- A sensor without a temperature: its first value is the large one. -#}
+{%- set main = top.temperature|degrees if top.temperature is number else facts[0].text -%}
+{%- set what = none if top.temperature is number else facts[0].key -%}
+{%- set facts = facts[1:] if what else facts -%}
+{%- set is_sole = not others and not facts -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.top { flex: {{ "1" if is_sole else "none" }}; display: flex; align-items: center; column-gap: 4rem; margin: 2rem var(--side) 1.4rem; }
+.top .number { flex: none; max-width: {{ "100%" if is_portrait else "43rem" }}; margin: 0; text-fit: shrink; }
+.words { --side: 0; flex: 1; min-width: 0; }
+.words .headline { margin-top: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.25; }
+.what { font-size: {{ "3.6rem" if theme == "board" else "3rem" }}; line-height: 1.3; }
+.advice { display: inline-block; margin-top: 1.4rem; padding: .8rem 1.4rem; background: var(--mark); color: var(--on-mark); font-size: {{ "4.2rem" if theme == "board" else "3.2rem" }}; font-weight: 700; line-height: 1.15; white-space: nowrap; }
+.facts { margin-top: 1.8rem; }
+.facts b { font-size: 3.6rem; }
+.row { flex: 1; max-height: {{ "8rem" if not is_portrait else "13rem" if others|length < 4 else "10rem" }}; }
+.row { {{ "column-gap: .8rem;" if is_portrait }} }
+.row .short { text-fit: shrink; }
+.row b { flex: none; min-width: {{ 5 if is_portrait else 7 }}rem !important; text-align: right; }
+.row em { flex: none; min-width: {{ "6rem" if is_portrait else "10rem" }}; text-align: right; }
+.row em.wide { min-width: {{ "10rem" if is_portrait else "15rem" }}; }
+.tiles { flex: 1; align-items: stretch; margin-top: {{ "1.4rem" if theme == "calendar" else "2.4rem" }}; margin-bottom: 2.4rem; }
+.tile { justify-content: center; row-gap: 1.4rem; font-size: 3rem; }
+.tile b { font-size: 5.6rem; text-fit: shrink; max-width: 100%; }
+{% if is_sole %}
+/* The only value has the page, and the name of the room stands below it. */
+.top { position: relative; flex-direction: column; align-items: stretch; justify-content: center; row-gap: {{ "3rem" if is_portrait else "1.4rem" }}; }
+.top .number { max-width: 100%; font-size: {{ "24rem" if is_portrait else "22rem" }}; }
+.top .words { flex: none; }
+{% if not what and not is_portrait %}.top .number, .top .words { max-width: 50rem; }{% endif %}
+.words .headline { font-size: 6rem; }
+.what { font-size: 4rem; }
+.glass { position: absolute; right: 9rem; top: 50%; width: 14.4rem; height: 33.6rem; margin-top: -16.8rem; }
+{% if is_portrait %}.glass { position: static; align-self: center; width: 12rem; height: 28rem; margin: 2rem 0 0; }{% endif %}
+{% endif %}
+{% if is_portrait %}
+.top { flex-direction: column; align-items: stretch; justify-content: center; row-gap: 3rem; margin-top: 3rem; }
+{% if others and others|length < 3 %}.top .number { font-size: 20rem; }{% endif %}
+.words { flex: none; }
+.tiles { flex-direction: column; row-gap: 1rem; margin-bottom: 1.4rem; }
+.tile { row-gap: .6rem; font-size: 2.6rem; }
+{% endif %}
+{% if is_square %}
+.top { row-gap: 1.8rem; margin-top: 2rem; }
+{% if not is_sole %}.top .number { font-size: 14rem; }{% endif %}
+.tiles { flex-direction: row; }
+.tile b { font-size: 4rem; }
+{% endif %}
+{% if theme == "board" %}.top { margin-top: 1rem; margin-bottom: .4rem; } .facts { margin-top: 1.2rem; }{% endif %}
+{% if theme == "colour" %}.advice { background: #fff; color: #000; }{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ title }}</b></header>
+<section class="top">
+  <div class="number">{{ main }}</div>
+  <div class="words">
+    {%- if what %}<div class="what">{{ t(what) }}</div>{% endif -%}
+    <div class="headline">{{ top.name }}</div>
+    {%- if ns.worst %}<div class="advice">{{ t("open") }}</div>{% endif -%}
+    {%- if others and facts and not is_square %}
+    <div class="facts">{% for fact in facts %}<div>{{ t(fact.key) }}<b>{{ fact.text }}</b></div>{% endfor %}</div>
+    {%- endif %}
+  </div>
+  {%- if is_sole and not what and not is_square %}
+  {#- A thermometer from -10 to 40 °C. #}
+  {%- set level = 92 - [[(top.temperature + 10) / 50, 0]|max, 1]|min * 78 %}
+  <svg class="glass" viewBox="0 0 60 140"><path d="M18 92V18a12 12 0 0 1 24 0v74a24 24 0 1 1-24 0z" fill="none" stroke="currentColor" stroke-width="5"/><path d="M30 {{ level|round(1) }}V114" stroke="{{ "currentColor" if theme == "colour" else "var(--mark)" }}" stroke-width="9" stroke-linecap="round"/><circle cx="30" cy="113" r="16" fill="{{ "currentColor" if theme == "colour" else "var(--mark)" }}"/></svg>
+  {%- endif %}
+</section>
+{%- if others %}
+{%- set has_co2 = others|selectattr("co2")|list|length > 0 %}
+{%- set has_humidity = others|selectattr("humidity")|list|length > 0 %}
+<section class="sheet">
+  {%- for room in others[:(1 if ns.worst else 2) if is_square else 6 if is_portrait else 3 if theme == "board" else 4] %}
+  <div class="row{{ " on" if room in ns.stuffy }}"><span{% if room.name|length <= 20 %} class="short"{% endif %}>{{ room.name }}</span>
+    {%- if room.silent %}<em>{{ t("silent") }}</em>
+    {%- else %}<b>{{ room.temperature|degrees if room.temperature is number }}</b>
+    {%- if has_humidity %}<em>{{ room.humidity|number(0) ~ "%" if room.humidity is number }}</em>{% endif -%}
+    {%- if has_co2 %}<em class="wide">{{ co2(room) if room.co2 is number }}</em>{% endif -%}
+    {%- endif -%}
+  </div>
+  {%- endfor %}
+</section>
+{%- elif facts %}
+<section class="sheet">
+  <div class="tiles">
+    {%- for fact in facts[:2 if is_square else 3] %}
+    <div class="tile{{ " on" if fact.high }}">{{ t(fact.key) }}<b>{{ fact.text }}</b></div>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

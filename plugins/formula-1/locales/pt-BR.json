@@ -1,0 +1,26 @@
+{
+  "name": "Fórmula 1",
+  "about": "A próxima corrida com data e hora no seu fuso, as sessões do fim de semana e a tabela dos pilotos.",
+  "label": { "driver": "Seu piloto, como Norris" },
+  "views": { "race": "Próxima corrida", "table": "Pilotos" },
+  "refresh": "Atualizar",
+  "round": "Etapa {{number}} de {{count}}",
+  "season": "Temporada {{year}}",
+  "today": "hoje",
+  "tomorrow": "amanhã",
+  "days_one": "em {{count}} dia",
+  "days_many": "em {{count}} de dias",
+  "days_other": "em {{count}} dias",
+  "points_one": "{{count}} ponto",
+  "points_many": "{{count}} de pontos",
+  "points_other": "{{count}} pontos",
+  "session": {
+    "practice1": "Treino livre 1",
+    "practice2": "Treino livre 2",
+    "practice3": "Treino livre 3",
+    "sprintquali": "Classificação sprint",
+    "sprint": "Sprint",
+    "quali": "Classificação",
+    "race": "Corrida"
+  }
+}

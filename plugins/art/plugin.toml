@@ -1,0 +1,55 @@
+id = "art"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "photos"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+labels = false
+sites = [
+  "api.artic.edu",
+  "www.artic.edu",
+  "openaccess-api.clevelandart.org",
+  "openaccess-cdn.clevelandart.org",
+  "collectionapi.metmuseum.org",
+  "images.metmuseum.org",
+  "images2.metmuseum.org",
+  "data.rijksmuseum.nl",
+  "iiif.micr.io",
+]
+
+[credit]
+name = "Chicago, Cleveland, The Met, Rijksmuseum"
+url = "https://www.artic.edu/open-access/open-access-images"
+licence = "CC0 1.0"
+licence_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+
+[[settings]]
+key = "museum"
+label = "t:label.museum"
+type = "choice"
+options = ["chicago", "cleveland", "met", "rijks"]
+default = "chicago"
+
+[[settings]]
+key = "kind"
+label = "t:label.kind"
+type = "choice"
+options = ["fitting", "paintings", "prints", "drawings", "photographs"]
+default = "fitting"
+
+[[sources]]
+name = "work"
+load = "load.js"
+every = "6h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

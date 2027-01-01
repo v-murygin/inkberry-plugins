@@ -1,0 +1,23 @@
+{
+  "name": "Bilgisayar",
+  "about": "Bilgisayarınızın veya sunucunuzun ne kadar dolu ve meşgul olduğu, Glances ile; bir şey tükeniyorsa büyük bir uyarıyla.",
+  "another": "Başka bir bilgisayar",
+  "up_one": "{{count}} gündür açık",
+  "up_other": "{{count}} gündür açık",
+  "well": "Her şey yolunda",
+  "disk": "Disk {{name}}",
+  "memory": "Bellek",
+  "processor": "İşlemci",
+  "heat": "Sıcaklık",
+  "say": {
+    "disk": "Disk neredeyse dolu: {{name}}",
+    "memory": "Bellek neredeyse dolu",
+    "processor": "İşlemci çok yoğun",
+    "heat": "Fazla ısındı"
+  },
+  "refresh": "Yenile",
+  "label": {
+    "address": "Glances adresi, örneğin http://192.168.1.10:61208",
+    "password": "Varsa Glances parolası"
+  }
+}

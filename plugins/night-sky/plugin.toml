@@ -1,0 +1,12 @@
+id = "night-sky"
+api = 1
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "weather"
+looks = ["calendar", "colour", "board"]
+update = "3h"
+uses = ["place"]
+script = "main.js"

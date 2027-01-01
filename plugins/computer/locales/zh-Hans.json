@@ -1,0 +1,22 @@
+{
+  "name": "电脑",
+  "about": "通过Glances查看你的电脑或服务器有多满、多忙；某项快用尽时显示醒目提示。",
+  "another": "另一台电脑",
+  "up_other": "已运行{{count}}天",
+  "well": "一切正常",
+  "disk": "磁盘{{name}}",
+  "memory": "内存",
+  "processor": "处理器",
+  "heat": "温度",
+  "say": {
+    "disk": "磁盘{{name}}快满了",
+    "memory": "内存快满了",
+    "processor": "处理器非常繁忙",
+    "heat": "温度过高"
+  },
+  "refresh": "刷新",
+  "label": {
+    "address": "Glances地址，例如http://192.168.1.10:61208",
+    "password": "Glances密码（如有）"
+  }
+}

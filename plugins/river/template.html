@@ -1,0 +1,104 @@
+{#- The level of now in large digits, where it is going, and the line of seven days as water.
+    The level from which the water counts as high is a line too, when it is near. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set its = data.river -%}
+{%- if its and its.line -%}
+{%- set digits = {"cm": 0, "m": 2, "ft": 1}[its.unit] -%}
+{%- set unit = t("unit." ~ its.unit) -%}
+{#- What the services measure trembles by a centimetre or two. -#}
+{%- set calm = {"cm": 2, "m": 0.02, "ft": 0.07}[its.unit] -%}
+{%- set way = "steady" if its.lately is not number or its.lately|abs <= calm else "rising" if its.lately > 0 else "falling" -%}
+{%- set is_high = its.mark and its.mark.level <= its.level -%}
+{%- set levels = its.line|map(attribute="level")|list -%}
+{%- set most = levels|max -%}
+{%- set least = levels|min -%}
+{#- The drawing counts in tenths of a rem. A river that hardly moves shall look like one. -#}
+{%- set span = [most - least, {"cm": 30, "m": 0.3, "ft": 1}[its.unit]]|max -%}
+{%- set has_line = its.mark and its.mark.level > least and its.mark.level < most + span * 0.8 -%}
+{%- set high = [most, its.mark.level if has_line else most, least + span]|max -%}
+{%- set width = 480 if is_portrait else [800, 450 * panel.width / panel.height]|max -%}
+{%- set tall = (150 if is_square else (245 if theme == "board" else 270) if is_portrait else 190 if theme == "board" else 200) + (0 if is_portrait else [800 * panel.height / panel.width - 450, 0]|max * 0.6) -%}
+{%- set top = 20 if is_square else 52 -%}
+{%- set bottom = tall - 32 -%}
+{%- macro x(at) -%}{{ (at * width / 1000)|round(1) }}{%- endmacro -%}
+{%- macro y(level) -%}{{ (bottom - (level - least) * (bottom - top) / (high - least))|round(1) }}{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.now { flex: none; display: flex; align-items: flex-end; justify-content: space-between; column-gap: 3rem; margin: 2.2rem var(--side) 0; }
+.level { flex: 0 1 auto; min-width: 0; display: flex; align-items: baseline; }
+.level .number { flex: 0 1 auto; min-width: 0; margin: 0 1.6rem 0 0; text-fit: shrink; }
+.level span { flex: none; font-size: 4rem; font-weight: 700; }
+.side { flex: none; font-size: 2.6rem; line-height: 1.3; white-space: nowrap; }
+.side b { display: flex; align-items: center; column-gap: 1.2rem; font-size: 4.4rem; line-height: 1.1; }
+.side b svg { width: 3.4rem; height: 2.8rem; fill: currentColor; }
+.side strong { font-size: 3.2rem; font-weight: 700; }
+.facts { flex: none; justify-content: space-between; margin-top: {{ 3.2 if is_portrait else 2.2 }}rem; font-size: 2.6rem; }
+.facts div { display: flex; align-items: baseline; column-gap: 1.2rem; }
+.facts b { margin: 0; font-size: 3.2rem; }
+.facts .high { align-self: flex-start; margin: -.5rem 0; padding: .5rem 1.2rem; background: var(--ink); color: var(--paper); }
+.sheet { min-height: 0; justify-content: flex-end; margin-top: {{ 2.4 if is_portrait else 1.4 }}rem; }
+.water { flex: none; position: relative; width: 100%; height: {{ tall / 10 }}rem; }
+.water svg { position: absolute; left: 0; top: 0; width: {{ width / 10 }}rem; height: {{ tall / 10 }}rem; }
+.days { flex: none; position: relative; height: 3.4rem; font-size: 2.4rem; }
+.days span { position: absolute; top: .5rem; text-align: center; white-space: nowrap; }
+.days i { position: absolute; top: 0; width: .2rem; height: 1rem; background: var(--ink); }
+{% if theme == "board" %}.level .number { font-size: 15rem; } .level span { font-size: 5rem; } .side, .facts { font-size: 3.4rem; } .side b { font-size: 5.6rem; } .side strong, .facts b { font-size: 4rem; } .days { font-size: 2.8rem; } .days span { top: .2rem; }{% endif %}
+{% if is_portrait %}
+.place { flex: none; margin: 1.8rem var(--side) 0; font-size: {{ 3.8 if theme == "board" else 3 }}rem; font-weight: 700; line-height: 1.3; white-space: nowrap; text-fit: shrink; }
+.now { display: block; }
+.side { margin-top: 3.4rem; }
+.facts { flex-direction: column; row-gap: 1.2rem; }
+{% if is_square %}
+.place { margin-top: 1rem; }
+.now { display: flex; column-gap: 2rem; margin-top: 1.2rem; }
+.level .number { margin-right: 1rem; font-size: 10rem; }
+.level span { font-size: 3.4rem; }
+.side { margin-top: 0; font-size: {{ 2.8 if theme == "board" else 2.1 }}rem; }
+.side b { font-size: {{ 4.4 if theme == "board" else 3.2 }}rem; }
+.side b svg { width: 2.4rem; height: 2rem; }
+.side strong { font-size: {{ 3.2 if theme == "board" else 2.5 }}rem; }
+.facts { margin-top: 1.4rem; }
+.sheet { margin-top: 1rem; }
+{% endif %}
+{% endif %}
+</style>
+</head>
+<body{% if panel.color and theme != "board" and not is_high %} class="rain"{% endif %}>
+<header class="header"><b>{{ its.river or its.name }}{% if its.river and not is_portrait %} · {{ its.name }}{% endif %}</b><span>{{ its.time|date("day_month" if is_portrait else "short") }}</span></header>
+{%- if is_portrait and its.river %}
+<div class="place">{{ its.name }}</div>
+{%- endif %}
+<div class="now">
+  <div class="level"><div class="number">{{ its.level|number(digits) }}</div><span>{{ unit }}</span></div>
+  <div class="side"><b>
+    {%- if way != "steady" %}<svg viewBox="0 0 34 28"><path d="{{ "M17 0L34 28H0Z" if way == "rising" else "M17 28L34 0H0Z" }}"/></svg>{% endif %}{{ t(way) }}</b>
+    {%- if its.change is number %}<div><strong>{{ "+" if its.change|round(digits) > 0 }}{{ its.change|number(digits) }} {{ unit }}</strong> {{ t("day") }}</div>{% endif -%}
+  </div>
+</div>
+<div class="facts">
+  {%- if its.mark %}<div{% if is_high %} class="high"{% endif %}>{{ t("mark." ~ its.mark.kind) }}<b>{{ its.mark.level|number(digits) }} {{ unit }}</b></div>{% endif %}
+  {%- if not (is_square and its.mark) %}
+  <div>{{ t("highest" if most > its.level else "lowest") }}<b>{{ (most if most > its.level else least)|number(digits) }} {{ unit }}</b></div>
+  {%- endif %}
+</div>
+<section class="sheet">
+  <div class="water">
+    <svg viewBox="0 0 {{ width }} {{ tall }}">
+      <path fill="var(--rain)" d="M0 {{ tall }}V{{ y(its.line[0].level) }}{% for its in its.line %}L{{ x(its.x) }} {{ y(its.level) }}{% endfor %}H{{ width }}V{{ tall }}Z"/>
+      {%- if has_line %}<path stroke="var(--paper)" stroke-width="4" d="M0 {{ y(its.mark.level) }}H{{ width }}"/><path stroke="var(--{{ "ink" if theme == "board" else "warm" }})" stroke-width="4" stroke-dasharray="14 8" d="M0 {{ y(its.mark.level) }}H{{ width }}"/>{% endif %}
+    </svg>
+  </div>
+  <div class="days">
+    {%- for day in its.days %}
+    <i style="left: {{ x(day.x) | float / 10 }}rem"></i>{% if day.x < 905 %}<span style="left: {{ x(day.x)|float / 10 }}rem; width: {{ x([1000 - day.x, 143]|min)|float / 10 }}rem">{{ day.date|date("weekday") }}</span>{% endif %}
+    {%- endfor %}
+  </div>
+</section>
+</body>
+</html>
+{%- endif -%}

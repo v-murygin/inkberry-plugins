@@ -1,0 +1,129 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.5:7912",
+    "show": "all",
+    "low": "200"
+  },
+  "data": {
+    "spools": {
+      "total": 14,
+      "low": 3,
+      "list": [
+        {
+          "id": 7,
+          "grams": 42,
+          "material": "PLA",
+          "colour": "black",
+          "maker": "Filament Works",
+          "name": "Galaxy Black"
+        },
+        {
+          "id": 12,
+          "grams": 119,
+          "material": "PETG",
+          "colour": "white",
+          "maker": "Filament Works",
+          "name": "Signal White"
+        },
+        {
+          "id": 3,
+          "grams": 186,
+          "material": "TPU",
+          "colour": "red",
+          "maker": "Softline",
+          "name": "Flex 95A"
+        },
+        {
+          "id": 18,
+          "grams": 240,
+          "material": "PLA",
+          "colour": "blue",
+          "maker": "Filament Works",
+          "name": "Ocean"
+        },
+        {
+          "id": 21,
+          "grams": 310,
+          "material": "ASA",
+          "colour": "grey",
+          "maker": "Outdoor",
+          "name": "Stone"
+        },
+        {
+          "id": 9,
+          "grams": 455,
+          "material": "PLA",
+          "colour": "yellow",
+          "maker": "Filament Works",
+          "name": "Sunflower"
+        },
+        {
+          "id": 4,
+          "grams": 520,
+          "material": "PLA",
+          "colour": "several",
+          "maker": "Silkline",
+          "name": "Rainbow"
+        },
+        {
+          "id": 25,
+          "grams": 610,
+          "material": "PETG",
+          "colour": "clear",
+          "maker": "Filament Works",
+          "name": "Natural"
+        },
+        {
+          "id": 14,
+          "grams": 705,
+          "material": "PLA",
+          "colour": "brown",
+          "maker": "Wood & Co",
+          "name": "Walnut"
+        },
+        {
+          "id": 28,
+          "grams": 820,
+          "material": "PLA",
+          "colour": "green",
+          "maker": "Filament Works",
+          "name": "Forest"
+        },
+        {
+          "id": 30,
+          "grams": 1000,
+          "material": "PLA",
+          "colour": "black",
+          "maker": "Filament Works",
+          "name": "Galaxy Black"
+        },
+        {
+          "id": 31,
+          "grams": 1000,
+          "material": "PETG",
+          "colour": "orange",
+          "maker": "Filament Works",
+          "name": "Signal Orange"
+        },
+        {
+          "id": 32,
+          "grams": 1000,
+          "material": "ASA",
+          "colour": "black",
+          "maker": "Outdoor",
+          "name": "Coal"
+        },
+        {
+          "id": 33,
+          "grams": 3000,
+          "material": "PLA",
+          "colour": "grey",
+          "maker": "Filament Works",
+          "name": "Silver"
+        }
+      ]
+    }
+  }
+}

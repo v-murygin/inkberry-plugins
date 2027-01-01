@@ -1,0 +1,39 @@
+{
+  "name": "Havalimanı panosu",
+  "about": "Bir havalimanının kalkış veya varışları: saat, şehir, kapı, rötar ve iptaller. Norveç anahtarsız, başka yerler kendi ücretsiz anahtarınızla.",
+  "another": "Başka bir havalimanı",
+  "label": {
+    "airport": "Havalimanının kodu, örneğin OSL veya FRA",
+    "direction": "Ne gösterilsin",
+    "service": "Hizmet",
+    "key": "AeroDataBox (RapidAPI) veya FlightAware anahtarı"
+  },
+  "direction": {
+    "departures": "Kalkışlar",
+    "arrivals": "Varışlar"
+  },
+  "service": {
+    "avinor": "Avinor: Norveç, ücretsiz, anahtarsız",
+    "aerodatabox": "AeroDataBox: dünya geneli, ücretsiz anahtar, 4 saatte bir",
+    "aerodatabox-pro": "Pro planlı AeroDataBox: 20 dakikada bir",
+    "flightaware": "FlightAware: dünya geneli, 45 dakikada bir"
+  },
+  "title": {
+    "departures": "{{name}} kalkışlar",
+    "arrivals": "{{name}} varışlar"
+  },
+  "source": {
+    "avinor": "Flydata fra Avinor",
+    "aerodatabox": "AeroDataBox",
+    "aerodatabox-pro": "AeroDataBox",
+    "flightaware": "FlightAware"
+  },
+  "gate": "Kapı {{name}}",
+  "belt": "Bant {{name}}",
+  "late": "rötarlı",
+  "early": "erken",
+  "now": "yeni: {{time}}",
+  "cancelled": "İptal",
+  "later": "Sonrası",
+  "earlier": "Öncesi"
+}

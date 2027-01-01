@@ -1,0 +1,23 @@
+{
+  "name": "Mijn weerstation",
+  "about": "Temperatuur, wind, regen en luchtdruk van je eigen weerstation van Ecowitt, Tempest of elk dat naar Weather Underground stuurt.",
+  "another": "Nog een station",
+  "refresh": "Vernieuwen",
+  "feels": "Voelt als {{degrees}}",
+  "gusts": "vlagen {{speed}}",
+  "silent": "Geen nieuwe waarden sinds {{day}}, {{time}}",
+  "source": "Gegevens van Weather Underground",
+  "value": { "wind": "Wind", "rain": "Regen vandaag", "raining": "Het regent, vandaag", "pressure": "Luchtdruk", "humidity": "Vochtigheid" },
+  "unit": { "mm": "mm", "in": "in", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
+  "service": { "ecowitt": "Ecowitt, thuis", "tempest": "Tempest", "underground": "Weather Underground" },
+  "wind": { "units": "Zoals het paneel", "kmh": "km/u", "mph": "mi/h", "ms": "m/s" },
+  "pressure": { "units": "Zoals het paneel", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
+  "label": {
+    "service": "Waar de waarden vandaan komen",
+    "address": "Adres, alleen voor Ecowitt, zoals http://192.168.1.30",
+    "station": "Station, niet voor Ecowitt: het nummer of de ID",
+    "key": "Sleutel, niet voor Ecowitt: token of API-sleutel",
+    "wind": "Eenheid voor de wind",
+    "pressure": "Eenheid voor de luchtdruk"
+  }
+}

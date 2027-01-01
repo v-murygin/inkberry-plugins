@@ -1,0 +1,25 @@
+{
+  "name": "Feriados e férias",
+  "about": "Quantos dias faltam para o próximo feriado e as próximas férias escolares do seu país e região.",
+  "another": "Feriados em outro lugar",
+  "refresh": "Atualizar",
+  "label": {
+    "country": "País, pelo nome ou duas letras; vazio usa o do painel",
+    "region": "Região, pelo nome ou por um código como BE",
+    "school": "Férias escolares também"
+  },
+  "public": "Feriado",
+  "school": "Férias escolares",
+  "today": "Hoje",
+  "tomorrow": "Amanhã",
+  "now": "Agora",
+  "days_one": "dia",
+  "days_many": "de dias",
+  "days_other": "dias",
+  "in_one": "{{count}} dia",
+  "in_many": "{{count}} de dias",
+  "in_other": "{{count}} dias",
+  "until": "até {{date}}",
+  "around": "por volta de {{date}}",
+  "none": "Nenhum feriado conhecido nos próximos doze meses"
+}

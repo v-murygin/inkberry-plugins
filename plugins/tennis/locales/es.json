@@ -1,0 +1,56 @@
+{
+  "name": "Tenis",
+  "about": "Los partidos de hoy y los resultados de los grandes torneos, con tus jugadores marcados. Necesita una clave gratuita de Live Tennis API.",
+  "another": "Otra vista del tenis",
+  "label": {
+    "key": "Clave de Live Tennis API",
+    "plan": "Plan de la clave",
+    "tour": "Quién juega",
+    "level": "Torneos",
+    "player-1": "Tu jugador, como Swiatek",
+    "player-2": "Un segundo jugador"
+  },
+  "plan": {
+    "free": "Gratis: marcadores cada 20 minutos",
+    "basic": "Basic: cada 10 minutos"
+  },
+  "tour": {
+    "both": "Mujeres y hombres",
+    "men": "Hombres",
+    "women": "Mujeres"
+  },
+  "level": {
+    "slams": "Solo Grand Slam",
+    "large": "Grand Slam, 1000, finales y copas",
+    "all": "Todo ATP y WTA"
+  },
+  "round": {
+    "F": "Final",
+    "SF": "Semifinal",
+    "QF": "Cuartos de final",
+    "R16": "Octavos de final",
+    "R32": "Dieciseisavos de final",
+    "R64": "Ronda de 64",
+    "R128": "Ronda de 128",
+    "RR": "Fase de grupos",
+    "BR": "Tercer puesto",
+    "ER": "Primeras rondas",
+    "Q": "Fase previa",
+    "Q1": "Fase previa",
+    "Q2": "Fase previa",
+    "Q3": "Fase previa",
+    "Q4": "Fase previa"
+  },
+  "now": "En juego",
+  "live": "En vivo",
+  "ended": {
+    "completed": "Resultado",
+    "retired": "Abandono",
+    "walkover": "No jugado",
+    "default": "Descalificación",
+    "abandoned": "Suspendido",
+    "unresolved": "Sin resultado"
+  },
+  "more": "Más partidos",
+  "back": "Volver"
+}

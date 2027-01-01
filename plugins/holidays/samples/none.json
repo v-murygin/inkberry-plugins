@@ -1,0 +1,15 @@
+{
+  "now": "2027-03-02T07:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "country": "",
+    "region": ""
+  },
+  "data": {
+    "holidays": {
+      "place": "",
+      "public": [],
+      "school": []
+    }
+  }
+}

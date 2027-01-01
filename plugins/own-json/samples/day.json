@@ -1,0 +1,54 @@
+{
+  "now": "2026-12-31T16:20:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.10:1880/panel",
+    "header": "Authorization",
+    "line1": "Greenhouse = greenhouse.temperature °C",
+    "line2": "Humidity = greenhouse.humidity %",
+    "line3": "Water tank = tank.level %",
+    "line4": "Last rain = tank.\"last rain\"",
+    "line5": "Water the lemon = plants.0.water",
+    "line6": ""
+  },
+  "data": {
+    "json": {
+      "is_guess": false,
+      "values": [
+        {
+          "name": "Greenhouse",
+          "unit": "°C",
+          "path": "greenhouse.temperature",
+          "value": 18.46,
+          "places": 1
+        },
+        {
+          "name": "Humidity",
+          "unit": "%",
+          "path": "greenhouse.humidity",
+          "value": 71,
+          "places": 0
+        },
+        {
+          "name": "Water tank",
+          "unit": "%",
+          "path": "tank.level",
+          "value": 64,
+          "places": 0
+        },
+        {
+          "name": "Last rain",
+          "unit": "",
+          "path": "tank.\"last rain\"",
+          "time": "2026-12-31T04:10:00.000Z"
+        },
+        {
+          "name": "Water the lemon",
+          "unit": "",
+          "path": "plants.0.water",
+          "day": "2027-01-03"
+        }
+      ]
+    }
+  }
+}

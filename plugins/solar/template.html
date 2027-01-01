@@ -1,0 +1,95 @@
+{%- from "parts.html" import icon -%}
+{#- By day the large number is the power of the sun, at night what the day has brought. Less than 50 watts are nothing. -#}
+{%- macro kilo(x) -%}{{ (x / 1000)|number(0 if x|abs >= 100000 or x|abs < 50 else 1) }}{%- endmacro -%}
+{%- set its = data.solar -%}
+{%- if its -%}
+{%- set battery = its.battery -%}
+{%- set is_day = its.power >= 50 -%}
+{%- set says = "now" if is_day else "made" if its.today is number else "charge" if battery and battery.level is number else "now" -%}
+{%- set has_flow = its.home is number or its.grid is number or battery -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- As wide as high, such as 200x200: room for the main fact and little else. -#}
+{%- set is_square = panel.height >= panel.width and panel.height < panel.width * 1.3 -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.top { flex: none; display: flex; align-items: flex-end; column-gap: 4rem; margin: 2.4rem var(--side) {{ "1.8rem" if theme == "board" else "2.8rem" }}; }
+.top .number { flex: none; margin: 0; }
+.number small { margin-left: 1.4rem; font-size: .36em; }
+.words { --side: 0; flex: 1; min-width: 0; }
+.words .headline { margin: 0; }
+.facts { font-size: {{ "3rem" if theme == "board" else "2.2rem" }}; }
+.facts b { font-size: {{ "4.8rem" if theme == "board" else "3.6rem" }}; }
+.sheet { min-height: 0; margin-top: 0; }
+.row { flex: 1; min-height: 0; max-height: {{ "16rem" if is_portrait else "9rem" }}; column-gap: 2.4rem; font-size: {{ "4.2rem" if theme == "board" else "3.6rem" }}; }
+.row .name { flex: 1; min-width: 0; }
+.row em { flex: none; font-size: .75em; }
+.row > b { flex: none; font-size: 1.3em; }
+.row .cell { position: relative; flex: none; overflow: visible; box-sizing: border-box; width: 11rem; height: 3.4rem; margin-right: .8rem; border: .3rem solid currentColor; }
+.cell::after { content: ""; position: absolute; right: -1.1rem; top: .7rem; width: .8rem; height: 1.4rem; background: currentColor; }
+.cell i { display: block; height: 100%; background: var(--mark); }
+.alone { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-evenly; }
+.alone .number { font-size: {{ "24rem" if theme == "board" else "20rem" }}; text-fit: shrink; }
+.alone { position: relative; }
+.alone .icon { position: absolute; right: 0; top: 50%; width: 26rem; height: 26rem; margin-top: -13rem; }
+.alone .words { flex: none; }
+.alone .headline { margin-top: 2rem; font-size: {{ "5.6rem" if theme == "board" else "4.6rem" }}; }
+.alone .facts { font-size: 3rem; margin-top: 3rem; }
+.alone .facts b { font-size: 5.6rem; }
+{% if is_portrait %}
+.top { display: block; }
+.words { margin-top: 2.8rem; }
+.alone .words { margin-top: 0; }
+.alone { display: flex; }
+.alone .icon { position: static; align-self: center; width: 24rem; height: 24rem; margin: 0; }
+.row .name { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 2rem; }
+.row .name em { flex: 0 0 100%; }
+.row .cell { width: 8rem; height: 3rem; margin: 0; }
+.cell::after { top: .5rem; }
+{% endif %}
+{% if is_square %}.words { margin-top: 2rem; }
+.row { font-size: 3.2rem; }{% endif %}
+</style>
+</head>
+<body class="sun">
+<header class="header"><b>{{ title }}</b><span>{{ now|date("day_month" if is_portrait else "short") }}</span></header>
+<section class="top{{ " alone" if not has_flow }}">
+  <div class="number">
+    {%- if says == "now" %}{{ kilo(its.power) }}<small>{{ t("kw") }}</small>
+    {%- elif says == "made" %}{{ kilo(its.today) }}<small>{{ t("kwh") }}</small>
+    {%- else %}{{ battery.level }}%{% endif -%}
+  </div>
+  <div class="words">
+    <div class="headline">{{ t(says) }}</div>
+    {%- if not is_square or not has_flow %}
+    <div class="facts">
+      {%- if says == "now" and its.today is number %}<div>{{ t("today") }}<b>{{ kilo(its.today) }} {{ t("kwh") }}</b></div>{% endif %}
+      {%- if its.grid is number and its.home is number and its.home >= 50 %}<div>{{ t("own") }}<b>{{ [(100 - [its.grid, 0]|max * 100 / its.home)|round|int, 0]|max }}%</b></div>{% endif %}
+    </div>
+    {%- endif %}
+  </div>
+  {%- if not has_flow and not is_square %}{{ icon("sun") }}{% endif %}
+</section>
+{%- if has_flow %}
+<section class="sheet">
+  {%- if its.home is number %}
+  <div class="row"><span class="name">{{ t("home") }}</span><b>{{ kilo(its.home) }} {{ t("kw") }}</b></div>
+  {%- endif %}
+  {%- if battery %}
+  {%- set does = t("giving") ~ " " ~ kilo(battery.power) ~ " " ~ t("kw") if battery.power >= 50 else t("charging") ~ " " ~ kilo(0 - battery.power) ~ " " ~ t("kw") if battery.power <= -50 else t("full") if battery.level == 100 else t("rest") %}
+  {%- set cell %}{% if battery.level is number %}<span class="cell"><i style="width: {{ battery.level }}%"></i></span>{% endif %}{% endset %}
+  <div class="row"><span class="name">{{ t("battery") }}{% if is_portrait %}{{ cell }}{% if not is_square %}<em>{{ does }}</em>{% endif %}{% endif %}</span>
+    {%- if not is_portrait %}<em>{{ does }}</em>{{ cell }}{% endif -%}
+    {%- if battery.level is number %}<b>{{ battery.level }}%</b>{% endif -%}
+  </div>
+  {%- endif %}
+  {%- if its.grid is number %}
+  <div class="row{{ " on" if its.grid <= -50 }}"><span class="name">{{ t("to_grid" if its.grid <= -50 else "from_grid") }}</span><b>{{ kilo(its.grid|abs) }} {{ t("kw") }}</b></div>
+  {%- endif %}
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

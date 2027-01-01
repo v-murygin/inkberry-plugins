@@ -1,0 +1,36 @@
+id = "aircraft"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "travel"
+looks = ["calendar", "colour", "board"]
+update = "15m"
+sites = ["geocoding-api.open-meteo.com", "api.adsb.lol", "vrs-standing-data.adsb.lol"]
+
+[credit]
+name = "adsb.lol, Open-Meteo.com, GeoNames"
+url = "https://www.adsb.lol/"
+licence = "ODbL 1.0"
+licence_url = "https://opendatacommons.org/licenses/odbl/1-0/"
+
+[[settings]]
+key = "town"
+type = "text"
+label = "t:town"
+default = "Berlin"
+
+[[sources]]
+name = "sky"
+load = "load.js"
+every = "15m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

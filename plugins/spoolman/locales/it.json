@@ -1,0 +1,26 @@
+{
+  "name": "Bobine di filamento",
+  "about": "Quali bobine della tua stampante 3D sono quasi finite, con materiale, colore e grammi rimasti, da Spoolman.",
+  "another": "Altre bobine di filamento",
+  "refresh": "Aggiorna",
+  "more": "Altre",
+  "total_one": "{{count}} bobina",
+  "total_many": "{{count}} di bobine",
+  "total_other": "{{count}} bobine",
+  "few_one": "bobina con meno di {{grams}} g",
+  "few_many": "di bobine con meno di {{grams}} g",
+  "few_other": "bobine con meno di {{grams}} g",
+  "grams": "{{g}} g",
+  "colour": {
+    "black": "nero", "white": "bianco", "grey": "grigio", "brown": "marrone", "beige": "beige", "red": "rosso",
+    "orange": "arancione", "yellow": "giallo", "green": "verde", "turquoise": "turchese", "blue": "blu",
+    "purple": "viola", "pink": "rosa", "clear": "trasparente", "several": "multicolore"
+  },
+  "show": { "low": "Solo quelle quasi finite", "all": "Tutte le bobine" },
+  "low": { "100": "100 g", "200": "200 g", "300": "300 g", "500": "500 g" },
+  "label": {
+    "address": "Indirizzo di Spoolman, per esempio http://192.168.1.5:7912",
+    "show": "Quali bobine",
+    "low": "Quasi finita è meno di"
+  }
+}

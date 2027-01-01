@@ -1,0 +1,23 @@
+{
+  "name": "Hava istasyonum",
+  "about": "Kendi Ecowitt, Tempest veya Weather Underground’a veri gönderen istasyonunuzdan sıcaklık, rüzgâr, yağmur ve basınç.",
+  "another": "Başka bir istasyon",
+  "refresh": "Yenile",
+  "feels": "Hissedilen {{degrees}}",
+  "gusts": "hamle {{speed}}",
+  "silent": "Son yeni değer: {{day}}, {{time}}",
+  "source": "Veriler: Weather Underground",
+  "value": { "wind": "Rüzgâr", "rain": "Bugünkü yağış", "raining": "Yağıyor, bugün", "pressure": "Basınç", "humidity": "Nem" },
+  "unit": { "mm": "mm", "in": "in", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
+  "service": { "ecowitt": "Ecowitt, evde", "tempest": "Tempest", "underground": "Weather Underground" },
+  "wind": { "units": "Paneldeki gibi", "kmh": "km/sa", "mph": "mil/sa", "ms": "m/sn" },
+  "pressure": { "units": "Paneldeki gibi", "hpa": "hPa", "mmhg": "mmHg", "inhg": "inHg" },
+  "label": {
+    "service": "Değerler nereden gelsin",
+    "address": "Adres, yalnızca Ecowitt için, örneğin http://192.168.1.30",
+    "station": "İstasyon, Ecowitt dışında: numarası veya kimliği",
+    "key": "Anahtar, Ecowitt dışında: token veya API anahtarı",
+    "wind": "Rüzgâr birimi",
+    "pressure": "Basınç birimi"
+  }
+}

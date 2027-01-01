@@ -1,0 +1,36 @@
+{
+  "name": "3B yazıcı",
+  "about": "Klipper’lı 3B yazıcınızda baskının ne kadar ilerlediği ve ne zaman biteceği, Moonraker’dan.",
+  "another": "Başka bir 3B yazıcı",
+  "refresh": "Yenile",
+  "layer": "Katman {{n}}/{{all}}",
+  "ready": "Bitiş: {{time}}",
+  "ready_day": "Bitiş: {{day}} {{time}}",
+  "printing": "Basılıyor",
+  "paused": "Duraklatıldı",
+  "nozzle": "Nozul",
+  "bed": "Tabla",
+  "hours": "{{h}} sa {{m}} dk",
+  "minutes": "{{m}} dk",
+  "hot": "Nozul veya tabla hâlâ sıcak",
+  "state": {
+    "standby": "Boşta",
+    "complete": "Bitti",
+    "cancelled": "İptal",
+    "error": "Hata",
+    "halted": "Durdu",
+    "off": "Kapalı"
+  },
+  "say": {
+    "standby": "Şu an baskı yok",
+    "complete": "Son baskı hazır",
+    "cancelled": "Son baskı elle durduruldu",
+    "error": "Son baskı hatayla bitti",
+    "halted": "Klipper çalışmıyor",
+    "off": "Yazıcı yanıt vermiyor"
+  },
+  "label": {
+    "address": "Mainsail, Fluidd veya Moonraker adresi, örneğin http://192.168.1.20",
+    "key": "API anahtarı, yalnızca Moonraker isterse"
+  }
+}

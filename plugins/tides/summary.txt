@@ -1,0 +1,7 @@
+{%- set ahead = (data.tides.tides if data.tides else [])|selectattr("time", "gt", now)|list -%}
+{%- if ahead|length > 1 -%}
+{%- set next = ahead[0] -%}
+{%- set feet = panel.units == "imperial" -%}
+{{ t("high" if next.high else "low") }} {{ next.time|time }}
+{{ (next.height * (3.28084 if feet else 1))|number(1) }} {{ t("ft" if feet else "m") }}, {{ t("then_high" if ahead[1].high else "then_low") }} {{ ahead[1].time|time }}
+{%- endif -%}

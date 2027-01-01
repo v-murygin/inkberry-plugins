@@ -1,0 +1,39 @@
+id = "proxmox"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "home"
+looks = ["calendar", "colour", "board"]
+update = "10m"
+
+[[settings]]
+key = "address"
+type = "address"
+label = "t:label.address"
+
+[[settings]]
+key = "token"
+type = "text"
+default = ""
+label = "t:label.token"
+
+[[settings]]
+key = "secret"
+type = "secret"
+label = "t:label.secret"
+
+[[sources]]
+name = "proxmox"
+load = "load.js"
+every = "10m"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

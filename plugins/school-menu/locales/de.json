@@ -1,0 +1,20 @@
+{
+  "name": "Schulessen",
+  "about": "Was es heute und morgen in der Schule zu Mittag gibt. Findet den Plan vieler Schulen in den USA oder zeigt deine eigene Woche.",
+  "another": "Andere Schule",
+  "refresh": "Neu laden",
+  "today": "Heute",
+  "tomorrow": "Morgen",
+  "with": "mit",
+  "label": {
+    "from": "Woher der Speiseplan kommt",
+    "page": "Adresse der Speiseplan-Seite, etwa https://….nutrislice.com/menu/… oder https://menus.healthepro.com/…",
+    "mon": "Eigener Plan: Montag, etwa Nudeln, Salat",
+    "tue": "Dienstag",
+    "wed": "Mittwoch",
+    "thu": "Donnerstag",
+    "fri": "Freitag",
+    "sat": "Samstag"
+  },
+  "from": { "page": "Die Speiseplan-Seite der Schule", "own": "Was ich für jeden Wochentag schreibe" }
+}

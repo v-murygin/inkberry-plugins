@@ -1,0 +1,5 @@
+{%- set its = data.station -%}
+{%- if its -%}
+{{ its.temperature|degrees }}{% if its.wind is number %}, {{ its.wind|speed(settings.wind|default("units")) }}{% endif %}
+{% if its.holds <= now %}{{ t("silent", day=its.time|date("short"), time=its.time|time) }}{% else %}{{ its.name or "" }}{% endif %}
+{%- endif -%}

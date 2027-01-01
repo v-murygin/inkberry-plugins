@@ -1,0 +1,59 @@
+{#- From 90% on, or above the limit of the temperature, something is wrong: the first such thing is the large sign. -#}
+{%- set its = data.computer -%}
+{%- if its and (its.parts or its.heat) -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{%- set bad = its.parts|selectattr("percent", "ge", 90)|first -%}
+{%- set is_hot = its.heat and its.heat.is_high -%}
+{#- As wide as high, such as 200x200: room for the main fact and little else. -#}
+{%- set is_square = panel.height >= panel.width and panel.height < panel.width * 1.3 -%}
+{%- set is_tight = is_square and (bad or is_hot) -%}
+{%- set parts = (its.parts|reject("eq", bad)|list)[:2] if is_tight else its.parts -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+{% if theme == "colour" and panel.color and not bad and not is_hot %}html { --field: #00f; --mark: #00f; }{% endif %}
+.top { flex: none; display: flex; align-items: center; column-gap: 4rem; min-height: 12rem; margin: 2rem var(--side); }
+.top .number { flex: none; margin: 0; }
+.top .headline { flex: 1; min-width: 0; margin: 0; font-size: {{ "6rem" if theme == "board" else "4.6rem" }}; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 3 if is_portrait and not is_square else 2 }}; overflow: hidden; overflow-wrap: anywhere; }
+.top .well { font-size: {{ "12rem" if theme == "board" else "10rem" }}; white-space: nowrap; text-fit: shrink; }
+.sheet { min-height: 0; margin-top: 0; }
+.row { flex: 1; min-height: 0; max-height: 9rem; column-gap: 2.4rem; font-size: {{ "3.6rem" if theme == "board" else "3rem" }}; }
+.row .name { flex: 0 0 {{ "24rem" if not is_portrait else "17rem" }}; }
+.row > b { flex: none; width: 8.4rem; text-align: right; }
+.row .bar { flex: 1; min-width: 0; box-sizing: border-box; height: 2.8rem; border: .3rem solid currentColor; }
+.bar i { display: block; height: 100%; background: currentColor; }
+{% if is_portrait %}
+.top { min-height: 16rem; }
+{% if bad or is_hot %}.top { display: block; } .top .headline { margin-top: 2.4rem; }{% endif %}
+.row { max-height: 11rem; column-gap: 1.6rem; font-size: {{ "3.8rem" if theme == "board" else "2.6rem" }}; }
+.row > b { width: 7rem; }
+{% endif %}
+{% if is_tight %}.top .headline { margin-top: 1.6rem; font-size: {{ "5rem" if theme == "board" else "4.2rem" }}; }{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ its.name if title == t("name") and its.name else title }}</b><span>{{ t("up", count=its.days) if its.days }}</span></header>
+<section class="top">
+  {%- if bad %}
+  <div class="number">{{ bad.percent }}%</div>
+  <div class="headline">{{ t("say." ~ bad.kind, name=bad.name|default("")) }}</div>
+  {%- elif is_hot %}
+  <div class="number">{{ its.heat.value|degrees }}</div>
+  <div class="headline">{{ t("say.heat") }}</div>
+  {%- else %}
+  <div class="headline well">{{ t("well") }}</div>
+  {%- endif %}
+</section>
+<section class="sheet">
+  {%- for part in parts %}
+  <div class="row{{ " on" if part.percent >= 90 }}"><span class="name">{{ t(part.kind, name=part.name|default("")) }}</span><div class="bar"><i style="width: {{ part.percent }}%"></i></div><b>{{ part.percent }}%</b></div>
+  {%- endfor %}
+  {%- if its.heat and not is_tight %}
+  <div class="row{{ " on" if is_hot }}"><span>{{ t("heat") }}</span><b>{{ its.heat.value|degrees }}</b></div>
+  {%- endif %}
+</section>
+</body>
+</html>
+{%- endif -%}

@@ -1,0 +1,18 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "museum": "chicago",
+    "kind": "fitting"
+  },
+  "data": {
+    "work": {
+      "title": "Water Lilies",
+      "artist": "Claude Monet",
+      "date": "1906",
+      "width": 8808,
+      "height": 8460,
+      "picture": "picture:lilies.jpg"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "UPS",
+  "about": "Batteria, carico e autonomia del tuo UPS, con un grande avviso quando manca la corrente, da PeaNUT.",
+  "another": "Un altro UPS",
+  "refresh": "Aggiorna",
+  "mains": "A rete",
+  "charging": "A rete, in carica",
+  "lasts": "Durerebbe",
+  "load": "Carico",
+  "charge": "Batteria",
+  "left": "Restano {{time}}",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "state": { "battery": "A batteria", "off": "Spento", "lost": "Nessuna risposta" },
+  "say": {
+    "mains": "L’UPS riceve corrente",
+    "battery": "Manca la corrente di rete",
+    "off": "L’UPS non eroga corrente",
+    "lost": "PeaNUT non raggiunge l’UPS"
+  },
+  "note": {
+    "low": "La batteria è quasi scarica",
+    "replace": "La batteria va sostituita",
+    "over": "Troppi apparecchi collegati",
+    "bypass": "La batteria ora non protegge"
+  },
+  "label": {
+    "address": "Indirizzo di PeaNUT, per esempio http://192.168.1.5:8080",
+    "ups": "Nome dell’UPS in NUT, solo se ne hai più di uno",
+    "user": "Nome utente, se PeaNUT lo richiede",
+    "password": "Password, se PeaNUT la richiede"
+  }
+}

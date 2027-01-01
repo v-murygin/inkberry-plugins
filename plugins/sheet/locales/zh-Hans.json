@@ -1,0 +1,10 @@
+{
+  "name": "表格",
+  "about": "表格的前几行：已发布的Google表格，或任意网址上的CSV文件。只有一个数值时以大号显示。",
+  "another": "另一个表格",
+  "refresh": "刷新",
+  "label": {
+    "address": "表格地址，例如https://docs.google.com/spreadsheets/d/e/…",
+    "headings": "第一行是表头"
+  }
+}

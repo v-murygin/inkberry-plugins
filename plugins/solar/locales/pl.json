@@ -1,0 +1,28 @@
+{
+  "name": "Prąd ze słońca",
+  "about": "Ile prądu dają twoje panele teraz i dziś, akumulator i sieć, z Fronius w domu lub SolarEdge.",
+  "another": "Inny dach",
+  "now": "teraz ze słońca",
+  "made": "wytworzone dziś",
+  "charge": "w akumulatorze",
+  "today": "Produkcja dziś",
+  "own": "Z własnej energii",
+  "home": "Dom",
+  "battery": "Akumulator",
+  "charging": "ładuje się",
+  "giving": "oddaje",
+  "rest": "bezczynny",
+  "full": "pełny",
+  "to_grid": "Do sieci",
+  "from_grid": "Z sieci",
+  "kw": "kW",
+  "kwh": "kWh",
+  "refresh": "Odśwież",
+  "maker": { "fronius": "Fronius, pytany w domu", "solaredge": "SolarEdge, przez ich stronę" },
+  "label": {
+    "maker": "Twój falownik",
+    "address": "Fronius: adres falownika, np. http://192.168.1.30",
+    "key": "SolarEdge: klucz API",
+    "site": "SolarEdge: numer instalacji, jeśli masz ich kilka"
+  }
+}

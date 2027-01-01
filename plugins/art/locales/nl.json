@@ -1,0 +1,20 @@
+{
+  "name": "Kunst",
+  "about": "Elke dag een werk uit een groot museum, met titel, kunstenaar en jaar.",
+  "another": "Ander museum",
+  "label": { "museum": "Museum", "kind": "Soort" },
+  "museum": {
+    "chicago": "Art Institute of Chicago",
+    "cleveland": "Cleveland Museum of Art",
+    "met": "The Met, New York",
+    "rijks": "Rijksmuseum, Amsterdam"
+  },
+  "kind": {
+    "fitting": "Wat bij het paneel past",
+    "paintings": "Schilderijen",
+    "prints": "Prenten",
+    "drawings": "Tekeningen",
+    "photographs": "Foto’s"
+  },
+  "refresh": "Vernieuwen"
+}

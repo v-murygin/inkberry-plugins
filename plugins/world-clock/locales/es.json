@@ -1,0 +1,17 @@
+{
+  "name": "Reloj mundial",
+  "about": "Cuántas horas por delante o por detrás van hasta seis ciudades, si allí están despiertos y qué tiempo hace.",
+  "another": "Otras ciudades",
+  "refresh": "Actualizar",
+  "here": "Nuestro día",
+  "same": "igual",
+  "unknown": "no encontrada",
+  "night": "Noche",
+  "morning": "Mañana",
+  "day": "Día",
+  "evening": "Tarde",
+  "hours": "{{n}} h",
+  "label": {
+    "cities": "Ciudades, hasta 6 con comas, como Tokio, Portland (Oregon)"
+  }
+}

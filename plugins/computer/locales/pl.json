@@ -1,0 +1,25 @@
+{
+  "name": "Komputer",
+  "about": "Jak zapełniony i obciążony jest twój komputer lub serwer, przez Glances, z dużym znakiem, gdy czegoś brakuje.",
+  "another": "Inny komputer",
+  "up_one": "działa {{count}} dzień",
+  "up_few": "działa {{count}} dni",
+  "up_many": "działa {{count}} dni",
+  "up_other": "działa {{count}} dnia",
+  "well": "Wszystko w porządku",
+  "disk": "Dysk {{name}}",
+  "memory": "Pamięć",
+  "processor": "Procesor",
+  "heat": "Temperatura",
+  "say": {
+    "disk": "Dysk {{name}} jest prawie pełny",
+    "memory": "Pamięć jest prawie pełna",
+    "processor": "Procesor jest mocno obciążony",
+    "heat": "Jest za gorąco"
+  },
+  "refresh": "Odśwież",
+  "label": {
+    "address": "Adres Glances, np. http://192.168.1.10:61208",
+    "password": "Hasło Glances, jeśli jest ustawione"
+  }
+}

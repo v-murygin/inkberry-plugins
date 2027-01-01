@@ -1,0 +1,20 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "http://192.168.1.5:8080",
+    "ups": "",
+    "user": ""
+  },
+  "data": {
+    "ups": {
+      "state": "mains",
+      "charge": 100,
+      "load": 23,
+      "minutes": 45,
+      "charging": false,
+      "notes": [],
+      "model": "Line 900"
+    }
+  }
+}

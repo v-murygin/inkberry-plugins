@@ -1,0 +1,16 @@
+{
+  "now": "2026-12-30T17:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "channel": "@quietforest"
+  },
+  "data": {
+    "channel": {
+      "name": "Quiet Forest",
+      "subscribers": null,
+      "views": 999600,
+      "videos": 0,
+      "newest": null
+    }
+  }
+}

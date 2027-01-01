@@ -1,0 +1,12 @@
+{
+  "now": "2026-12-31T07:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "what": "poem"
+  },
+  "data": {
+    "written": {
+      "text": "The kettle hums, the window glows,\nthe street has put on quiet clothes.\nA sparrow counts the crumbs we threw,\none for winter, two for you.\nThe year folds up its coat of grey\nand leaves the door ajar for day."
+    }
+  }
+}

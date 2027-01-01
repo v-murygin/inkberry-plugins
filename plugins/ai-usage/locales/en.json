@@ -1,0 +1,44 @@
+{
+  "name": "AI usage",
+  "about": "What you have spent on AI services this month, or how much of a Claude or Codex subscription is used. Needs an admin key, or a small file at home.",
+  "another": "Another AI usage",
+  "refresh": "Refresh",
+  "spent": "spent this month",
+  "today": "Today",
+  "week": "This week",
+  "tokens": "Tokens",
+  "left": "Left",
+  "left_of": "{{left}} of {{limit}} left",
+  "thousand": "{{n}} K",
+  "million": "{{n}} M",
+  "billion": "{{n}} B",
+  "used": "used",
+  "hours_one": "{{count}} hour",
+  "hours_other": "{{count}} hours",
+  "days_one": "{{count}} day",
+  "days_other": "{{count}} days",
+  "weekly": "Week",
+  "until": "new from {{when}}",
+  "not_begun": "not begun",
+  "summary": "{{today}} today",
+  "service": {
+    "anthropic": "Anthropic, what was spent",
+    "openai": "OpenAI, what was spent",
+    "openrouter": "OpenRouter, what was spent",
+    "claude": "Claude, limits of a subscription",
+    "codex": "Codex, limits of a subscription"
+  },
+  "title": {
+    "anthropic": "Anthropic",
+    "openai": "OpenAI",
+    "openrouter": "OpenRouter",
+    "claude": "Claude",
+    "codex": "Codex"
+  },
+  "label": {
+    "service": "What to show",
+    "key": "Key. Anthropic and OpenAI need an admin key",
+    "address": "Address of the file, only for a subscription"
+  },
+  "minutes": "{{n}} minutes"
+}

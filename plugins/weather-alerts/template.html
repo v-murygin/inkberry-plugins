@@ -1,0 +1,123 @@
+{#- The worst warning in large letters with its time, and the others as rows; or in large letters that there is none. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set its = data.alerts -%}
+{%- set lang = panel.page_language[:2] -%}
+{%- macro name(alert) -%}
+  {{ alert.event[lang] or (t("kind." ~ alert.kind) if alert.kind != "other" or not alert.event.en else alert.event.en) }}
+{%- endmacro -%}
+{%- macro moment(x, other) -%}
+  {%- if x|days_until != 0 and not (other and x|date("iso") == other|date("iso")) -%}
+  {{ x|date("weekday") if x|days_until < 7 else x|date("day_month") }}{{ " " }}
+  {%- endif -%}
+  {{ x|time }}
+{%- endmacro -%}
+{%- macro span(alert) -%}
+  {%- if alert.from and alert.from > now -%}
+    {%- if alert.until -%}{{ moment(alert.from, none) }} – {{ moment(alert.until, alert.from) }}{%- else -%}{{ t("from", time=moment(alert.from, none)) }}{%- endif -%}
+  {%- else -%}
+    {{ t("until", time=moment(alert.until, none)) if alert.until else t("open") }}
+  {%- endif -%}
+{%- endmacro -%}
+{%- if its -%}
+{%- set known = its.holds > now -%}
+{%- set ns = namespace(alerts=[]) -%}
+{%- for alert in its.alerts -%}{%- if not alert.until or alert.until > now -%}{%- set ns.alerts = ns.alerts + [alert] -%}{%- endif -%}{%- endfor -%}
+{%- set first = ns.alerts|first -%}
+{%- if first or settings.calm|default(true) or not known -%}
+{%- set others = ns.alerts[1:] -%}
+{%- set most = 2 if is_square else 4 if is_portrait else 3 -%}
+{%- set rows = others if others|length <= most else others[:most - 1] -%}
+{%- set text = (first.text[lang] or first.text.en) if first else none -%}
+{%- set title = name(first) if first else "" -%}
+{#- A strong warning fills its field. -#}
+{%- set is_strong = first and (first.step > 2 or not first.step) -%}
+{%- set calm = t("none") if known else t("unknown") -%}
+{%- set longest = calm|split(" ")|map("length")|max -%}
+{%- macro scale(step) -%}{% for n in range(4) %}<i{% if n < step %} class="full"{% endif %}></i>{% endfor %}{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.field { flex: none; padding: 1.8rem 0 1.6rem; }
+.field.strong { background: {{ "var(--mark)" if theme == "board" else "var(--field)" }}; color: {{ "var(--on-mark)" if theme == "board" else "var(--on-field)" }}; }
+{% if theme != "colour" %}.header + .strong { border-top: .2rem solid var(--paper); }{% endif %}
+.sign { flex: none; display: block; width: 15rem; height: 13.4rem; }
+.top { display: flex; align-items: center; column-gap: 3rem; margin: 0 var(--side) 1.6rem; }
+.top > div { flex: 1; min-width: 0; }
+.title { font-weight: 800; line-height: {{ "1.05" if theme == "board" else "1.15" }}; overflow-wrap: anywhere; font-size: {{ "6.8rem" if theme == "board" else "5.2rem" }}; }
+.title.one { white-space: nowrap; text-fit: shrink; font-size: {{ "10rem" if theme == "board" else "9rem" }}; }
+.time { margin-top: {{ "0" if theme == "board" else ".8rem" }}; font-size: {{ "4.6rem" if theme == "board" else "4rem" }}; font-weight: 700; line-height: 1.2; white-space: nowrap; text-fit: shrink; }
+.step { display: flex; align-items: center; column-gap: .8rem; margin: 0 var(--side); font-size: {{ "3.6rem" if theme == "board" else "3rem" }}; font-weight: 700; white-space: nowrap; }
+.step i { flex: 1; height: 1.8rem; box-sizing: border-box; border: .3rem solid currentColor; }
+.step .full, .small .full { background: currentColor; }
+.step span { margin-left: 1.2rem; }
+.sheet { min-height: 0; margin-top: 0; {% if theme != "colour" %}border-top: .2rem solid var(--ink);{% endif %} }
+.text { margin: 1.6rem var(--side) 0; font-size: {{ "3.8rem" if theme == "board" else "3.2rem" }}; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 4 if is_square else 7 if is_portrait else 3 }}; }
+.text.short { -webkit-line-clamp: {{ 3 if is_portrait else 1 }}; margin: 1.2rem var(--side); flex: none; }
+.row { flex: 1; max-height: {{ 9 if rows|length > 1 else 11 }}rem; min-height: 0; font-size: {{ (3.7 if rows|length > 1 else 5) if theme == "board" else 3.2 if rows|length > 1 else 4 }}rem; }
+.sheet > .row:first-child { border-top: none; }
+.row span { font-weight: 700; }
+.small { flex: none; display: flex; column-gap: .3rem; }
+.small i { width: 1.1rem; height: 1.8rem; box-sizing: border-box; border: .2rem solid currentColor; }
+.calm { flex: 1; min-height: 0; display: flex; align-items: center; column-gap: 4rem; margin: 0 var(--side); }
+.calm svg { flex: none; width: 17rem; height: 17rem; }
+.calm div { flex: 1; min-width: 0; }
+.calm b { display: block; font-size: {{ [7.5, (60 if is_portrait else 78) / longest]|min * (1.3 if theme == "board" and not is_square else 1) }}rem; font-weight: 800; line-height: 1.1; }
+.calm p { margin: 2rem 0 0; font-size: {{ "4.4rem" if theme == "board" else "3.4rem" }}; font-weight: 600; line-height: 1.3; }
+{% if is_portrait %}
+.top { display: block; }
+.sign { width: 13rem; height: 11.6rem; margin-bottom: 1.2rem; }
+.title.one { font-size: {{ "8.6rem" if theme == "board" else "7.4rem" }}; }
+.row { max-height: 11rem; flex-wrap: wrap; align-content: center; row-gap: .6rem; }
+.row span { flex: 1 1 60%; }
+.row em { width: 100%; font-size: {{ "3.8rem" if theme == "board" else "3rem" }}; }
+.calm { flex-direction: column; align-items: flex-start; justify-content: center; row-gap: 4rem; }
+.calm div { flex: none; width: 100%; }
+{% if is_square %}
+.sign { display: none; }
+.calm { row-gap: 2rem; }
+.calm svg { width: 11rem; height: 11rem; }
+.calm p { margin-top: 1rem; font-size: 3.2rem; }
+{% endif %}
+{% endif %}
+</style>
+</head>
+<body{% if theme != "board" and panel.color %} style="{{ "--field: #f00; --on-field: #fff" if is_strong else "--field: #ff0; --on-field: #000" if first or not known else "--field: #0f0; --on-field: #fff" }}"{% endif %}>
+<header class="header"><b>{{ its.town }}</b><span>{{ {"nws": "NWS", "dwd": "DWD"}[its.service] or "MeteoAlarm" if is_portrait else t("service." ~ its.service) }}</span></header>
+{%- if first %}
+<section class="field{{ " strong" if is_strong }}">
+  <div class="top">
+    <svg class="sign" viewBox="0 0 150 134"><path d="M75 8L143 126H7Z" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round"/><path d="M75 48V86M75 98V112" stroke="currentColor" stroke-width="13"/></svg>
+    <div>
+      <div class="title{{ " one" if title|length <= (16 if is_portrait else 22) }}">{{ title }}</div>
+      <div class="time">{{ span(first) }}</div>
+    </div>
+  </div>
+  {%- if first.step %}
+  <div class="step">{{ scale(first.step) }}<span>{{ t("step." ~ first.step) }}</span></div>
+  {%- endif %}
+</section>
+<section class="sheet">
+  {%- if text and (not rows or not is_square and rows|length < 2 or is_portrait and not is_square and rows|length < 3) %}
+  <div class="text{{ " short" if rows }}">{{ text }}</div>
+  {%- endif %}
+  {%- for alert in rows %}
+  <div class="row">{% if alert.step %}<div class="small">{{ scale(alert.step) }}</div>{% endif %}<span>{{ name(alert) }}</span><em>{{ span(alert) }}</em></div>
+  {%- endfor %}
+  {%- if others|length > rows|length %}
+  <div class="row"><span>{{ t("more", count=others|length - rows|length) }}</span></div>
+  {%- endif %}
+</section>
+{%- else %}
+<section class="calm">
+  <svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="48" fill="none" stroke="currentColor" stroke-width="11"/><path d="{{ "M32 57L49 74L79 40" if known else "M55 28V64M55 74V86" }}" fill="none" stroke="currentColor" stroke-width="11"/></svg>
+  <div><b>{{ calm }}</b><p>{{ now|date("full") if known else t("silent") }}</p></div>
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}
+{%- endif -%}

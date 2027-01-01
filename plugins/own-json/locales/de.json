@@ -1,0 +1,21 @@
+{
+  "name": "Deine eigenen Werte",
+  "about": "Bis zu sechs Werte aus einem eigenen JSON, etwa von Node-RED, einem Sensor oder einem Skript.",
+  "another": "Andere Werte",
+  "missing": "nicht gefunden",
+  "found": "erste Werte",
+  "yes": "ja",
+  "no": "nein",
+  "refresh": "Neu laden",
+  "label": {
+    "address": "Adresse des JSON mit http:// oder https://, etwa http://192.168.1.10:1880/panel",
+    "line1": "Großer Wert: Name = Pfad Einheit, etwa Strom = solar.power W",
+    "line2": "Zweite Zeile, etwa Küche = rooms.0.temperature °C",
+    "line3": "Dritte Zeile",
+    "line4": "Vierte Zeile",
+    "line5": "Fünfte Zeile",
+    "line6": "Sechste Zeile",
+    "key": "Schlüssel, falls nötig, vollständig: Bearer abc123",
+    "header": "Header für den Schlüssel"
+  }
+}

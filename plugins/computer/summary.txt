@@ -1,0 +1,14 @@
+{%- set its = data.computer -%}
+{%- if its -%}
+{%- set bad = its.parts|selectattr("percent", "ge", 90)|first -%}
+{%- if bad -%}
+{{ bad.percent }}%
+{{ t("say." ~ bad.kind, name=bad.name|default("")) }}
+{%- elif its.heat and its.heat.is_high -%}
+{{ its.heat.value|degrees }}
+{{ t("say.heat") }}
+{%- else -%}
+{{ t("well") }}
+{{ its.name or t("name") }}
+{%- endif -%}
+{%- endif -%}

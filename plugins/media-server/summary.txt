@@ -1,0 +1,5 @@
+{%- set first = data.media.first if data.media else none -%}
+{%- if first -%}
+{{ first.title }}
+{{ t("playing" if data.media.is_playing else "new") }}
+{%- endif -%}

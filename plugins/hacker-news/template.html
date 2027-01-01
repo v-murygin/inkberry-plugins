@@ -1,0 +1,52 @@
+{#- One press of a button shows the next stories. Those of Lobsters have their place and their topics instead of points and comments. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has the letters of an upright one and much less height. -#}
+{%- set is_low = is_portrait and panel.height < panel.width * 1.3 -%}
+{%- set stories = data.stories.stories if data.stories else [] -%}
+{%- if stories -%}
+{%- set most = 4 if is_low else 6 if is_portrait else 5 -%}
+{%- set part = paged(stories, most) -%}
+{%- macro comments(story) -%}
+  {%- if story.comments is number %}<div class="comments"><svg viewBox="0 0 24 24"><path d="M2 3H22V17H11L5 22V17H2Z"/></svg>{{ story.comments|number(0) }}</div>{% endif -%}
+{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.row { flex: 1; max-height: {{ 11.6 if is_portrait else 9 }}rem; column-gap: 2rem; {% if is_portrait %}font-size: 2.6rem; {% endif %}}
+.row .count { flex: none; width: {{ 9.6 if is_portrait else 12 }}rem; min-width: 0; }
+.row .points { font-size: 3.6rem; font-weight: 700; line-height: 1.1; white-space: nowrap; text-fit: shrink; }
+.row .points svg { width: .5em; height: .5em; margin-right: .6rem; fill: currentColor; }
+.row .title { flex: 1; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 3 if is_portrait and not (is_low and theme == "board") else 2 }}; overflow: hidden; overflow-wrap: anywhere; line-height: 1.2; }
+.row .comments { display: flex; align-items: center; column-gap: .8rem; font-size: 2.6rem; white-space: nowrap; }
+.row .comments svg { flex: none; width: 2.2rem; height: 2.2rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linejoin: round; }
+.row .side { flex: none; width: 9rem; display: flex; justify-content: flex-end; font-style: normal; }
+.row .topics { flex: none; width: 17rem; text-align: right; font-size: 2.2rem; font-style: normal; line-height: 1.3; }
+.row .topics div { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .place { flex: none; width: 5rem; font-size: 3.6rem; }
+{% if is_portrait %}.row .points { font-size: 3.4rem; } .row .comments { margin-top: .6rem; font-size: 2.4rem; }{% endif %}
+{% if theme == "board" %}.row { font-size: 3.1rem; } .row .points, .row .place { font-size: 4.2rem; } .row .topics, .row .comments { font-size: 2.8rem; }{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ "Lobsters" if settings.list == "lobsters" else "Hacker News" }}</b><span>{{ part.page }}/{{ part.pages }}</span></header>
+<section class="sheet">
+  {%- for story in part.rows %}
+  <div class="row{{ " on" if loop.first and part.page == 1 }}">
+    {%- if settings.list == "lobsters" %}
+    <b class="place">{{ (part.page - 1) * most + loop.index }}</b><span class="title">{{ story.title }}</span>
+    {%- if not is_portrait %}<em class="topics">{% for topic in story.topics %}<div>{{ topic }}</div>{% endfor %}</em>{% endif %}
+    {%- else %}
+    <div class="count">
+      {%- if story.points is number %}<div class="points"><svg viewBox="0 0 10 10"><path d="M0 9H10L5 0Z"/></svg>{{ story.points|number(0) }}</div>{% endif %}
+      {%- if is_portrait %}{{ comments(story) }}{% endif -%}
+    </div><span class="title">{{ story.title }}</span>
+    {%- if not is_portrait %}<em class="side">{{ comments(story) }}</em>{% endif %}
+    {%- endif %}
+  </div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

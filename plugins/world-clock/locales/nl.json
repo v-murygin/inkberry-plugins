@@ -1,0 +1,17 @@
+{
+  "name": "Wereldklok",
+  "about": "Hoeveel uur tot zes steden voor- of achterlopen, of de mensen daar wakker zijn, en hun weer.",
+  "another": "Andere steden",
+  "refresh": "Vernieuwen",
+  "here": "Onze dag",
+  "same": "gelijk",
+  "unknown": "niet gevonden",
+  "night": "Nacht",
+  "morning": "Ochtend",
+  "day": "Dag",
+  "evening": "Avond",
+  "hours": "{{n}} u",
+  "label": {
+    "cities": "Steden, tot 6 met komma’s, zoals Tokio, Portland (Oregon)"
+  }
+}

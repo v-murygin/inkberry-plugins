@@ -1,0 +1,17 @@
+{
+  "name": "World clock",
+  "about": "How many hours ahead or behind up to six cities are, whether people there are awake, and their weather.",
+  "another": "Other cities",
+  "refresh": "Refresh",
+  "here": "Our day",
+  "same": "same",
+  "unknown": "not found",
+  "night": "Night",
+  "morning": "Morning",
+  "day": "Day",
+  "evening": "Evening",
+  "hours": "{{n}} h",
+  "label": {
+    "cities": "Cities, up to 6 with commas, such as Tokyo, Portland (Oregon)"
+  }
+}

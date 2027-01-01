@@ -1,0 +1,57 @@
+{#- Two views: `posters` shows the first four films side by side, `film` one of them with its story. -#}
+{%- set is_portrait = panel.height > panel.width * 1.3 -%}
+{%- set is_square = not is_portrait and panel.height >= panel.width -%}
+{%- set films = data.films.posters -%}
+{%- set film = data.films.film -%}
+{%- set is_film = view == "film" and film -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header { --side: 2.4rem; }
+.main { flex: 1; min-height: 0; display: flex; }
+/* The words that TMDB asks for, in its own language. */
+.notice { flex: none; padding: .4rem 2.4rem .6rem; font-size: {{ "1.8rem" if theme == "board" else "1.6rem" }}; line-height: 1.2; }
+.grid { flex-wrap: wrap; align-content: stretch; gap: {{ "1.2rem" if is_portrait or is_square else "1.6rem" }}; padding: 1.2rem {{ "1.6rem" if is_portrait else "2.4rem" }} .4rem; }
+.grid > div { flex: none; width: {{ "21.8rem" if is_portrait else "13.6rem" if is_square else "17.6rem" }}; {{ "height: calc(50% - .6rem);" if is_portrait }} display: flex; flex-direction: column; }
+.grid img { flex: 1 1 0; min-height: 0; width: 100%; object-fit: {{ "contain" if is_portrait or is_square else "cover" }}; {{ "object-position: left;" if is_portrait else "object-position: bottom left;" if is_square }} }
+.grid b { flex: none; margin-top: .6rem; font-size: {{ "2.4rem" if theme == "board" else "2rem" }}; line-height: 1.2; height: {{ "1.2em" if is_portrait else "2.4em" }}; overflow: hidden; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 1 if is_portrait else 2 }}; }
+.grid span { flex: none; font-size: {{ "2rem" if theme == "board" else "1.7rem" }}; line-height: 1.3; white-space: nowrap; text-fit: shrink; }
+.film { {{ "flex-direction: column; padding: 1.6rem 2.4rem 0;" if is_portrait else "padding: 1.2rem 2.4rem 0; gap: " ~ (1.6 if is_square else 2.4) ~ "rem;" }} }
+.film > img { flex: none; {{ "height: 34rem; width: 100%; object-fit: contain; object-position: left;" if is_portrait else "width: " ~ (15 if is_square else 23.5) ~ "rem; height: 100%; object-fit: contain; object-position: top left;" }} }
+.text { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; {{ "margin-top: 1.2rem;" if is_portrait }} }
+.text .headline { flex: none; margin: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 2 if is_portrait else 3 }}; overflow: hidden; overflow-wrap: anywhere; line-height: 1.15; }
+.when { flex: none; margin: .6rem 0 1rem; font-weight: 700; font-size: {{ "2.9rem" if theme == "board" else "2.4rem" }}; line-height: 1.3; }
+.story { overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; font-size: {{ "2.9rem" if theme == "board" else "2.4rem" }}; line-height: 1.35; }
+.none { flex: 1; display: flex; align-items: center; justify-content: center; }
+</style>
+</head>
+<body>
+<header class="header"><b>{{ t("name") }}</b><span>{{ t("show." ~ settings.show) }}</span></header>
+{%- if is_film %}
+{%- set letters = film.title|length %}
+{%- set longest = film.title|split|map("length")|max %}
+{%- set size = [(3.6 if letters < 30 else 2.8) if is_square else 5.2 if letters < 30 else 4.2 if letters < 60 else 3.2, (43 if is_portrait else 26 if is_square else 49) / (longest * 0.62)]|min %}
+<div class="main film">
+  <img src="{{ film.poster }}">
+  <div class="text">
+    <div class="headline" style="font-size: {{ size }}rem">{{ film.title }}</div>
+    <div class="when">{{ film.date|date("long_year") if film.date }}{{ " · " if film.date and film.rating }}{{ t("rating", rating=film.rating|number(1)) if film.rating }}</div>
+    {%- if film.overview %}
+    <div class="story" style="-webkit-line-clamp: {{ (6 if is_square else 5 if is_portrait else 7 if letters < 30 else 6) - (1 if theme == "board" else 0) }}">{{ film.overview }}</div>
+    {%- endif %}
+  </div>
+</div>
+{%- elif films %}
+<div class="main grid">
+  {%- for film in films[:3 if is_square else 4] %}
+  <div><img src="{{ film.poster }}"><b>{{ film.title }}</b><span>{{ film.date|date("long_year") if film.date }}</span></div>
+  {%- endfor %}
+</div>
+{%- else %}
+<div class="none"><div class="headline">{{ t("none") }}</div></div>
+{%- endif %}
+<div class="notice">This product uses the TMDB API but is not endorsed or certified by TMDB.</div>
+</body>
+</html>

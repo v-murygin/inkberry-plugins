@@ -1,0 +1,81 @@
+id = "airport"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "travel"
+looks = ["calendar", "colour", "board"]
+update = "10m"
+sites = ["asrv.avinor.no", "aerodatabox.p.rapidapi.com", "aeroapi.flightaware.com"]
+
+[credit]
+name = "Avinor, AeroDataBox, FlightAware"
+url = "https://www.avinor.no/"
+
+[[settings]]
+key = "airport"
+type = "text"
+label = "t:label.airport"
+default = "OSL"
+
+[[settings]]
+key = "direction"
+type = "choice"
+label = "t:label.direction"
+options = ["departures", "arrivals"]
+default = "departures"
+
+[[settings]]
+key = "service"
+type = "choice"
+label = "t:label.service"
+options = ["avinor", "aerodatabox", "aerodatabox-pro", "flightaware"]
+default = "avinor"
+
+[[settings]]
+key = "key"
+type = "secret"
+label = "t:label.key"
+optional = true
+
+# Each service has a source of its own, asked as often as its free part, or its plan, lasts for 31 days.
+[[sources]]
+name = "avinor"
+load = "load.js"
+every = "10m"
+
+[[sources]]
+name = "places"
+load = "load.js"
+every = "24h"
+
+[[sources]]
+name = "aerodatabox"
+load = "load.js"
+every = "4h"
+
+[[sources]]
+name = "aerodatabox-pro"
+load = "load.js"
+every = "20m"
+
+[[sources]]
+name = "flightaware"
+load = "load.js"
+every = "45m"
+
+[[action]]
+id = "next"
+label = "t:later"
+does = "next-page"
+repeat = true
+
+[[action]]
+id = "previous"
+label = "t:earlier"
+does = "previous-page"
+repeat = true

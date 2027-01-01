@@ -1,0 +1,27 @@
+{
+  "name": "Pegelstand",
+  "about": "Wie hoch ein Fluss an einem Pegel in Deutschland, England oder den USA steht, mit dem Verlauf einer Woche.",
+  "another": "Anderer Pegel",
+  "refresh": "Neu laden",
+  "rising": "Steigt",
+  "falling": "Fällt",
+  "steady": "Unverändert",
+  "day": "in 24 Stunden",
+  "highest": "Höchststand 7 Tage",
+  "lowest": "Tiefststand 7 Tage",
+  "mark": {
+    "flood": "Hochwasser ab",
+    "usual": "Üblich bis",
+    "mean_high": "Mittleres Hochwasser"
+  },
+  "unit": { "cm": "cm", "m": "m", "ft": "ft" },
+  "label": {
+    "country": "Land",
+    "gauge": "Pegel: Name oder Nummer wie in den USA"
+  },
+  "country": {
+    "de": "Deutschland, Wasserstraßen",
+    "england": "England",
+    "us": "USA"
+  }
+}

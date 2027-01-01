@@ -1,0 +1,31 @@
+{
+  "name": "AI picture",
+  "about": "Once a day, or at a press, an AI service draws what you have written. Needs a key of your own; most cost money for each picture.",
+  "another": "Another AI picture",
+  "next": "New picture",
+  "summary": "Drawn from your words",
+  "service": {
+    "openai": "OpenAI, about 2 cents a picture",
+    "gemini": "Google Gemini, about 2 cents a picture",
+    "pollinations": "Pollinations, less than a cent",
+    "cloudflare": "Cloudflare, free, one a day"
+  },
+  "style": {
+    "poster": "Poster",
+    "papercut": "Cut paper",
+    "woodcut": "Woodcut",
+    "watercolour": "Watercolour",
+    "photo": "Photo",
+    "words": "Only my words"
+  },
+  "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
+  "label": {
+    "service": "Who draws",
+    "key": "API key of this service",
+    "account": "Account ID, only for Cloudflare",
+    "words": "What to draw. Several ideas with ; take turns",
+    "style": "Style",
+    "most": "Pictures a day, at most",
+    "model": "Another model, if you know its name"
+  }
+}

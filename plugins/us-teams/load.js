@@ -8,14 +8,20 @@ const SEASONS = {
   mlb: { path: "/mlb/v1", start: [3, 15, 30], end: [9, 20, 50] },
   nba: { path: "/v1", start: [10, 15, 21], end: [4, 5, 82] },
   nfl: { path: "/nfl/v1", start: [9, 3, 20], end: [1, 1, 50] },
+  nhl: { path: "/nhl/v1", start: [9, 25, 25], end: [4, 1, 88] },
 };
 
 export async function load({ settings, now }) {
-  const [, league, slug] = /^(\w+?)-(.+)$/.exec(settings.team);
+  const isHockey = (settings.nhl ?? "none") !== "none";
+  const [, league, slug] = isHockey ? ["", "nhl", settings.nhl] : /^(\w+?)-(.+)$/.exec(settings.team);
   const { path, start, end } = SEASONS[league];
   const today = Date.parse(now.slice(0, 10));
 
-  const team = (await ask(`${path}/teams`)).find(({ name }) => name.toLowerCase().replaceAll(" ", "-") === slug);
+  // The teams of the NHL have only their full names there.
+  const team = (await ask(`${path}/teams${isHockey ? "?per_page=100" : ""}`)).find(({ name, full_name: whole }) => {
+    const words = (isHockey ? whole : name).toLowerCase().replaceAll(" ", "-");
+    return isHockey ? words.endsWith(`-${slug}`) : words === slug;
+  });
   if (!team) throw new Error("BALLDONTLIE does not know this team any more");
 
   const games = async (first, count) => {
@@ -44,7 +50,10 @@ export async function load({ settings, now }) {
 
   async function ask(path) {
     const answer = await fetch(API + path, { headers: { authorization: settings["api-key"] } });
-    if (answer.status === 401) throw new Error("BALLDONTLIE does not accept this key");
+    if (answer.status === 401 && path.startsWith("/nhl/v1/games")) {
+      throw new Error("this key does not open the games of the NHL: they need the plan ALL-STAR for the NHL at app.balldontlie.io");
+    }
+    if (answer.status === 401) throw new Error("BALLDONTLIE does not accept this key; copy it again from app.balldontlie.io");
     if (answer.status === 429) throw new Error("BALLDONTLIE was asked too often, it allows 5 requests a minute");
     if (!answer.ok) throw new Error(`BALLDONTLIE answered ${answer.status}`);
     return (await answer.json()).data;
@@ -64,8 +73,11 @@ function view(game, id) {
   const guest = game.visitor_team ?? game.away_team;
   const home = game.home_team.id === id;
   const opponent = home ? guest : game.home_team;
-  const points = [game.home_team_score ?? game.home_team_data?.runs, game.visitor_team_score ?? game.away_team_data?.runs];
-  const time = game.datetime ?? game.date;
+  const points = [
+    game.home_team_score ?? game.home_team_data?.runs ?? game.home_score,
+    game.visitor_team_score ?? game.away_team_data?.runs ?? game.away_score,
+  ];
+  const time = game.datetime ?? game.start_time_utc ?? game.date ?? game.game_date;
   const timed = time.includes("T");
   return {
     opponent: opponent.full_name ?? opponent.display_name,

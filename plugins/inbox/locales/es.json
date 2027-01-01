@@ -1,0 +1,17 @@
+{
+  "name": "Bandeja de entrada",
+  "about": "Mensajes y valores que tu teléfono, un script, Node-RED o Home Assistant envían al panel, mediante ntfy.",
+  "another": "Otra bandeja",
+  "refresh": "Actualizar",
+  "urgent": "Urgente",
+  "values": "Valores",
+  "yes": "sí",
+  "no": "no",
+  "stay": { "1h": "1 hora", "3h": "3 horas", "12h": "12 horas", "72h": "3 días, solo con tu propio servidor" },
+  "label": {
+    "topic": "Tema: un nombre largo que nadie pueda adivinar",
+    "stay": "Cuánto tiempo se queda un mensaje",
+    "server": "Tu propio servidor ntfy, si tienes, como https://ntfy.example.com",
+    "token": "Token de acceso, solo para un tema protegido"
+  }
+}

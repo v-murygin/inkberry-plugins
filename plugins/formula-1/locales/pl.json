@@ -1,0 +1,28 @@
+{
+  "name": "Formuła 1",
+  "about": "Następny wyścig z datą i godziną u ciebie w domu, sesje weekendu i klasyfikacja kierowców.",
+  "label": { "driver": "Twój kierowca, np. Norris" },
+  "views": { "race": "Wyścig", "table": "Kierowcy" },
+  "refresh": "Odśwież",
+  "round": "Runda {{number}} z {{count}}",
+  "season": "Sezon {{year}}",
+  "today": "dziś",
+  "tomorrow": "jutro",
+  "days_one": "za {{count}} dzień",
+  "days_few": "za {{count}} dni",
+  "days_many": "za {{count}} dni",
+  "days_other": "za {{count}} dnia",
+  "points_one": "{{count}} punkt",
+  "points_few": "{{count}} punkty",
+  "points_many": "{{count}} punktów",
+  "points_other": "{{count}} punktu",
+  "session": {
+    "practice1": "Trening 1",
+    "practice2": "Trening 2",
+    "practice3": "Trening 3",
+    "sprintquali": "Kwalifikacje do sprintu",
+    "sprint": "Sprint",
+    "quali": "Kwalifikacje",
+    "race": "Wyścig"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "now": "2027-04-12T07:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "title": "without smoking",
+    "date": "2026-11-02"
+  },
+  "data": {},
+  "state": {
+    "since": "2027-01-18",
+    "date": "2026-11-02",
+    "record": 77,
+    "asked": "2027-04-12T07:14:00Z"
+  }
+}

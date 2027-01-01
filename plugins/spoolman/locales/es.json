@@ -1,0 +1,26 @@
+{
+  "name": "Bobinas de filamento",
+  "about": "Qué bobinas de tu impresora 3D están casi vacías, con material, color y gramos que quedan, según Spoolman.",
+  "another": "Más bobinas de filamento",
+  "refresh": "Actualizar",
+  "more": "Más",
+  "total_one": "{{count}} bobina",
+  "total_many": "{{count}} de bobinas",
+  "total_other": "{{count}} bobinas",
+  "few_one": "bobina con menos de {{grams}} g",
+  "few_many": "de bobinas con menos de {{grams}} g",
+  "few_other": "bobinas con menos de {{grams}} g",
+  "grams": "{{g}} g",
+  "colour": {
+    "black": "negro", "white": "blanco", "grey": "gris", "brown": "marrón", "beige": "beis", "red": "rojo",
+    "orange": "naranja", "yellow": "amarillo", "green": "verde", "turquoise": "turquesa", "blue": "azul",
+    "purple": "morado", "pink": "rosa", "clear": "transparente", "several": "multicolor"
+  },
+  "show": { "low": "Solo las casi vacías", "all": "Todas las bobinas" },
+  "low": { "100": "100 g", "200": "200 g", "300": "300 g", "500": "500 g" },
+  "label": {
+    "address": "Dirección de Spoolman, como http://192.168.1.5:7912",
+    "show": "Qué bobinas",
+    "low": "Casi vacía es menos de"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Aviones en el cielo",
+  "about": "El avión más cercano a tu ciudad ahora: tipo, altura, de dónde viene y adónde va, y un mapa de todo lo que hay alrededor.",
+  "another": "Otro cielo",
+  "town": "Ciudad, como: Portland, Oregon",
+  "refresh": "Actualizar",
+  "unknown": "Tipo desconocido",
+  "height": "Altura",
+  "distance": "Distancia",
+  "speed": "Velocidad",
+  "flight": "Vuelo",
+  "north": "N",
+  "km": "km",
+  "mi": "mi",
+  "m": "m",
+  "ft": "ft"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Skrzynka odbiorcza",
+  "about": "Wiadomości i wartości wysyłane na panel przez ntfy z telefonu, skryptu, Node-RED lub Home Assistant.",
+  "another": "Inna skrzynka",
+  "refresh": "Odśwież",
+  "urgent": "Pilne",
+  "values": "Wartości",
+  "yes": "tak",
+  "no": "nie",
+  "stay": { "1h": "1 godzina", "3h": "3 godziny", "12h": "12 godzin", "72h": "3 dni, tylko z własnym serwerem" },
+  "label": {
+    "topic": "Temat: długa nazwa, której nikt nie odgadnie",
+    "stay": "Jak długo wiadomość zostaje",
+    "server": "Własny serwer ntfy, jeśli masz, np. https://ntfy.example.com",
+    "token": "Token dostępu, tylko dla chronionego tematu"
+  }
+}

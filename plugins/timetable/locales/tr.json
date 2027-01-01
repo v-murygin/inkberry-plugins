@@ -1,0 +1,27 @@
+{
+  "name": "Ders programı",
+  "about": "Bugünün dersleri; son dersten sonra sıradaki okul gününün dersleri.",
+  "another": "Başka bir ders programı",
+  "label": {
+    "title": "Kimin, örneğin: Elif, 5/B",
+    "times": "Derslerin başlama saatleri: 8:00, 8:50, 9:55 veya 8:00-8:45, 8:50-9:35",
+    "monday": "Pazartesi, virgülle: Matematik (204), İngilizce, Beden",
+    "tuesday": "Salı",
+    "wednesday": "Çarşamba",
+    "thursday": "Perşembe",
+    "friday": "Cuma",
+    "saturday": "Cumartesi",
+    "sunday": "Pazar",
+    "week-a": "A ve B haftaları dönüşümlüyse: bir A haftasından herhangi bir gün"
+  },
+  "today": "Bugün",
+  "tomorrow": "Yarın",
+  "until": "bitiş {{time}}",
+  "week": {
+    "a": "A haftası",
+    "b": "B haftası"
+  },
+  "lessons_one": "{{count}} ders",
+  "lessons_other": "{{count}} ders",
+  "choose": "Dersleri bu eklentinin sayfasına virgülle yazın: Matematik (204), İngilizce, Beden"
+}

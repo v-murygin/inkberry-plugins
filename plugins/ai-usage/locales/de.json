@@ -1,0 +1,44 @@
+{
+  "name": "KI-Verbrauch",
+  "about": "Was du diesen Monat für KI-Dienste ausgegeben hast oder wie viel eines Claude- oder Codex-Abos verbraucht ist. Braucht Admin-Schlüssel oder Datei.",
+  "another": "Noch ein KI-Verbrauch",
+  "refresh": "Neu laden",
+  "spent": "diesen Monat ausgegeben",
+  "today": "Heute",
+  "week": "Diese Woche",
+  "tokens": "Tokens",
+  "left": "Übrig",
+  "left_of": "{{left}} von {{limit}} übrig",
+  "thousand": "{{n}} Tsd.",
+  "million": "{{n}} Mio.",
+  "billion": "{{n}} Mrd.",
+  "used": "verbraucht",
+  "hours_one": "{{count}} Stunde",
+  "hours_other": "{{count}} Stunden",
+  "days_one": "{{count}} Tag",
+  "days_other": "{{count}} Tage",
+  "weekly": "Woche",
+  "until": "neu ab {{when}}",
+  "not_begun": "nicht begonnen",
+  "summary": "{{today}} heute",
+  "service": {
+    "anthropic": "Anthropic, was ausgegeben wurde",
+    "openai": "OpenAI, was ausgegeben wurde",
+    "openrouter": "OpenRouter, was ausgegeben wurde",
+    "claude": "Claude, Limits eines Abos",
+    "codex": "Codex, Limits eines Abos"
+  },
+  "title": {
+    "anthropic": "Anthropic",
+    "openai": "OpenAI",
+    "openrouter": "OpenRouter",
+    "claude": "Claude",
+    "codex": "Codex"
+  },
+  "label": {
+    "service": "Was gezeigt wird",
+    "key": "Schlüssel. Anthropic und OpenAI brauchen einen Admin-Schlüssel",
+    "address": "Adresse der Datei, nur für ein Abo"
+  },
+  "minutes": "{{n}} Minuten"
+}

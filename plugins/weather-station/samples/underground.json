@@ -1,0 +1,27 @@
+{
+  "now": "2027-07-21T12:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "service": "underground",
+    "station": "KNCCARY89",
+    "wind": "ms",
+    "pressure": "mmhg"
+  },
+  "data": {
+    "station": {
+      "name": "Highcroft Village near the old observatory",
+      "time": "2027-07-21T11:57:14Z",
+      "holds": "2027-07-21T13:57:14Z",
+      "temperature": 31.2,
+      "feels": 34.1,
+      "humidity": 44,
+      "wind": 0,
+      "gust": 4.1,
+      "from": null,
+      "rain": 0,
+      "rate": 0,
+      "pressure": 1016.2,
+      "trend": null
+    }
+  }
+}

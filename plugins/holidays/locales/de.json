@@ -1,0 +1,23 @@
+{
+  "name": "Feiertage",
+  "about": "Wie viele Tage es bis zum nächsten Feiertag und zu den nächsten Schulferien in deinem Land und deiner Region sind.",
+  "another": "Feiertage anderswo",
+  "refresh": "Neu laden",
+  "label": {
+    "country": "Land, als Name oder zwei Buchstaben; leer für das des Panels",
+    "region": "Region, als Name oder Kürzel wie BE",
+    "school": "Auch Schulferien"
+  },
+  "public": "Feiertag",
+  "school": "Schulferien",
+  "today": "Heute",
+  "tomorrow": "Morgen",
+  "now": "Jetzt",
+  "days_one": "Tag",
+  "days_other": "Tage",
+  "in_one": "{{count}} Tag",
+  "in_other": "{{count}} Tage",
+  "until": "bis {{date}}",
+  "around": "um den {{date}}",
+  "none": "Für die nächsten zwölf Monate sind keine freien Tage bekannt"
+}

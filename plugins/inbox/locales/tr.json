@@ -1,0 +1,17 @@
+{
+  "name": "Gelen kutusu",
+  "about": "Telefonunuzun, bir betiğin, Node-RED veya Home Assistant’ın ntfy ile panele gönderdiği mesajlar ve değerler.",
+  "another": "Başka bir gelen kutusu",
+  "refresh": "Yenile",
+  "urgent": "Acil",
+  "values": "Değerler",
+  "yes": "evet",
+  "no": "hayır",
+  "stay": { "1h": "1 saat", "3h": "3 saat", "12h": "12 saat", "72h": "3 gün, yalnızca kendi sunucunuzla" },
+  "label": {
+    "topic": "Konu: kimsenin tahmin edemeyeceği uzun bir ad",
+    "stay": "Mesaj ne kadar kalsın",
+    "server": "Varsa kendi ntfy sunucunuz, örneğin https://ntfy.example.com",
+    "token": "Erişim anahtarı, yalnızca korumalı konu için"
+  }
+}

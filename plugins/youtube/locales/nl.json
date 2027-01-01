@@ -1,0 +1,19 @@
+{
+  "name": "YouTube-kanaal",
+  "about": "Abonnees, weergaven en de nieuwste video van een YouTube-kanaal. Vraagt een gratis sleutel van Google.",
+  "another": "Ander kanaal",
+  "subscribers_one": "abonnee",
+  "subscribers_other": "abonnees",
+  "all_views_one": "weergave",
+  "all_views_other": "weergaven",
+  "views": "Weergaven",
+  "videos": "Video’s",
+  "likes": "Likes",
+  "newest": "Nieuwste video",
+  "refresh": "Vernieuwen",
+  "unit": { "thousand": "{{n}}K", "million": "{{n}} mln.", "billion": "{{n}} mld." },
+  "label": {
+    "key": "Sleutel voor de YouTube Data API v3",
+    "channel": "Kanaal, zoals @YouTube"
+  }
+}

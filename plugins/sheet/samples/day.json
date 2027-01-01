@@ -1,0 +1,60 @@
+{
+  "now": "2026-12-30T09:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "headings": true
+  },
+  "data": {
+    "table": {
+      "headings": [
+        "Game night",
+        "Wins",
+        "Points"
+      ],
+      "numbers": [
+        false,
+        true,
+        true
+      ],
+      "rows": [
+        [
+          "Mila",
+          "7",
+          "184"
+        ],
+        [
+          "Jonas",
+          "6",
+          "171"
+        ],
+        [
+          "Grandma",
+          "6",
+          "158"
+        ],
+        [
+          "Aylin",
+          "3",
+          "120"
+        ],
+        [
+          "Tom",
+          "1",
+          "96"
+        ]
+      ]
+    }
+  },
+  "words": {
+    "ru": {
+      "Game night": "Вечер игр",
+      "Wins": "Победы",
+      "Points": "Очки",
+      "Mila": "Мила",
+      "Jonas": "Йонас",
+      "Grandma": "Бабушка",
+      "Aylin": "Айлин",
+      "Tom": "Том"
+    }
+  }
+}

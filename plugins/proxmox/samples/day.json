@@ -1,0 +1,42 @@
+{
+  "now": "2027-01-04T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "address": "https://192.168.1.20:8006",
+    "token": "inkberry@pve!panel"
+  },
+  "data": {
+    "proxmox": {
+      "nodes": 1,
+      "offline": [],
+      "running": 12,
+      "total": 14,
+      "stopped": [
+        "backup",
+        "windows-11"
+      ],
+      "bars": [
+        {
+          "kind": "memory",
+          "name": "pve",
+          "share": 70
+        },
+        {
+          "kind": "storage",
+          "name": "local-zfs",
+          "share": 83
+        },
+        {
+          "kind": "storage",
+          "name": "nas",
+          "share": 71
+        },
+        {
+          "kind": "storage",
+          "name": "local",
+          "share": 44
+        }
+      ]
+    }
+  }
+}

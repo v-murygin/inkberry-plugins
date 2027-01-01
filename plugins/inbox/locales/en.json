@@ -1,0 +1,17 @@
+{
+  "name": "Inbox",
+  "about": "Messages and values that your phone, a script, Node-RED or Home Assistant send to the panel, by ntfy.",
+  "another": "Another inbox",
+  "refresh": "Refresh",
+  "urgent": "Urgent",
+  "values": "Values",
+  "yes": "yes",
+  "no": "no",
+  "stay": { "1h": "1 hour", "3h": "3 hours", "12h": "12 hours", "72h": "3 days, only with your own server" },
+  "label": {
+    "topic": "Topic: a long name that nobody can guess",
+    "stay": "How long a message stays",
+    "server": "Your own ntfy server, if you have one, such as https://ntfy.example.com",
+    "token": "Access token, only for a protected topic"
+  }
+}

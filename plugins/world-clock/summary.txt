@@ -1,0 +1,6 @@
+{%- set known = (data.world.cities|selectattr("hours")|list)[:3] if data.world else [] -%}
+{%- for city in known -%}
+{{ city.name }} {{ city.hours[0].temperature|degrees }}
+{%- if loop.first and not loop.last %}
+{% elif not loop.last %}, {% endif -%}
+{%- endfor -%}

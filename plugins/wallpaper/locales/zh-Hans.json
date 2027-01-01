@@ -1,0 +1,19 @@
+{
+  "name": "壁纸",
+  "about": "每天一张你所选主题的美图：山川、花卉、鸟类、太空。",
+  "another": "另一个主题",
+  "label": { "theme": "主题", "every": "更换照片" },
+  "theme": {
+    "mountains": "山川",
+    "water": "海洋、湖泊与瀑布",
+    "forests": "森林",
+    "flowers": "花卉",
+    "birds": "鸟类",
+    "castles": "城堡",
+    "winter": "冬天",
+    "sunsets": "日落",
+    "space": "太空"
+  },
+  "every": { "hour": "每小时", "day": "每天一次" },
+  "next": "下一张"
+}

@@ -1,0 +1,43 @@
+id = "guest-wifi"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "home"
+looks = ["calendar", "colour", "board"]
+update = "1d"
+
+[[settings]]
+key = "kind"
+label = "t:label.kind"
+type = "choice"
+options = ["wifi", "text"]
+default = "wifi"
+
+[[settings]]
+key = "network"
+label = "t:label.network"
+type = "text"
+default = ""
+
+[[settings]]
+key = "password"
+label = "t:label.password"
+type = "secret"
+optional = true
+
+[[settings]]
+key = "text"
+label = "t:label.text"
+type = "text"
+default = ""
+
+# The script asks nobody: it only draws the code. A page cannot, because it never sees a password.
+[[sources]]
+name = "code"
+load = "load.js"
+every = "7d"

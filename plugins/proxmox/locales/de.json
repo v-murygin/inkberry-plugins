@@ -1,0 +1,19 @@
+{
+  "name": "Proxmox",
+  "about": "Wie viele Maschinen auf deinem Proxmox VE laufen, welche gestoppt sind und wie voll RAM und Speicher sind. Braucht ein API-Token.",
+  "another": "Anderes Proxmox",
+  "refresh": "Neu laden",
+  "nodes_one": "{{count}} Knoten",
+  "nodes_other": "{{count}} Knoten",
+  "running_one": "von {{count}} Maschine läuft",
+  "running_other": "von {{count}} Maschinen laufen",
+  "offline": "{{name}} ist offline",
+  "stopped": "Gestoppt: {{names}}",
+  "memory": "RAM",
+  "storage": "Speicher",
+  "label": {
+    "address": "Adresse von Proxmox VE: beginnt mit https:// und endet auf :8006, etwa https://192.168.1.20:8006",
+    "token": "Token-ID, etwa inkberry@pve!panel",
+    "secret": "Geheimnis des Tokens"
+  }
+}

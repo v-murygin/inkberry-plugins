@@ -1,0 +1,28 @@
+{
+  "name": "Solarstrom",
+  "about": "Was deine Solaranlage jetzt und heute erzeugt, Batterie und Netz, von Fronius zu Hause oder SolarEdge.",
+  "another": "Anderes Dach",
+  "now": "jetzt von der Sonne",
+  "made": "heute erzeugt",
+  "charge": "in der Batterie",
+  "today": "Heute erzeugt",
+  "own": "Selbst versorgt",
+  "home": "Haus",
+  "battery": "Batterie",
+  "charging": "lädt",
+  "giving": "gibt ab",
+  "rest": "ruht",
+  "full": "voll",
+  "to_grid": "Ins Netz",
+  "from_grid": "Aus dem Netz",
+  "kw": "kW",
+  "kwh": "kWh",
+  "refresh": "Neu laden",
+  "maker": { "fronius": "Fronius, direkt zu Hause gefragt", "solaredge": "SolarEdge, über dessen Website" },
+  "label": {
+    "maker": "Dein Wechselrichter",
+    "address": "Fronius: Adresse des Wechselrichters, etwa http://192.168.1.30",
+    "key": "SolarEdge: API-Schlüssel",
+    "site": "SolarEdge: Nummer der Anlage, falls du mehrere hast"
+  }
+}

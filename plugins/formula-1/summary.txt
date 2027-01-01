@@ -1,0 +1,12 @@
+{%- if data.season -%}
+{%- set race = data.season.race -%}
+{%- set table = data.season.table -%}
+{%- if race -%}
+{{ (race.time or race.date)|date("day_month") }}{% if race.time %}, {{ race.time|time }}{% endif %}
+{{ race.name }}
+{%- elif table -%}
+{%- set top = table.drivers|selectattr("own")|first or table.drivers[0] -%}
+{{ top.place }}. {{ top.name }}
+{{ t("points", count=top.points|int) }}
+{%- endif -%}
+{%- endif -%}

@@ -241,7 +241,7 @@ The page must work at 800×480 **and** 480×800, in colour and in black and whit
 
 - Use `rem` only: 1rem is 10 px at 800×480 and 480×800, and grows with the panel. So the page has 80 × 45 rem at 800×480 and 48 × 77 rem at 480×800.
 - Any size between these can come: a mat in the frame covers a part of the panel, and the page gets the rest. `panel.width`, `panel.height`, `rem` and `vh` already count that way, so never write the size of a panel into the page.
-- Upright: `panel.height > panel.width` in the template, `@media (max-aspect-ratio: 1/1)` in CSS.
+- Upright: `panel.height >= panel.width` in the template, so that a square panel counts as upright too, `@media (max-aspect-ratio: 1/1)` in CSS.
 - Rows that fill the height: `.row { flex: 1; max-height: 9rem; }`. Show up to 7 of them at 800×480 and 9 upright, fewer below a large number.
 - Several lines of text, then "…": `display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-height: 1.3; overflow: hidden`; without the `line-height` the lower part of g and y is cut off. Long words: `overflow-wrap: anywhere`. One line that must fit: `white-space: nowrap; text-fit: shrink`.
 
@@ -334,7 +334,7 @@ In the page: `{% if data.works.picture %}<img src="{{ data.works.picture }}">{% 
 - **The answer:** `ok`, `status`, `url`, `headers.get(name)`, and with `await` `text()`, `json()`, `arrayBuffer()`, `bytes()`, `picture()`. A status like 404 is no error: test `ok` and throw. `fetch` itself throws if nobody answers or the host is not allowed.
 - **Also there:** `Headers`, `URL`, `URLSearchParams`, `TextEncoder`, `TextDecoder`, `btoa`, `atob`, `console.log`. **Not there:** `import`, `require`, `setTimeout`, `Intl`, `crypto`, `DOMParser`, `FormData`, `AbortController`, cookies. Read XML and HTML with regular expressions.
 - **Whom it may ask:** the hosts of `sites`, with `https` only, and the host and port of each setting of the type `address`, which may be at home and there have `http`. A redirect must lead to one of these too, so name the host to which a service leads, often for pictures. Headers with a key do not go along to another host, and a request with a body is refused there: write the final address of a service into the script.
-- **An address that the user types:** `fetch(new URL("/api/status", settings.address))` for a device, `fetch(settings.address)` for a feed. Give an example in its label. It needs no entry in `sites`. It is not hidden: a key belongs into a `secret`. When the user changes its host, the secrets are removed and have to be entered again.
+- **An address that the user types:** `fetch(new URL("/api/status", settings.address))` for a device, `fetch(settings.address)` for a feed. Give an example in its label. It needs no entry in `sites`. It is not hidden: a key belongs into a `secret`. When the user changes its host, the secrets are removed and have to be entered again. A device at home may have a certificate that it has made itself, if its address is a private one or a name for home such as `nas.local`: the page of the plugin shows the fingerprint, the user compares it and trusts this one device with a button. Until then nothing is sent and your script does not go on. Say in the label that such an address begins with `https://`. `inkberry load` takes the fingerprint with `--trust 192.168.1.20:8006=AB:CD:…` and tells it if it is missing.
 - **Pictures:** only JPEG and PNG. `picture()` gives a name for `<img src>`; the program makes the picture smaller and draws it like a photo. Take a smaller version if the service has several: a large interlaced PNG or progressive JPEG is refused. If the page is mostly the picture: `body { height: 100vh; display: flex; flex-direction: column; background: #fff; } img { flex: 1; min-height: 0; width: 100%; object-fit: cover; }`, without `parts.css`.
 - **At most:** 20 requests in 60 seconds, 20 seconds for each; 1 MiB for an answer, 4 MiB for all, 10 MiB for a picture, 20 MiB for all; 8 KB for the address of a request, 16 KB for its headers, 64 KB for its body; 5 seconds and 16 MiB for each run of the script, 15 seconds for all runs; 30,000 values in the data; 100 lines of 1000 letters from `console.log`.
 - If `load` throws, the last good data stay and the phone names the problem. Never put a key into an error, `console.log` or the data. The program replaces a key that it finds there with "…", but not one that is cut or changed.
@@ -459,7 +459,7 @@ repeat = true
 ```html
 {#- Two views: `top` shows one story in large letters, `list` shows several in rows. -#}
 {%- set stories = data.stories.hits -%}
-{%- set is_portrait = panel.height > panel.width -%}
+{%- set is_portrait = panel.height >= panel.width -%}
 {%- if stories -%}
 {%- set top = stories[0] -%}
 <!doctype html>

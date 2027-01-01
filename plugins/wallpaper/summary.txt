@@ -1,0 +1,5 @@
+{%- set photo = data[settings.every] -%}
+{%- if photo -%}
+{{ t("theme." ~ settings.theme) }}
+{{ photo.author }}
+{%- endif -%}

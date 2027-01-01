@@ -1,0 +1,93 @@
+{
+ "now": "2027-01-01T13:20:00Z",
+ "time_zone": "Europe/Berlin",
+ "settings": {
+  "cities": "London, New York, Tokyo, Sydney"
+ },
+ "data": {
+  "world": {
+   "cities": [
+    {
+     "hours": [
+      { "code": 3, "is_day": false, "temperature": 3.9, "time": 1798772400 },
+      { "code": 51, "is_day": false, "temperature": 4.1, "time": 1798776000 },
+      { "code": 51, "is_day": false, "temperature": 4.2, "time": 1798779600 },
+      { "code": 3, "is_day": false, "temperature": 4.4, "time": 1798783200 },
+      { "code": 51, "is_day": false, "temperature": 4.1, "time": 1798786800 },
+      { "code": 53, "is_day": false, "temperature": 4, "time": 1798790400 },
+      { "code": 63, "is_day": true, "temperature": 3.9, "time": 1798794000 },
+      { "code": 61, "is_day": true, "temperature": 3.7, "time": 1798797600 },
+      { "code": 61, "is_day": true, "temperature": 4, "time": 1798801200 },
+      { "code": 53, "is_day": true, "temperature": 4.2, "time": 1798804800 },
+      { "code": 53, "is_day": true, "temperature": 4.1, "time": 1798808400 },
+      { "code": 51, "is_day": true, "temperature": 4.2, "time": 1798812000 }
+     ],
+     "name": "London",
+     "offset": 0
+    },
+    {
+     "hours": [
+      { "code": 3, "is_day": false, "temperature": 1, "time": 1798772400 },
+      { "code": 0, "is_day": false, "temperature": 0.3, "time": 1798776000 },
+      { "code": 0, "is_day": false, "temperature": -0.1, "time": 1798779600 },
+      { "code": 0, "is_day": false, "temperature": -0.4, "time": 1798783200 },
+      { "code": 0, "is_day": false, "temperature": -0.6, "time": 1798786800 },
+      { "code": 0, "is_day": false, "temperature": -0.6, "time": 1798790400 },
+      { "code": 0, "is_day": false, "temperature": -0.6, "time": 1798794000 },
+      { "code": 0, "is_day": false, "temperature": -0.6, "time": 1798797600 },
+      { "code": 0, "is_day": false, "temperature": -0.6, "time": 1798801200 },
+      { "code": 0, "is_day": false, "temperature": -0.6, "time": 1798804800 },
+      { "code": 0, "is_day": true, "temperature": -0.4, "time": 1798808400 },
+      { "code": 0, "is_day": true, "temperature": 1.3, "time": 1798812000 }
+     ],
+     "name": "New York",
+     "offset": -300
+    },
+    {
+     "hours": [
+      { "code": 0, "is_day": true, "temperature": 14.5, "time": 1798772400 },
+      { "code": 0, "is_day": true, "temperature": 13.5, "time": 1798776000 },
+      { "code": 0, "is_day": true, "temperature": 12.9, "time": 1798779600 },
+      { "code": 51, "is_day": true, "temperature": 7.8, "time": 1798783200 },
+      { "code": 0, "is_day": true, "temperature": 7, "time": 1798786800 },
+      { "code": 0, "is_day": false, "temperature": 5.5, "time": 1798790400 },
+      { "code": 0, "is_day": false, "temperature": 4.5, "time": 1798794000 },
+      { "code": 0, "is_day": false, "temperature": 4, "time": 1798797600 },
+      { "code": 0, "is_day": false, "temperature": 3.3, "time": 1798801200 },
+      { "code": 0, "is_day": false, "temperature": 2.6, "time": 1798804800 },
+      { "code": 0, "is_day": false, "temperature": 2.1, "time": 1798808400 },
+      { "code": 0, "is_day": false, "temperature": 1.8, "time": 1798812000 }
+     ],
+     "name": "Tokyo",
+     "offset": 540
+    },
+    {
+     "hours": [
+      { "code": 0, "is_day": true, "temperature": 20.6, "time": 1798772400 },
+      { "code": 0, "is_day": true, "temperature": 20.8, "time": 1798776000 },
+      { "code": 0, "is_day": true, "temperature": 20.7, "time": 1798779600 },
+      { "code": 0, "is_day": true, "temperature": 20.9, "time": 1798783200 },
+      { "code": 0, "is_day": true, "temperature": 20.5, "time": 1798786800 },
+      { "code": 0, "is_day": true, "temperature": 20.1, "time": 1798790400 },
+      { "code": 0, "is_day": true, "temperature": 19.6, "time": 1798794000 },
+      { "code": 0, "is_day": false, "temperature": 19.5, "time": 1798797600 },
+      { "code": 0, "is_day": false, "temperature": 19.4, "time": 1798801200 },
+      { "code": 0, "is_day": false, "temperature": 19.1, "time": 1798804800 },
+      { "code": 0, "is_day": false, "temperature": 19, "time": 1798808400 },
+      { "code": 1, "is_day": false, "temperature": 18.5, "time": 1798812000 }
+     ],
+     "name": "Sydney",
+     "offset": 660
+    }
+   ]
+  }
+ },
+ "words": {
+  "ru": {
+   "London": "Лондон",
+   "New York": "Нью-Йорк",
+   "Tokyo": "Токио",
+   "Sydney": "Сидней"
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{#- As many columns, from the left, and as many lines as can be read. One value alone fills the page. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{%- set table = data.table -%}
+{%- if table and table.rows -%}
+{%- set rows = table.rows -%}
+{%- set is_one = rows|length == 1 and rows[0]|length == 1 -%}
+{#- All sizes are in rem. -#}
+{%- set wide = 48 if is_portrait else [80, panel.width * 45 / panel.height]|max -%}
+{%- set high = panel.height * 48 / panel.width if is_portrait else [45, panel.height * 80 / panel.width]|max -%}
+{%- set letter = 0.4 if theme == "board" else 0.58 if theme == "colour" else 0.56 -%}
+{#- Ten pixels on the smallest panels: less cannot be read. -#}
+{%- set tiny = 10 * wide / panel.width -%}
+{%- set least = [2.9 if theme == "board" else 2.3, tiny]|max -%}
+{#- How wide each column is, in letters. The last one that still begins on the page is cut. -#}
+{%- set most = (wide - 5) / letter / least -%}
+{%- set ns = namespace(widths=[], all=0) -%}
+{%- for cell in rows[0] -%}
+  {%- set at = loop.index0 -%}
+  {%- set longest = namespace(count=(table.headings[at]|length * 0.8 if table.headings else 1)) -%}
+  {%- for row in rows -%}{%- set longest.count = [longest.count, row[at]|length]|max -%}{%- endfor -%}
+  {%- set width = [[[longest.count, 2]|max, 24]|min + 1.5, most - ns.all]|min -%}
+  {%- if at == ns.widths|length and (width >= 10 or width >= longest.count) -%}
+    {%- set ns.widths = ns.widths + [width|round(1)] -%}
+    {%- set ns.all = ns.all + width -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- set head = [5, tiny * 1.4]|max if table.headings else 0 -%}
+{#- As large as the width allows, but no larger than all lines need. -#}
+{%- set size = [[(wide - 5) / ns.all / letter, [(high - 5 - head) / rows|length / 1.7, least]|max, 6]|min, least]|max -%}
+{%- set count = ((high - 5 - head) / (size * 1.7) + 0.01)|int -%}
+{%- set single = rows[0][0] -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+{% if theme == "colour" and panel.color %}html { --field: #00f; }{% endif %}
+{% if is_one %}
+.value { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; row-gap: 3.4rem; margin: 2rem var(--side); }
+.value b { font-weight: 800; {% if single|length <= 14 %}font-size: 24rem; line-height: 1; white-space: nowrap; text-fit: shrink;{% else %}font-size: {{ 7 if single|length <= 50 else 5.4 }}rem; line-height: 1.2; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 9 if is_portrait else 5 }}; overflow: hidden;{% endif %} }
+.value span { font-size: {{ 4.6 if theme == "board" else 3.8 }}rem; line-height: 1.2; }
+{% else %}
+.line-of { display: flex; align-items: center; margin: 0 var(--side); }
+.line-of span { min-width: 0; box-sizing: border-box; padding-right: {{ (size * 0.5)|round(1) }}rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.3; }
+.line-of .n { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+.line-of span:last-child { padding-right: 0; }
+.head { flex: none; height: {{ head }}rem; font-size: {{ [size * 0.75, 2.6 if theme == "board" else 2.1, tiny]|max|round(1) }}rem; font-weight: 700; }
+.head .n { font-weight: 700; }
+.sheet { margin: 0; min-height: 0; }
+.sheet .line-of { flex: 1 1 0; min-height: 0; max-height: {{ (size * 3.6)|round(1) }}rem; font-size: {{ size|round(1) }}rem; border-top: .2rem solid var(--ink); }
+{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ title }}</b><span>{{ now|date("short") }}</span></header>
+{%- if is_one %}
+<div class="value"><b>{{ single }}</b>{% if table.headings %}<span>{{ table.headings[0] }}</span>{% endif %}</div>
+{%- else %}
+{%- macro line(cells, kind) %}
+<div class="line-of{{ kind }}">{% for width in ns.widths %}{% set at = loop.index0 %}<span{% if at and table.numbers[at] %} class="n"{% endif %} style="flex: {{ width }} 1 0">{{ cells[at] }}</span>{% endfor %}</div>
+{%- endmacro %}
+{%- if table.headings %}{{ line(table.headings, " head") }}{% endif %}
+<section class="sheet">
+  {%- for row in rows[:count] %}{{ line(row, "") }}{% endfor %}
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

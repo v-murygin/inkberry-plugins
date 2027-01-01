@@ -1,0 +1,17 @@
+{
+  "name": "Zegar świata",
+  "about": "O ile godzin do przodu lub do tyłu jest w sześciu miastach, czy ludzie tam nie śpią i jaka jest pogoda.",
+  "another": "Inne miasta",
+  "refresh": "Odśwież",
+  "here": "Nasz dzień",
+  "same": "tyle samo",
+  "unknown": "nie znaleziono",
+  "night": "Noc",
+  "morning": "Rano",
+  "day": "Dzień",
+  "evening": "Wieczór",
+  "hours": "{{n}} h",
+  "label": {
+    "cities": "Miasta, do 6 po przecinku, np. Tokio, Portland (Oregon)"
+  }
+}

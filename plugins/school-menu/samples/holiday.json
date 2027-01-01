@@ -1,0 +1,115 @@
+{
+  "now": "2026-12-31T14:30:00Z",
+  "time_zone": "America/Chicago",
+  "settings": {
+    "from": "page",
+    "page": "",
+    "mon": "",
+    "tue": "",
+    "wed": "",
+    "thu": "",
+    "fri": "",
+    "sat": ""
+  },
+  "data": {
+    "menu": {
+      "days": [
+        {
+          "date": "2026-12-31",
+          "mains": [],
+          "sides": [],
+          "note": [
+            "Winter Break",
+            "No Classes"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "mains": [],
+          "sides": [],
+          "note": [
+            "Winter Break",
+            "No Classes"
+          ]
+        },
+        {
+          "date": "2027-01-04",
+          "mains": [
+            "All Beef Hot Dog",
+            "Uncrustables Lunch Pack (grades 3 to 5)",
+            "Sunbutter Lunch Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Baked Beans",
+            "Wango Mango Juice Box",
+            "Fresh Fruit",
+            "Applesauce",
+            "Frito Chips"
+          ],
+          "note": null
+        },
+        {
+          "date": "2027-01-05",
+          "mains": [
+            "Fiestada Pizza",
+            "Yogurt Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Steamed Corn",
+            "Salsa Cup",
+            "Fresh Fruit",
+            "Chilled Diced Pears"
+          ],
+          "note": null
+        },
+        {
+          "date": "2027-01-06",
+          "mains": [
+            "Breaded Chicken Sandwich",
+            "Uncrustables Lunch Pack (grades 3 to 5)",
+            "Sunbutter Lunch Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Baby Carrots",
+            "Dragon Punch Juice Box",
+            "Fresh Fruit",
+            "Apple Slices",
+            "Craisins"
+          ],
+          "note": null
+        },
+        {
+          "date": "2027-01-07",
+          "mains": [
+            "Chicken Tenders",
+            "Yogurt Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Mashed Potatoes",
+            "Steamed Green Peas",
+            "Fresh Fruit",
+            "Pineapple Tidbits"
+          ],
+          "note": null
+        },
+        {
+          "date": "2027-01-08",
+          "mains": [
+            "Cheesy Garlic Bread Pizza",
+            "Uncrustables Lunch Pack (grades 3 to 5)",
+            "Sunbutter Lunch Pack (grades 3 to 5)"
+          ],
+          "sides": [
+            "Romaine Salad",
+            "Cool Cucumber Coins",
+            "Grape Tomatoes",
+            "Fresh Fruit",
+            "Chilled Peaches",
+            "Mini Rice Krispies Treat"
+          ],
+          "note": null
+        }
+      ]
+    }
+  }
+}

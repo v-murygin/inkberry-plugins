@@ -1,0 +1,27 @@
+{
+  "now": "2026-12-30T07:10:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "kind": "shelly",
+    "address-1": "http://192.168.1.40",
+    "name-1": "Bedroom",
+    "address-2": "",
+    "name-2": "",
+    "address-3": "",
+    "name-3": "",
+    "sensors": "Temperature, Humidity, CO2",
+    "user": "admin"
+  },
+  "data": {
+    "air": {
+      "rooms": [
+        {"name": "Living room", "temperature": 27.8, "humidity": null, "co2": null, "pm25": null}
+      ]
+    }
+  },
+  "words": {
+    "ru": {
+      "Living room": "Гостиная"
+    }
+  }
+}

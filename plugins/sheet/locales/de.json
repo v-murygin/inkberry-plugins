@@ -1,0 +1,10 @@
+{
+  "name": "Tabelle",
+  "about": "Die ersten Zeilen einer Tabelle: eine veröffentlichte Google-Tabelle oder eine CSV-Datei per Adresse. Ein einzelner Wert erscheint groß.",
+  "another": "Andere Tabelle",
+  "refresh": "Neu laden",
+  "label": {
+    "address": "Adresse der Tabelle, etwa https://docs.google.com/spreadsheets/d/e/…",
+    "headings": "Die erste Zeile enthält die Überschriften"
+  }
+}

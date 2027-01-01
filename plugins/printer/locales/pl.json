@@ -1,0 +1,36 @@
+{
+  "name": "Drukarka 3D",
+  "about": "Jak daleko jest twoja drukarka 3D z Klipperem i kiedy wydruk będzie gotowy, z Moonraker.",
+  "another": "Inna drukarka 3D",
+  "refresh": "Odśwież",
+  "layer": "Warstwa {{n}} z {{all}}",
+  "ready": "Gotowe o {{time}}",
+  "ready_day": "Gotowe: {{day}} {{time}}",
+  "printing": "Drukuje",
+  "paused": "Pauza",
+  "nozzle": "Dysza",
+  "bed": "Stół",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "hot": "Dysza lub stół są jeszcze gorące",
+  "state": {
+    "standby": "Bezczynna",
+    "complete": "Gotowe",
+    "cancelled": "Przerwane",
+    "error": "Błąd",
+    "halted": "Zatrzymana",
+    "off": "Wyłączona"
+  },
+  "say": {
+    "standby": "Nic się nie drukuje",
+    "complete": "Ostatni wydruk jest gotowy",
+    "cancelled": "Ostatni wydruk przerwano ręcznie",
+    "error": "Ostatni wydruk zakończył się błędem",
+    "halted": "Klipper nie działa",
+    "off": "Drukarka nie odpowiada"
+  },
+  "label": {
+    "address": "Adres Mainsail, Fluidd lub Moonraker, np. http://192.168.1.20",
+    "key": "Klucz API, tylko jeśli Moonraker go wymaga"
+  }
+}

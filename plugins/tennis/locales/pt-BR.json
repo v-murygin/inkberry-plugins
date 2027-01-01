@@ -1,0 +1,56 @@
+{
+  "name": "Tênis",
+  "about": "Jogos de hoje e resultados dos grandes torneios, com seus tenistas marcados. Precisa de chave grátis da Live Tennis API.",
+  "another": "Outra visão do tênis",
+  "label": {
+    "key": "Chave da Live Tennis API",
+    "plan": "Plano da chave",
+    "tour": "Quem joga",
+    "level": "Torneios",
+    "player-1": "Seu tenista, como Swiatek",
+    "player-2": "Um segundo tenista"
+  },
+  "plan": {
+    "free": "Grátis: placares a cada 20 minutos",
+    "basic": "Basic: a cada 10 minutos"
+  },
+  "tour": {
+    "both": "Feminino e masculino",
+    "men": "Masculino",
+    "women": "Feminino"
+  },
+  "level": {
+    "slams": "Só Grand Slams",
+    "large": "Grand Slams, 1000, finais e copas",
+    "all": "Tudo da ATP e da WTA"
+  },
+  "round": {
+    "F": "Final",
+    "SF": "Semifinal",
+    "QF": "Quartas de final",
+    "R16": "Oitavas de final",
+    "R32": "Rodada de 32",
+    "R64": "Rodada de 64",
+    "R128": "Rodada de 128",
+    "RR": "Fase de grupos",
+    "BR": "Terceiro lugar",
+    "ER": "Rodada inicial",
+    "Q": "Qualificatório",
+    "Q1": "Qualificatório",
+    "Q2": "Qualificatório",
+    "Q3": "Qualificatório",
+    "Q4": "Qualificatório"
+  },
+  "now": "Em andamento",
+  "live": "Ao vivo",
+  "ended": {
+    "completed": "Resultado",
+    "retired": "Desistência",
+    "walkover": "W.O.",
+    "default": "Desclassificação",
+    "abandoned": "Interrompido",
+    "unresolved": "Sem resultado"
+  },
+  "more": "Mais jogos",
+  "back": "Voltar"
+}

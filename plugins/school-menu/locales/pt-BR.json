@@ -1,0 +1,20 @@
+{
+  "name": "Cardápio da escola",
+  "about": "O que há de almoço na escola hoje e amanhã. Encontra para muitas escolas dos EUA, ou mostra a sua própria semana.",
+  "another": "Outra escola",
+  "refresh": "Atualizar",
+  "today": "Hoje",
+  "tomorrow": "Amanhã",
+  "with": "com",
+  "label": {
+    "from": "De onde vem o cardápio",
+    "page": "Endereço da página do cardápio, como https://….nutrislice.com/menu/… ou https://menus.healthepro.com/…",
+    "mon": "Cardápio próprio: segunda, como Macarrão, salada",
+    "tue": "Terça",
+    "wed": "Quarta",
+    "thu": "Quinta",
+    "fri": "Sexta",
+    "sat": "Sábado"
+  },
+  "from": { "page": "A página de cardápio da escola", "own": "O que eu escrevo para cada dia da semana" }
+}

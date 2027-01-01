@@ -1,0 +1,27 @@
+{
+  "name": "Poziom rzeki",
+  "about": "Jak wysoko stoi rzeka na wodowskazie w Niemczech, Anglii lub USA, z wykresem z tygodnia.",
+  "another": "Inny wodowskaz",
+  "refresh": "Odśwież",
+  "rising": "Rośnie",
+  "falling": "Opada",
+  "steady": "Bez zmian",
+  "day": "w 24 godziny",
+  "highest": "Maks. z 7 dni",
+  "lowest": "Min. z 7 dni",
+  "mark": {
+    "flood": "Powódź od",
+    "usual": "Zwykle do",
+    "mean_high": "Średnia wysoka woda"
+  },
+  "unit": { "cm": "cm", "m": "m", "ft": "ft" },
+  "label": {
+    "country": "Kraj",
+    "gauge": "Wodowskaz: nazwa lub numer, jak w USA"
+  },
+  "country": {
+    "de": "Niemcy, drogi wodne",
+    "england": "Anglia",
+    "us": "Stany Zjednoczone"
+  }
+}

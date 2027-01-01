@@ -1,0 +1,26 @@
+{
+  "name": "Formule 1",
+  "about": "La prochaine course avec sa date et son heure chez vous, les séances du week-end et le classement des pilotes.",
+  "label": { "driver": "Votre pilote, par exemple Norris" },
+  "views": { "race": "Prochaine course", "table": "Pilotes" },
+  "refresh": "Actualiser",
+  "round": "Manche {{number}} sur {{count}}",
+  "season": "Saison {{year}}",
+  "today": "aujourd’hui",
+  "tomorrow": "demain",
+  "days_one": "dans {{count}} jour",
+  "days_many": "dans {{count}} de jours",
+  "days_other": "dans {{count}} jours",
+  "points_one": "{{count}} point",
+  "points_many": "{{count}} de points",
+  "points_other": "{{count}} points",
+  "session": {
+    "practice1": "Essais libres 1",
+    "practice2": "Essais libres 2",
+    "practice3": "Essais libres 3",
+    "sprintquali": "Qualifs sprint",
+    "sprint": "Sprint",
+    "quali": "Qualifications",
+    "race": "Course"
+  }
+}

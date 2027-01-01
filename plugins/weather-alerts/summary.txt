@@ -1,0 +1,11 @@
+{%- set its = data.alerts -%}
+{%- set lang = panel.page_language[:2] -%}
+{%- macro name(alert) -%}
+  {{ alert.event[lang] or (t("kind." ~ alert.kind) if alert.kind != "other" or not alert.event.en else alert.event.en) }}
+{%- endmacro -%}
+{%- if its -%}
+{%- set ns = namespace(names=[]) -%}
+{%- for alert in its.alerts -%}{%- if not alert.until or alert.until > now -%}{%- set ns.names = ns.names + [name(alert)] -%}{%- endif -%}{%- endfor -%}
+{{ ns.names[0] if ns.names else t("none") if its.holds > now else t("unknown") }}
+{{ its.town }}{% if ns.names|length > 1 %}, {{ t("more", count=ns.names|length - 1) }}{% endif %}
+{%- endif -%}

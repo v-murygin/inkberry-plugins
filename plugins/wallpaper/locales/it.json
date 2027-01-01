@@ -1,0 +1,19 @@
+{
+  "name": "Sfondo",
+  "about": "Una bella foto ogni giorno, del tema che scegli: montagne, fiori, uccelli, spazio.",
+  "another": "Un altro tema",
+  "label": { "theme": "Tema", "every": "Una nuova foto" },
+  "theme": {
+    "mountains": "Montagne",
+    "water": "Mare, laghi e cascate",
+    "forests": "Foreste",
+    "flowers": "Fiori",
+    "birds": "Uccelli",
+    "castles": "Castelli",
+    "winter": "Inverno",
+    "sunsets": "Tramonti",
+    "space": "Spazio"
+  },
+  "every": { "hour": "Ogni ora", "day": "Una volta al giorno" },
+  "next": "Foto successiva"
+}

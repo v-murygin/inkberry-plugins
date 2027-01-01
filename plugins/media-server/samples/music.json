@@ -1,0 +1,62 @@
+{
+  "now": "2026-12-31T18:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "server": "navidrome",
+    "address": "http://192.168.1.10:4533",
+    "user": "mila",
+    "playing": true
+  },
+  "data": {
+    "media": {
+      "is_playing": true,
+      "first": {
+        "kind": "song",
+        "title": "Slow Rings",
+        "by": "The Paper Panels",
+        "year": 2024,
+        "season": null,
+        "episode": null,
+        "cover": "picture:rings.png"
+      },
+      "others": [
+        {
+          "kind": "album",
+          "title": "Seven Bars",
+          "by": "Ink & Co.",
+          "year": 2025,
+          "season": null,
+          "episode": null,
+          "cover": "picture:bars.png"
+        },
+        {
+          "kind": "album",
+          "title": "Hills",
+          "by": "Nora Lind",
+          "year": 2023,
+          "season": null,
+          "episode": null,
+          "cover": "picture:hills.png"
+        },
+        {
+          "kind": "album",
+          "title": "Waves",
+          "by": "Nora Lind",
+          "year": 2021,
+          "season": null,
+          "episode": null,
+          "cover": "picture:waves.png"
+        },
+        {
+          "kind": "album",
+          "title": "Rings",
+          "by": "The Paper Panels",
+          "year": 2024,
+          "season": null,
+          "episode": null,
+          "cover": "picture:rings.png"
+        }
+      ]
+    }
+  }
+}

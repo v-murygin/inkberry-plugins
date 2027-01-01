@@ -1,0 +1,25 @@
+{
+  "now": "2026-12-30T09:15:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "headings": false
+  },
+  "data": {
+    "table": {
+      "headings": null,
+      "numbers": [
+        false
+      ],
+      "rows": [
+        [
+          "The pool is open until nine tonight. Bring your own towels."
+        ]
+      ]
+    }
+  },
+  "words": {
+    "ru": {
+      "The pool is open until nine tonight. Bring your own towels.": "Бассейн сегодня открыт до девяти вечера. Полотенца берите с собой."
+    }
+  }
+}

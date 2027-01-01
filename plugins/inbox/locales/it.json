@@ -1,0 +1,17 @@
+{
+  "name": "In arrivo",
+  "about": "Messaggi e valori che il tuo telefono, uno script, Node-RED o Home Assistant mandano al pannello, tramite ntfy.",
+  "another": "Un’altra casella",
+  "refresh": "Aggiorna",
+  "urgent": "Urgente",
+  "values": "Valori",
+  "yes": "sì",
+  "no": "no",
+  "stay": { "1h": "1 ora", "3h": "3 ore", "12h": "12 ore", "72h": "3 giorni, solo con un tuo server" },
+  "label": {
+    "topic": "Argomento: un nome lungo che nessuno possa indovinare",
+    "stay": "Quanto resta un messaggio",
+    "server": "Il tuo server ntfy, se ne hai uno, per esempio https://ntfy.example.com",
+    "token": "Token di accesso, solo per un argomento protetto"
+  }
+}

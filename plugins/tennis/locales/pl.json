@@ -1,0 +1,56 @@
+{
+  "name": "Tenis",
+  "about": "Dzisiejsze mecze i wyniki dużych turniejów, z wyróżnionymi twoimi graczami. Potrzebny darmowy klucz Live Tennis API.",
+  "another": "Inny widok tenisa",
+  "label": {
+    "key": "Klucz Live Tennis API",
+    "plan": "Plan klucza",
+    "tour": "Kto gra",
+    "level": "Turnieje",
+    "player-1": "Twój gracz, np. Swiatek",
+    "player-2": "Drugi gracz"
+  },
+  "plan": {
+    "free": "Darmowy: wyniki co 20 minut",
+    "basic": "Basic: co 10 minut"
+  },
+  "tour": {
+    "both": "Kobiety i mężczyźni",
+    "men": "Mężczyźni",
+    "women": "Kobiety"
+  },
+  "level": {
+    "slams": "Tylko Wielki Szlem",
+    "large": "Wielki Szlem, 1000, finały i puchary",
+    "all": "Wszystkie turnieje ATP i WTA"
+  },
+  "round": {
+    "F": "Finał",
+    "SF": "Półfinał",
+    "QF": "Ćwierćfinał",
+    "R16": "1/8 finału",
+    "R32": "1/16 finału",
+    "R64": "1/32 finału",
+    "R128": "1/64 finału",
+    "RR": "Faza grupowa",
+    "BR": "O 3. miejsce",
+    "ER": "Wczesna runda",
+    "Q": "Kwalifikacje",
+    "Q1": "Kwalifikacje",
+    "Q2": "Kwalifikacje",
+    "Q3": "Kwalifikacje",
+    "Q4": "Kwalifikacje"
+  },
+  "now": "Trwa teraz",
+  "live": "Na żywo",
+  "ended": {
+    "completed": "Wynik",
+    "retired": "Krecz",
+    "walkover": "Walkower",
+    "default": "Dyskwalifikacja",
+    "abandoned": "Przerwany",
+    "unresolved": "Bez wyniku"
+  },
+  "more": "Więcej meczów",
+  "back": "Wstecz"
+}

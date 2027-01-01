@@ -1,0 +1,10 @@
+{
+  "name": "Tablo",
+  "about": "Bir tablonun ilk satırları: yayımlanmış bir Google E-Tablo veya adresinden herhangi bir CSV. Tek değer büyük gösterilir.",
+  "another": "Başka bir tablo",
+  "refresh": "Yenile",
+  "label": {
+    "address": "Tablonun adresi, örneğin https://docs.google.com/spreadsheets/d/e/…",
+    "headings": "İlk satırda başlıklar var"
+  }
+}

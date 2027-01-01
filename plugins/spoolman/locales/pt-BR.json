@@ -1,0 +1,26 @@
+{
+  "name": "Carretéis de filamento",
+  "about": "Quais carretéis da sua impressora 3D estão quase vazios, com material, cor e gramas restantes, pelo Spoolman.",
+  "another": "Mais carretéis",
+  "refresh": "Atualizar",
+  "more": "Mais",
+  "total_one": "{{count}} carretel",
+  "total_many": "{{count}} de carretéis",
+  "total_other": "{{count}} carretéis",
+  "few_one": "carretel com menos de {{grams}} g",
+  "few_many": "de carretéis com menos de {{grams}} g",
+  "few_other": "carretéis com menos de {{grams}} g",
+  "grams": "{{g}} g",
+  "colour": {
+    "black": "preto", "white": "branco", "grey": "cinza", "brown": "marrom", "beige": "bege", "red": "vermelho",
+    "orange": "laranja", "yellow": "amarelo", "green": "verde", "turquoise": "turquesa", "blue": "azul",
+    "purple": "roxo", "pink": "rosa", "clear": "transparente", "several": "multicolorido"
+  },
+  "show": { "low": "Só os quase vazios", "all": "Todos os carretéis" },
+  "low": { "100": "100 g", "200": "200 g", "300": "300 g", "500": "500 g" },
+  "label": {
+    "address": "Endereço do Spoolman, como http://192.168.1.5:7912",
+    "show": "Quais carretéis",
+    "low": "Quase vazio é menos de"
+  }
+}

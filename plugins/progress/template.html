@@ -1,6 +1,8 @@
 {#- Every mark is a day. A day counts once it is over, so the last day of a year shows 99%.
     The year is a field with a row for each month; below it are a bar for the month, one for the week and one for a time of one's own. -#}
-{%- set is_portrait = panel.height > panel.width -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square panel has room for one bar: the time of one's own, or the month. -#}
+{%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}
 {%- set today = day(0) -%}
 {%- set year = today[:4]|int -%}
 {%- set gone = 0 - (year ~ "-01-01")|days_until -%}
@@ -63,6 +65,7 @@ html { --today: {{ "var(--sun)" if theme == "colour" else "var(--mark)" }}; }
 .line-of b { flex: 1; min-width: 0; width: auto; }
 .line-of .long { font-size: .85em; }
 .marks, .whole { order: 1; flex: 0 0 100%; }
+{% if is_square %}.top { row-gap: 1.4rem; margin-top: 1.2rem; } .sheet { margin-top: 0; } .number { font-size: 11rem; }{% endif %}
 {% endif %}
 </style>
 </head>
@@ -84,8 +87,12 @@ html { --today: {{ "var(--sun)" if theme == "colour" else "var(--mark)" }}; }
 </section>
 <section class="sheet">
   {%- set days = month(1).first|days_until + month_gone %}
+  {%- if not (is_square and own.all) %}
   {{ line(t("month"), month_gone, days, marks(month_gone, days)) }}
+  {%- endif %}
+  {%- if not is_square %}
   {{ line(t("week"), week.gone, 7, marks(week.gone, 7)) }}
+  {%- endif %}
   {%- if own.all %}
   {{ line(settings.title or t("own"), own.gone, own.all, whole(own.gone / own.all * 100)) }}
   {%- endif %}

@@ -1,0 +1,21 @@
+{
+  "now": "2026-12-30T17:00:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "channel": "@annabakes"
+  },
+  "data": {
+    "channel": {
+      "name": "Anna bakes",
+      "subscribers": 1,
+      "views": 0,
+      "videos": 1,
+      "newest": {
+        "title": "Bread",
+        "time": "2026-12-30T08:10:00Z",
+        "views": 0,
+        "likes": 0
+      }
+    }
+  }
+}

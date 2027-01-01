@@ -1,0 +1,46 @@
+{
+  "name": "Spesa per l’IA",
+  "about": "Quanto hai speso questo mese in servizi di IA, o quanto è usato di un abbonamento Claude o Codex. Serve una chiave admin o un file in casa.",
+  "another": "Un’altra spesa per l’IA",
+  "refresh": "Aggiorna",
+  "spent": "spesi questo mese",
+  "today": "Oggi",
+  "week": "Questa settimana",
+  "tokens": "Token",
+  "left": "Residuo",
+  "left_of": "Restano {{left}} di {{limit}}",
+  "thousand": "{{n}} mila",
+  "million": "{{n}} Mln",
+  "billion": "{{n}} Mld",
+  "used": "usato",
+  "hours_one": "{{count}} ora",
+  "hours_many": "{{count}} di ore",
+  "hours_other": "{{count}} ore",
+  "days_one": "{{count}} giorno",
+  "days_many": "{{count}} di giorni",
+  "days_other": "{{count}} giorni",
+  "weekly": "Settimana",
+  "until": "riparte {{when}}",
+  "not_begun": "non iniziato",
+  "summary": "{{today}} oggi",
+  "service": {
+    "anthropic": "Anthropic, la spesa",
+    "openai": "OpenAI, la spesa",
+    "openrouter": "OpenRouter, la spesa",
+    "claude": "Claude, limiti di un abbonamento",
+    "codex": "Codex, limiti di un abbonamento"
+  },
+  "title": {
+    "anthropic": "Anthropic",
+    "openai": "OpenAI",
+    "openrouter": "OpenRouter",
+    "claude": "Claude",
+    "codex": "Codex"
+  },
+  "label": {
+    "service": "Che cosa mostrare",
+    "key": "Chiave. Anthropic e OpenAI richiedono una chiave admin",
+    "address": "Indirizzo del file, solo per un abbonamento"
+  },
+  "minutes": "{{n}} minuti"
+}

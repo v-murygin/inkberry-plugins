@@ -1,0 +1,39 @@
+id = "sheet"
+api = 1
+inkberry = "0.2.0"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "work"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+sites = ["docs.google.com", "*.googleusercontent.com"]  # Google leads on to the second for the lines, each time to another host
+
+[credit]
+name = "Google Sheets"
+url = "https://docs.google.com/spreadsheets/"
+
+[[settings]]
+key = "address"
+label = "t:label.address"
+type = "address"
+
+[[settings]]
+key = "headings"
+label = "t:label.headings"
+type = "bool"
+default = true
+
+[[sources]]
+name = "table"
+load = "load.js"
+every = "1h"
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

@@ -1,0 +1,24 @@
+{
+  "name": "Computadora",
+  "about": "Qué tan llena y ocupada está tu computadora o tu servidor, según Glances, con un gran aviso si algo se agota.",
+  "another": "Otra computadora",
+  "up_one": "encendida {{count}} día",
+  "up_many": "encendida {{count}} de días",
+  "up_other": "encendida {{count}} días",
+  "well": "Todo va bien",
+  "disk": "Disco {{name}}",
+  "memory": "Memoria",
+  "processor": "Procesador",
+  "heat": "Temperatura",
+  "say": {
+    "disk": "El disco {{name}} está casi lleno",
+    "memory": "La memoria está casi llena",
+    "processor": "El procesador está muy ocupado",
+    "heat": "Está demasiado caliente"
+  },
+  "refresh": "Actualizar",
+  "label": {
+    "address": "Dirección de Glances, como http://192.168.1.10:61208",
+    "password": "Contraseña de Glances, si tiene"
+  }
+}

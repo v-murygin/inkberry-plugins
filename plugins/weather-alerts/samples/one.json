@@ -1,0 +1,29 @@
+{
+  "now": "2027-05-06T22:20:00Z",
+  "time_zone": "America/Chicago",
+  "settings": {
+    "calm": true,
+    "town": "Norman, Oklahoma"
+  },
+  "data": {
+    "alerts": {
+      "town": "Norman, Oklahoma",
+      "service": "nws",
+      "holds": "2027-05-07T01:20:00Z",
+      "alerts": [
+        {
+          "kind": "tornado",
+          "event": {
+            "en": "Tornado Warning"
+          },
+          "step": 4,
+          "from": "2027-05-06T22:14:00Z",
+          "until": "2027-05-06T23:00:00Z",
+          "text": {
+            "en": "Damaging tornado and quarter size hail."
+          }
+        }
+      ]
+    }
+  }
+}

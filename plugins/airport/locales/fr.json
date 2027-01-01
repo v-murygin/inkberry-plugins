@@ -1,0 +1,39 @@
+{
+  "name": "Tableau de l’aéroport",
+  "about": "Départs ou arrivées d’un aéroport : heure, ville, porte, retards et annulations. Norvège sans clé, ailleurs avec une clé gratuite à vous.",
+  "another": "Autre aéroport",
+  "label": {
+    "airport": "Code de l’aéroport, par exemple OSL ou FRA",
+    "direction": "Ce qu’il affiche",
+    "service": "Service",
+    "key": "Clé d’AeroDataBox (RapidAPI) ou de FlightAware"
+  },
+  "direction": {
+    "departures": "Départs",
+    "arrivals": "Arrivées"
+  },
+  "service": {
+    "avinor": "Avinor : Norvège, gratuit, sans clé",
+    "aerodatabox": "AeroDataBox : monde entier, clé gratuite, toutes les 4 heures",
+    "aerodatabox-pro": "AeroDataBox avec le forfait Pro : toutes les 20 minutes",
+    "flightaware": "FlightAware : monde entier, toutes les 45 minutes"
+  },
+  "title": {
+    "departures": "Départs {{name}}",
+    "arrivals": "Arrivées {{name}}"
+  },
+  "source": {
+    "avinor": "Flydata fra Avinor",
+    "aerodatabox": "AeroDataBox",
+    "aerodatabox-pro": "AeroDataBox",
+    "flightaware": "FlightAware"
+  },
+  "gate": "Porte {{name}}",
+  "belt": "Tapis {{name}}",
+  "late": "retardé",
+  "early": "en avance",
+  "now": "prévu {{time}}",
+  "cancelled": "Annulé",
+  "later": "Plus tard",
+  "earlier": "Plus tôt"
+}

@@ -1,0 +1,115 @@
+{
+ "now": "2027-01-01T13:20:00Z",
+ "time_zone": "Europe/Berlin",
+ "settings": {
+  "cities": "San Francisco, Rio de Janeiro, Mumbai, Petropavlovsk-Kamchatsky, Kathmandu, Nowhereville"
+ },
+ "data": {
+  "world": {
+   "cities": [
+    {
+     "hours": [
+      { "code": 3, "is_day": false, "temperature": 10.9, "time": 1798772400 },
+      { "code": 3, "is_day": false, "temperature": 10.9, "time": 1798776000 },
+      { "code": 55, "is_day": false, "temperature": 10.2, "time": 1798779600 },
+      { "code": 3, "is_day": false, "temperature": 9.9, "time": 1798783200 },
+      { "code": 3, "is_day": false, "temperature": 9.5, "time": 1798786800 },
+      { "code": 3, "is_day": false, "temperature": 9.2, "time": 1798790400 },
+      { "code": 3, "is_day": false, "temperature": 9, "time": 1798794000 },
+      { "code": 3, "is_day": false, "temperature": 8.9, "time": 1798797600 },
+      { "code": 3, "is_day": false, "temperature": 8.8, "time": 1798801200 },
+      { "code": 3, "is_day": false, "temperature": 9.1, "time": 1798804800 },
+      { "code": 3, "is_day": false, "temperature": 9.4, "time": 1798808400 },
+      { "code": 3, "is_day": false, "temperature": 9.3, "time": 1798812000 }
+     ],
+     "name": "San Francisco",
+     "offset": -480
+    },
+    {
+     "hours": [
+      { "code": 0, "is_day": false, "temperature": 27.4, "time": 1798772400 },
+      { "code": 0, "is_day": false, "temperature": 27.6, "time": 1798776000 },
+      { "code": 0, "is_day": false, "temperature": 27.7, "time": 1798779600 },
+      { "code": 0, "is_day": false, "temperature": 27.6, "time": 1798783200 },
+      { "code": 1, "is_day": false, "temperature": 27.4, "time": 1798786800 },
+      { "code": 1, "is_day": false, "temperature": 27.2, "time": 1798790400 },
+      { "code": 3, "is_day": true, "temperature": 27.8, "time": 1798794000 },
+      { "code": 1, "is_day": true, "temperature": 28.8, "time": 1798797600 },
+      { "code": 1, "is_day": true, "temperature": 30.2, "time": 1798801200 },
+      { "code": 2, "is_day": true, "temperature": 31.8, "time": 1798804800 },
+      { "code": 0, "is_day": true, "temperature": 32.2, "time": 1798808400 },
+      { "code": 0, "is_day": true, "temperature": 31.1, "time": 1798812000 }
+     ],
+     "name": "Rio de Janeiro",
+     "offset": -180
+    },
+    {
+     "hours": [
+      { "code": 0, "is_day": true, "temperature": 24.8, "time": 1798770600 },
+      { "code": 1, "is_day": true, "temperature": 27.5, "time": 1798774200 },
+      { "code": 0, "is_day": true, "temperature": 31.1, "time": 1798777800 },
+      { "code": 0, "is_day": true, "temperature": 32.8, "time": 1798781400 },
+      { "code": 0, "is_day": true, "temperature": 33.8, "time": 1798785000 },
+      { "code": 0, "is_day": true, "temperature": 34, "time": 1798788600 },
+      { "code": 0, "is_day": true, "temperature": 32.7, "time": 1798792200 },
+      { "code": 0, "is_day": true, "temperature": 31.8, "time": 1798795800 },
+      { "code": 0, "is_day": true, "temperature": 30.7, "time": 1798799400 },
+      { "code": 0, "is_day": true, "temperature": 29.7, "time": 1798803000 },
+      { "code": 0, "is_day": false, "temperature": 28.5, "time": 1798806600 },
+      { "code": 0, "is_day": false, "temperature": 27.8, "time": 1798810200 }
+     ],
+     "name": "Mumbai",
+     "offset": 330
+    },
+    {
+     "hours": [
+      { "code": 0, "is_day": true, "temperature": -5.9, "time": 1798772400 },
+      { "code": 0, "is_day": true, "temperature": -6.7, "time": 1798776000 },
+      { "code": 0, "is_day": true, "temperature": -9.6, "time": 1798779600 },
+      { "code": 0, "is_day": false, "temperature": -11.6, "time": 1798783200 },
+      { "code": 0, "is_day": false, "temperature": -13.5, "time": 1798786800 },
+      { "code": 1, "is_day": false, "temperature": -14.2, "time": 1798790400 },
+      { "code": 2, "is_day": false, "temperature": -13.4, "time": 1798794000 },
+      { "code": 2, "is_day": false, "temperature": -12.6, "time": 1798797600 },
+      { "code": 2, "is_day": false, "temperature": -12.7, "time": 1798801200 },
+      { "code": 2, "is_day": false, "temperature": -12.1, "time": 1798804800 },
+      { "code": 2, "is_day": false, "temperature": -12.7, "time": 1798808400 },
+      { "code": 3, "is_day": false, "temperature": -12.9, "time": 1798812000 }
+     ],
+     "name": "Petropavlovsk-Kamchatskiy",
+     "offset": 720
+    },
+    {
+     "hours": [
+      { "code": 0, "is_day": true, "temperature": 12.7, "time": 1798769700 },
+      { "code": 0, "is_day": true, "temperature": 16.2, "time": 1798773300 },
+      { "code": 0, "is_day": true, "temperature": 17.8, "time": 1798776900 },
+      { "code": 0, "is_day": true, "temperature": 19.2, "time": 1798780500 },
+      { "code": 0, "is_day": true, "temperature": 19.7, "time": 1798784100 },
+      { "code": 0, "is_day": true, "temperature": 19.4, "time": 1798787700 },
+      { "code": 0, "is_day": true, "temperature": 18.9, "time": 1798791300 },
+      { "code": 0, "is_day": true, "temperature": 17.8, "time": 1798794900 },
+      { "code": 0, "is_day": true, "temperature": 15.4, "time": 1798798500 },
+      { "code": 0, "is_day": false, "temperature": 13.3, "time": 1798802100 },
+      { "code": 0, "is_day": false, "temperature": 12.9, "time": 1798805700 },
+      { "code": 0, "is_day": false, "temperature": 12.2, "time": 1798809300 }
+     ],
+     "name": "Kathmandu",
+     "offset": 345
+    },
+    {
+     "name": "Nowhereville"
+    }
+   ]
+  }
+ },
+ "words": {
+  "ru": {
+   "San Francisco": "Сан-Франциско",
+   "Rio de Janeiro": "Рио-де-Жанейро",
+   "Mumbai": "Мумбаи",
+   "Petropavlovsk-Kamchatsky": "Петропавловск-Камчатский",
+   "Kathmandu": "Катманду"
+  }
+ }
+}

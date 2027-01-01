@@ -1,0 +1,24 @@
+{
+  "name": "Formula 1",
+  "about": "The next race with its date and time at your home, the sessions of the weekend and the table of the drivers.",
+  "label": { "driver": "Your driver, such as Norris" },
+  "views": { "race": "Next race", "table": "Drivers" },
+  "refresh": "Refresh",
+  "round": "Round {{number}} of {{count}}",
+  "season": "Season {{year}}",
+  "today": "today",
+  "tomorrow": "tomorrow",
+  "days_one": "in {{count}} day",
+  "days_other": "in {{count}} days",
+  "points_one": "{{count}} point",
+  "points_other": "{{count}} points",
+  "session": {
+    "practice1": "Practice 1",
+    "practice2": "Practice 2",
+    "practice3": "Practice 3",
+    "sprintquali": "Sprint qualifying",
+    "sprint": "Sprint",
+    "quali": "Qualifying",
+    "race": "Race"
+  }
+}

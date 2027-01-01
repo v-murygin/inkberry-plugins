@@ -1,0 +1,56 @@
+{
+  "name": "Tenis",
+  "about": "Büyük turnuvalarda bugünün maçları ve sonuçları, kendi oyuncularınız işaretli. Ücretsiz bir Live Tennis API anahtarı gerekir.",
+  "another": "Başka bir tenis sayfası",
+  "label": {
+    "key": "Live Tennis API anahtarı",
+    "plan": "Anahtarın planı",
+    "tour": "Kimler oynasın",
+    "level": "Turnuvalar",
+    "player-1": "Oyuncunuz, örneğin Swiatek",
+    "player-2": "İkinci oyuncu"
+  },
+  "plan": {
+    "free": "Ücretsiz: skorlar 20 dakikada bir",
+    "basic": "Basic: 10 dakikada bir"
+  },
+  "tour": {
+    "both": "Kadınlar ve erkekler",
+    "men": "Erkekler",
+    "women": "Kadınlar"
+  },
+  "level": {
+    "slams": "Yalnızca Grand Slam’ler",
+    "large": "Grand Slam, 1000, finaller ve kupalar",
+    "all": "Tüm ATP ve WTA"
+  },
+  "round": {
+    "F": "Final",
+    "SF": "Yarı final",
+    "QF": "Çeyrek final",
+    "R16": "Son 16 turu",
+    "R32": "Son 32 turu",
+    "R64": "Son 64 turu",
+    "R128": "Son 128 turu",
+    "RR": "Grup aşaması",
+    "BR": "Üçüncülük maçı",
+    "ER": "İlk turlar",
+    "Q": "Elemeler",
+    "Q1": "Elemeler",
+    "Q2": "Elemeler",
+    "Q3": "Elemeler",
+    "Q4": "Elemeler"
+  },
+  "now": "Oynanıyor",
+  "live": "Canlı",
+  "ended": {
+    "completed": "Sonuç",
+    "retired": "Çekildi",
+    "walkover": "Hükmen",
+    "default": "Diskalifiye",
+    "abandoned": "Yarıda kaldı",
+    "unresolved": "Sonuç yok"
+  },
+  "more": "Diğer maçlar",
+  "back": "Geri"
+}

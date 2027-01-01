@@ -1,0 +1,20 @@
+{
+  "name": "Menù della scuola",
+  "about": "Cosa c’è a pranzo a scuola oggi e domani. Lo trova per molte scuole degli Stati Uniti o mostra la tua settimana.",
+  "another": "Un’altra scuola",
+  "refresh": "Aggiorna",
+  "today": "Oggi",
+  "tomorrow": "Domani",
+  "with": "con",
+  "label": {
+    "from": "Da dove viene il menù",
+    "page": "Indirizzo della sua pagina del menù, per esempio https://….nutrislice.com/menu/… o https://menus.healthepro.com/…",
+    "mon": "Menù proprio: lunedì, per esempio Pasta, insalata",
+    "tue": "Martedì",
+    "wed": "Mercoledì",
+    "thu": "Giovedì",
+    "fri": "Venerdì",
+    "sat": "Sabato"
+  },
+  "from": { "page": "La pagina del menù della scuola", "own": "Quello che scrivo per ogni giorno" }
+}

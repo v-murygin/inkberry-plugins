@@ -1,0 +1,10 @@
+{
+  "name": "Tabel",
+  "about": "De eerste regels van een tabel: een gepubliceerde Google-spreadsheet of een CSV-bestand via zijn adres. Eén waarde wordt groot getoond.",
+  "another": "Andere tabel",
+  "refresh": "Vernieuwen",
+  "label": {
+    "address": "Adres van de tabel, zoals https://docs.google.com/spreadsheets/d/e/…",
+    "headings": "De eerste regel bevat de koppen"
+  }
+}

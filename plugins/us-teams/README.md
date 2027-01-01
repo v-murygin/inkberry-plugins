@@ -1,6 +1,6 @@
 # US sports teams
 
-The next and the last game of your team of the MLB, the NBA or the NFL: the day and the time at your home, the opponent and the result. A plugin for [Inkberry](https://github.com/v-murygin/inkberry).
+The next and the last game of your team of the MLB, the NBA, the NFL or the NHL: the day and the time at your home, the opponent and the result. A plugin for [Inkberry](https://github.com/v-murygin/inkberry).
 
 ![The next game of the New York Yankees in large letters, and their last result beside it](picture.png)
 
@@ -16,12 +16,13 @@ Between two seasons the page shows the last game of the old season, and the firs
 
 ## What you can set
 
-- **Team:** one of the 92 teams of the three leagues.
-- **Free key:** make an account at [app.balldontlie.io](https://app.balldontlie.io/signup) and copy the key from there. The free plan is enough. It allows 5 requests a minute, so wait a minute before you press **Refresh** again.
+- **Team:** one of the 92 teams of the MLB, the NBA and the NFL.
+- **Or a team of the NHL:** one of its 32 teams. It then counts instead of the team above, and it needs a paid key.
+- **Key:** make an account at [app.balldontlie.io](https://app.balldontlie.io/signup) and copy the key from there.
+  - For the MLB, the NBA and the NFL the free plan is enough. It allows 5 requests a minute, so wait a minute before you press **Refresh** again.
+  - For the NHL subscribe there to the plan ALL-STAR for the NHL. In December 2026 it cost 9.99 dollars a month, or 95.90 dollars a year. The key stays the same.
 
-You can add it several times, each with a team of its own. They share the 5 requests a minute.
-
-The NHL is missing: its games are not in the free plan of this service, and the terms of the NHL do not allow programs to collect them from its own site.
+You can add it several times, each with a team of its own. With a free key they share the 5 requests a minute.
 
 ## What was not tried
 

@@ -1,0 +1,10 @@
+{%- macro shown(value) %}{{ t("yes") if value is true else t("no") if value is false else value }}{% endmacro -%}
+{%- if data.inbox and data.inbox.messages -%}
+{%- set top = data.inbox.messages[0] -%}
+{{ top.title or top.time|time }}
+{{ top.text }}
+{%- elif data.inbox and data.inbox.tables -%}
+{%- set row = data.inbox.tables[0].rows[0] -%}
+{{ shown(row.value) }}
+{{ row.name }}
+{%- endif -%}

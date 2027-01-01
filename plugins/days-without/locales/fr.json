@@ -1,0 +1,23 @@
+{
+  "name": "Jours sans",
+  "about": "Le nombre de jours passés sans quelque chose ou depuis un événement, avec un record et un bouton pour repartir à zéro.",
+  "another": "Un autre compte",
+  "label": {
+    "title": "Après le nombre de jours, par exemple : sans tabac",
+    "date": "Le premier jour"
+  },
+  "again": "Recommencer",
+  "undo": "Annuler",
+  "days_one": "jour {{title}}",
+  "days_many": "de jours {{title}}",
+  "days_other": "jours {{title}}",
+  "count_one": "{{count}} jour",
+  "count_many": "{{count}} de jours",
+  "count_other": "{{count}} jours",
+  "since": "Depuis",
+  "record": "Record",
+  "new_record": "Nouveau record",
+  "ask": "Repartir à zéro ?",
+  "once_more": "Appuyez encore une fois sur le même bouton et le compte repart à 0. Sinon rien ne change.",
+  "choose": "Choisissez le premier jour sur la page de ce plugin"
+}

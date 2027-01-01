@@ -1,0 +1,51 @@
+{#- `low` says how many spools are nearly empty and lists them, `all` is only the list, the emptiest first. -#}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- As wide as high, such as 200x200: room for the main fact and little else. -#}
+{%- set is_square = panel.height >= panel.width and panel.height < panel.width * 1.3 -%}
+{%- set spools = data.spools -%}
+{%- if spools.list -%}
+{%- set is_low = settings.show == "low" -%}
+{%- set few = spools.list[:spools.low] if is_low and spools.low else spools.list -%}
+{%- set shown = paged(few, (3 if is_square else 6 if is_portrait else 4) if is_low else (5 if is_square else 8 if is_portrait else 7)) -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+{% if theme == "colour" and not spools.low and panel.color %}html { --field: #00f; --mark: #00f; }{% endif %}
+.top { flex: none; display: flex; align-items: center; column-gap: 3rem; margin: 2.4rem var(--side); }
+.top .number { flex: none; margin: 0; }
+.top .headline { flex: 1; min-width: 0; margin: 0; }
+.top + .sheet { margin-top: 0; }
+.row { flex: 1; max-height: {{ "15rem" if is_portrait and is_low else "9rem" }}; }
+.row b:first-child { min-width: {{ "8.4rem" if theme == "board" else "9.6rem" }}; }
+.row .what { flex: none; max-width: 28rem; }
+.row .name { font-weight: 400; }
+@media (max-aspect-ratio: 1/1) {
+  .row div { flex: 1; min-width: 0; }
+  .row .what, .row .name { display: block; max-width: none; }
+  .row .name { font-size: {{ "2.6rem" if theme == "board" else "2.2rem" }}; }
+}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ title }}</b><span>{{ shown.page ~ "/" ~ shown.pages if shown.pages > 1 else t("total", count=spools.total) }}</span></header>
+{%- if is_low %}
+<section class="top">
+  <div class="number">{{ spools.low }}</div>
+  <div class="headline">{{ t("few", count=spools.low, grams=settings.low) }}</div>
+</section>
+{%- endif %}
+<section class="sheet">
+  {%- for spool in shown.rows %}
+  {%- set what = [spool.material, t("colour." ~ spool.colour) if spool.colour]|select|join(" ") %}
+  {%- set name = spool.name or spool.maker or "" if is_portrait else [spool.maker, spool.name]|select|join(" ") %}
+  <div class="row{{ " on" if not is_low and spool.grams < settings.low|int }}"><b>{{ t("grams", g=spool.grams) }}</b>
+    {%- if is_portrait %}<div><span class="what">{{ what or name }}</span>{% if what and name %}<span class="name">{{ name }}</span>{% endif %}</div>
+    {%- else %}{% if what %}<span class="what">{{ what }}</span>{% endif %}<span class="name">{{ name }}</span>{% endif -%}
+    <em>#{{ spool.id }}</em></div>
+  {%- endfor %}
+</section>
+</body>
+</html>
+{%- endif -%}

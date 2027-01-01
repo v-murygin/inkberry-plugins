@@ -1,0 +1,77 @@
+{#- The subscribers are the main fact, or the views if the channel hides them. Below them is the newest video. -#}
+{%- set channel = data.channel -%}
+{%- if channel -%}
+{%- set is_portrait = panel.height >= panel.width -%}
+{#- A square one has no room for everything. -#}
+{%- set is_tall = panel.height > panel.width * 1.3 -%}
+{%- set is_open = channel.subscribers is number -%}
+{%- set main = channel.subscribers if is_open else channel.views|default(0, true) -%}
+{%- set newest = channel.newest -%}
+{%- macro short(x) -%}
+  {%- set name, unit = ("billion", 1000000000) if x >= 999500000 else ("million", 1000000) if x >= 999500 else ("thousand", 1000) if x >= 10000 else ("", 1) -%}
+  {%- set value = x / unit -%}
+  {%- set places = 0 if not name or value >= 99.95 else 1 if value >= 9.995 else 2 -%}
+  {%- set places = 0 if value|round(places) == value|round(0) else 1 if value|round(places) == value|round(1) else places -%}
+  {{- t("unit." ~ name, n=value|number(places)) if name else value|number(0) -}}
+{%- endmacro -%}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.header b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.top { flex: none; display: flex; align-items: center; column-gap: 4rem; margin: 1.6rem var(--side) 1.4rem; }
+.main { flex: 1; min-width: 0; }
+.number { margin: 0; font-size: 12.5rem; white-space: nowrap; text-fit: shrink; }
+.headline { margin: 1.8rem 0 0; font-size: 3.8rem; white-space: nowrap; text-fit: shrink; }
+.counts { flex: none; width: 29rem; }
+.counts div { display: flex; align-items: center; column-gap: 1.6rem; height: 6.4rem; font-size: {{ "3.2rem" if theme == "board" else "2.6rem" }}; white-space: nowrap; }
+.counts div + div { border-top: .2rem solid currentColor; }
+.counts b { flex: 1; min-width: 0; text-align: right; font-size: {{ "4.6rem" if theme == "board" else "3.6rem" }}; text-fit: shrink; }
+.sheet { margin-top: 0; padding: 1rem var(--side); justify-content: center; row-gap: .6rem; {% if theme != "colour" %}border-top: .3rem solid var(--ink); {% endif %}}
+.when { flex: none; display: flex; justify-content: space-between; column-gap: 2rem; font-size: {{ "3rem" if theme == "board" else "2.4rem" }}; white-space: nowrap; line-height: 1.2; }
+.title { flex: none; font-size: {{ "3.9rem" if theme == "board" else "3.4rem" }}; font-weight: 700; line-height: {{ 1.15 if theme == "board" else 1.25 }}; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: {{ 5 if is_tall else 2 }}; overflow: hidden; overflow-wrap: anywhere; }
+.seen { flex: none; font-size: {{ "3rem" if theme == "board" else "2.6rem" }}; line-height: 1.2; white-space: nowrap; text-fit: shrink; }
+.seen span + span { margin-left: 3rem; }
+.seen b { margin-left: .8rem; }
+{% if is_portrait %}
+.top { display: block; }
+.number { font-size: {{ 14 if is_tall else 12 }}rem; }
+.headline { margin-top: 2.2rem; font-size: 4.2rem; }
+.counts { width: auto; margin-top: 1.6rem; }
+.sheet { row-gap: {{ 1.6 if is_tall else 0.6 }}rem; }
+.title { font-size: {{ "4.4rem" if theme == "board" else "3.8rem" }}; }
+{% endif %}
+{% if not newest %}
+.top { flex: 1; }
+{% if is_portrait %}.top { display: flex; flex-direction: column; align-items: stretch; justify-content: space-evenly; } .main { flex: none; }{% endif %}
+{% endif %}
+</style>
+</head>
+<body>
+<header class="header"><b>{{ channel.name }}</b><span>YouTube</span></header>
+<section class="top">
+  <div class="main">
+    <div class="number">{{ short(main) }}</div>
+    <div class="headline">{{ t("subscribers" if is_open else "all_views", count=main if main < 10000 else 10000) }}</div>
+  </div>
+  {%- if is_tall or not is_portrait or not newest %}
+  <div class="counts">
+    {%- if is_open and channel.views is number %}<div>{{ t("views") }}<b>{{ short(channel.views) }}</b></div>{% endif %}
+    {%- if channel.videos is number %}<div>{{ t("videos") }}<b>{{ short(channel.videos) }}</b></div>{% endif %}
+  </div>
+  {%- endif %}
+</section>
+{%- if newest %}
+<section class="sheet">
+  <div class="when"><span>{{ t("newest") }}</span><span>{{ newest.time|date("month_year" if (newest.time|date("iso"))[:4] != (now|date("iso"))[:4] else "day_month" if is_portrait else "long") }}</span></div>
+  <div class="title">{{ newest.title }}</div>
+  <div class="seen">
+    {%- if newest.views is number %}<span>{{ t("views") }}<b>{{ short(newest.views) }}</b></span>{% endif %}
+    {%- if newest.likes is number %}<span>{{ t("likes") }}<b>{{ short(newest.likes) }}</b></span>{% endif -%}
+  </div>
+</section>
+{%- endif %}
+</body>
+</html>
+{%- endif -%}

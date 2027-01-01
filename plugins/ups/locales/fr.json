@@ -1,0 +1,33 @@
+{
+  "name": "Onduleur",
+  "about": "Batterie, charge et autonomie de votre onduleur, avec une grande alerte en cas de coupure, depuis PeaNUT.",
+  "another": "Autre onduleur",
+  "refresh": "Actualiser",
+  "mains": "Sur secteur",
+  "charging": "Sur secteur, en charge",
+  "lasts": "Autonomie",
+  "load": "Charge",
+  "charge": "Batterie",
+  "left": "Reste {{time}}",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "state": { "battery": "Sur batterie", "off": "Éteint", "lost": "Sans réponse" },
+  "say": {
+    "mains": "L’onduleur est alimenté",
+    "battery": "Il n’y a plus de courant secteur",
+    "off": "L’onduleur ne fournit pas de courant",
+    "lost": "PeaNUT ne joint pas l’onduleur"
+  },
+  "note": {
+    "low": "La batterie est presque vide",
+    "replace": "La batterie doit être remplacée",
+    "over": "Trop d’appareils sont branchés",
+    "bypass": "La batterie ne protège pas en ce moment"
+  },
+  "label": {
+    "address": "Adresse de PeaNUT, par exemple http://192.168.1.5:8080",
+    "ups": "Nom de l’onduleur dans NUT, seulement si vous en avez plusieurs",
+    "user": "Nom d’utilisateur, si PeaNUT en demande un",
+    "password": "Mot de passe, si PeaNUT en demande un"
+  }
+}

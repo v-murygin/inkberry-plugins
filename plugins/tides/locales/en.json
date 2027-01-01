@@ -1,0 +1,14 @@
+{
+  "name": "Tides",
+  "about": "High and low water of today in a town by the sea, with the curve between them.",
+  "another": "Another coast",
+  "town": "Town by the sea, such as: Portland, Maine",
+  "refresh": "Refresh",
+  "high": "High water",
+  "low": "Low water",
+  "then_high": "then high water",
+  "then_low": "then low water",
+  "tomorrow": "Tomorrow",
+  "m": "m",
+  "ft": "ft"
+}

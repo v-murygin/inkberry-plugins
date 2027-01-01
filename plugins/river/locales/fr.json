@@ -1,0 +1,27 @@
+{
+  "name": "Niveau de rivière",
+  "about": "La hauteur d’une rivière à une station en Allemagne, en Angleterre ou aux États-Unis, avec la courbe d’une semaine.",
+  "another": "Autre station",
+  "refresh": "Actualiser",
+  "rising": "En hausse",
+  "falling": "En baisse",
+  "steady": "Stable",
+  "day": "en 24 heures",
+  "highest": "Maximum sur 7 jours",
+  "lowest": "Minimum sur 7 jours",
+  "mark": {
+    "flood": "Crue à partir de",
+    "usual": "Habituel jusqu’à",
+    "mean_high": "Crue moyenne"
+  },
+  "unit": { "cm": "cm", "m": "m", "ft": "ft" },
+  "label": {
+    "country": "Pays",
+    "gauge": "Station : nom, ou numéro comme aux États-Unis"
+  },
+  "country": {
+    "de": "Allemagne, voies navigables",
+    "england": "Angleterre",
+    "us": "États-Unis"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "AI用量",
+  "about": "本月在AI服务上花了多少，或Claude、Codex订阅用了多少。需要管理员密钥，或家中的一个小文件。",
+  "another": "另一个AI用量",
+  "refresh": "刷新",
+  "spent": "本月花费",
+  "today": "今天",
+  "week": "本周",
+  "tokens": "Token",
+  "left": "剩余",
+  "left_of": "剩余{{left}}，共{{limit}}",
+  "thousand": "{{n}}K",
+  "million": "{{n}}M",
+  "billion": "{{n}}B",
+  "used": "已使用",
+  "hours_other": "{{count}}小时",
+  "days_other": "{{count}}天",
+  "weekly": "每周",
+  "until": "{{when}}重置",
+  "not_begun": "未开始",
+  "summary": "今天{{today}}",
+  "service": {
+    "anthropic": "Anthropic，花费",
+    "openai": "OpenAI，花费",
+    "openrouter": "OpenRouter，花费",
+    "claude": "Claude，订阅额度",
+    "codex": "Codex，订阅额度"
+  },
+  "title": {
+    "anthropic": "Anthropic",
+    "openai": "OpenAI",
+    "openrouter": "OpenRouter",
+    "claude": "Claude",
+    "codex": "Codex"
+  },
+  "label": {
+    "service": "显示什么",
+    "key": "密钥。Anthropic和OpenAI需要管理员密钥",
+    "address": "文件地址，仅订阅需要"
+  },
+  "minutes": "{{n}}分钟"
+}

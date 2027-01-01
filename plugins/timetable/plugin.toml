@@ -1,0 +1,72 @@
+id = "timetable"
+api = 1
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "calendar"
+looks = ["calendar", "colour", "board"]
+update = "15m"
+script = "main.js"
+
+[[settings]]
+key = "title"
+label = "t:label.title"
+type = "text"
+default = ""
+
+[[settings]]
+key = "times"
+label = "t:label.times"
+type = "text"
+default = ""
+
+[[settings]]
+key = "monday"
+label = "t:label.monday"
+type = "text"
+default = ""
+
+[[settings]]
+key = "tuesday"
+label = "t:label.tuesday"
+type = "text"
+default = ""
+
+[[settings]]
+key = "wednesday"
+label = "t:label.wednesday"
+type = "text"
+default = ""
+
+[[settings]]
+key = "thursday"
+label = "t:label.thursday"
+type = "text"
+default = ""
+
+[[settings]]
+key = "friday"
+label = "t:label.friday"
+type = "text"
+default = ""
+
+[[settings]]
+key = "saturday"
+label = "t:label.saturday"
+type = "text"
+default = ""
+
+[[settings]]
+key = "sunday"
+label = "t:label.sunday"
+type = "text"
+default = ""
+
+[[settings]]
+key = "week-a"
+label = "t:label.week-a"
+type = "date"
+default = ""

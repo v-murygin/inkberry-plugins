@@ -1,0 +1,18 @@
+{
+  "now": "2026-12-31T09:30:00Z",
+  "time_zone": "Europe/Berlin",
+  "settings": {
+    "museum": "rijks",
+    "kind": "paintings"
+  },
+  "data": {
+    "work": {
+      "title": "The Night Watch Militia Company of District II under the Command of Captain Frans Banninck Cocq",
+      "artist": "Rembrandt van Rijn",
+      "date": "1642",
+      "width": 14645,
+      "height": 12158,
+      "picture": "picture:watch.jpg"
+    }
+  }
+}

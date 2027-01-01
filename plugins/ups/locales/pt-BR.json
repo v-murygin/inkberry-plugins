@@ -1,0 +1,33 @@
+{
+  "name": "Nobreak",
+  "about": "Bateria, carga e tempo restante do seu nobreak, com um aviso grande quando falta energia, pelo PeaNUT.",
+  "another": "Outro nobreak",
+  "refresh": "Atualizar",
+  "mains": "Na rede elétrica",
+  "charging": "Na rede, carregando",
+  "lasts": "Duraria",
+  "load": "Carga",
+  "charge": "Bateria",
+  "left": "restam {{time}}",
+  "hours": "{{h}} h {{m}} min",
+  "minutes": "{{m}} min",
+  "state": { "battery": "Na bateria", "off": "Desligado", "lost": "Sem resposta" },
+  "say": {
+    "mains": "O nobreak tem energia",
+    "battery": "Não há energia na rede elétrica",
+    "off": "O nobreak não fornece energia",
+    "lost": "O PeaNUT não alcança o nobreak"
+  },
+  "note": {
+    "low": "A bateria está quase vazia",
+    "replace": "A bateria precisa ser trocada",
+    "over": "Há coisas demais ligadas",
+    "bypass": "A bateria não protege agora"
+  },
+  "label": {
+    "address": "Endereço do PeaNUT, como http://192.168.1.5:8080",
+    "ups": "Nome do nobreak no NUT, só se tiver vários",
+    "user": "Nome de usuário, se o PeaNUT pedir",
+    "password": "Senha, se o PeaNUT pedir"
+  }
+}

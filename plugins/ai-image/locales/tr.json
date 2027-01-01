@@ -1,0 +1,31 @@
+{
+  "name": "Yapay zekâ resmi",
+  "about": "Günde bir veya düğmeyle bir yapay zekâ yazdığınızı çizer. Kendi anahtarınız gerekir; çoğu her resim için ücret alır.",
+  "another": "Başka bir YZ resmi",
+  "next": "Yeni resim",
+  "summary": "Sözlerinizden çizildi",
+  "service": {
+    "openai": "OpenAI, resim başına yaklaşık 2 sent",
+    "gemini": "Google Gemini, resim başına yaklaşık 2 sent",
+    "pollinations": "Pollinations, bir sentten az",
+    "cloudflare": "Cloudflare, ücretsiz, günde bir"
+  },
+  "style": {
+    "poster": "Afiş",
+    "papercut": "Kâğıt kesme",
+    "woodcut": "Ahşap baskı",
+    "watercolour": "Sulu boya",
+    "photo": "Fotoğraf",
+    "words": "Yalnızca benim sözlerim"
+  },
+  "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
+  "label": {
+    "service": "Kim çizsin",
+    "key": "Bu hizmetin API anahtarı",
+    "account": "Hesap kimliği, yalnızca Cloudflare için",
+    "words": "Ne çizilsin. ; ile ayrılan fikirler sırayla çizilir",
+    "style": "Tarz",
+    "most": "Günde en fazla kaç resim",
+    "model": "Adını biliyorsanız başka bir model"
+  }
+}

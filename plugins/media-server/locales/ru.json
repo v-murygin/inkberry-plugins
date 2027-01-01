@@ -1,0 +1,27 @@
+{
+  "name": "Медиасервер",
+  "about": "Что нового или что играет на вашем Jellyfin, Plex или Navidrome, с обложками.",
+  "another": "Другой медиасервер",
+  "new": "Недавно добавлено",
+  "playing": "Сейчас играет",
+  "also": "Ещё новое",
+  "episode": "Сезон {{season}}, серия {{episode}}",
+  "one": "Новая серия",
+  "episodes_one": "{{count}} новая серия",
+  "episodes_few": "{{count}} новые серии",
+  "episodes_many": "{{count}} новых серий",
+  "episodes_other": "{{count}} новой серии",
+  "refresh": "Обновить",
+  "server": {
+    "jellyfin": "Jellyfin",
+    "plex": "Plex",
+    "navidrome": "Navidrome или другой с Subsonic"
+  },
+  "label": {
+    "server": "Ваш сервер",
+    "address": "Адрес с http:// или https://, например http://192.168.1.10:8096",
+    "key": "Jellyfin: ключ API. Plex: токен. Navidrome: пароль",
+    "user": "Имя пользователя, только для Navidrome",
+    "playing": "Показывать, что играет сейчас"
+  }
+}

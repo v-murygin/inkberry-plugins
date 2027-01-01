@@ -1,0 +1,6 @@
+{%- if data.river -%}
+{%- set its = data.river -%}
+{%- set digits = {"cm": 0, "m": 2, "ft": 1}[its.unit] -%}
+{{ its.level|number(digits) }} {{ t("unit." ~ its.unit) }}{% if its.change is number %}, {{ "+" if its.change > 0 }}{{ its.change|number(digits) }} {{ t("day") }}{% endif %}
+{{ its.river ~ " · " if its.river }}{{ its.name }}
+{%- endif -%}

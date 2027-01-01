@@ -1,0 +1,56 @@
+{
+  "name": "Tennis",
+  "about": "Les matchs du jour et les résultats des grands tournois, avec vos joueurs mis en avant. Il faut une clé gratuite de Live Tennis API.",
+  "another": "Autre vue du tennis",
+  "label": {
+    "key": "Clé de Live Tennis API",
+    "plan": "Forfait de la clé",
+    "tour": "Qui joue",
+    "level": "Tournois",
+    "player-1": "Votre joueur, par exemple Swiatek",
+    "player-2": "Un deuxième joueur"
+  },
+  "plan": {
+    "free": "Gratuit : scores toutes les 20 minutes",
+    "basic": "Basic : toutes les 10 minutes"
+  },
+  "tour": {
+    "both": "Femmes et hommes",
+    "men": "Hommes",
+    "women": "Femmes"
+  },
+  "level": {
+    "slams": "Grands Chelems seulement",
+    "large": "Grands Chelems, 1000, finales et coupes",
+    "all": "Tout l’ATP et la WTA"
+  },
+  "round": {
+    "F": "Finale",
+    "SF": "Demi-finale",
+    "QF": "Quart de finale",
+    "R16": "Huitième de finale",
+    "R32": "16es de finale",
+    "R64": "32es de finale",
+    "R128": "64es de finale",
+    "RR": "Phase de groupes",
+    "BR": "Troisième place",
+    "ER": "Premiers tours",
+    "Q": "Qualifications",
+    "Q1": "Qualifications",
+    "Q2": "Qualifications",
+    "Q3": "Qualifications",
+    "Q4": "Qualifications"
+  },
+  "now": "En cours",
+  "live": "En direct",
+  "ended": {
+    "completed": "Résultat",
+    "retired": "Abandon",
+    "walkover": "Forfait",
+    "default": "Disqualification",
+    "abandoned": "Interrompu",
+    "unresolved": "Sans résultat"
+  },
+  "more": "Autres matchs",
+  "back": "Retour"
+}

@@ -369,6 +369,8 @@ The page is like the first one, with `data.sensor` in its first line and this in
 <div class="headline">{{ data.sensor.unit }}</div>
 ```
 
+**A device with a certificate of its own.** Proxmox, a NAS and many others make the certificate for `https` themselves. If the address is a private one or a name for home, such as `nas` or `nas.local`, the page of the plugin on the phone shows the fingerprint of the certificate. The user compares it with the one that the device shows, and trusts this one device with a button. Until then the device gets nothing, no key either, and your script does not go on. So there is nothing to write for it: only say in the label that the address begins with `https://`, as [proxmox](../plugins/proxmox/) does.
+
 ### Longer ones
 
 - [space](../plugins/space/): the astronomy picture of the day, with a picture from the network
@@ -477,6 +479,7 @@ GET https://api.nasa.gov/neo/rest/v1/feed/today?detailed=false: 200, application
 - `--sample` keeps what else is in a sample of that name. Pictures are written beside it as PNG files, which together have at most as many pixels as a panel of 800×480. **Look through the sample before others get it:** it holds your settings, among them the address of your device, your time zone and what the service said about you.
 - A photo as PNG can have more than half of the 1 MB that a plugin may have. Save it as a JPEG, change the name in the sample, `"picture": "picture:day.jpg"`, and delete the PNG.
 - The script gets the panel of 800×480 with colours, English and the time zone of your computer.
+- For a device with a certificate of its own it tells the fingerprint, and the option to add if you trust it: `--trust 192.168.1.20:8006=AB:CD:…`.
 - `inkberry load` refuses the addresses of the computer itself, as the board does. So a made-up server that takes the place of a device at home has to run on another device.
 
 `inkberry dev asteroids` reads the same variables. Start it in the same terminal and set **Data** to **Live**.

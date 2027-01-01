@@ -1,0 +1,48 @@
+{
+  "name": "Zużycie AI",
+  "about": "Ile w tym miesiącu wydano na usługi AI albo ile zużyto z abonamentu Claude lub Codex. Potrzebny klucz administratora lub plik w domu.",
+  "another": "Inne zużycie AI",
+  "refresh": "Odśwież",
+  "spent": "wydane w tym miesiącu",
+  "today": "Dziś",
+  "week": "Ten tydzień",
+  "tokens": "Tokeny",
+  "left": "Zostało",
+  "left_of": "Zostało {{left}} z {{limit}}",
+  "thousand": "{{n}} tys.",
+  "million": "{{n}} mln",
+  "billion": "{{n}} mld",
+  "used": "zużyte",
+  "hours_one": "{{count}} godzina",
+  "hours_few": "{{count}} godziny",
+  "hours_many": "{{count}} godzin",
+  "hours_other": "{{count}} godziny",
+  "days_one": "{{count}} dzień",
+  "days_few": "{{count}} dni",
+  "days_many": "{{count}} dni",
+  "days_other": "{{count}} dnia",
+  "weekly": "Tydzień",
+  "until": "od nowa: {{when}}",
+  "not_begun": "nierozpoczęte",
+  "summary": "{{today}} dziś",
+  "service": {
+    "anthropic": "Anthropic, ile wydano",
+    "openai": "OpenAI, ile wydano",
+    "openrouter": "OpenRouter, ile wydano",
+    "claude": "Claude, limity abonamentu",
+    "codex": "Codex, limity abonamentu"
+  },
+  "title": {
+    "anthropic": "Anthropic",
+    "openai": "OpenAI",
+    "openrouter": "OpenRouter",
+    "claude": "Claude",
+    "codex": "Codex"
+  },
+  "label": {
+    "service": "Co pokazać",
+    "key": "Klucz. Anthropic i OpenAI wymagają klucza administratora",
+    "address": "Adres pliku, tylko dla abonamentu"
+  },
+  "minutes": "{{n}} min"
+}

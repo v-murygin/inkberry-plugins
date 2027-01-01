@@ -1,0 +1,32 @@
+{
+  "data": {
+    "inbox": {
+      "messages": [],
+      "tables": [
+        {
+          "title": "",
+          "time": "2026-12-30T16:05:00.000Z",
+          "rows": [
+            {
+              "name": "Solar power now",
+              "value": "2.4 kW",
+              "share": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "now": "2026-12-30T16:20:00Z",
+  "settings": {
+    "stay": "12h",
+    "topic": "a-long-name-that-nobody-guesses"
+  },
+  "time_zone": "Europe/Berlin",
+  "words": {
+    "ru": {
+      "Solar power now": "Солнце сейчас",
+      "2.4 kW": "2,4 кВт"
+    }
+  }
+}
