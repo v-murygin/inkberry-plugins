@@ -1,0 +1,136 @@
+{
+  "data": {
+    "pollen": {
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04"
+      ],
+      "kinds": [
+        {
+          "days": [
+            {
+              "date": "2027-01-01",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            },
+            {
+              "date": "2027-01-02",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            },
+            {
+              "date": "2027-01-03",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            },
+            {
+              "date": "2027-01-04",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            }
+          ],
+          "group": "tree",
+          "kind": "birch",
+          "mine": true
+        },
+        {
+          "days": [
+            {
+              "date": "2027-01-01",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            },
+            {
+              "date": "2027-01-02",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            },
+            {
+              "date": "2027-01-03",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            },
+            {
+              "date": "2027-01-04",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            }
+          ],
+          "group": "grass",
+          "kind": "grass",
+          "mine": true
+        },
+        {
+          "days": [
+            {
+              "date": "2027-01-01",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            },
+            {
+              "date": "2027-01-02",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            },
+            {
+              "date": "2027-01-03",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            },
+            {
+              "date": "2027-01-04",
+              "level": 0,
+              "number": 0,
+              "peak": null,
+              "rank": 0
+            }
+          ],
+          "group": "weed",
+          "kind": "ragweed",
+          "mine": true
+        }
+      ],
+      "problem": null,
+      "service": "europe",
+      "steps": [
+    "low",
+    "moderate",
+    "high"
+   ],
+      "town": "Berlin",
+      "until": null
+    }
+  },
+  "now": "2027-01-01T16:14:54.338818Z",
+  "settings": {
+    "kind-1": "birch",
+    "kind-2": "grass",
+    "kind-3": "ragweed",
+    "town": "Berlin"
+  },
+  "time_zone": "Europe/Berlin"
+}

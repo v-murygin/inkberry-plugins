@@ -1,4 +1,7 @@
 {
-  "name": "Quote of the day",
-  "about": "A line for each day from a great book, play or poem."
+  "name": "Quote, fact or joke of the day",
+  "about": "A quote from a great book, a fact or a clean joke of the day. The texts are in English and Russian. Works without the internet.",
+  "label": { "what": "What to show" },
+  "what": { "quote": "Quote", "fact": "Fact", "joke": "Joke" },
+  "title": { "fact": "Did you know?", "joke": "Joke of the day" }
 }

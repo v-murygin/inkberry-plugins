@@ -17,11 +17,10 @@ It asks only the address that you type, which is your server, every 15 minutes: 
 - **Your server:** Jellyfin, Plex, or Navidrome. Other servers that speak Subsonic may work with the last choice if they take their questions by POST.
 - **Address:** where you open it, such as `http://192.168.1.10:8096` for Jellyfin, `http://192.168.1.10:32400` for Plex and `http://192.168.1.10:4533` for Navidrome. If Plex allows only secure connections, set them to **Preferred** in its settings under **Network**, or begin the address with `https://`.
 - **If the server has a certificate of its own:** enter `https://` and its number at home, such as `https://192.168.1.10:32400`. The page of the plugin then shows the fingerprint of the certificate. Compare it with the one of your server, for example in the details of the certificate in the browser of the computer on which it runs, and press the button to trust it. Until then your panel sends it nothing, not even the key.
-- **Key:**
+- **What opens it:**
   - Jellyfin: an API key, from the **Dashboard** under **API Keys**.
-  - Plex: your token. Plex explains [how to find it](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/). Whoever has it can do with your server all that you can.
-  - Navidrome: your password. You can make a user of its own for the panel.
-- **User name:** only for Navidrome.
+  - Plex: your token. Plex explains [how to find it](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/). Whoever has it can do with your server all that you can. Plex says that a token found this way is valid only for a time: when the page of the plugin says that Plex refused it, look for the new one.
+  - Navidrome: your user name and your password. You can make a user of its own for the panel.
 - **Show what is playing now:** films, episodes or songs of everybody who uses the server. It is up to 15 minutes old, so it suits films better than songs. What is paused does not count. Switch it off to see only what is new.
 
 Several new episodes of a series are one entry. What has no cover appears with its name.

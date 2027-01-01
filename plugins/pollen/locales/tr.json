@@ -1,0 +1,110 @@
+{
+  "name": "Polen",
+  "about": "Şehrinizde bugün ve önümüzdeki günlerde uçuşan polenler: büyük harflerle kendi alerjileriniz ya da en güçlü türler.",
+  "another": "Başka yerde polen",
+  "refresh": "Yenile",
+  "views": { "today": "Bugün", "days": "Gelecek günler" },
+  "label": {
+    "service": "Veriler nereden gelsin",
+    "atmospore-key": "Atmospore anahtarı",
+    "google-key": "Google anahtarı",
+    "town": "Şehir, örneğin: Portland, Oregon",
+    "kind-1": "Alerjim 1 (seçilmezse en güçlü türler görünür)",
+    "kind-2": "Alerjim 2",
+    "kind-3": "Alerjim 3",
+    "world-1": "Alerjim 1 (seçilmezse en güçlü türler görünür)",
+    "world-2": "Alerjim 2",
+    "world-3": "Alerjim 3",
+    "google-1": "Alerjim 1 (seçilmezse en güçlü türler görünür)",
+    "google-2": "Alerjim 2",
+    "google-3": "Alerjim 3",
+    "mould": "Küfü de göster",
+    "calm": "Hiçbir şey uçuşmazken de sayfayı göster"
+  },
+  "service": {
+    "europe": "Avrupa (Open-Meteo, anahtarsız)",
+    "world": "Dünya (Atmospore, ücretsiz anahtar)",
+    "google": "65+ ülke (Google, anahtarla)"
+  },
+  "help": {
+    "atmospore": {"cost": "Ücretsizdir, ödeme kartı istemez, ama anahtarsız çalışmaz.", "step1": "Ücretsiz planı seçin ve bir hesap açın.", "step2": "Hesabınızda bir anahtar oluşturun, kopyalayın ve buraya girin."},
+    "google": {"cost": "Ayda 5.000 sorguya kadar ücretsizdir, bir panel yaklaşık 125 sorgu yapar. Google ödeme kartı ister ve anahtarsız çalışmaz.", "step1": "Açılan sayfada “Enable” düğmesine basın. Google önce faturalandırma hesabı olan bir proje ister.", "step2": "“Google Maps Platform” altında “Keys & Credentials” sayfasını açın, “Create credentials” ve ardından “API key” seçin.", "step3": "“Select API restrictions” içinde yalnızca “Pollen API” kalsın ki anahtar başka işe yaramasın. “Create” düğmesine basın.", "step4": "Anahtarı kopyalayın ve buraya girin."}
+  },
+  "level": { "none": "yok", "very-low": "çok düşük", "low": "düşük", "moderate": "orta", "high": "yüksek", "very-high": "çok yüksek" },
+  "unknown": "bilinmiyor",
+  "peak": "en çok saat {{time}}",
+  "clear": "Polen yok",
+  "until": "Şu tarihe kadar beklenmiyor: {{date}}",
+  "also": "Havada ayrıca:",
+  "unit": "m³ hava başına",
+  "index": "0–5 arası endeks",
+  "problem": {
+    "place": {"title": "Burası için veri yok", "europe": "Open-Meteo poleni yalnızca Avrupa’da bilir. Başka yerler için telefonda ücretsiz anahtarla tüm dünyayı seçin.", "world": "Atmospore’un bu yer için polen verisi yok.", "google": "Google’ın bu yer için polen verisi yok."},
+    "silent": {"title": "Yeni veri yok", "text": "Son tahmin gösterilemeyecek kadar eski."},
+    "kinds": {"title": "Burada bilinmiyor", "text": "Hizmetin bu yer için bu türlerle ilgili verisi yok."}
+  },
+  "kind": {
+    "alder": "Kızılağaç", "ash": "Dişbudak", "birch": "Huş", "birch-family": "Huşgiller", "cecropia": "Cecropia", "chestnut": "Kestane",
+    "cypress": "Servi", "elm": "Karaağaç", "hazel": "Fındık", "hickory": "Hikori", "maple": "Akçaağaç", "oak": "Meşe", "olive": "Zeytin",
+    "pine": "Çam", "pine-family": "Çamgiller", "plane": "Çınar", "poplar": "Kavak", "spruce": "Ladin", "willow": "Söğüt",
+    "grass": "Çimen", "bermuda": "Bermuda çimi", "mugwort": "Pelin", "nettle": "Isırgan", "pellitory": "Duvar fesleğeni",
+    "plantain": "Sinir otu", "ragweed": "Ambrosia", "mould": "Küf", "alternaria": "Alternaria", "ascospores": "Askosporlar",
+    "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Bazidiyosporlar", "cladosporium": "Cladosporium", "trees": "Ağaçlar",
+    "weeds": "Yabani otlar", "cypress-pine": "Avustralya selvisi", "japanese-cedar": "Japon sediri", "japanese-cypress": "Japon selvisi",
+    "juniper": "Ardıç", "cedar": "Japon sediri, servi"
+  },
+  "kind-1": {
+    "none": "yok", "alder": "Kızılağaç", "birch": "Huş", "olive": "Zeytin", "grass": "Çimen", "mugwort": "Pelin", "ragweed": "Ambrosia"
+  },
+  "kind-2": {
+    "none": "yok", "alder": "Kızılağaç", "birch": "Huş", "olive": "Zeytin", "grass": "Çimen", "mugwort": "Pelin", "ragweed": "Ambrosia"
+  },
+  "kind-3": {
+    "none": "yok", "alder": "Kızılağaç", "birch": "Huş", "olive": "Zeytin", "grass": "Çimen", "mugwort": "Pelin", "ragweed": "Ambrosia"
+  },
+  "world-1": {
+    "none": "yok", "alder": "Kızılağaç", "ash": "Dişbudak", "birch": "Huş", "birch-family": "Huşgiller", "cecropia": "Cecropia",
+    "chestnut": "Kestane", "cypress": "Servi", "elm": "Karaağaç", "hazel": "Fındık", "hickory": "Hikori", "maple": "Akçaağaç",
+    "oak": "Meşe", "olive": "Zeytin", "pine": "Çam", "pine-family": "Çamgiller", "plane": "Çınar", "poplar": "Kavak", "spruce": "Ladin",
+    "willow": "Söğüt", "grass": "Çimen", "bermuda": "Bermuda çimi", "mugwort": "Pelin", "nettle": "Isırgan",
+    "pellitory": "Duvar fesleğeni", "plantain": "Sinir otu", "ragweed": "Ambrosia", "mould": "Küf", "alternaria": "Alternaria",
+    "ascospores": "Askosporlar", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Bazidiyosporlar",
+    "cladosporium": "Cladosporium"
+  },
+  "world-2": {
+    "none": "yok", "alder": "Kızılağaç", "ash": "Dişbudak", "birch": "Huş", "birch-family": "Huşgiller", "cecropia": "Cecropia",
+    "chestnut": "Kestane", "cypress": "Servi", "elm": "Karaağaç", "hazel": "Fındık", "hickory": "Hikori", "maple": "Akçaağaç",
+    "oak": "Meşe", "olive": "Zeytin", "pine": "Çam", "pine-family": "Çamgiller", "plane": "Çınar", "poplar": "Kavak", "spruce": "Ladin",
+    "willow": "Söğüt", "grass": "Çimen", "bermuda": "Bermuda çimi", "mugwort": "Pelin", "nettle": "Isırgan",
+    "pellitory": "Duvar fesleğeni", "plantain": "Sinir otu", "ragweed": "Ambrosia", "mould": "Küf", "alternaria": "Alternaria",
+    "ascospores": "Askosporlar", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Bazidiyosporlar",
+    "cladosporium": "Cladosporium"
+  },
+  "world-3": {
+    "none": "yok", "alder": "Kızılağaç", "ash": "Dişbudak", "birch": "Huş", "birch-family": "Huşgiller", "cecropia": "Cecropia",
+    "chestnut": "Kestane", "cypress": "Servi", "elm": "Karaağaç", "hazel": "Fındık", "hickory": "Hikori", "maple": "Akçaağaç",
+    "oak": "Meşe", "olive": "Zeytin", "pine": "Çam", "pine-family": "Çamgiller", "plane": "Çınar", "poplar": "Kavak", "spruce": "Ladin",
+    "willow": "Söğüt", "grass": "Çimen", "bermuda": "Bermuda çimi", "mugwort": "Pelin", "nettle": "Isırgan",
+    "pellitory": "Duvar fesleğeni", "plantain": "Sinir otu", "ragweed": "Ambrosia", "mould": "Küf", "alternaria": "Alternaria",
+    "ascospores": "Askosporlar", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Bazidiyosporlar",
+    "cladosporium": "Cladosporium"
+  },
+  "google-1": {
+    "none": "yok", "trees": "Ağaçlar", "alder": "Kızılağaç", "ash": "Dişbudak", "birch": "Huş", "cypress-pine": "Avustralya selvisi",
+    "elm": "Karaağaç", "hazel": "Fındık", "japanese-cedar": "Japon sediri", "japanese-cypress": "Japon selvisi", "juniper": "Ardıç",
+    "maple": "Akçaağaç", "oak": "Meşe", "olive": "Zeytin", "pine": "Çam", "poplar": "Kavak", "grass": "Çimen", "weeds": "Yabani otlar",
+    "mugwort": "Pelin", "ragweed": "Ambrosia"
+  },
+  "google-2": {
+    "none": "yok", "trees": "Ağaçlar", "alder": "Kızılağaç", "ash": "Dişbudak", "birch": "Huş", "cypress-pine": "Avustralya selvisi",
+    "elm": "Karaağaç", "hazel": "Fındık", "japanese-cedar": "Japon sediri", "japanese-cypress": "Japon selvisi", "juniper": "Ardıç",
+    "maple": "Akçaağaç", "oak": "Meşe", "olive": "Zeytin", "pine": "Çam", "poplar": "Kavak", "grass": "Çimen", "weeds": "Yabani otlar",
+    "mugwort": "Pelin", "ragweed": "Ambrosia"
+  },
+  "google-3": {
+    "none": "yok", "trees": "Ağaçlar", "alder": "Kızılağaç", "ash": "Dişbudak", "birch": "Huş", "cypress-pine": "Avustralya selvisi",
+    "elm": "Karaağaç", "hazel": "Fındık", "japanese-cedar": "Japon sediri", "japanese-cypress": "Japon selvisi", "juniper": "Ardıç",
+    "maple": "Akçaağaç", "oak": "Meşe", "olive": "Zeytin", "pine": "Çam", "poplar": "Kavak", "grass": "Çimen", "weeds": "Yabani otlar",
+    "mugwort": "Pelin", "ragweed": "Ambrosia"
+  }
+}

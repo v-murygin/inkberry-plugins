@@ -21,8 +21,16 @@
   "maker": { "fronius": "Fronius，在家中直接读取", "solaredge": "SolarEdge，通过其网站" },
   "label": {
     "maker": "你的逆变器",
-    "address": "Fronius：逆变器地址，例如http://192.168.1.30",
-    "key": "SolarEdge：API密钥",
-    "site": "SolarEdge：站点编号（如有多个）"
+    "address": "逆变器地址，例如http://192.168.1.30",
+    "key": "API密钥",
+    "site": "站点编号（如有多个）"
+  },
+  "help": {
+    "key": {
+      "step1": "登录并打开你的站点。",
+      "step2": "依次打开 Admin、Site Access、Access Control，再到 API Access。",
+      "step3": "同意条款，点按 Generate API key。",
+      "step4": "复制密钥，点按 Save。"
+    }
   }
 }

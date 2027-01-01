@@ -1,7 +1,7 @@
 id = "todoist"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -20,6 +20,7 @@ url = "https://www.todoist.com/"
 key = "token"
 type = "secret"
 label = "t:label.token"
+help = { link = "https://app.todoist.com/app/", steps = ["t:help.token.step1", "t:help.token.step2"] }
 
 [[settings]]
 key = "filter"

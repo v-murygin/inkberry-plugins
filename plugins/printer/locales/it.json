@@ -32,5 +32,12 @@
   "label": {
     "address": "Indirizzo di Mainsail, Fluidd o Moonraker, per esempio http://192.168.1.20",
     "key": "Chiave API, solo se Moonraker la richiede"
+  },
+  "help": {
+    "key": {
+      "cost": "Serve solo se Moonraker non fa entrare il tuo pannello senza.",
+      "step1": "Su un dispositivo autorizzato apri l’indirizzo di Moonraker seguito da /access/api_key.",
+      "step2": "Copia ciò che sta dopo result."
+    }
   }
 }

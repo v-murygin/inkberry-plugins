@@ -7,5 +7,12 @@
   "label": {
     "symbols": "代码，最多8个，用逗号分隔，如AAPL, SPY",
     "key": "twelvedata.com的免费密钥"
+  },
+  "help": {
+    "key": {
+      "cost": "免费，但没有密钥无法使用。",
+      "step1": "注册账户或登录。",
+      "step2": "从控制台（dashboard）复制密钥。"
+    }
   }
 }

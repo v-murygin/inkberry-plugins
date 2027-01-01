@@ -6,7 +6,8 @@
     "airport": "Code des Flughafens, etwa OSL oder FRA",
     "direction": "Was gezeigt wird",
     "service": "Dienst",
-    "key": "Schlüssel von AeroDataBox (RapidAPI) oder FlightAware"
+    "aerodatabox-key": "API-Schlüssel von AeroDataBox (RapidAPI)",
+    "flightaware-key": "API-Schlüssel von FlightAware"
   },
   "direction": {
     "departures": "Abflug",
@@ -35,5 +36,13 @@
   "now": "jetzt {{time}}",
   "cancelled": "Fällt aus",
   "later": "Später",
-  "earlier": "Früher"
+  "earlier": "Früher",
+  "help": {
+    "aerodatabox": {
+      "cost": "Der Tarif Basic ist kostenlos. Ohne Schlüssel geht es nicht."
+    },
+    "flightaware": {
+      "cost": "Jede Frage kostet Geld. Im Tarif Personal sind 5 Dollar im Monat frei."
+    }
+  }
 }

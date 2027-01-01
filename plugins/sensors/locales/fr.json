@@ -17,7 +17,7 @@
     "name-2": "Sa pièce",
     "address-3": "Adresse d’un troisième appareil",
     "name-3": "Sa pièce",
-    "sensors": "Seulement pour ESPHome : noms des capteurs, avec des virgules",
+    "sensors": "Noms des capteurs, avec des virgules",
     "user": "Nom d’utilisateur, si les appareils ont un mot de passe",
     "password": "Mot de passe, si les appareils en ont un"
   }

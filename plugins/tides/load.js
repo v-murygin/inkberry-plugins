@@ -1,6 +1,5 @@
 // Finds the town by its name, and then high and low water there: in the United States from the
 // nearest station of NOAA, elsewhere from the sea level that Open-Meteo calculates for each hour.
-const TOWNS = "https://geocoding-api.open-meteo.com/v1/search";
 const SEA = "https://marine-api.open-meteo.com/v1/marine";
 const STATIONS = "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/tidepredstations.json";
 const PREDICTIONS = "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter";
@@ -14,7 +13,8 @@ const DAY = 1440 * MINUTE;
 export async function load({ settings, panel, now }) {
   const town = await find(settings.town, panel.language.split("-")[0]);
   const station = AMERICAN.includes(town.country_code) ? await nearest(town) : null;
-  const tides = station ? await predicted(station, now) : await calculated(town, now);
+  const { tides, lacks } = station ? { tides: await predicted(station, now) } : await calculated(town, now);
+  if (lacks) return { town: town.title, lacks };
 
   // `at` counts minutes from the first midnight, so that the page can draw without clocks and zones.
   const midnights = [0, 1, 2, 3].map((after) => {
@@ -53,7 +53,7 @@ async function predicted(station, now) {
   return predictions.map(({ t, v, type }) => ({ time: Date.parse(`${t.replace(" ", "T")}:00Z`), height: Number(v), high: type.startsWith("H") }));
 }
 
-async function calculated({ latitude, longitude, title, country }, now) {
+async function calculated({ latitude, longitude }, now) {
   const { hourly } = await ask("Open-Meteo", SEA, {
     latitude,
     longitude,
@@ -65,7 +65,7 @@ async function calculated({ latitude, longitude, title, country }, now) {
   const hours = hourly.time
     .map((time, n) => ({ time: time * 1000, height: hourly.sea_level_height_msl[n] }))
     .filter(({ height }) => typeof height === "number");
-  if (!hours.length) throw new Error(`there is no sea at ${[title, country].filter(Boolean).join(", ")}`);
+  if (!hours.length) return { lacks: "no_sea" };
 
   // High and low water lie between the hours: at the top of the curve through the three nearest ones.
   const tides = [];
@@ -78,8 +78,7 @@ async function calculated({ latitude, longitude, title, country }, now) {
   }
   const list = smooth(tides);
   const steps = list.slice(1).map(({ height }, n) => Math.abs(height - list[n].height)).sort((one, other) => one - other);
-  if (!(steps[steps.length >> 1] >= TIDE)) throw new Error(`the sea at ${title} has hardly any tides`);
-  return list;
+  return steps[steps.length >> 1] >= TIDE ? { tides: list } : { lacks: "no_tides" };
 }
 
 // Of two high waters in a row only the higher one counts, and small waves are none: what goes is always
@@ -97,23 +96,45 @@ function smooth(tides) {
 }
 
 async function find(typed, language) {
+  // "Portland, US (45.52, -122.68)", as the phone proposes the town of the panel. Many towns share a name, and some
+  // have another one in each language, so the numbers decide and nobody is asked for the name.
+  const [, title, country_code, latitude, longitude] = /^(.+?)(?:, ([A-Z]{2}))? \((-?\d+(?:\.\d+)?), (-?\d+(?:\.\d+)?)\)$/.exec(typed.trim()) ?? [];
+  if (title) return { title, country_code, latitude: Number(latitude), longitude: Number(longitude) };
   const [name, ...rest] = typed.split(",").map((part) => part.trim()).filter(Boolean);
   if (!name) throw new Error("type the name of a town by the sea");
-  const search = async (language) => (await ask("Open-Meteo", TOWNS, { name, count: 20, language })).results ?? [];
-  const results = await search(language);
-  if (!results.length) throw new Error(`no town is called "${name}"`);
-  if (!rest.length) return { ...results[0], title: results[0].name };
-  // "Portland, Maine", "Brighton, GB"
-  const fits = (town) => rest.every((part) => [town.country_code, town.country, town.admin1, town.admin2].some((its) => its?.toLowerCase() === part.toLowerCase()));
-  let found = results.find(fits);
-  // The answer names the region in the language of the panel, and people often type it in English.
-  if (!found && language !== "en") {
-    const same = (await search("en")).find(fits);
-    found = results.find(({ id }) => id === same?.id) ?? same;
+  const { town, regions } = await largest(name, rest, language);
+  if (town) return { ...town, title: town.name };
+  throw new Error(regions.length ? `"${name}" is not in "${rest.join(", ")}", but in ${regions.join(", ")}` : `no town is called "${name}"`);
+}
+
+// The same in every plugin that looks for a town. The search also gives countries and parks, and knows a town only by its names in the
+// language that is asked: "Roma" in English is a village. So the largest town counts, and if none is large, other languages are asked too.
+async function largest(name, where, language, most = 5) {
+  const plain = (text) => (text ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const search = async (language) => {
+    const answer = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${new URLSearchParams({ name, count: 20, language })}`);
+    if (!answer.ok) throw new Error(`Open-Meteo answered ${answer.status}`);
+    const { results = [] } = await answer.json();
+    return results.filter((town) => town.feature_code?.startsWith("PPL"));
+  };
+  const parts = ["country", "admin1", "admin2"];
+  const people = (town) => town?.population ?? 0;
+  const best = (lists) => {
+    // "Portland, Oregon", "Berlin, US". One answer names Italy and another one Italia, but both give it the same number.
+    const areas = where.map((part) => new Set(lists.flat().flatMap((town) => parts.filter((its) => plain(town[its]) === plain(part)).map((its) => town[`${its}_id`]))));
+    const fits = (town) => where.every((part, n) => plain(town.country_code) === plain(part) || parts.some((its) => areas[n].has(town[`${its}_id`])));
+    // The first can have another name here, as Cologne for "Köln". Of the others only those with just this name count.
+    const named = lists.flatMap((towns) => towns.filter(fits).filter((town, nth) => !nth || plain(town.name) === plain(name)));
+    return named.sort((a, b) => people(b) - people(a))[0];
+  };
+
+  const own = await search(language);
+  let town = best([own]);
+  if (people(town) < 100000) {
+    const others = /[\u0400-\u04ff]/.test(name) ? ["ru", "uk"] : /[\u3400-\u9fff]/.test(name) ? ["zh"] : ["en", "da", "it", "de", "es"];
+    town = best([own, ...await Promise.all(others.filter((its) => its !== language).slice(0, most).map(search))]);
   }
-  if (found) return { ...found, title: found.name };
-  const known = [...new Set(results.map((town) => town.admin1 ?? town.country))].slice(0, 6);
-  throw new Error(`"${name}" is not in "${rest.join(", ")}", but in ${known.join(", ")}`);
+  return { town, regions: [...new Set(own.map((its) => its.admin1 ?? its.country))].slice(0, 6) };
 }
 
 async function ask(service, address, query) {

@@ -16,5 +16,13 @@
   },
   "refresh": "Neu laden",
   "rating": "{{rating}} von 10",
-  "none": "Zurzeit keine Filme"
+  "none": "Zurzeit keine Filme",
+  "help": {
+    "key": {
+      "cost": "Kostenlos, aber ohne Schlüssel geht es nicht.",
+      "step1": "Lege ein Konto an oder melde dich an.",
+      "step2": "Öffne in den Einstellungen des Kontos API und stimme den Bedingungen zu.",
+      "step3": "Kopiere API Key oder API Read Access Token. Beides geht."
+    }
+  }
 }

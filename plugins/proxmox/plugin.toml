@@ -1,7 +1,7 @@
 id = "proxmox"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -26,6 +26,7 @@ label = "t:label.token"
 key = "secret"
 type = "secret"
 label = "t:label.secret"
+help = { steps = ["t:help.secret.step1", "t:help.secret.step2", "t:help.secret.step3", "t:help.secret.step4"] }
 
 [[sources]]
 name = "proxmox"

@@ -1,8 +1,36 @@
+// The picture of the day, by NASA or by Wikimedia Commons: what it shows, who made it, and the picture itself.
+const NASA = "https://science.nasa.gov/wp-json/wp/v2/apod-basic?per_page=1&_fields=title,date,hdurl,copyright,credit";
 const API = "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&";
 // Wikimedia wants each program to say where its makers can be reached.
-const headers = { "user-agent": "inkberry-picture-of-the-day/1.0.1 (https://github.com/v-murygin/inkberry-plugins)" };
+const headers = { "user-agent": "inkberry-picture-of-the-day/1.1.0 (https://github.com/v-murygin/inkberry-plugins)" };
 
-export async function load({ panel }) {
+export async function load({ settings, panel }) {
+  return settings.from === "commons" ? fromCommons(panel) : fromNasa();
+}
+
+async function fromNasa() {
+  const answer = await fetch(NASA);
+  if (!answer.ok) throw new Error(`NASA answered ${answer.status}`);
+  const [{ title, date, hdurl, copyright, credit }] = await answer.json();
+  return {
+    date,
+    text: plain(title),
+    // "NASA/ESA" is two links, and no space belongs between them.
+    author: plain((copyright || credit || "").replace(/<\/?a\b[^>]*>/gi, "")),
+    source: "NASA APOD",
+    // On some days it is a film. Then this is a picture of it, or nothing.
+    picture: hdurl ? await show(smaller(hdurl)) : null,
+  };
+}
+
+// The original can have more than 10 MB, so ask for one that NASA has made smaller.
+function smaller(original) {
+  const address = new URL(original.replace("/content/dam/", "/dynamicimage/assets/"));
+  address.search = "?w=1600&h=1600&fit=clip";
+  return address;
+}
+
+async function fromCommons(panel) {
   const date = new Date().toISOString().slice(0, 10); // the picture changes at midnight UTC
   const page = `Template:Potd/${date}`;
   const { query } = await ask({
@@ -24,9 +52,10 @@ export async function load({ panel }) {
     text,
     author: short(plain(Artist?.value)),
     licence: plain(LicenseShortName?.value),
+    source: "Wikimedia Commons",
     width: info.width,
     height: info.height,
-    picture: await show(info.thumburl),
+    picture: await show(info.thumburl, { headers }),
   };
 }
 
@@ -43,9 +72,9 @@ async function words(page, language) {
 }
 
 // A film or a drawing may have no small JPEG or PNG. Then the page shows the words alone.
-async function show(address) {
+async function show(address, options) {
   try {
-    const answer = await fetch(address, { headers });
+    const answer = await fetch(address, options);
     return answer.ok ? await answer.picture() : null;
   } catch {
     return null;

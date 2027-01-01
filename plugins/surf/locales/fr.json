@@ -12,5 +12,7 @@
   "water": "Eau",
   "s": "s",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Il n’y a pas de mer ici",
+  "other_town": "Indiquez une ville au bord de la mer sur la page de ce plugin, sur votre téléphone."
 }

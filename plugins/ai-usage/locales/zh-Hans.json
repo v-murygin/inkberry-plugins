@@ -35,8 +35,23 @@
   },
   "label": {
     "service": "显示什么",
-    "key": "密钥。Anthropic和OpenAI需要管理员密钥",
-    "address": "文件地址，仅订阅需要"
+    "address": "文件地址",
+    "anthropic-key": "Anthropic的管理员密钥",
+    "openai-key": "OpenAI的管理员密钥",
+    "openrouter-key": "OpenRouter的API密钥"
   },
-  "minutes": "{{n}}分钟"
+  "minutes": "{{n}}分钟",
+  "help": {
+    "anthropic": {
+      "cost": "管理员密钥权限很大。请专为此插件创建一个。",
+      "step1": "以组织管理员身份登录。个人账户无法创建这种密钥。",
+      "step2": "点按 Create admin key，输入名称和到期时间，再点按 Add。"
+    },
+    "openai": {
+      "cost": "管理员密钥权限很大。请专为此插件创建一个。"
+    },
+    "openrouter": {
+      "cost": "显示用此密钥花费的金额。"
+    }
+  }
 }

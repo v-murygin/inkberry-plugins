@@ -1,7 +1,7 @@
 id = "sensors"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -57,6 +57,7 @@ label = "t:label.name-3"
 key = "sensors"
 type = "text"
 default = "Temperature, Humidity, CO2"
+needs = { kind = ["esphome"] }
 label = "t:label.sensors"
 
 [[settings]]
@@ -72,7 +73,7 @@ optional = true
 label = "t:label.password"
 
 [[sources]]
-name = "air"
+name = "sensors"
 load = "load.py"
 every = "10m"
 

@@ -12,5 +12,7 @@
   "water": "Su",
   "s": "sn",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Burada deniz yok",
+  "other_town": "Telefonda bu eklentinin sayfasına deniz kıyısında bir şehir yazın."
 }

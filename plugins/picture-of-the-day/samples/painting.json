@@ -7,10 +7,13 @@
       "licence": "Public domain",
       "picture": "picture:painting.jpg",
       "text": "A Meat Stall with the Holy Family Giving Alms (The Butcher’s Stall) by Pieter Aertsen (1551). The background depicts the Holy Family distributing alms on their journey to Egypt to escape from Herod's harassment. Various foods in the foreground are spread out in front of the viewer. Today is the Feast of the Holy Family.",
-      "width": 6480
+      "width": 6480,
+      "source": "Wikimedia Commons"
     }
   },
   "now": "2026-12-27T09:30:00Z",
-  "settings": {},
+  "settings": {
+    "from": "commons"
+  },
   "time_zone": "Europe/Berlin"
 }

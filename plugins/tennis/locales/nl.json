@@ -52,5 +52,12 @@
     "unresolved": "Geen uitslag"
   },
   "more": "Meer partijen",
-  "back": "Terug"
+  "back": "Terug",
+  "help": {
+    "key": {
+      "cost": "Gratis, maar zonder sleutel werkt het niet.",
+      "step1": "Vul je e-mailadres in en druk op Send my free key by email.",
+      "step2": "Bevestig het adres in de e-mail die je krijgt."
+    }
+  }
 }

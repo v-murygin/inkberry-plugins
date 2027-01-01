@@ -13,5 +13,12 @@
     "stay": "消息保留时长",
     "server": "自建的ntfy服务器（如有），例如https://ntfy.example.com",
     "token": "访问令牌，仅受保护的主题需要"
+  },
+  "help": {
+    "token": {
+      "cost": "仅受保护的主题需要。",
+      "step1": "登录ntfy网页应用，打开 Account。",
+      "step2": "在 Access tokens 下创建令牌并复制。"
+    }
   }
 }

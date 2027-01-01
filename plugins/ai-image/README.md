@@ -33,7 +33,7 @@ It asks once a day and when you press the button. OpenAI and Gemini take the ord
 
 ## What you can set
 
-- **Who draws** and its **key**. Change both together, or the old key goes to the new service. The **account ID** is only for Cloudflare.
+- **Who draws** and its **key**. Each service has a field of its own, so a key goes to no other one. Cloudflare needs your **account ID** too.
 - **What to draw:** in any language. Several ideas with `;` between them take turns.
 - **Style:** the first four have large shapes and strong colours, which suit a panel with six colours or with two. **Only my words** adds nothing.
 - **Pictures a day, at most:** see below.

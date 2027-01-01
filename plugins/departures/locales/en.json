@@ -1,9 +1,0 @@
-{
-  "name": "Departures in Norway",
-  "about": "The next trains, buses, trams and boats from a stop in Norway.",
-  "another": "Another stop",
-  "stop": "Name of the stop",
-  "refresh": "Refresh",
-  "cancelled": "cancelled",
-  "platform": "Platform {{name}}"
-}

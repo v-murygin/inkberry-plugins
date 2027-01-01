@@ -25,7 +25,7 @@ Both are asked every 3 hours and learn the internet address of your home. Open-M
 
 ## What you can set
 
-- **Cities:** up to six names with commas, such as `London, New York, Tokyo`. Of several places with the same name it takes the largest. For another one add the region or the country in brackets, as in `Portland (Oregon)`. A name that nobody knows stays in its row with "not found".
+- **Cities:** up to six names with commas, such as `London, New York, Tokyo`. Of several towns with the same name it takes the largest, and it also knows most of them by their own names, such as `Roma` or `Warszawa`. For another one add the region or the country in brackets, as in `Portland (Oregon)`. A name that nobody knows stays in its row with "not found".
 
 You can add it several times, each with cities of its own.
 

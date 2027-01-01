@@ -1,0 +1,19 @@
+{
+  "data": {
+    "day": {
+      "author": "Janek Lass",
+      "date": "2026-12-31",
+      "height": 3319,
+      "licence": "CC BY 4.0",
+      "picture": "picture:snowflake.jpg",
+      "text": "Photo of a snowflake. The imaging uses microscope and focus stacking.",
+      "width": 4148,
+      "source": "Wikimedia Commons"
+    }
+  },
+  "now": "2026-12-31T09:30:00Z",
+  "settings": {
+    "from": "commons"
+  },
+  "time_zone": "Europe/Berlin"
+}

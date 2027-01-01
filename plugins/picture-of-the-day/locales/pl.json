@@ -1,5 +1,7 @@
 {
   "name": "Obraz dnia",
-  "about": "Obraz dnia z Wikimedia Commons, z tym, co przedstawia i kto jest autorem.",
+  "about": "Obraz dnia od NASA, o kosmosie, albo z Wikimedia Commons, z tym, co przedstawia i kto jest autorem.",
+  "label": { "from": "Skąd pochodzi" },
+  "from": { "nasa": "NASA: kosmos", "commons": "Wikimedia Commons: wszystkie tematy" },
   "refresh": "Odśwież"
 }

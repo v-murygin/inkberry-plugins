@@ -16,7 +16,6 @@ export async function load({ settings }) {
 
 // A gateway or a console of Ecowitt at home.
 async function ecowitt({ address }) {
-  if (!address) throw new Error("enter the address of your Ecowitt gateway");
   const answer = await fetch(new URL("/get_livedata_info", address));
   if (!answer.ok) throw new Error(`the Ecowitt gateway answered ${answer.status}`);
   const all = await answer.json().catch(() => null);
@@ -57,10 +56,9 @@ function measure(its) {
   return change ? change(Number(number)) : Number(number);
 }
 
-async function tempest({ station, key }) {
+async function tempest({ station, token }) {
   if (!/^\d+$/.test(station)) throw new Error("enter the number of your Tempest station");
-  if (!key) throw new Error("enter a token of your Tempest account");
-  const answer = await fetch(`https://swd.weatherflow.com/swd/rest/observations/station/${station}?${new URLSearchParams({ token: key })}`);
+  const answer = await fetch(`https://swd.weatherflow.com/swd/rest/observations/station/${station}?${new URLSearchParams({ token })}`);
   if (answer.status === 401 || answer.status === 403) throw new Error("Tempest refused the token, or the station is not yours");
   if (answer.status === 404) throw new Error(`Tempest knows no station ${station}`);
   if (!answer.ok) throw new Error(`Tempest answered ${answer.status}`);
@@ -86,7 +84,6 @@ async function tempest({ station, key }) {
 
 async function underground({ station, key }) {
   if (!station) throw new Error("enter the ID of your station, such as KMAHANOV10");
-  if (!key) throw new Error("enter your API key of Weather Underground");
   const query = { stationId: station.toUpperCase(), format: "json", units: "m", numericPrecision: "decimal", apiKey: key };
   const answer = await fetch(`https://api.weather.com/v2/pws/observations/current?${new URLSearchParams(query)}`);
   if (answer.status === 401 || answer.status === 403) throw new Error("Weather Underground refused the API key");

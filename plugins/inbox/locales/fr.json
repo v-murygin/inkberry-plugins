@@ -13,5 +13,12 @@
     "stay": "Combien de temps un message reste",
     "server": "Votre serveur ntfy, si vous en avez un, par exemple https://ntfy.example.com",
     "token": "Jeton d’accès, seulement pour un sujet protégé"
+  },
+  "help": {
+    "token": {
+      "cost": "Nécessaire seulement pour un sujet protégé.",
+      "step1": "Connectez-vous à l’application web de ntfy et ouvrez Account.",
+      "step2": "Créez un jeton sous Access tokens et copiez-le."
+    }
   }
 }

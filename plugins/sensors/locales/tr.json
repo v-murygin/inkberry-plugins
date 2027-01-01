@@ -17,7 +17,7 @@
     "name-2": "Bulunduğu oda",
     "address-3": "Üçüncü cihazın adresi",
     "name-3": "Bulunduğu oda",
-    "sensors": "Yalnızca ESPHome için: sensör adları, virgülle",
+    "sensors": "Sensör adları, virgülle",
     "user": "Cihazlarda parola varsa kullanıcı adı",
     "password": "Cihazlarda varsa parola"
   }

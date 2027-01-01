@@ -18,8 +18,21 @@
   "label": {
     "server": "Sunucunuz",
     "address": "http:// veya https:// ile adres, örneğin http://192.168.1.10:8096",
-    "key": "Jellyfin: API anahtarı. Plex: token. Navidrome: parola",
-    "user": "Kullanıcı adı, yalnızca Navidrome için",
-    "playing": "Şu an oynatılanı göster"
+    "user": "Kullanıcı adı",
+    "playing": "Şu an oynatılanı göster",
+    "jellyfin-key": "Jellyfin API anahtarı",
+    "plex-token": "Plex token’ı",
+    "password": "Parola"
+  },
+  "help": {
+    "jellyfin": {
+      "step1": "Jellyfin içinde Dashboard, API Keys bölümünü açın.",
+      "step2": "Orada bu eklenti için yeni bir anahtar oluşturun ve kopyalayın."
+    },
+    "plex": {
+      "step1": "Tarayıcıda Plex’te oturum açın ve bir filmin Get Info bölümünü açın.",
+      "step2": "Alttaki XML bağlantısına basın.",
+      "step3": "Yeni sayfanın adresinde token, X-Plex-Token= ifadesinden sonra gelir."
+    }
   }
 }

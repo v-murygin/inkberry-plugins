@@ -1,7 +1,7 @@
 id = "airport"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -37,10 +37,18 @@ options = ["avinor", "aerodatabox", "aerodatabox-pro", "flightaware"]
 default = "avinor"
 
 [[settings]]
-key = "key"
+key = "aerodatabox-key"
+label = "t:label.aerodatabox-key"
 type = "secret"
-label = "t:label.key"
-optional = true
+needs = { service = ["aerodatabox", "aerodatabox-pro"] }
+help = { cost = "t:help.aerodatabox.cost", link = "https://rapidapi.com/aedbx-aedbx/api/aerodatabox" }
+
+[[settings]]
+key = "flightaware-key"
+label = "t:label.flightaware-key"
+type = "secret"
+needs = { service = ["flightaware"] }
+help = { cost = "t:help.flightaware.cost", link = "https://www.flightaware.com/aeroapi/signup/personal" }
 
 # Each service has a source of its own, asked as often as its free part, or its plan, lasts for 31 days.
 [[sources]]

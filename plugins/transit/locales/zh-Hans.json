@@ -4,7 +4,14 @@
   "another": "另一个车站",
   "stop": "车站和城市",
   "only": "只看这些线路或方向，例如：U5, Pankow",
+  "trafiklab": "斯德哥尔摩实时时刻：我有trafiklab.se的免费账户",
   "refresh": "刷新",
   "platform": "{{name}} 站台",
+  "cancelled": "已取消",
+  "no_stop": "找不到叫这个名字的车站",
+  "no_stop_in": "在{{town}}找不到叫这个名字的车站",
+  "no_departures": "没有这个车站的班次信息",
+  "no_times": "时刻表来源中没有未来 24 小时的班次时间。",
+  "write": "请按当地时刻表上的写法，用当地文字输入站名。",
   "views": { "next": "下一班", "lines": "线路" }
 }

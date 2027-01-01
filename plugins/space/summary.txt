@@ -1,4 +1,0 @@
-{%- if data.apod and data.apod.title -%}
-{{ data.apod.date|date("day_month") }}
-{{ data.apod.title }}
-{%- endif -%}

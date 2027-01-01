@@ -4,7 +4,14 @@
   "another": "Otra parada",
   "stop": "Parada y ciudad",
   "only": "Solo estas líneas o direcciones, como: U5, Pankow",
+  "trafiklab": "Tiempo real en Estocolmo: tengo una cuenta gratuita en trafiklab.se",
   "refresh": "Actualizar",
   "platform": "Andén {{name}}",
+  "cancelled": "cancelado",
+  "no_stop": "No se ha encontrado ninguna parada con ese nombre",
+  "no_stop_in": "No se ha encontrado ninguna parada con ese nombre en {{town}}",
+  "no_departures": "No se conocen salidas de esta parada",
+  "no_times": "La fuente de los horarios no tiene horas para ella en las próximas 24 horas.",
+  "write": "Escribe el nombre como figura en el horario de allí, con el alfabeto que se usa allí.",
   "views": { "next": "Próxima salida", "lines": "Líneas" }
 }

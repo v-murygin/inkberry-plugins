@@ -9,7 +9,7 @@
   "label": {
     "from": "菜单来源",
     "page": "菜单页面地址，例如https://….nutrislice.com/menu/…或https://menus.healthepro.com/…",
-    "mon": "自填菜单：星期一，例如 面条, 沙拉",
+    "mon": "星期一，例如 面条, 沙拉",
     "tue": "星期二",
     "wed": "星期三",
     "thu": "星期四",

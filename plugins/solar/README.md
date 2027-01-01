@@ -18,9 +18,9 @@ Only the one that you choose, every 15 minutes:
 ## What you can set
 
 - **Your inverter:** Fronius or SolarEdge.
-- **Address,** only for Fronius: where you open the pages of the inverter, such as `http://192.168.1.30`. A GEN24, Tauro or Verto answers only if its Solar API is switched on: in its own pages under **Communication**, **Solar API**. Newer ones come with it switched off.
-- **API key,** only for SolarEdge: it is free. In the monitoring portal open your site, then **Admin**, **Site Access**, **Access Control**, **API Access**. Accept the terms there, and make a key for this site. If you do not see this page, ask your installer for the key.
-- **Number of the site,** only for SolarEdge and only if your key is for several sites. Without it the first one is taken.
+- **Address,** with Fronius: where you open the pages of the inverter, such as `http://192.168.1.30`. A GEN24, Tauro or Verto answers only if its Solar API is switched on: in its own pages under **Communication**, **Solar API**. Newer ones come with it switched off.
+- **API key,** with SolarEdge: it is free. In the monitoring portal open your site, then **Admin**, **Site Access**, **Access Control**, **API Access**. Accept the terms there, and make a key for this site. If you do not see this page, ask your installer for the key.
+- **Number of the site,** with SolarEdge, and only if your key is for several sites. Without it the first one is taken.
 
 Consumption and grid appear only if a meter is installed. In the evening the large number is what the day has brought. A Fronius GEN24, Tauro or Verto does not tell what it has made today, so this number is missing there. "Self-supplied" is the part of what the house takes now that does not come from the grid.
 

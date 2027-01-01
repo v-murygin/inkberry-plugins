@@ -13,5 +13,12 @@
     "stay": "Mesaj ne kadar kalsın",
     "server": "Varsa kendi ntfy sunucunuz, örneğin https://ntfy.example.com",
     "token": "Erişim anahtarı, yalnızca korumalı konu için"
+  },
+  "help": {
+    "token": {
+      "cost": "Yalnızca korumalı bir konu için gerekir.",
+      "step1": "ntfy web uygulamasında oturum açın ve Account bölümünü açın.",
+      "step2": "Access tokens altında bir token oluşturun ve kopyalayın."
+    }
   }
 }

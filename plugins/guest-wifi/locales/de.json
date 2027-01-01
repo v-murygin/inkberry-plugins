@@ -9,7 +9,7 @@
     "kind": "Was im Code steht",
     "network": "Name des WLANs",
     "password": "Passwort des WLANs",
-    "text": "Text oder Link, falls gewählt"
+    "text": "Text oder Link"
   },
   "kind": { "wifi": "WLAN", "text": "Ein Text oder ein Link" }
 }

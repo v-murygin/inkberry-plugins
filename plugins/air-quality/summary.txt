@@ -1,6 +1,0 @@
-{%- set air = (data.air.hours if data.air else [])|selectattr("time", "le", now)|map(attribute="air")|last -%}
-{%- set today = (data.air.days if data.air else [])|selectattr("from", "le", now)|selectattr("to", "gt", now)|first -%}
-{%- if air and today -%}
-{{ t("quality." ~ air.word) }}
-{% if today.uv %}{{ t("uv") }} {{ today.uv.number }}{% endif %}{% if today.pollen %}, {{ t("kind." ~ today.pollen[0].kind) }}: {{ t("amount." ~ today.pollen[0].word) }}{% endif %}
-{%- endif -%}

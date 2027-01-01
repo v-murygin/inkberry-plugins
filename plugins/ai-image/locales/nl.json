@@ -21,11 +21,35 @@
   "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
   "label": {
     "service": "Wie tekent",
-    "key": "API-sleutel van deze dienst",
-    "account": "Account-ID, alleen voor Cloudflare",
+    "account": "Account-ID van Cloudflare",
     "words": "Wat getekend moet worden. Meer ideeën met ; wisselen elkaar af",
     "style": "Stijl",
     "most": "Afbeeldingen per dag, hoogstens",
-    "model": "Ander model, als je de naam kent"
+    "model": "Ander model, als je de naam kent",
+    "openai-key": "API-sleutel van OpenAI",
+    "gemini-key": "API-sleutel van Google Gemini",
+    "pollinations-key": "API-sleutel van Pollinations",
+    "cloudflare-token": "API-token van Cloudflare"
+  },
+  "help": {
+    "openai": {
+      "cost": "Elke afbeelding kost een beetje geld, en zonder de sleutel werkt het niet."
+    },
+    "gemini": {
+      "cost": "Elke afbeelding kost een beetje geld, en zonder de sleutel werkt het niet.",
+      "step1": "Log in met een Google-account.",
+      "step2": "Druk op Create API key en kopieer de sleutel."
+    },
+    "pollinations": {
+      "cost": "Elke afbeelding kost een beetje geld, en zonder de sleutel werkt het niet.",
+      "step1": "Log in met GitHub of Google.",
+      "step2": "Maak een geheime sleutel. Hij begint met sk_."
+    },
+    "cloudflare": {
+      "cost": "Elke dag gratis tot een grens.",
+      "step1": "Log in en open Workers AI, Use REST API.",
+      "step2": "Druk op Create a Workers AI API Token en kopieer de token.",
+      "step3": "Kopieer daar ook de Account ID. Die komt in het veld eronder."
+    }
   }
 }

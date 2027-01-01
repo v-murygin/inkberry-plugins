@@ -1,9 +1,0 @@
-{
-  "name": "Salidas en Noruega",
-  "about": "Los próximos trenes, autobuses, tranvías y barcos de una parada en Noruega.",
-  "another": "Otra parada",
-  "stop": "Nombre de la parada",
-  "refresh": "Actualizar",
-  "cancelled": "cancelado",
-  "platform": "Andén {{name}}"
-}

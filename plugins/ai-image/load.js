@@ -18,11 +18,12 @@ export async function load({ settings, panel }) {
   const service = SERVICES[settings.service];
   const ideas = settings.words.split(";").map((idea) => idea.trim()).filter(Boolean);
   if (!ideas.length) throw new Error("write in the settings what the picture shall show");
-  const model = settings.model.trim() || service.model;
+  // Cloudflare counts nothing, so only its free model may draw, however often somebody presses.
+  const model = (service !== cloudflare && settings.model.trim()) || service.model;
   const today = new Date();
   const number = Math.floor(Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()) / DAY);
   const job = {
-    key: settings.key,
+    key: settings[settings.service === "cloudflare" ? "cloudflare-token" : `${settings.service}-key`],
     account: settings.account.trim(),
     model,
     shape: panel.width / panel.height,
@@ -246,8 +247,6 @@ const cloudflare = {
   made: () => [],
 
   async order(job) {
-    // It counts nothing, so only what is free may be drawn however often somebody presses.
-    if (job.model !== this.model) throw new Error("with Cloudflare leave the name of another model empty: others could cost money at each press");
     if (!/^[\da-f]{32}$/i.test(job.account)) throw new Error("Cloudflare also needs the account ID, 32 letters and digits");
     const url = `https://api.cloudflare.com/client/v4/accounts/${job.account}/ai/run/${job.model}`;
     const answer = await ask("Cloudflare", url, { authorization: `Bearer ${job.key}` }, post({ prompt: job.prompt(0), seed: job.number }));

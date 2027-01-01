@@ -4,7 +4,7 @@ name: publish
 on:
   push:
     branches: [main]
-    paths: [plugins/**, withdrawn.json, inkberry.version, .github/workflows/publish.yml]
+    paths: [plugins/**, first.json, withdrawn.json, inkberry.version, .github/workflows/publish.yml]
   workflow_dispatch:
 
 permissions: {}
@@ -35,7 +35,7 @@ jobs:
           if git fetch --quiet --depth 1 origin catalog; then
             git archive FETCH_HEAD | tar -x -C list
           fi
-          inkberry catalog make plugins list --link "$LINK" --commit "$GITHUB_SHA" --withdrawn withdrawn.json
+          inkberry catalog make plugins list --link "$LINK" --commit "$GITHUB_SHA" --withdrawn withdrawn.json --first first.json
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: list

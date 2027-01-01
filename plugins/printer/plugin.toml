@@ -1,7 +1,7 @@
 id = "printer"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -21,6 +21,7 @@ key = "key"
 type = "secret"
 optional = true
 label = "t:label.key"
+help = { cost = "t:help.key.cost", steps = ["t:help.key.step1", "t:help.key.step2"] }
 
 [[sources]]
 name = "printer"

@@ -19,7 +19,7 @@ Only the service that you choose, once an hour. It gets your key, reads numbers 
 
 ## What you can set
 
-**What to show**, and its **key**. Change both together, or the old key goes to the new service.
+**What to show**, and its **key**. Each service has a field of its own, so a key goes to no other one.
 
 - **Anthropic** needs an admin key, which begins with `sk-ant-admin`. You get it in the [Console](https://platform.claude.com/settings/admin-keys), and only if your account is an organization there: an individual one first sets one up, in the settings under **Organization**. The Team plan of claude.ai has none.
 - **OpenAI** needs an [admin key](https://platform.openai.com/settings/organization/admin-keys), which only an owner of the organization can make. Let it only read, if it lets you choose.

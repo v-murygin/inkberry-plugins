@@ -16,5 +16,13 @@
   },
   "refresh": "Odśwież",
   "rating": "{{rating}} na 10",
-  "none": "Teraz brak filmów"
+  "none": "Teraz brak filmów",
+  "help": {
+    "key": {
+      "cost": "Za darmo, ale bez klucza nie działa.",
+      "step1": "Załóż konto lub zaloguj się.",
+      "step2": "Otwórz API w ustawieniach konta i zaakceptuj warunki.",
+      "step3": "Skopiuj API Key albo API Read Access Token. Oba działają."
+    }
+  }
 }

@@ -2,7 +2,7 @@
   "now": "2026-12-31T17:00:00Z",
   "time_zone": "America/New_York",
   "settings": {
-    "team": "mlb-yankees",
+    "league": "nhl",
     "nhl": "rangers"
   },
   "data": {

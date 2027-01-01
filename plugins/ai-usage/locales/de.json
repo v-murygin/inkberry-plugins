@@ -37,8 +37,23 @@
   },
   "label": {
     "service": "Was gezeigt wird",
-    "key": "Schlüssel. Anthropic und OpenAI brauchen einen Admin-Schlüssel",
-    "address": "Adresse der Datei, nur für ein Abo"
+    "address": "Adresse der Datei",
+    "anthropic-key": "Admin-Schlüssel von Anthropic",
+    "openai-key": "Admin-Schlüssel von OpenAI",
+    "openrouter-key": "API-Schlüssel von OpenRouter"
   },
-  "minutes": "{{n}} Minuten"
+  "minutes": "{{n}} Minuten",
+  "help": {
+    "anthropic": {
+      "cost": "Ein Admin-Schlüssel kann viel. Mache einen nur für dieses Plugin.",
+      "step1": "Melde dich als Admin einer Organisation an. Ein einzelnes Konto kann keinen solchen Schlüssel machen.",
+      "step2": "Drücke Create admin key, gib Name und Ende an und drücke Add."
+    },
+    "openai": {
+      "cost": "Ein Admin-Schlüssel kann viel. Mache einen nur für dieses Plugin."
+    },
+    "openrouter": {
+      "cost": "Gezeigt wird, was mit genau diesem Schlüssel ausgegeben wurde."
+    }
+  }
 }

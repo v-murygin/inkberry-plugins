@@ -39,8 +39,23 @@
   },
   "label": {
     "service": "Che cosa mostrare",
-    "key": "Chiave. Anthropic e OpenAI richiedono una chiave admin",
-    "address": "Indirizzo del file, solo per un abbonamento"
+    "address": "Indirizzo del file",
+    "anthropic-key": "Chiave admin di Anthropic",
+    "openai-key": "Chiave admin di OpenAI",
+    "openrouter-key": "Chiave API di OpenRouter"
   },
-  "minutes": "{{n}} minuti"
+  "minutes": "{{n}} minuti",
+  "help": {
+    "anthropic": {
+      "cost": "Una chiave admin può fare molto. Creane una solo per questo plugin.",
+      "step1": "Accedi come admin di un’organizzazione. Un account individuale non può creare questa chiave.",
+      "step2": "Premi Create admin key, inserisci nome e scadenza e premi Add."
+    },
+    "openai": {
+      "cost": "Una chiave admin può fare molto. Creane una solo per questo plugin."
+    },
+    "openrouter": {
+      "cost": "Mostra quanto è stato speso con questa chiave."
+    }
+  }
 }

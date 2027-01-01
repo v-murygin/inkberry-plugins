@@ -13,5 +13,12 @@
     "stay": "Quanto tempo uma mensagem fica",
     "server": "Seu próprio servidor ntfy, se tiver, como https://ntfy.example.com",
     "token": "Token de acesso, só para tópico protegido"
+  },
+  "help": {
+    "token": {
+      "cost": "Só é preciso para um tópico protegido.",
+      "step1": "Entre no aplicativo web do ntfy e abra Account.",
+      "step2": "Crie um token em Access tokens e copie."
+    }
   }
 }

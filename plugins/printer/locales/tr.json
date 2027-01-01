@@ -32,5 +32,12 @@
   "label": {
     "address": "Mainsail, Fluidd veya Moonraker adresi, örneğin http://192.168.1.20",
     "key": "API anahtarı, yalnızca Moonraker isterse"
+  },
+  "help": {
+    "key": {
+      "cost": "Yalnızca Moonraker panelinizi anahtarsız kabul etmiyorsa gerekir.",
+      "step1": "İzinli bir cihazda Moonraker adresini sonuna /access/api_key ekleyerek açın.",
+      "step2": "Orada result sonrasında yazanı kopyalayın."
+    }
   }
 }

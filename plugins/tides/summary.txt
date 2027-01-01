@@ -1,3 +1,4 @@
+{%- if data.tides and data.tides.lacks %}{{ t(data.tides.lacks) }}{% endif -%}
 {%- set ahead = (data.tides.tides if data.tides else [])|selectattr("time", "gt", now)|list -%}
 {%- if ahead|length > 1 -%}
 {%- set next = ahead[0] -%}

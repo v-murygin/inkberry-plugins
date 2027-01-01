@@ -52,5 +52,12 @@
     "unresolved": "Ohne Ergebnis"
   },
   "more": "Mehr Spiele",
-  "back": "Zurück"
+  "back": "Zurück",
+  "help": {
+    "key": {
+      "cost": "Kostenlos, aber ohne Schlüssel geht es nicht.",
+      "step1": "Gib deine E-Mail-Adresse ein und drücke Send my free key by email.",
+      "step2": "Bestätige die Adresse in der E-Mail, die dann kommt."
+    }
+  }
 }

@@ -14,8 +14,7 @@ export async function load({ source, settings, now }) {
   const airport = settings.airport.trim().toUpperCase().replaceAll("İ", "I");
   if (!/^[A-Z]{3,4}$/.test(airport)) throw new Error("Enter the code of an airport with three letters, such as OSL");
   if (service === "avinor" && !NORWAY.includes(airport)) throw new Error(`Avinor knows only the airports of Norway: choose another service for ${airport}`);
-  const key = settings.key.trim();
-  if (service !== "avinor" && !key) throw new Error("This service needs a key");
+  const key = settings[service === "flightaware" ? "flightaware-key" : "aerodatabox-key"].trim();
   const arrivals = settings.direction === "arrivals";
   const ask = service === "avinor" ? avinor : service === "flightaware" ? flightaware : aerodatabox;
   const flights = await ask(airport, arrivals, key, Date.parse(now));

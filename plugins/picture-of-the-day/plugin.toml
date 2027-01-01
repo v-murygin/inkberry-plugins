@@ -1,7 +1,7 @@
 id = "picture-of-the-day"
 api = 1
 inkberry = "0.2.0"
-version = "1.0.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 author = "Inkberry contributors"
@@ -10,11 +10,19 @@ category = "photos"
 looks = ["calendar", "colour", "board"]
 update = "1h"
 labels = false
-sites = ["commons.wikimedia.org", "thumb.wikimedia.org"]
+sites = ["science.nasa.gov", "assets.science.nasa.gov", "commons.wikimedia.org", "thumb.wikimedia.org"]
 
 [credit]
-name = "Wikimedia Commons, Picture of the day"
-url = "https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day"
+name = "NASA (APOD) and Wikimedia Commons"
+url = "https://science.nasa.gov/apod/"
+
+[[settings]]
+key = "from"
+type = "choice"
+options = ["nasa", "commons"]
+default = "nasa"
+label = "t:label.from"
+pictures = true
 
 [[sources]]
 name = "day"

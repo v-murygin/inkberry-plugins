@@ -4,7 +4,14 @@
   "another": "Inny przystanek",
   "stop": "Przystanek i miasto",
   "only": "Tylko te linie lub kierunki, np.: U5, Pankow",
+  "trafiklab": "Czas rzeczywisty w Sztokholmie: mam darmowe konto w trafiklab.se",
   "refresh": "Odśwież",
   "platform": "Peron {{name}}",
+  "cancelled": "odwołany",
+  "no_stop": "Nie znaleziono przystanku o tej nazwie",
+  "no_stop_in": "{{town}}: nie znaleziono przystanku o tej nazwie",
+  "no_departures": "Brak znanych odjazdów z tego przystanku",
+  "no_times": "Źródło rozkładów jazdy nie podaje godzin na najbliższe 24 godziny.",
+  "write": "Wpisz nazwę tak, jak podaje ją miejscowy rozkład jazdy, w używanym tam alfabecie.",
   "views": { "next": "Najbliższe", "lines": "Linie" }
 }

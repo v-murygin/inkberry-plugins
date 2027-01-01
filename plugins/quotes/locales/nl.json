@@ -1,4 +1,7 @@
 {
-  "name": "Citaat van de dag",
-  "about": "Voor elke dag een regel uit een groot boek, toneelstuk of gedicht, in het Engels."
+  "name": "Citaat, weetje of mop van de dag",
+  "about": "Een citaat uit een groot boek, een weetje of een nette mop van de dag. De teksten zijn in het Engels en Russisch. Werkt zonder internet.",
+  "label": { "what": "Wat je ziet" },
+  "what": { "quote": "Citaat", "fact": "Weetje", "joke": "Mop" },
+  "title": { "fact": "Wist je dat?", "joke": "Mop van de dag" }
 }

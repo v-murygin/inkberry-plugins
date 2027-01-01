@@ -3,13 +3,13 @@
   "time_zone": "Europe/Berlin",
   "settings": {
     "service": "underground",
-    "station": "KNCCARY89",
+    "station": "KMAHANOV10",
     "wind": "ms",
     "pressure": "mmhg"
   },
   "data": {
     "station": {
-      "name": "Highcroft Village near the old observatory",
+      "name": "Lindenhof Village near the old observatory",
       "time": "2027-07-21T11:57:14Z",
       "holds": "2027-07-21T13:57:14Z",
       "temperature": 31.2,

@@ -13,5 +13,12 @@
   "longest": "Longest",
   "today": "Today",
   "days_one": "{{count}} day",
-  "days_other": "{{count}} days"
+  "days_other": "{{count}} days",
+  "help": {
+    "token": {
+      "step1": "Give the token a name and an end.",
+      "step2": "Add no permissions: it only reads what is public.",
+      "step3": "Press Generate token and copy the token."
+    }
+  }
 }

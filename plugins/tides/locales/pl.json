@@ -10,5 +10,8 @@
   "then_low": "potem niska woda",
   "tomorrow": "Jutro",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Tu nie ma morza",
+  "no_tides": "Morze prawie nie ma tu pływów",
+  "other_town": "Podaj miasto nad morzem na stronie tej wtyczki w telefonie."
 }

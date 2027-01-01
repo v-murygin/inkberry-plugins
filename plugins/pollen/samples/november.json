@@ -1,0 +1,65 @@
+{
+ "now": "2027-11-09T21:30:00Z",
+ "time_zone": "Australia/Sydney",
+ "settings": {
+  "service": "google",
+  "town": "Sydney",
+  "google-1": "grass",
+  "google-2": "cypress-pine",
+  "google-3": "ragweed"
+ },
+ "data": {
+  "pollen": {
+   "service": "google",
+   "steps": [
+    "very-low",
+    "low",
+    "moderate",
+    "high",
+    "very-high"
+   ],
+   "town": "Sydney",
+   "dates": [
+    "2027-11-10",
+    "2027-11-11",
+    "2027-11-12",
+    "2027-11-13",
+    "2027-11-14"
+   ],
+   "kinds": [
+    {
+     "kind": "grass",
+     "group": "grass",
+     "mine": true,
+     "days": [
+      { "date": "2027-11-10", "number": 5, "level": 5, "rank": 5000005, "peak": null },
+      { "date": "2027-11-11", "number": 4, "level": 4, "rank": 4000004, "peak": null },
+      { "date": "2027-11-12", "number": 4, "level": 4, "rank": 4000004, "peak": null },
+      { "date": "2027-11-13", "number": 2, "level": 2, "rank": 2000002, "peak": null },
+      { "date": "2027-11-14", "number": 3, "level": 3, "rank": 3000003, "peak": null }
+     ]
+    },
+    {
+     "kind": "cypress-pine",
+     "group": "tree",
+     "mine": true,
+     "days": [
+      { "date": "2027-11-10", "number": 1, "level": 1, "rank": 1000001, "peak": null },
+      { "date": "2027-11-11", "number": 1, "level": 1, "rank": 1000001, "peak": null },
+      { "date": "2027-11-12", "number": 2, "level": 2, "rank": 2000002, "peak": null },
+      { "date": "2027-11-13", "number": 1, "level": 1, "rank": 1000001, "peak": null },
+      { "date": "2027-11-14", "number": 1, "level": 1, "rank": 1000001, "peak": null }
+     ]
+    },
+    {
+     "kind": "ragweed",
+     "group": "weed",
+     "mine": true,
+     "days": []
+    }
+   ],
+   "problem": null,
+   "until": "2027-11-10T21:30:00.000Z"
+  }
+ }
+}

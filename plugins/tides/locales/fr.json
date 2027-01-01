@@ -10,5 +10,8 @@
   "then_low": "puis basse mer",
   "tomorrow": "Demain",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Il n’y a pas de mer ici",
+  "no_tides": "Ici, la mer n’a presque pas de marées",
+  "other_town": "Indiquez une ville au bord de la mer sur la page de ce plugin, sur votre téléphone."
 }

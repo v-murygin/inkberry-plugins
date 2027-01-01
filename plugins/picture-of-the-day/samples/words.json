@@ -9,7 +9,11 @@
       "licence": "CC BY-SA 4.0",
       "width": 4000,
       "height": 900,
-      "picture": null
+      "picture": null,
+      "source": "Wikimedia Commons"
     }
+  },
+  "settings": {
+    "from": "commons"
   }
 }

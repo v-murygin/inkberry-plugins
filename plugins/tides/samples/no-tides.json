@@ -1,0 +1,13 @@
+{
+  "data": {
+    "tides": {
+      "lacks": "no_tides",
+      "town": "Kiel"
+    }
+  },
+  "now": "2027-01-01T16:01:29.573266Z",
+  "settings": {
+    "town": "Kiel, DE (54.32, 10.13)"
+  },
+  "time_zone": "Europe/Berlin"
+}

@@ -1,4 +1,7 @@
 {
-  "name": "Cita del día",
-  "about": "Una frase en inglés para cada día, de un gran libro, obra de teatro o poema."
+  "name": "Cita, dato o chiste del día",
+  "about": "Una cita de un gran libro, un dato curioso o un chiste del día. Los textos están en inglés y ruso. Funciona sin internet.",
+  "label": { "what": "Qué mostrar" },
+  "what": { "quote": "Cita", "fact": "Dato curioso", "joke": "Chiste" },
+  "title": { "fact": "¿Lo sabías?", "joke": "Chiste del día" }
 }

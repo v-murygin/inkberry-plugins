@@ -17,7 +17,7 @@
     "name-2": "Jego pokój",
     "address-3": "Adres trzeciego urządzenia",
     "name-3": "Jego pokój",
-    "sensors": "Tylko dla ESPHome: nazwy czujników po przecinku",
+    "sensors": "Nazwy czujników po przecinku",
     "user": "Nazwa użytkownika, jeśli urządzenia mają hasło",
     "password": "Hasło, jeśli urządzenia je mają"
   }

@@ -13,5 +13,13 @@
     "address": "Proxmox VE地址：以https://开头、:8006结尾，例如https://192.168.1.20:8006",
     "token": "令牌ID，例如inkberry@pve!panel",
     "secret": "令牌密钥"
+  },
+  "help": {
+    "secret": {
+      "step1": "打开 Datacenter、Permissions、Users，在领域pve中添加用户inkberry。",
+      "step2": "在 Permissions 中为它授予路径 / 的角色PVEAuditor：只能读取。",
+      "step3": "在 API Tokens 中为它添加令牌panel，不勾选 Privilege Separation。",
+      "step4": "请立即复制密钥：只显示一次。"
+    }
   }
 }

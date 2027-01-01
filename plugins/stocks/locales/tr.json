@@ -7,5 +7,12 @@
   "label": {
     "symbols": "Semboller, virgülle ayrılmış en fazla 8, örneğin AAPL, SPY",
     "key": "twelvedata.com’dan ücretsiz anahtar"
+  },
+  "help": {
+    "key": {
+      "cost": "Ücretsiz, ama anahtarsız çalışmaz.",
+      "step1": "Hesap oluşturun veya oturum açın.",
+      "step2": "Anahtarı panelinizden (dashboard) kopyalayın."
+    }
   }
 }

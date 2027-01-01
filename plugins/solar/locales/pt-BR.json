@@ -21,8 +21,16 @@
   "maker": { "fronius": "Fronius, consultado em casa", "solaredge": "SolarEdge, pelo site" },
   "label": {
     "maker": "Seu inversor",
-    "address": "Fronius: endereço do inversor, como http://192.168.1.30",
-    "key": "SolarEdge: chave de API",
-    "site": "SolarEdge: número do site, se tiver vários"
+    "address": "Endereço do inversor, como http://192.168.1.30",
+    "key": "Chave de API",
+    "site": "Número do site, se tiver vários"
+  },
+  "help": {
+    "key": {
+      "step1": "Entre e abra o seu site.",
+      "step2": "Abra Admin, Site Access, Access Control e lá API Access.",
+      "step3": "Aceite os termos e toque em Generate API key.",
+      "step4": "Copie a chave e toque em Save."
+    }
   }
 }

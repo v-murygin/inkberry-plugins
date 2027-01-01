@@ -9,7 +9,7 @@
     "kind": "二维码内容",
     "network": "Wi-Fi名称",
     "password": "Wi-Fi密码",
-    "text": "文字或链接（如选择了此项）"
+    "text": "文字或链接"
   },
   "kind": { "wifi": "Wi-Fi", "text": "文字或链接" }
 }

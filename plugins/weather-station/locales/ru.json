@@ -14,10 +14,18 @@
   "pressure": { "units": "Как у панели", "hpa": "гПа", "mmhg": "мм рт. ст.", "inhg": "дюймы рт. ст." },
   "label": {
     "service": "Откуда данные",
-    "address": "Адрес, только для Ecowitt, например http://192.168.1.30",
-    "station": "Станция, не для Ecowitt: её номер или ID",
-    "key": "Ключ, не для Ecowitt: токен или API key",
+    "address": "Адрес, например http://192.168.1.30",
+    "station": "Номер или ID станции",
+    "key": "Ключ API Weather Underground",
     "wind": "Единица ветра",
-    "pressure": "Единица давления"
+    "pressure": "Единица давления",
+    "token": "Токен Tempest"
+  },
+  "help": {
+    "tempest": {
+      "cost": "Для вашей собственной станции и не для бизнеса.",
+      "step1": "Войдите и откройте Settings, Data Authorizations.",
+      "step2": "Нажмите Create Token и скопируйте токен."
+    }
   }
 }

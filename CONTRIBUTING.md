@@ -55,6 +55,8 @@ To change a plugin, raise its `version`, or nobody gets the change. Keep its id 
 
 **After the merge** the workflow [publish](.github/workflows/publish.yml) makes the list anew and puts it on the branch [catalog](https://github.com/v-murygin/inkberry-plugins/tree/catalog), which the boards read. Nobody edits that branch.
 
+**Which plugins stand first** under "More plugins", as long as they are not installed, is in [first.json](first.json), by their ids in order.
+
 **To withdraw a plugin,** delete its folder and add it to `withdrawn.json`:
 
 ```json
@@ -71,4 +73,4 @@ The link means every version from that place, `sha256` these files wherever they
 
 **A new version of Inkberry** stands in [inkberry.version](inkberry.version), in [docs/first-plugin.md](docs/first-plugin.md) and in [the skill](skills/inkberry-plugin/SKILL.md). The checks fetch the program of that version, or build it from the branch `develop` as long as it is not out.
 
-**What the checks run** you can run as well: `tools/gallery --check`, `tools/documents` and `inkberry catalog check plugins`.
+**What the checks run** you can run as well: `tools/gallery --check`, `tools/documents` and `inkberry catalog check plugins --first first.json`.

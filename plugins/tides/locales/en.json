@@ -10,5 +10,8 @@
   "then_low": "then low water",
   "tomorrow": "Tomorrow",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "There is no sea here",
+  "no_tides": "The sea here has hardly any tides",
+  "other_town": "Give this plugin a town by the sea on its page on your phone."
 }

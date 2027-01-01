@@ -12,5 +12,7 @@
   "water": "Água",
   "s": "s",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Aqui não há mar",
+  "other_town": "Informe uma cidade à beira-mar na página deste plugin, no celular."
 }

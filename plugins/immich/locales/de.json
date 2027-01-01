@@ -12,5 +12,12 @@
   },
   "photos": { "favourites": "Meine Favoriten", "all": "Alle meine Fotos" },
   "every": { "hour": "Jede Stunde", "day": "Einmal am Tag" },
-  "next": "Nächstes Foto"
+  "next": "Nächstes Foto",
+  "help": {
+    "key": {
+      "step1": "Drücke in Immich oben rechts auf dein Bild und öffne Account Settings, API Keys.",
+      "step2": "Drücke New API Key und gib nur die Rechte album.read, asset.read und asset.view.",
+      "step3": "Kopiere den Schlüssel gleich: Er wird nur einmal gezeigt."
+    }
+  }
 }

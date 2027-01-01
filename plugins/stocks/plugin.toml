@@ -1,7 +1,7 @@
 id = "stocks"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -20,6 +20,7 @@ url = "https://twelvedata.com/"
 key = "api-key"
 label = "t:label.key"
 type = "secret"
+help = { cost = "t:help.key.cost", link = "https://twelvedata.com/account/api-keys", steps = ["t:help.key.step1", "t:help.key.step2"] }
 
 [[settings]]
 key = "symbols"

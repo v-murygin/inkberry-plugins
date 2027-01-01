@@ -13,5 +13,11 @@
   "label": {
     "token": "Токен API, в настройках Todoist: Интеграции, Для разработчиков",
     "filter": "Фильтр Todoist, например today | overdue, или #Work для проекта"
+  },
+  "help": {
+    "token": {
+      "step1": "Войдите и откройте Settings, Integrations, Developer.",
+      "step2": "Нажмите Copy API token и скопируйте токен."
+    }
   }
 }

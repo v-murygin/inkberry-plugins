@@ -7,5 +7,12 @@
   "label": {
     "symbols": "Symbolen, tot 8 met komma’s, zoals AAPL, SPY",
     "key": "Gratis sleutel van twelvedata.com"
+  },
+  "help": {
+    "key": {
+      "cost": "Gratis, maar zonder sleutel werkt het niet.",
+      "step1": "Maak een account of log in.",
+      "step2": "Kopieer de sleutel uit je overzicht (dashboard)."
+    }
   }
 }

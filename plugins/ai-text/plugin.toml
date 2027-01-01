@@ -1,7 +1,7 @@
 id = "ai-text"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.0"
+inkberry = "0.2.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -27,6 +27,7 @@ default = "question"
 key = "words"
 label = "t:label.words"
 type = "text"
+needs = { what = ["own"] }
 default = ""
 
 [[settings]]
@@ -37,22 +38,52 @@ options = ["gemini", "openai", "anthropic", "other"]
 default = "gemini"
 
 [[settings]]
-key = "key"
-label = "t:label.key"
+key = "gemini-key"
+label = "t:label.gemini-key"
 type = "secret"
-optional = true
+needs = { service = ["gemini"] }
+help = { cost = "t:help.gemini.cost", link = "https://aistudio.google.com/apikey", steps = ["t:help.gemini.step1", "t:help.gemini.step2"] }
+
+[[settings]]
+key = "openai-key"
+label = "t:label.openai-key"
+type = "secret"
+needs = { service = ["openai"] }
+help = { cost = "t:help.openai.cost", link = "https://platform.openai.com/api-keys" }
+
+[[settings]]
+key = "anthropic-key"
+label = "t:label.anthropic-key"
+type = "secret"
+needs = { service = ["anthropic"] }
+help = { cost = "t:help.anthropic.cost", link = "https://platform.claude.com/keys/api-keys", steps = ["t:help.anthropic.step1"] }
 
 [[settings]]
 key = "model"
 label = "t:label.model"
 type = "text"
+needs = { service = ["gemini", "openai", "anthropic"] }
 default = ""
 
 [[settings]]
 key = "address"
 label = "t:label.address"
 type = "address"
+needs = { service = ["other"] }
+
+[[settings]]
+key = "own-model"
+label = "t:label.own-model"
+type = "text"
+needs = { service = ["other"] }
+default = ""
+
+[[settings]]
+key = "key"
+label = "t:label.key"
+type = "secret"
 optional = true
+needs = { service = ["other"] }
 
 [[sources]]
 name = "written"

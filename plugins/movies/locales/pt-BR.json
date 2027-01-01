@@ -16,5 +16,13 @@
   },
   "refresh": "Atualizar",
   "rating": "{{rating}} de 10",
-  "none": "Nenhum filme agora"
+  "none": "Nenhum filme agora",
+  "help": {
+    "key": {
+      "cost": "Grátis, mas não funciona sem uma chave.",
+      "step1": "Crie uma conta ou entre.",
+      "step2": "Abra API nas configurações da conta e aceite os termos.",
+      "step3": "Copie API Key ou API Read Access Token. Os dois funcionam."
+    }
+  }
 }

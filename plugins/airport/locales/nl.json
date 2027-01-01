@@ -6,7 +6,8 @@
     "airport": "Code van de luchthaven, zoals OSL of FRA",
     "direction": "Wat het toont",
     "service": "Dienst",
-    "key": "Sleutel van AeroDataBox (RapidAPI) of FlightAware"
+    "aerodatabox-key": "API-sleutel van AeroDataBox (RapidAPI)",
+    "flightaware-key": "API-sleutel van FlightAware"
   },
   "direction": {
     "departures": "Vertrek",
@@ -35,5 +36,13 @@
   "now": "nu {{time}}",
   "cancelled": "Geannuleerd",
   "later": "Later",
-  "earlier": "Eerder"
+  "earlier": "Eerder",
+  "help": {
+    "aerodatabox": {
+      "cost": "Het abonnement Basic is gratis. Zonder sleutel werkt het niet."
+    },
+    "flightaware": {
+      "cost": "Elke vraag kost geld. In het abonnement Personal is 5 dollar per maand gratis."
+    }
+  }
 }

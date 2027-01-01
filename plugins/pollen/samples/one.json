@@ -1,0 +1,51 @@
+{
+ "now": "2027-05-29T10:00:00Z",
+ "time_zone": "Europe/Rome",
+ "settings": {
+  "town": "Rome",
+  "kind-1": "grass"
+ },
+ "data": {
+  "pollen": {
+   "service": "europe",
+   "steps": [
+    "low",
+    "moderate",
+    "high"
+   ],
+   "town": "Rome",
+   "dates": [
+    "2027-05-29",
+    "2027-05-30",
+    "2027-05-31",
+    "2027-06-01"
+   ],
+   "kinds": [
+    {
+     "kind": "grass",
+     "group": "grass",
+     "mine": true,
+     "days": [
+      { "date": "2027-05-29", "number": 38, "level": 2, "rank": 2000038, "peak": "2027-05-29T09:00:00.000Z" },
+      { "date": "2027-05-30", "number": 52, "level": 3, "rank": 3000052, "peak": "2027-05-30T09:00:00.000Z" },
+      { "date": "2027-05-31", "number": 47, "level": 2, "rank": 2000047, "peak": "2027-05-31T09:00:00.000Z" },
+      { "date": "2027-06-01", "number": 20, "level": 2, "rank": 2000020, "peak": "2027-06-01T09:00:00.000Z" }
+     ]
+    },
+    {
+     "kind": "olive",
+     "group": "tree",
+     "mine": false,
+     "days": [
+      { "date": "2027-05-29", "number": 126, "level": 3, "rank": 3000126, "peak": "2027-05-29T10:00:00.000Z" },
+      { "date": "2027-05-30", "number": 90, "level": 2, "rank": 2000090, "peak": "2027-05-30T10:00:00.000Z" },
+      { "date": "2027-05-31", "number": 61, "level": 2, "rank": 2000061, "peak": "2027-05-31T10:00:00.000Z" },
+      { "date": "2027-06-01", "number": 44, "level": 2, "rank": 2000044, "peak": "2027-06-01T10:00:00.000Z" }
+     ]
+    }
+   ],
+   "problem": null,
+   "until": null
+  }
+ }
+}

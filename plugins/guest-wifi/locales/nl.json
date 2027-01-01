@@ -9,7 +9,7 @@
     "kind": "Wat er in de code staat",
     "network": "Naam van het wifinetwerk",
     "password": "Wachtwoord van de wifi",
-    "text": "Tekst of link, als je dat hebt gekozen"
+    "text": "Tekst of link"
   },
   "kind": { "wifi": "Wifi", "text": "Een tekst of een link" }
 }

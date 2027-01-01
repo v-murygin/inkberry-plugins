@@ -2,15 +2,14 @@ const DAY = 24 * 60 * 60 * 1000;
 
 // What was spent comes as { month: its first day, currency, spent, today, week, tokens, days: [spent on each day so far], length: of the month,
 // left, limit }, and what is used of a subscription as { windows: [{ minutes, used: percent, ends }] }.
-export async function load({ settings: { service, key, address } }) {
+export async function load({ settings }) {
+  const { service } = settings;
   if (service === "claude" || service === "codex") {
-    if (!address) throw new Error("enter the address of the file with the limits, see the page of the plugin");
-    return { windows: windows(await ask(address, {})) };
+    return { windows: windows(await ask(settings.address, {})) };
   }
-  if (!key) throw new Error("this service needs a key");
   // The page may be drawn in another month than the services have, and with numbers from before.
   const { first } = month();
-  return { month: new Date(first).toISOString().slice(0, 10), ...await { anthropic, openai, openrouter }[service](key) };
+  return { month: new Date(first).toISOString().slice(0, 10), ...await { anthropic, openai, openrouter }[service](settings[`${service}-key`]) };
 }
 
 // The services begin a day and a month at midnight in UTC.

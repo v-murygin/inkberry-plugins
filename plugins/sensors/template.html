@@ -5,7 +5,7 @@
 {#- In steps of 50, or the picture would change all day. -#}
 {%- macro co2(room) %}{{ ((room.co2 / 50)|round * 50)|number(0) }} ppm{% endmacro -%}
 {%- macro dust(room) %}{{ room.pm25|number(0) }} µg/m³{% endmacro -%}
-{%- set heard = data.air.rooms|rejectattr("silent")|list -%}
+{%- set heard = data.sensors.rooms|rejectattr("silent")|list -%}
 {%- set ns = namespace(top=heard|first, worst=0, stuffy=[]) -%}
 {%- for room in heard -%}
 {%- set need = (2 if room.co2 is number and room.co2 >= 975 else 0) + (1 if room.humidity is number and room.humidity >= 65 else 0) -%}
@@ -14,7 +14,7 @@
 {%- endfor -%}
 {%- set top = ns.top -%}
 {%- if top -%}
-{%- set others = data.air.rooms|reject("eq", top)|list -%}
+{%- set others = data.sensors.rooms|reject("eq", top)|list -%}
 {%- set facts = ([{"key": "humidity", "text": top.humidity|number(0) ~ "%", "high": ns.worst in [1, 3]}] if top.humidity is number else [])
   + ([{"key": "co2", "text": co2(top), "high": ns.worst >= 2}] if top.co2 is number else [])
   + ([{"key": "pm25", "text": dust(top), "high": false}] if top.pm25 is number else []) -%}

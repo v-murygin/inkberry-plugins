@@ -21,8 +21,16 @@
   "maker": { "fronius": "Fronius, asked at home", "solaredge": "SolarEdge, by its website" },
   "label": {
     "maker": "Your inverter",
-    "address": "Fronius: address of the inverter, such as http://192.168.1.30",
-    "key": "SolarEdge: API key",
-    "site": "SolarEdge: number of the site, if you have several"
+    "address": "Address of the inverter, such as http://192.168.1.30",
+    "key": "API key",
+    "site": "Number of the site, if you have several"
+  },
+  "help": {
+    "key": {
+      "step1": "Sign in and open your site.",
+      "step2": "Open Admin, Site Access, Access Control, and there API Access.",
+      "step3": "Accept the terms and press Generate API key.",
+      "step4": "Copy the key and press Save."
+    }
   }
 }

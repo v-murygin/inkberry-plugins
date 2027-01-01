@@ -1,0 +1,15 @@
+{
+ "now": "2027-01-01T16:58:00Z",
+ "time_zone": "Europe/Istanbul",
+ "settings": {
+  "stop": "Taksim, Istanbul",
+  "only": ""
+ },
+ "data": {
+  "board": {
+   "lacks": "no_departures",
+   "stop": "TAKSİM",
+   "town": "Istanbul"
+  }
+ }
+}

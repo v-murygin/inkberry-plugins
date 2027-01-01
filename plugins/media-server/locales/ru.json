@@ -20,8 +20,21 @@
   "label": {
     "server": "Ваш сервер",
     "address": "Адрес с http:// или https://, например http://192.168.1.10:8096",
-    "key": "Jellyfin: ключ API. Plex: токен. Navidrome: пароль",
-    "user": "Имя пользователя, только для Navidrome",
-    "playing": "Показывать, что играет сейчас"
+    "user": "Имя пользователя",
+    "playing": "Показывать, что играет сейчас",
+    "jellyfin-key": "Ключ API Jellyfin",
+    "plex-token": "Токен Plex",
+    "password": "Пароль"
+  },
+  "help": {
+    "jellyfin": {
+      "step1": "В Jellyfin откройте Dashboard, API Keys.",
+      "step2": "Создайте там новый ключ для этого плагина и скопируйте его."
+    },
+    "plex": {
+      "step1": "Войдите в Plex в браузере и откройте Get Info любого фильма.",
+      "step2": "Нажмите внизу ссылку XML.",
+      "step3": "В адресе новой страницы токен стоит после X-Plex-Token=."
+    }
   }
 }

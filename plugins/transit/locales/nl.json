@@ -4,7 +4,14 @@
   "another": "Nog een halte",
   "stop": "Halte en plaats",
   "only": "Alleen deze lijnen of richtingen, zoals: U5, Pankow",
+  "trafiklab": "Actuele tijden in Stockholm: ik heb een gratis account bij trafiklab.se",
   "refresh": "Vernieuwen",
   "platform": "Spoor {{name}}",
+  "cancelled": "vervalt",
+  "no_stop": "Geen halte met deze naam gevonden",
+  "no_stop_in": "Geen halte met deze naam gevonden in {{town}}",
+  "no_departures": "Voor deze halte zijn geen vertrektijden bekend",
+  "no_times": "De bron van de dienstregelingen heeft geen tijden voor de komende 24 uur.",
+  "write": "Schrijf de naam zoals die daar op de dienstregeling staat, in het schrift dat men daar gebruikt.",
   "views": { "next": "Volgend vertrek", "lines": "Lijnen" }
 }

@@ -4,7 +4,14 @@
   "another": "Un autre arrêt",
   "stop": "Arrêt et ville",
   "only": "Seulement ces lignes ou directions, par exemple : U5, Pankow",
+  "trafiklab": "Temps réel à Stockholm : j’ai un compte gratuit sur trafiklab.se",
   "refresh": "Actualiser",
   "platform": "Quai {{name}}",
+  "cancelled": "supprimé",
+  "no_stop": "Aucun arrêt de ce nom n’a été trouvé",
+  "no_stop_in": "{{town}} : aucun arrêt de ce nom n’a été trouvé",
+  "no_departures": "Aucun départ connu pour cet arrêt",
+  "no_times": "La source des horaires n’indique rien pour les prochaines 24 heures.",
+  "write": "Écrivez le nom comme sur les horaires de là-bas, dans l’alphabet utilisé sur place.",
   "views": { "next": "Prochain départ", "lines": "Lignes" }
 }

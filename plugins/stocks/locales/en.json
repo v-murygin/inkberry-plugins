@@ -7,5 +7,12 @@
   "label": {
     "symbols": "Symbols, up to 8 with commas, like AAPL, SPY",
     "key": "Free key from twelvedata.com"
+  },
+  "help": {
+    "key": {
+      "cost": "Free, but it does not work without a key.",
+      "step1": "Make an account, or sign in.",
+      "step2": "Copy the key from your dashboard."
+    }
   }
 }

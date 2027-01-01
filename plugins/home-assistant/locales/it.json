@@ -44,5 +44,12 @@
     "disconnected": "non in linea",
     "wet": "bagnato",
     "dry": "asciutto"
+  },
+  "help": {
+    "token": {
+      "step1": "In Home Assistant apri il tuo profilo e lì Security.",
+      "step2": "In Long-lived access tokens premi Create token e dagli un nome.",
+      "step3": "Copialo subito: viene mostrato una sola volta."
+    }
   }
 }

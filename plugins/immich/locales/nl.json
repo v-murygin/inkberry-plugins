@@ -12,5 +12,12 @@
   },
   "photos": { "favourites": "Mijn favorieten", "all": "Al mijn foto’s" },
   "every": { "hour": "Elk uur", "day": "Eén keer per dag" },
-  "next": "Volgende foto"
+  "next": "Volgende foto",
+  "help": {
+    "key": {
+      "step1": "Druk in Immich rechtsboven op je foto en open Account Settings, API Keys.",
+      "step2": "Druk op New API Key en geef alleen de rechten album.read, asset.read en asset.view.",
+      "step3": "Kopieer de sleutel meteen: hij wordt maar één keer getoond."
+    }
+  }
 }

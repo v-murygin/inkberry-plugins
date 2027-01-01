@@ -4,7 +4,6 @@ export async function load({ settings }) {
 }
 
 async function fronius({ address }) {
-  if (!address) throw new Error("enter the address of the Fronius inverter");
   const answer = await fetch(new URL("/solar_api/v1/GetPowerFlowRealtimeData.fcgi", address));
   if (answer.status === 404) throw new Error("There is no Solar API at this address: switch it on in the pages of the inverter, under Communication");
   if (!answer.ok) throw new Error(`the inverter answered ${answer.status}`);
@@ -27,7 +26,6 @@ async function fronius({ address }) {
 }
 
 async function solaredge({ key, site }) {
-  if (!key) throw new Error("enter the API key of SolarEdge");
   const id = site.trim() || (await ask("/sites/list?size=1", key)).sites?.site?.[0]?.id;
   if (!id) throw new Error("this API key has no site at SolarEdge");
   const [{ overview }, flow] = await Promise.all([

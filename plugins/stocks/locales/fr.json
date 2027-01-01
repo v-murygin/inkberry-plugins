@@ -7,5 +7,12 @@
   "label": {
     "symbols": "Symboles, jusqu’à 8 séparés par des virgules, comme AAPL, SPY",
     "key": "Clé gratuite de twelvedata.com"
+  },
+  "help": {
+    "key": {
+      "cost": "Gratuit, mais rien ne marche sans clé.",
+      "step1": "Créez un compte ou connectez-vous.",
+      "step2": "Copiez la clé depuis votre tableau de bord (dashboard)."
+    }
   }
 }

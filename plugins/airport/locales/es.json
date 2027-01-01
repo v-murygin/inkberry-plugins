@@ -6,7 +6,8 @@
     "airport": "Código del aeropuerto, como OSL o FRA",
     "direction": "Qué muestra",
     "service": "Servicio",
-    "key": "Clave de AeroDataBox (RapidAPI) o FlightAware"
+    "aerodatabox-key": "Clave de API de AeroDataBox (RapidAPI)",
+    "flightaware-key": "Clave de API de FlightAware"
   },
   "direction": {
     "departures": "Salidas",
@@ -35,5 +36,13 @@
   "now": "ahora {{time}}",
   "cancelled": "Cancelado",
   "later": "Después",
-  "earlier": "Antes"
+  "earlier": "Antes",
+  "help": {
+    "aerodatabox": {
+      "cost": "El plan Basic es gratis. No funciona sin una clave."
+    },
+    "flightaware": {
+      "cost": "Cada consulta cuesta dinero. El plan Personal incluye 5 dólares gratis al mes."
+    }
+  }
 }

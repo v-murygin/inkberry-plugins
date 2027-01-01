@@ -10,5 +10,8 @@
   "then_low": "dann Niedrigwasser",
   "tomorrow": "Morgen",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Hier ist kein Meer",
+  "no_tides": "Das Meer hat hier kaum Gezeiten",
+  "other_town": "Gib dem Plugin auf seiner Seite am Handy einen Ort am Meer."
 }

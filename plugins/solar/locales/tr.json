@@ -21,8 +21,16 @@
   "maker": { "fronius": "Fronius, evden sorulur", "solaredge": "SolarEdge, web sitesinden" },
   "label": {
     "maker": "İnvertörünüz",
-    "address": "Fronius: invertörün adresi, örneğin http://192.168.1.30",
-    "key": "SolarEdge: API anahtarı",
-    "site": "SolarEdge: birden çok tesis varsa tesis numarası"
+    "address": "İnvertörün adresi, örneğin http://192.168.1.30",
+    "key": "API anahtarı",
+    "site": "Birden çok tesis varsa tesis numarası"
+  },
+  "help": {
+    "key": {
+      "step1": "Oturum açın ve tesisinizi açın.",
+      "step2": "Admin, Site Access, Access Control ve orada API Access bölümünü açın.",
+      "step3": "Koşulları kabul edin ve Generate API key düğmesine basın.",
+      "step4": "Anahtarı kopyalayın ve Save düğmesine basın."
+    }
   }
 }

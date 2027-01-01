@@ -52,5 +52,12 @@
     "unresolved": "Bez wyniku"
   },
   "more": "Więcej meczów",
-  "back": "Wstecz"
+  "back": "Wstecz",
+  "help": {
+    "key": {
+      "cost": "Za darmo, ale bez klucza nie działa.",
+      "step1": "Wpisz swój adres e-mail i naciśnij Send my free key by email.",
+      "step2": "Potwierdź adres w wiadomości, którą dostaniesz."
+    }
+  }
 }

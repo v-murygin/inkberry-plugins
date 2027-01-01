@@ -44,5 +44,12 @@
     "disconnected": "offline",
     "wet": "nat",
     "dry": "droog"
+  },
+  "help": {
+    "token": {
+      "step1": "Open in Home Assistant je profiel en daar Security.",
+      "step2": "Druk bij Long-lived access tokens op Create token en geef hem een naam.",
+      "step3": "Kopieer hem meteen: hij wordt maar één keer getoond."
+    }
   }
 }

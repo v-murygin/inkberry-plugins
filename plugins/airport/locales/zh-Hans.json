@@ -6,7 +6,8 @@
     "airport": "机场代码，例如OSL或FRA",
     "direction": "显示内容",
     "service": "服务",
-    "key": "AeroDataBox（RapidAPI）或FlightAware的密钥"
+    "aerodatabox-key": "AeroDataBox (RapidAPI)的API密钥",
+    "flightaware-key": "FlightAware的API密钥"
   },
   "direction": {
     "departures": "出发",
@@ -35,5 +36,13 @@
   "now": "改为{{time}}",
   "cancelled": "已取消",
   "later": "往后",
-  "earlier": "往前"
+  "earlier": "往前",
+  "help": {
+    "aerodatabox": {
+      "cost": "Basic方案免费。没有密钥无法使用。"
+    },
+    "flightaware": {
+      "cost": "每次查询都收费。Personal方案每月有5美元免费额度。"
+    }
+  }
 }

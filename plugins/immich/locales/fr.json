@@ -12,5 +12,12 @@
   },
   "photos": { "favourites": "Mes favoris", "all": "Toutes mes photos" },
   "every": { "hour": "Toutes les heures", "day": "Une fois par jour" },
-  "next": "Photo suivante"
+  "next": "Photo suivante",
+  "help": {
+    "key": {
+      "step1": "Dans Immich, appuyez sur votre image en haut à droite et ouvrez Account Settings, API Keys.",
+      "step2": "Appuyez sur New API Key et ne donnez que les droits album.read, asset.read et asset.view.",
+      "step3": "Copiez la clé tout de suite : elle ne s’affiche qu’une fois."
+    }
+  }
 }

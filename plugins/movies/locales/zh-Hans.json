@@ -16,5 +16,13 @@
   },
   "refresh": "刷新",
   "rating": "{{rating}}/10",
-  "none": "目前没有电影"
+  "none": "目前没有电影",
+  "help": {
+    "key": {
+      "cost": "免费，但没有密钥无法使用。",
+      "step1": "注册账户或登录。",
+      "step2": "在账户设置中打开 API 并同意条款。",
+      "step3": "复制 API Key 或 API Read Access Token，两者都可以。"
+    }
+  }
 }

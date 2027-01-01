@@ -28,10 +28,28 @@
   },
   "label": {
     "what": "写什么",
-    "words": "你自己的要求（如上面选择了此项）",
+    "words": "你自己的要求",
     "service": "撰写服务",
-    "key": "API密钥。家中的Ollama不需要",
-    "model": "模型。仅其他服务需要填写",
-    "address": "地址，仅其他服务需要"
+    "key": "API密钥（如该服务需要）",
+    "model": "其他模型（如果知道名称）",
+    "address": "地址，例如http://192.168.1.20:11434",
+    "gemini-key": "Google Gemini的API密钥",
+    "openai-key": "OpenAI的API密钥",
+    "anthropic-key": "Anthropic的API密钥",
+    "own-model": "模型名称，例如gemma3:4b"
+  },
+  "help": {
+    "gemini": {
+      "cost": "在限额内免费，但没有密钥无法使用。",
+      "step1": "用Google账户登录。",
+      "step2": "点按 Create API key，然后复制密钥。"
+    },
+    "openai": {
+      "cost": "每段文字都会产生少量费用，没有密钥无法使用。"
+    },
+    "anthropic": {
+      "cost": "每段文字都会产生少量费用，没有密钥无法使用。",
+      "step1": "点按 Create key，然后复制密钥。"
+    }
   }
 }

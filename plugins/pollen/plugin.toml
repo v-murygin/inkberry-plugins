@@ -1,0 +1,176 @@
+id = "pollen"
+api = 1
+inkberry = "0.2.1"
+version = "1.0.0"
+name = "t:name"
+about = "t:about"
+another = "t:another"
+author = "Inkberry contributors"
+licence = "MIT"
+category = "weather"
+looks = ["calendar", "colour", "board"]
+update = "1h"
+views = ["today", "days"]
+sites = ["geocoding-api.open-meteo.com", "air-quality-api.open-meteo.com", "pollenapi.com", "pollen.googleapis.com"]
+
+[credit]
+name = "Open-Meteo, CAMS, Atmospore, Google Maps"
+url = "https://atmospore.com/"
+licence = "CC BY 4.0 for Open-Meteo.com"
+licence_url = "https://creativecommons.org/licenses/by/4.0/"
+
+[[settings]]
+key = "service"
+type = "choice"
+label = "t:label.service"
+options = ["europe", "world", "google"]
+default = "europe"
+
+[[settings]]
+key = "atmospore-key"
+type = "secret"
+label = "t:label.atmospore-key"
+needs = { service = ["world"] }
+help = { cost = "t:help.atmospore.cost", link = "https://atmospore.com/plans", steps = ["t:help.atmospore.step1", "t:help.atmospore.step2"] }
+
+[[settings]]
+key = "google-key"
+type = "secret"
+label = "t:label.google-key"
+needs = { service = ["google"] }
+help = { cost = "t:help.google.cost", link = "https://console.cloud.google.com/apis/library/pollen.googleapis.com", steps = ["t:help.google.step1", "t:help.google.step2", "t:help.google.step3", "t:help.google.step4"] }
+
+[[settings]]
+key = "town"
+type = "text"
+label = "t:label.town"
+default = ""
+prefill = "place"
+
+# The kinds of Open-Meteo, and below them those of Atmospore and of Google.
+[[settings]]
+key = "kind-1"
+type = "choice"
+label = "t:label.kind-1"
+needs = { service = ["europe"] }
+options = ["none", "alder", "birch", "olive", "grass", "mugwort", "ragweed"]
+default = "none"
+
+[[settings]]
+key = "kind-2"
+type = "choice"
+label = "t:label.kind-2"
+needs = { service = ["europe"] }
+options = ["none", "alder", "birch", "olive", "grass", "mugwort", "ragweed"]
+default = "none"
+
+[[settings]]
+key = "kind-3"
+type = "choice"
+label = "t:label.kind-3"
+needs = { service = ["europe"] }
+options = ["none", "alder", "birch", "olive", "grass", "mugwort", "ragweed"]
+default = "none"
+
+[[settings]]
+key = "world-1"
+type = "choice"
+label = "t:label.world-1"
+needs = { service = ["world"] }
+options = [
+  "none", "alder", "ash", "birch", "birch-family", "cecropia", "chestnut", "cypress", "elm", "hazel",
+  "hickory", "maple", "oak", "olive", "pine", "pine-family", "plane", "poplar", "spruce", "willow",
+  "grass", "bermuda", "mugwort", "nettle", "pellitory", "plantain", "ragweed", "mould", "alternaria",
+  "ascospores", "aspergillus", "basidiospores", "cladosporium",
+]
+default = "none"
+
+[[settings]]
+key = "world-2"
+type = "choice"
+label = "t:label.world-2"
+needs = { service = ["world"] }
+options = [
+  "none", "alder", "ash", "birch", "birch-family", "cecropia", "chestnut", "cypress", "elm", "hazel",
+  "hickory", "maple", "oak", "olive", "pine", "pine-family", "plane", "poplar", "spruce", "willow",
+  "grass", "bermuda", "mugwort", "nettle", "pellitory", "plantain", "ragweed", "mould", "alternaria",
+  "ascospores", "aspergillus", "basidiospores", "cladosporium",
+]
+default = "none"
+
+[[settings]]
+key = "world-3"
+type = "choice"
+label = "t:label.world-3"
+needs = { service = ["world"] }
+options = [
+  "none", "alder", "ash", "birch", "birch-family", "cecropia", "chestnut", "cypress", "elm", "hazel",
+  "hickory", "maple", "oak", "olive", "pine", "pine-family", "plane", "poplar", "spruce", "willow",
+  "grass", "bermuda", "mugwort", "nettle", "pellitory", "plantain", "ragweed", "mould", "alternaria",
+  "ascospores", "aspergillus", "basidiospores", "cladosporium",
+]
+default = "none"
+
+[[settings]]
+key = "google-1"
+type = "choice"
+label = "t:label.google-1"
+needs = { service = ["google"] }
+options = [
+  "none", "trees", "alder", "ash", "birch", "cypress-pine", "elm", "hazel", "japanese-cedar", "japanese-cypress", "juniper",
+  "maple", "oak", "olive", "pine", "poplar", "grass", "weeds", "mugwort", "ragweed",
+]
+default = "none"
+
+[[settings]]
+key = "google-2"
+type = "choice"
+label = "t:label.google-2"
+needs = { service = ["google"] }
+options = [
+  "none", "trees", "alder", "ash", "birch", "cypress-pine", "elm", "hazel", "japanese-cedar", "japanese-cypress", "juniper",
+  "maple", "oak", "olive", "pine", "poplar", "grass", "weeds", "mugwort", "ragweed",
+]
+default = "none"
+
+[[settings]]
+key = "google-3"
+type = "choice"
+label = "t:label.google-3"
+needs = { service = ["google"] }
+options = [
+  "none", "trees", "alder", "ash", "birch", "cypress-pine", "elm", "hazel", "japanese-cedar", "japanese-cypress", "juniper",
+  "maple", "oak", "olive", "pine", "poplar", "grass", "weeds", "mugwort", "ragweed",
+]
+default = "none"
+
+[[settings]]
+key = "mould"
+type = "bool"
+label = "t:label.mould"
+needs = { service = ["world"] }
+default = false
+
+[[settings]]
+key = "calm"
+type = "bool"
+label = "t:label.calm"
+default = true
+
+# They make a new forecast once a day. This asks 4 times a day: Atmospore gives 100 a day for free, Google 5,000 a month.
+[[sources]]
+name = "pollen"
+load = "load.js"
+every = "6h"
+
+[[action]]
+id = "view"
+label = "t:views"
+does = "switch-view"
+repeat = true
+
+[[action]]
+id = "refresh"
+label = "t:refresh"
+does = "refresh"
+repeat = true

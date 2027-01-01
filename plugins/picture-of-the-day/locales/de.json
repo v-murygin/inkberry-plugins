@@ -1,5 +1,7 @@
 {
   "name": "Bild des Tages",
-  "about": "Das Bild des Tages von Wikimedia Commons, mit dem, was es zeigt, und wer es gemacht hat.",
+  "about": "Das Bild des Tages der NASA aus dem Weltraum oder das von Wikimedia Commons, mit dem, was es zeigt, und wer es gemacht hat.",
+  "label": { "from": "Woher es kommt" },
+  "from": { "nasa": "NASA: Weltraum", "commons": "Wikimedia Commons: alle Themen" },
   "refresh": "Neu laden"
 }

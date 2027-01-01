@@ -15,5 +15,14 @@
   "label": {
     "key": "YouTube Data API v3 anahtarı",
     "channel": "Kanal, örneğin @YouTube"
+  },
+  "help": {
+    "key": {
+      "cost": "Ücretsiz, ama anahtarsız çalışmaz.",
+      "step1": "Bir proje oluşturun ve içinde YouTube Data API v3 hizmetini açın.",
+      "step2": "Credentials bölümünü açın, Create credentials düğmesine basın ve API key seçin.",
+      "step3": "API restrictions altında onu YouTube Data API v3 ile sınırlayın.",
+      "step4": "Create düğmesine basın ve anahtarı kopyalayın."
+    }
   }
 }

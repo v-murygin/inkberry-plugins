@@ -12,8 +12,9 @@ const SEASONS = {
 };
 
 export async function load({ settings, now }) {
-  const isHockey = (settings.nhl ?? "none") !== "none";
-  const [, league, slug] = isHockey ? ["", "nhl", settings.nhl] : /^(\w+?)-(.+)$/.exec(settings.team);
+  const { league } = settings;
+  const isHockey = league === "nhl";
+  const slug = settings[league];
   const { path, start, end } = SEASONS[league];
   const today = Date.parse(now.slice(0, 10));
 

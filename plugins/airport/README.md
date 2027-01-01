@@ -37,7 +37,7 @@ Only the service that you choose, and it learns the airport, your key and the in
 
 - **Code of the airport:** the three letters that stand on tickets, such as `OSL` or `FRA`. AeroDataBox and FlightAware also take the four letters of pilots, such as `EDDF`.
 - **What it shows:** departures or arrivals.
-- **Service** and **Key**, see above.
+- **Service** and its **key**, see above. Each service has a field of its own, so a key goes to no other one.
 
 The next flight that is not cancelled stands on top. Further flights are behind the buttons **Later** and **Earlier**. All times are in the time zone of your panel, not in that of the airport. A time that differs by less than 5 minutes from the plan is shown as planned.
 

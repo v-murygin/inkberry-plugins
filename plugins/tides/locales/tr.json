@@ -10,5 +10,8 @@
   "then_low": "sonra alçak su",
   "tomorrow": "Yarın",
   "m": "m",
-  "ft": "ft"
+  "ft": "ft",
+  "no_sea": "Burada deniz yok",
+  "no_tides": "Buradaki denizde gelgit neredeyse yok",
+  "other_town": "Telefonda bu eklentinin sayfasına deniz kıyısında bir şehir yazın."
 }

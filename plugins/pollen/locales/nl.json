@@ -1,0 +1,110 @@
+{
+  "name": "Pollen",
+  "about": "Wat er vandaag en de komende dagen in je plaats vliegt: groot je eigen allergieën, of de sterkste soorten.",
+  "another": "Pollen elders",
+  "refresh": "Vernieuwen",
+  "views": { "today": "Vandaag", "days": "Komende dagen" },
+  "label": {
+    "service": "Waar de gegevens vandaan komen",
+    "atmospore-key": "Sleutel van Atmospore",
+    "google-key": "Sleutel van Google",
+    "town": "Plaats, zoals: Portland, Oregon",
+    "kind-1": "Mijn allergie 1 (zonder keuze staan de sterkste soorten er)",
+    "kind-2": "Mijn allergie 2",
+    "kind-3": "Mijn allergie 3",
+    "world-1": "Mijn allergie 1 (zonder keuze staan de sterkste soorten er)",
+    "world-2": "Mijn allergie 2",
+    "world-3": "Mijn allergie 3",
+    "google-1": "Mijn allergie 1 (zonder keuze staan de sterkste soorten er)",
+    "google-2": "Mijn allergie 2",
+    "google-3": "Mijn allergie 3",
+    "mould": "Ook schimmels tonen",
+    "calm": "De pagina ook tonen als er niets vliegt"
+  },
+  "service": {
+    "europe": "Europa (Open-Meteo, geen sleutel)",
+    "world": "Wereld (Atmospore, gratis sleutel)",
+    "google": "Ruim 65 landen (Google, sleutel)"
+  },
+  "help": {
+    "atmospore": {"cost": "Gratis en zonder betaalkaart, maar zonder sleutel werkt het niet.", "step1": "Kies het gratis abonnement en maak een account.", "step2": "Maak een sleutel in je account, kopieer hem en vul hem hier in."},
+    "google": {"cost": "Gratis tot 5.000 aanvragen per maand; een paneel doet er ongeveer 125. Google vraagt een betaalkaart, en zonder sleutel werkt het niet.", "step1": "Druk op ‘Enable’ op de pagina die opent. Google vraagt eerst om een project met een factureringsaccount.", "step2": "Open onder ‘Google Maps Platform’ ‘Keys & Credentials’ en druk op ‘Create credentials’ en dan op ‘API key’.", "step3": "Laat bij ‘Select API restrictions’ alleen ‘Pollen API’ staan, zodat de sleutel nergens anders voor geldt. Druk op ‘Create’.", "step4": "Kopieer de sleutel en vul hem hier in."}
+  },
+  "level": { "none": "geen", "very-low": "zeer weinig", "low": "weinig", "moderate": "matig", "high": "veel", "very-high": "zeer veel" },
+  "unknown": "onbekend",
+  "peak": "meeste om {{time}}",
+  "clear": "Geen pollen",
+  "until": "Tot {{date}} wordt niets verwacht",
+  "also": "Ook in de lucht:",
+  "unit": "per m³ lucht",
+  "index": "Index van 0 tot 5",
+  "problem": {
+    "place": {"title": "Geen gegevens voor hier", "europe": "Open-Meteo kent pollen alleen in Europa. Kies voor andere plaatsen op de telefoon de hele wereld met een gratis sleutel.", "world": "Atmospore heeft geen pollengegevens voor deze plaats.", "google": "Google heeft geen pollengegevens voor deze plaats."},
+    "silent": {"title": "Geen nieuwe gegevens", "text": "De laatste verwachting is te oud om te tonen."},
+    "kinds": {"title": "Hier niet bekend", "text": "De dienst heeft over deze soorten geen gegevens voor deze plaats."}
+  },
+  "kind": {
+    "alder": "Els", "ash": "Es", "birch": "Berk", "birch-family": "Berkenfamilie", "cecropia": "Cecropia", "chestnut": "Tamme kastanje",
+    "cypress": "Cipres", "elm": "Iep", "hazel": "Hazelaar", "hickory": "Hickory", "maple": "Esdoorn", "oak": "Eik", "olive": "Olijf",
+    "pine": "Den", "pine-family": "Dennenfamilie", "plane": "Plataan", "poplar": "Populier", "spruce": "Spar", "willow": "Wilg",
+    "grass": "Grassen", "bermuda": "Handjesgras", "mugwort": "Bijvoet", "nettle": "Brandnetel", "pellitory": "Glaskruid",
+    "plantain": "Weegbree", "ragweed": "Ambrosia", "mould": "Schimmels", "alternaria": "Alternaria", "ascospores": "Ascosporen",
+    "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporen", "cladosporium": "Cladosporium", "trees": "Bomen",
+    "weeds": "Kruiden", "cypress-pine": "Australische cipres", "japanese-cedar": "Japanse ceder", "japanese-cypress": "Japanse cipres",
+    "juniper": "Jeneverbes", "cedar": "Japanse ceder, cipres"
+  },
+  "kind-1": {
+    "none": "geen", "alder": "Els", "birch": "Berk", "olive": "Olijf", "grass": "Grassen", "mugwort": "Bijvoet", "ragweed": "Ambrosia"
+  },
+  "kind-2": {
+    "none": "geen", "alder": "Els", "birch": "Berk", "olive": "Olijf", "grass": "Grassen", "mugwort": "Bijvoet", "ragweed": "Ambrosia"
+  },
+  "kind-3": {
+    "none": "geen", "alder": "Els", "birch": "Berk", "olive": "Olijf", "grass": "Grassen", "mugwort": "Bijvoet", "ragweed": "Ambrosia"
+  },
+  "world-1": {
+    "none": "geen", "alder": "Els", "ash": "Es", "birch": "Berk", "birch-family": "Berkenfamilie", "cecropia": "Cecropia",
+    "chestnut": "Tamme kastanje", "cypress": "Cipres", "elm": "Iep", "hazel": "Hazelaar", "hickory": "Hickory", "maple": "Esdoorn",
+    "oak": "Eik", "olive": "Olijf", "pine": "Den", "pine-family": "Dennenfamilie", "plane": "Plataan", "poplar": "Populier",
+    "spruce": "Spar", "willow": "Wilg", "grass": "Grassen", "bermuda": "Handjesgras", "mugwort": "Bijvoet", "nettle": "Brandnetel",
+    "pellitory": "Glaskruid", "plantain": "Weegbree", "ragweed": "Ambrosia", "mould": "Schimmels", "alternaria": "Alternaria",
+    "ascospores": "Ascosporen", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporen",
+    "cladosporium": "Cladosporium"
+  },
+  "world-2": {
+    "none": "geen", "alder": "Els", "ash": "Es", "birch": "Berk", "birch-family": "Berkenfamilie", "cecropia": "Cecropia",
+    "chestnut": "Tamme kastanje", "cypress": "Cipres", "elm": "Iep", "hazel": "Hazelaar", "hickory": "Hickory", "maple": "Esdoorn",
+    "oak": "Eik", "olive": "Olijf", "pine": "Den", "pine-family": "Dennenfamilie", "plane": "Plataan", "poplar": "Populier",
+    "spruce": "Spar", "willow": "Wilg", "grass": "Grassen", "bermuda": "Handjesgras", "mugwort": "Bijvoet", "nettle": "Brandnetel",
+    "pellitory": "Glaskruid", "plantain": "Weegbree", "ragweed": "Ambrosia", "mould": "Schimmels", "alternaria": "Alternaria",
+    "ascospores": "Ascosporen", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporen",
+    "cladosporium": "Cladosporium"
+  },
+  "world-3": {
+    "none": "geen", "alder": "Els", "ash": "Es", "birch": "Berk", "birch-family": "Berkenfamilie", "cecropia": "Cecropia",
+    "chestnut": "Tamme kastanje", "cypress": "Cipres", "elm": "Iep", "hazel": "Hazelaar", "hickory": "Hickory", "maple": "Esdoorn",
+    "oak": "Eik", "olive": "Olijf", "pine": "Den", "pine-family": "Dennenfamilie", "plane": "Plataan", "poplar": "Populier",
+    "spruce": "Spar", "willow": "Wilg", "grass": "Grassen", "bermuda": "Handjesgras", "mugwort": "Bijvoet", "nettle": "Brandnetel",
+    "pellitory": "Glaskruid", "plantain": "Weegbree", "ragweed": "Ambrosia", "mould": "Schimmels", "alternaria": "Alternaria",
+    "ascospores": "Ascosporen", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiosporen",
+    "cladosporium": "Cladosporium"
+  },
+  "google-1": {
+    "none": "geen", "trees": "Bomen", "alder": "Els", "ash": "Es", "birch": "Berk", "cypress-pine": "Australische cipres", "elm": "Iep",
+    "hazel": "Hazelaar", "japanese-cedar": "Japanse ceder", "japanese-cypress": "Japanse cipres", "juniper": "Jeneverbes",
+    "maple": "Esdoorn", "oak": "Eik", "olive": "Olijf", "pine": "Den", "poplar": "Populier", "grass": "Grassen", "weeds": "Kruiden",
+    "mugwort": "Bijvoet", "ragweed": "Ambrosia"
+  },
+  "google-2": {
+    "none": "geen", "trees": "Bomen", "alder": "Els", "ash": "Es", "birch": "Berk", "cypress-pine": "Australische cipres", "elm": "Iep",
+    "hazel": "Hazelaar", "japanese-cedar": "Japanse ceder", "japanese-cypress": "Japanse cipres", "juniper": "Jeneverbes",
+    "maple": "Esdoorn", "oak": "Eik", "olive": "Olijf", "pine": "Den", "poplar": "Populier", "grass": "Grassen", "weeds": "Kruiden",
+    "mugwort": "Bijvoet", "ragweed": "Ambrosia"
+  },
+  "google-3": {
+    "none": "geen", "trees": "Bomen", "alder": "Els", "ash": "Es", "birch": "Berk", "cypress-pine": "Australische cipres", "elm": "Iep",
+    "hazel": "Hazelaar", "japanese-cedar": "Japanse ceder", "japanese-cypress": "Japanse cipres", "juniper": "Jeneverbes",
+    "maple": "Esdoorn", "oak": "Eik", "olive": "Olijf", "pine": "Den", "poplar": "Populier", "grass": "Grassen", "weeds": "Kruiden",
+    "mugwort": "Bijvoet", "ragweed": "Ambrosia"
+  }
+}

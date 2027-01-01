@@ -1,5 +1,7 @@
 {
   "name": "Günün resmi",
-  "about": "Wikimedia Commons’ta günün resmi, ne gösterdiği ve kimin yaptığıyla birlikte.",
+  "about": "NASA’nın uzaydan ya da Wikimedia Commons’ın günün resmi, ne gösterdiği ve kimin yaptığıyla birlikte.",
+  "label": { "from": "Nereden gelsin" },
+  "from": { "nasa": "NASA: uzay", "commons": "Wikimedia Commons: her konu" },
   "refresh": "Yenile"
 }

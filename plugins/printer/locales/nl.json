@@ -32,5 +32,12 @@
   "label": {
     "address": "Adres van Mainsail, Fluidd of Moonraker, zoals http://192.168.1.20",
     "key": "API-sleutel, alleen als Moonraker die vraagt"
+  },
+  "help": {
+    "key": {
+      "cost": "Alleen nodig als Moonraker je paneel er niet zonder toelaat.",
+      "step1": "Open op een apparaat dat wel mag het adres van Moonraker met /access/api_key erachter.",
+      "step2": "Kopieer wat daar achter result staat."
+    }
   }
 }

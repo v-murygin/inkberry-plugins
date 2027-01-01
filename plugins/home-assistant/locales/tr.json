@@ -44,5 +44,12 @@
     "disconnected": "çevrimdışı",
     "wet": "ıslak",
     "dry": "kuru"
+  },
+  "help": {
+    "token": {
+      "step1": "Home Assistant içinde profilinizi ve orada Security bölümünü açın.",
+      "step2": "Long-lived access tokens altında Create token düğmesine basın ve bir ad verin.",
+      "step3": "Hemen kopyalayın: yalnızca bir kez gösterilir."
+    }
   }
 }

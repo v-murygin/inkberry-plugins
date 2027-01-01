@@ -1,0 +1,110 @@
+{
+  "name": "Pollen",
+  "about": "What flies in your town today and on the next days: your own allergies in large letters, or the strongest kinds.",
+  "another": "Pollen elsewhere",
+  "refresh": "Refresh",
+  "views": { "today": "Today", "days": "Next days" },
+  "label": {
+    "service": "Where the data come from",
+    "atmospore-key": "Key from Atmospore",
+    "google-key": "Key from Google",
+    "town": "Town, such as: Portland, Oregon",
+    "kind-1": "My allergy 1 (without any, the strongest kinds stand there)",
+    "kind-2": "My allergy 2",
+    "kind-3": "My allergy 3",
+    "world-1": "My allergy 1 (without any, the strongest kinds stand there)",
+    "world-2": "My allergy 2",
+    "world-3": "My allergy 3",
+    "google-1": "My allergy 1 (without any, the strongest kinds stand there)",
+    "google-2": "My allergy 2",
+    "google-3": "My allergy 3",
+    "mould": "Show mould too",
+    "calm": "Show the page also when nothing flies"
+  },
+  "service": {
+    "europe": "Europe (Open-Meteo, no key)",
+    "world": "Whole world (Atmospore, free key)",
+    "google": "Over 65 countries (Google, key)"
+  },
+  "help": {
+    "atmospore": {"cost": "Free, without a payment card, but it does not work without a key.", "step1": "Choose the free plan and make an account.", "step2": "Create a key in your account, copy it and enter it here."},
+    "google": {"cost": "Free up to 5,000 requests a month, and a panel asks about 125 times. Google wants a payment card, and it does not work without a key.", "step1": "Press “Enable” on the page that opens. Google first asks for a project with a billing account.", "step2": "Under “Google Maps Platform”, open “Keys & Credentials” and press “Create credentials”, then “API key”.", "step3": "In “Select API restrictions”, leave only “Pollen API”, so that the key is good for nothing else. Press “Create”.", "step4": "Copy the key and enter it here."}
+  },
+  "level": { "none": "none", "very-low": "very low", "low": "low", "moderate": "moderate", "high": "high", "very-high": "very high" },
+  "unknown": "not known",
+  "peak": "most at {{time}}",
+  "clear": "No pollen",
+  "until": "None is expected until {{date}}",
+  "also": "Also in the air:",
+  "unit": "per m³ of air",
+  "index": "Index from 0 to 5",
+  "problem": {
+    "place": {"title": "No data here", "europe": "Open-Meteo knows pollen only in Europe. For other places, choose the whole world with a free key on the phone.", "world": "Atmospore has no pollen data for this place.", "google": "Google has no pollen data for this place."},
+    "silent": {"title": "No new data", "text": "The last forecast is too old to be shown."},
+    "kinds": {"title": "Not known here", "text": "The service has no data on these kinds for this place."}
+  },
+  "kind": {
+    "alder": "Alder", "ash": "Ash", "birch": "Birch", "birch-family": "Birch family", "cecropia": "Cecropia",
+    "chestnut": "Sweet chestnut", "cypress": "Cypress", "elm": "Elm", "hazel": "Hazel", "hickory": "Hickory", "maple": "Maple",
+    "oak": "Oak", "olive": "Olive", "pine": "Pine", "pine-family": "Pine family", "plane": "Plane", "poplar": "Cottonwood, poplar",
+    "spruce": "Spruce", "willow": "Willow", "grass": "Grasses", "bermuda": "Bermuda grass", "mugwort": "Mugwort", "nettle": "Nettle",
+    "pellitory": "Pellitory", "plantain": "Plantain", "ragweed": "Ragweed", "mould": "Mould", "alternaria": "Alternaria",
+    "ascospores": "Ascospores", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiospores",
+    "cladosporium": "Cladosporium", "trees": "Trees", "weeds": "Weeds", "cypress-pine": "Cypress pine",
+    "japanese-cedar": "Japanese cedar", "japanese-cypress": "Japanese cypress", "juniper": "Juniper", "cedar": "Cedar, cypress"
+  },
+  "kind-1": {
+    "none": "none", "alder": "Alder", "birch": "Birch", "olive": "Olive", "grass": "Grasses", "mugwort": "Mugwort", "ragweed": "Ragweed"
+  },
+  "kind-2": {
+    "none": "none", "alder": "Alder", "birch": "Birch", "olive": "Olive", "grass": "Grasses", "mugwort": "Mugwort", "ragweed": "Ragweed"
+  },
+  "kind-3": {
+    "none": "none", "alder": "Alder", "birch": "Birch", "olive": "Olive", "grass": "Grasses", "mugwort": "Mugwort", "ragweed": "Ragweed"
+  },
+  "world-1": {
+    "none": "none", "alder": "Alder", "ash": "Ash", "birch": "Birch", "birch-family": "Birch family", "cecropia": "Cecropia",
+    "chestnut": "Sweet chestnut", "cypress": "Cypress", "elm": "Elm", "hazel": "Hazel", "hickory": "Hickory", "maple": "Maple",
+    "oak": "Oak", "olive": "Olive", "pine": "Pine", "pine-family": "Pine family", "plane": "Plane", "poplar": "Cottonwood, poplar",
+    "spruce": "Spruce", "willow": "Willow", "grass": "Grasses", "bermuda": "Bermuda grass", "mugwort": "Mugwort", "nettle": "Nettle",
+    "pellitory": "Pellitory", "plantain": "Plantain", "ragweed": "Ragweed", "mould": "Mould", "alternaria": "Alternaria",
+    "ascospores": "Ascospores", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiospores",
+    "cladosporium": "Cladosporium"
+  },
+  "world-2": {
+    "none": "none", "alder": "Alder", "ash": "Ash", "birch": "Birch", "birch-family": "Birch family", "cecropia": "Cecropia",
+    "chestnut": "Sweet chestnut", "cypress": "Cypress", "elm": "Elm", "hazel": "Hazel", "hickory": "Hickory", "maple": "Maple",
+    "oak": "Oak", "olive": "Olive", "pine": "Pine", "pine-family": "Pine family", "plane": "Plane", "poplar": "Cottonwood, poplar",
+    "spruce": "Spruce", "willow": "Willow", "grass": "Grasses", "bermuda": "Bermuda grass", "mugwort": "Mugwort", "nettle": "Nettle",
+    "pellitory": "Pellitory", "plantain": "Plantain", "ragweed": "Ragweed", "mould": "Mould", "alternaria": "Alternaria",
+    "ascospores": "Ascospores", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiospores",
+    "cladosporium": "Cladosporium"
+  },
+  "world-3": {
+    "none": "none", "alder": "Alder", "ash": "Ash", "birch": "Birch", "birch-family": "Birch family", "cecropia": "Cecropia",
+    "chestnut": "Sweet chestnut", "cypress": "Cypress", "elm": "Elm", "hazel": "Hazel", "hickory": "Hickory", "maple": "Maple",
+    "oak": "Oak", "olive": "Olive", "pine": "Pine", "pine-family": "Pine family", "plane": "Plane", "poplar": "Cottonwood, poplar",
+    "spruce": "Spruce", "willow": "Willow", "grass": "Grasses", "bermuda": "Bermuda grass", "mugwort": "Mugwort", "nettle": "Nettle",
+    "pellitory": "Pellitory", "plantain": "Plantain", "ragweed": "Ragweed", "mould": "Mould", "alternaria": "Alternaria",
+    "ascospores": "Ascospores", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Basidiospores",
+    "cladosporium": "Cladosporium"
+  },
+  "google-1": {
+    "none": "none", "trees": "Trees", "alder": "Alder", "ash": "Ash", "birch": "Birch", "cypress-pine": "Cypress pine", "elm": "Elm",
+    "hazel": "Hazel", "japanese-cedar": "Japanese cedar", "japanese-cypress": "Japanese cypress", "juniper": "Juniper", "maple": "Maple",
+    "oak": "Oak", "olive": "Olive", "pine": "Pine", "poplar": "Cottonwood, poplar", "grass": "Grasses", "weeds": "Weeds",
+    "mugwort": "Mugwort", "ragweed": "Ragweed"
+  },
+  "google-2": {
+    "none": "none", "trees": "Trees", "alder": "Alder", "ash": "Ash", "birch": "Birch", "cypress-pine": "Cypress pine", "elm": "Elm",
+    "hazel": "Hazel", "japanese-cedar": "Japanese cedar", "japanese-cypress": "Japanese cypress", "juniper": "Juniper", "maple": "Maple",
+    "oak": "Oak", "olive": "Olive", "pine": "Pine", "poplar": "Cottonwood, poplar", "grass": "Grasses", "weeds": "Weeds",
+    "mugwort": "Mugwort", "ragweed": "Ragweed"
+  },
+  "google-3": {
+    "none": "none", "trees": "Trees", "alder": "Alder", "ash": "Ash", "birch": "Birch", "cypress-pine": "Cypress pine", "elm": "Elm",
+    "hazel": "Hazel", "japanese-cedar": "Japanese cedar", "japanese-cypress": "Japanese cypress", "juniper": "Juniper", "maple": "Maple",
+    "oak": "Oak", "olive": "Olive", "pine": "Pine", "poplar": "Cottonwood, poplar", "grass": "Grasses", "weeds": "Weeds",
+    "mugwort": "Mugwort", "ragweed": "Ragweed"
+  }
+}

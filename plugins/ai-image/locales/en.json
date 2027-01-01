@@ -21,11 +21,35 @@
   "most": { "1": "1", "2": "2", "3": "3", "5": "5" },
   "label": {
     "service": "Who draws",
-    "key": "API key of this service",
-    "account": "Account ID, only for Cloudflare",
+    "account": "Account ID of Cloudflare",
     "words": "What to draw. Several ideas with ; take turns",
     "style": "Style",
     "most": "Pictures a day, at most",
-    "model": "Another model, if you know its name"
+    "model": "Another model, if you know its name",
+    "openai-key": "API key of OpenAI",
+    "gemini-key": "API key of Google Gemini",
+    "pollinations-key": "API key of Pollinations",
+    "cloudflare-token": "API token of Cloudflare"
+  },
+  "help": {
+    "openai": {
+      "cost": "Each picture costs a little money, and it does not work without the key."
+    },
+    "gemini": {
+      "cost": "Each picture costs a little money, and it does not work without the key.",
+      "step1": "Sign in with a Google account.",
+      "step2": "Press Create API key and copy the key."
+    },
+    "pollinations": {
+      "cost": "Each picture costs a little money, and it does not work without the key.",
+      "step1": "Sign in with GitHub or Google.",
+      "step2": "Make a secret key. It begins with sk_."
+    },
+    "cloudflare": {
+      "cost": "Free up to a limit for each day.",
+      "step1": "Sign in and open Workers AI, Use REST API.",
+      "step2": "Press Create a Workers AI API Token and copy the token.",
+      "step3": "Copy the Account ID there too. It goes into the field below."
+    }
   }
 }

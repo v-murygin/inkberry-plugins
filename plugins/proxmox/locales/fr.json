@@ -17,5 +17,13 @@
     "address": "Adresse de Proxmox VE : commence par https:// et finit par :8006, par exemple https://192.168.1.20:8006",
     "token": "Identifiant du jeton, par exemple inkberry@pve!panel",
     "secret": "Secret du jeton"
+  },
+  "help": {
+    "secret": {
+      "step1": "Ouvrez Datacenter, Permissions, Users et ajoutez l’utilisateur inkberry dans le realm pve.",
+      "step2": "Sous Permissions, donnez-lui le rôle PVEAuditor pour le chemin / : il ne peut que lire.",
+      "step3": "Sous API Tokens, ajoutez pour lui le jeton panel, sans Privilege Separation.",
+      "step4": "Copiez le secret tout de suite : il ne s’affiche qu’une fois."
+    }
   }
 }

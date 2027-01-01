@@ -9,7 +9,7 @@
   "label": {
     "from": "Where the menu comes from",
     "page": "Address of its menu page, such as https://….nutrislice.com/menu/… or https://menus.healthepro.com/…",
-    "mon": "Own menu: Monday, such as Pasta, salad",
+    "mon": "Monday, such as Pasta, salad",
     "tue": "Tuesday",
     "wed": "Wednesday",
     "thu": "Thursday",

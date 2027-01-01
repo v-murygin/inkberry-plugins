@@ -2,7 +2,8 @@
   "now": "2024-10-30T12:00:00Z",
   "time_zone": "Europe/Berlin",
   "settings": {
-    "team": "mlb-yankees"
+    "league": "mlb",
+    "mlb": "yankees"
   },
   "data": {
     "games": {

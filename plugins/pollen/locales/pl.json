@@ -1,0 +1,110 @@
+{
+  "name": "Pyłki",
+  "about": "Co pyli dziś i w najbliższych dniach w twoim mieście: dużymi literami twoje alergie albo najsilniejsze rośliny.",
+  "another": "Pyłki gdzie indziej",
+  "refresh": "Odśwież",
+  "views": { "today": "Dzisiaj", "days": "Kolejne dni" },
+  "label": {
+    "service": "Skąd pochodzą dane",
+    "atmospore-key": "Klucz z Atmospore",
+    "google-key": "Klucz od Google",
+    "town": "Miasto, np.: Portland, Oregon",
+    "kind-1": "Moja alergia 1 (bez wyboru widać najsilniejsze rośliny)",
+    "kind-2": "Moja alergia 2",
+    "kind-3": "Moja alergia 3",
+    "world-1": "Moja alergia 1 (bez wyboru widać najsilniejsze rośliny)",
+    "world-2": "Moja alergia 2",
+    "world-3": "Moja alergia 3",
+    "google-1": "Moja alergia 1 (bez wyboru widać najsilniejsze rośliny)",
+    "google-2": "Moja alergia 2",
+    "google-3": "Moja alergia 3",
+    "mould": "Pokazuj też pleśnie",
+    "calm": "Pokazuj stronę także, gdy nic nie pyli"
+  },
+  "service": {
+    "europe": "Europa (Open-Meteo, bez klucza)",
+    "world": "Świat (Atmospore, darmowy klucz)",
+    "google": "Ponad 65 krajów (Google, klucz)"
+  },
+  "help": {
+    "atmospore": {"cost": "Bezpłatnie i bez karty płatniczej, ale bez klucza nie działa.", "step1": "Wybierz bezpłatny plan i załóż konto.", "step2": "Utwórz klucz na swoim koncie, skopiuj go i wpisz tutaj."},
+    "google": {"cost": "Bezpłatnie do 5000 zapytań miesięcznie, a panel wysyła około 125. Google wymaga karty płatniczej, a bez klucza nie działa.", "step1": "Na stronie, która się otworzy, naciśnij „Enable”. Najpierw Google wymaga projektu z kontem rozliczeniowym.", "step2": "W „Google Maps Platform” otwórz „Keys & Credentials” i naciśnij „Create credentials”, a potem „API key”.", "step3": "W „Select API restrictions” zostaw tylko „Pollen API”, żeby klucz nie działał nigdzie indziej. Naciśnij „Create”.", "step4": "Skopiuj klucz i wpisz go tutaj."}
+  },
+  "level": { "none": "brak", "very-low": "bardzo niskie", "low": "niskie", "moderate": "średnie", "high": "wysokie", "very-high": "bardzo wysokie" },
+  "unknown": "brak danych",
+  "peak": "najwięcej o {{time}}",
+  "clear": "Brak pyłków",
+  "until": "Nie są spodziewane do {{date}}",
+  "also": "Także w powietrzu:",
+  "unit": "na m³ powietrza",
+  "index": "Indeks od 0 do 5",
+  "problem": {
+    "place": {"title": "Brak danych dla tego miejsca", "europe": "Open-Meteo zna pyłki tylko w Europie. Dla innych miejsc wybierz w telefonie cały świat z bezpłatnym kluczem.", "world": "Atmospore nie ma danych o pyłkach dla tego miejsca.", "google": "Google nie ma danych o pyłkach dla tego miejsca."},
+    "silent": {"title": "Brak nowych danych", "text": "Ostatnia prognoza jest zbyt stara, by ją pokazać."},
+    "kinds": {"title": "Tutaj nieznane", "text": "Serwis nie ma danych o tych roślinach dla tego miejsca."}
+  },
+  "kind": {
+    "alder": "Olsza", "ash": "Jesion", "birch": "Brzoza", "birch-family": "Brzozowate", "cecropia": "Cecropia",
+    "chestnut": "Kasztan jadalny", "cypress": "Cyprys", "elm": "Wiąz", "hazel": "Leszczyna", "hickory": "Orzesznik", "maple": "Klon",
+    "oak": "Dąb", "olive": "Oliwka", "pine": "Sosna", "pine-family": "Sosnowate", "plane": "Platan", "poplar": "Topola",
+    "spruce": "Świerk", "willow": "Wierzba", "grass": "Trawy", "bermuda": "Trawa bermudzka", "mugwort": "Bylica", "nettle": "Pokrzywa",
+    "pellitory": "Parietaria", "plantain": "Babka", "ragweed": "Ambrozja", "mould": "Pleśnie", "alternaria": "Alternaria",
+    "ascospores": "Askospory", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Bazydiospory",
+    "cladosporium": "Cladosporium", "trees": "Drzewa", "weeds": "Chwasty", "cypress-pine": "Cyprys australijski",
+    "japanese-cedar": "Kryptomeria", "japanese-cypress": "Cyprysik japoński", "juniper": "Jałowiec", "cedar": "Kryptomeria, cyprys"
+  },
+  "kind-1": {
+    "none": "brak", "alder": "Olsza", "birch": "Brzoza", "olive": "Oliwka", "grass": "Trawy", "mugwort": "Bylica", "ragweed": "Ambrozja"
+  },
+  "kind-2": {
+    "none": "brak", "alder": "Olsza", "birch": "Brzoza", "olive": "Oliwka", "grass": "Trawy", "mugwort": "Bylica", "ragweed": "Ambrozja"
+  },
+  "kind-3": {
+    "none": "brak", "alder": "Olsza", "birch": "Brzoza", "olive": "Oliwka", "grass": "Trawy", "mugwort": "Bylica", "ragweed": "Ambrozja"
+  },
+  "world-1": {
+    "none": "brak", "alder": "Olsza", "ash": "Jesion", "birch": "Brzoza", "birch-family": "Brzozowate", "cecropia": "Cecropia",
+    "chestnut": "Kasztan jadalny", "cypress": "Cyprys", "elm": "Wiąz", "hazel": "Leszczyna", "hickory": "Orzesznik", "maple": "Klon",
+    "oak": "Dąb", "olive": "Oliwka", "pine": "Sosna", "pine-family": "Sosnowate", "plane": "Platan", "poplar": "Topola",
+    "spruce": "Świerk", "willow": "Wierzba", "grass": "Trawy", "bermuda": "Trawa bermudzka", "mugwort": "Bylica", "nettle": "Pokrzywa",
+    "pellitory": "Parietaria", "plantain": "Babka", "ragweed": "Ambrozja", "mould": "Pleśnie", "alternaria": "Alternaria",
+    "ascospores": "Askospory", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Bazydiospory",
+    "cladosporium": "Cladosporium"
+  },
+  "world-2": {
+    "none": "brak", "alder": "Olsza", "ash": "Jesion", "birch": "Brzoza", "birch-family": "Brzozowate", "cecropia": "Cecropia",
+    "chestnut": "Kasztan jadalny", "cypress": "Cyprys", "elm": "Wiąz", "hazel": "Leszczyna", "hickory": "Orzesznik", "maple": "Klon",
+    "oak": "Dąb", "olive": "Oliwka", "pine": "Sosna", "pine-family": "Sosnowate", "plane": "Platan", "poplar": "Topola",
+    "spruce": "Świerk", "willow": "Wierzba", "grass": "Trawy", "bermuda": "Trawa bermudzka", "mugwort": "Bylica", "nettle": "Pokrzywa",
+    "pellitory": "Parietaria", "plantain": "Babka", "ragweed": "Ambrozja", "mould": "Pleśnie", "alternaria": "Alternaria",
+    "ascospores": "Askospory", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Bazydiospory",
+    "cladosporium": "Cladosporium"
+  },
+  "world-3": {
+    "none": "brak", "alder": "Olsza", "ash": "Jesion", "birch": "Brzoza", "birch-family": "Brzozowate", "cecropia": "Cecropia",
+    "chestnut": "Kasztan jadalny", "cypress": "Cyprys", "elm": "Wiąz", "hazel": "Leszczyna", "hickory": "Orzesznik", "maple": "Klon",
+    "oak": "Dąb", "olive": "Oliwka", "pine": "Sosna", "pine-family": "Sosnowate", "plane": "Platan", "poplar": "Topola",
+    "spruce": "Świerk", "willow": "Wierzba", "grass": "Trawy", "bermuda": "Trawa bermudzka", "mugwort": "Bylica", "nettle": "Pokrzywa",
+    "pellitory": "Parietaria", "plantain": "Babka", "ragweed": "Ambrozja", "mould": "Pleśnie", "alternaria": "Alternaria",
+    "ascospores": "Askospory", "aspergillus": "Aspergillus, Penicillium", "basidiospores": "Bazydiospory",
+    "cladosporium": "Cladosporium"
+  },
+  "google-1": {
+    "none": "brak", "trees": "Drzewa", "alder": "Olsza", "ash": "Jesion", "birch": "Brzoza", "cypress-pine": "Cyprys australijski",
+    "elm": "Wiąz", "hazel": "Leszczyna", "japanese-cedar": "Kryptomeria", "japanese-cypress": "Cyprysik japoński", "juniper": "Jałowiec",
+    "maple": "Klon", "oak": "Dąb", "olive": "Oliwka", "pine": "Sosna", "poplar": "Topola", "grass": "Trawy", "weeds": "Chwasty",
+    "mugwort": "Bylica", "ragweed": "Ambrozja"
+  },
+  "google-2": {
+    "none": "brak", "trees": "Drzewa", "alder": "Olsza", "ash": "Jesion", "birch": "Brzoza", "cypress-pine": "Cyprys australijski",
+    "elm": "Wiąz", "hazel": "Leszczyna", "japanese-cedar": "Kryptomeria", "japanese-cypress": "Cyprysik japoński", "juniper": "Jałowiec",
+    "maple": "Klon", "oak": "Dąb", "olive": "Oliwka", "pine": "Sosna", "poplar": "Topola", "grass": "Trawy", "weeds": "Chwasty",
+    "mugwort": "Bylica", "ragweed": "Ambrozja"
+  },
+  "google-3": {
+    "none": "brak", "trees": "Drzewa", "alder": "Olsza", "ash": "Jesion", "birch": "Brzoza", "cypress-pine": "Cyprys australijski",
+    "elm": "Wiąz", "hazel": "Leszczyna", "japanese-cedar": "Kryptomeria", "japanese-cypress": "Cyprysik japoński", "juniper": "Jałowiec",
+    "maple": "Klon", "oak": "Dąb", "olive": "Oliwka", "pine": "Sosna", "poplar": "Topola", "grass": "Trawy", "weeds": "Chwasty",
+    "mugwort": "Bylica", "ragweed": "Ambrozja"
+  }
+}

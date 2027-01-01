@@ -21,8 +21,16 @@
   "maker": { "fronius": "Fronius, напрямую дома", "solaredge": "SolarEdge, через их сайт" },
   "label": {
     "maker": "Ваш инвертор",
-    "address": "Fronius: адрес инвертора, например http://192.168.1.30",
-    "key": "SolarEdge: ключ API",
-    "site": "SolarEdge: номер объекта, если их несколько"
+    "address": "Адрес инвертора, например http://192.168.1.30",
+    "key": "Ключ API",
+    "site": "Номер объекта, если их несколько"
+  },
+  "help": {
+    "key": {
+      "step1": "Войдите и откройте свой объект.",
+      "step2": "Откройте Admin, Site Access, Access Control, а там API Access.",
+      "step3": "Примите условия и нажмите Generate API key.",
+      "step4": "Скопируйте ключ и нажмите Save."
+    }
   }
 }

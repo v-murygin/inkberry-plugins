@@ -15,9 +15,9 @@ Do you only want to install one? Choose it in the [gallery](../README.md#gallery
   | [countdown](../plugins/countdown/) | no data |
   | [launches](../plugins/launches/) | a source with an address, and two views |
   | [feed](../plugins/feed/) | a script that reads the feed that the user names |
-  | [space](../plugins/space/) | a script, and a picture from the network |
+  | [picture-of-the-day](../plugins/picture-of-the-day/) | a script, and a picture from the network |
   | [home-assistant](../plugins/home-assistant/) | a script that asks a device at home, with a key |
-  | [departures](../plugins/departures/) | a script in Python with two requests in a row |
+  | [sensors](../plugins/sensors/) | a script in Python that signs its requests to devices at home |
 
 To look something up:
 

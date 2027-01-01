@@ -2,7 +2,8 @@
   "now": "2025-09-10T12:00:00Z",
   "time_zone": "Europe/Berlin",
   "settings": {
-    "team": "nfl-buccaneers"
+    "league": "nfl",
+    "nfl": "buccaneers"
   },
   "data": {
     "games": {

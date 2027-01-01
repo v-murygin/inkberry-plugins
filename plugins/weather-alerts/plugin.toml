@@ -1,7 +1,7 @@
 id = "weather-alerts"
 api = 1
-inkberry = "0.2.0"
-version = "1.0.1"
+inkberry = "0.2.1"
+version = "1.0.2"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -22,7 +22,8 @@ licence_url = "https://creativecommons.org/licenses/by/4.0/"
 key = "town"
 type = "text"
 label = "t:town"
-default = "Berlin"
+default = ""
+prefill = "place"
 
 [[settings]]
 key = "calm"

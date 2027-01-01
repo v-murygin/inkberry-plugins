@@ -1,4 +1,22 @@
 {#- The next high or low water in large digits, and below it the curve of today with the time and height of each. -#}
+{%- if data.tides.lacks -%}
+{#- The town is not by the sea, or has hardly any tides: better no coast than a wrong one. -#}
+<!doctype html>
+<html>
+<head>
+<style>
+{% include "parts.css" %}
+.lacks { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; margin: 0 var(--side); }
+.lacks b { font-size: {{ 8 if theme == "board" else 6.4 }}rem; font-weight: 800; line-height: 1.1; }
+.lacks p { margin: 2.4rem 0 0; font-size: {{ 4.2 if theme == "board" else 3.2 }}rem; font-weight: 600; line-height: 1.3; }
+</style>
+</head>
+<body{% if panel.color %} class="rain"{% endif %}>
+<header class="header"><b>{{ data.tides.town }}</b><span>{{ now|date("day_month" if panel.height >= panel.width else "short") }}</span></header>
+<div class="lacks"><b>{{ t(data.tides.lacks) }}</b><p>{{ t("other_town") }}</p></div>
+</body>
+</html>
+{%- endif -%}
 {%- set is_portrait = panel.height >= panel.width -%}
 {#- A square panel has the letters of an upright one and much less height. -#}
 {%- set is_square = is_portrait and panel.height < panel.width * 1.3 -%}

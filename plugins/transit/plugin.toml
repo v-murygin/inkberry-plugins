@@ -1,7 +1,7 @@
 id = "transit"
 api = 1
 inkberry = "0.2.0"
-version = "1.0.1"
+version = "1.1.0"
 name = "t:name"
 about = "t:about"
 another = "t:another"
@@ -11,11 +11,22 @@ category = "travel"
 looks = ["calendar", "colour", "board"]
 update = "10m"
 views = ["next", "lines"]
-sites = ["api.transitous.org"]
+sites = [
+    "api.transitous.org",
+    "api.entur.io",
+    "api.tfl.gov.uk",
+    "journeyplanner.integration.sl.se",
+    "transport.integration.sl.se",
+    "www.wienerlinien.at",
+    "rt.data.gov.hk",
+    "data.etabus.gov.hk",
+    "www.rtd-denver.com",
+    "open-data.rtd-denver.com",
+]
 
 [credit]
-name = "Transitous and OpenStreetMap"
-url = "https://transitous.org/sources/"
+name = "Transitous, OpenStreetMap and others"
+url = "https://github.com/v-murygin/inkberry-plugins/blob/main/plugins/transit/README.md#licence"
 
 [[settings]]
 key = "stop"
@@ -28,6 +39,12 @@ key = "only"
 type = "text"
 label = "t:only"
 default = ""
+
+[[settings]]
+key = "trafiklab"
+type = "bool"
+label = "t:trafiklab"
+default = false
 
 [[sources]]
 name = "board"
