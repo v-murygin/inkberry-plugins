@@ -1,7 +1,7 @@
 // Finds the stop by its name, and then asks what departs there.
 const API = "https://api.transitous.org/api/v1";
 // Transitous wants each program to say its name, its version and where its makers can be reached.
-const headers = { "user-agent": "inkberry-transit/1.0.0" };
+const headers = { "user-agent": "inkberry-transit/1.0.1 (https://github.com/v-murygin/inkberry-plugins)" };
 
 export async function load({ settings, panel, now }) {
   // Without English, names in Japan and elsewhere come in signs that no panel can draw.

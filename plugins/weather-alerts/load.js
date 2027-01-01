@@ -44,7 +44,10 @@ export async function load({ now, settings, panel }) {
 }
 
 async function american({ latitude, longitude }) {
-  const { features } = await ask("The National Weather Service", `https://api.weather.gov/alerts/active?point=${latitude.toFixed(4)},${longitude.toFixed(4)}`);
+  const { features } = await ask("The National Weather Service", `https://api.weather.gov/alerts/active?point=${latitude.toFixed(4)},${longitude.toFixed(4)}`, {
+    // It wants each program to say where its makers can be reached.
+    "user-agent": "inkberry-weather-alerts/1.0.1 (https://github.com/v-murygin/inkberry-plugins)",
+  });
   return features.map(({ properties }) => properties).filter(({ status }) => status === "Actual").map((its) => ({
     kind: kind(its.event),
     event: { en: its.event },
@@ -189,8 +192,8 @@ async function find(typed, language) {
   throw new Error(`"${name}" is not in "${rest.join(", ")}", but in ${known.join(", ")}`);
 }
 
-async function ask(name, address) {
-  const answer = await fetch(address);
+async function ask(name, address, headers = {}) {
+  const answer = await fetch(address, { headers });
   if (!answer.ok) throw new Error(`${name} answered ${answer.status}`);
   return answer.json();
 }

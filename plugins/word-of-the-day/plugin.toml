@@ -1,7 +1,7 @@
 id = "word-of-the-day"
 api = 1
 inkberry = "0.2.0"
-version = "1.0.0"
+version = "1.0.1"
 name = "t:name"
 about = "t:about"
 author = "Inkberry contributors"

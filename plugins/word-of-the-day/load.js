@@ -4,6 +4,8 @@ const MONTHS = [
   "January", "February", "March", "April", "May", "June",
   "July", "August", "September", "October", "November", "December",
 ];
+// Wikimedia wants each program to say where its makers can be reached.
+const headers = { "user-agent": "inkberry-word-of-the-day/1.0.1 (https://github.com/v-murygin/inkberry-plugins)" };
 
 export async function load() {
   const now = new Date();
@@ -15,7 +17,7 @@ export async function load() {
 
 async function word(day) {
   const [year, month, date] = [day.getFullYear(), day.getMonth(), day.getDate()];
-  const answer = await fetch(`${PAGE}Wiktionary:Word_of_the_day/${year}/${MONTHS[month]}_${date}`);
+  const answer = await fetch(`${PAGE}Wiktionary:Word_of_the_day/${year}/${MONTHS[month]}_${date}`, { headers });
   if (!answer.ok) throw new Error(`Wiktionary answered ${answer.status}`);
   // A page that nobody has written yet is an answer without `parse`.
   const { parse } = await answer.json();

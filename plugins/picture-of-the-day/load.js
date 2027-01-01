@@ -1,4 +1,6 @@
 const API = "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&";
+// Wikimedia wants each program to say where its makers can be reached.
+const headers = { "user-agent": "inkberry-picture-of-the-day/1.0.1 (https://github.com/v-murygin/inkberry-plugins)" };
 
 export async function load({ panel }) {
   const date = new Date().toISOString().slice(0, 10); // the picture changes at midnight UTC
@@ -29,7 +31,7 @@ export async function load({ panel }) {
 }
 
 async function ask(query) {
-  const answer = await fetch(API + new URLSearchParams(query));
+  const answer = await fetch(API + new URLSearchParams(query), { headers });
   if (!answer.ok) throw new Error(`Wikimedia Commons answered ${answer.status}`);
   return answer.json();
 }
@@ -43,7 +45,7 @@ async function words(page, language) {
 // A film or a drawing may have no small JPEG or PNG. Then the page shows the words alone.
 async function show(address) {
   try {
-    const answer = await fetch(address);
+    const answer = await fetch(address, { headers });
     return answer.ok ? await answer.picture() : null;
   } catch {
     return null;
