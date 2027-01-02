@@ -8,7 +8,7 @@ The download of a release is only for the boards, so build the program for your 
 
 ```sh
 rustup toolchain install 1.101.0 --profile minimal
-cargo +1.101.0 install --locked --git https://github.com/v-murygin/inkberry --tag v0.2.1 inkberry
+cargo +1.101.0 install --locked --git https://github.com/v-murygin/inkberry --tag v0.3.0 inkberry
 ```
 
 From a copy of [the source code](https://github.com/v-murygin/inkberry), `cargo build -p inkberry` and `export PATH="$PWD/target/debug:$PATH"` do the same, the second in every terminal that you use for this. Windows has not been tried.
