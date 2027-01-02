@@ -2,7 +2,7 @@
 name: inkberry-plugin
 description: Makes a plugin for Inkberry, the e-ink dashboard for Raspberry Pi, or changes one, and brings it into the store of plugins, from which everybody can install it on the phone. Use when someone wants to show something on an Inkberry panel, or mentions plugin.toml, inkberry-plugins, inkberry check or inkberry render.
 license: MIT
-compatibility: Describes Inkberry 0.2.1. Needs its program inkberry to check and draw the plugin, on a Mac or Linux, and git to give it to others.
+compatibility: Describes Inkberry 0.3.0. Needs its program inkberry to check and draw the plugin, on a Mac or Linux, and git to give it to others.
 ---
 
 # Make a plugin for Inkberry
@@ -43,7 +43,7 @@ In a copy of Inkberry's source code, `cargo run -p inkberry --` takes the place 
 
 ```sh
 rustup toolchain install 1.101.0 --profile minimal
-cargo +1.101.0 install --locked --git https://github.com/v-murygin/inkberry --tag v0.2.1 inkberry
+cargo +1.101.0 install --locked --git https://github.com/v-murygin/inkberry --tag v0.3.0 inkberry
 ```
 
 If its version is another one than under `compatibility` above, tell the user that this skill may be older or newer than the program. What `inkberry COMMAND --help` and `inkberry check` say then counts.
@@ -157,5 +157,6 @@ People read every plugin before it gets in: whom it asks, what it sends there, a
 
 - what you could not try, such as the live data, a key, a device at home, the buttons or a real panel,
 - how it gets onto the panel: from the store with one press on **Install** under **Plugins**, **More plugins**, usually within a day after it was merged. Before that, and without the store, by its link or as a ZIP file under **From a link or a file**,
+- if you have the skill `inkberry-panel`: that you can install the plugin on their panel yourself and look at the real picture. Say what the plugin may do, and do it only after they have said yes,
 - that nobody writes the list by hand: it is made from the files in the store,
 - how a new version goes out: raise `version` and go the same way again. Without the store, commit and push. Without a higher `version` nobody is offered anything.

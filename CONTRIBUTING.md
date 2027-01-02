@@ -40,6 +40,7 @@ To change a plugin, raise its `version`, or nobody gets the change. Keep its id 
 - **The script can be read.** Nobody can check what is packed or made hard to read.
 - **Nothing private, and nothing that belongs to others:** no keys, names, addresses, logos or foreign brands as its own name.
 - **No code from projects under the GPL.**
+- **Each setting is clear by its label alone,** with an example if it wants a certain form. AI assistants set plugins too, and they do not see the page.
 - Texts are in English. Other languages are welcome; people who lack theirs read English.
 
 ## For keepers
